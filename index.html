@@ -9,18 +9,18 @@
       --bg: #f4f6f9; --surface: #ffffff; --surface-alt: #f8fafc;
       --text: #111827; --text-muted: #4b5563; --border: #d1d5db;
       --primary: #1d4ed8; --primary-hover: #1e40af;
-      --danger: #b91c1c; --danger-bg: #fef2f2;
-      --warning: #b45309; --warning-bg: #fffbeb;
-      --property: #0f766e; --property-bg: #f0fdfa;
+      --danger: #b91c1c; --danger-bg: #fef2f2; --danger-box-bg: #fee2e2; --danger-border: #ef4444;
+      --warning: #b45309; --warning-bg: #fffbeb; --warning-box-bg: #fef3c7; --warning-border: #f59e0b;
+      --property: #0f766e; --property-bg: #f0fdfa; --property-box-bg: #ccfbf1; --property-border: #14b8a6;
       --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
     body.dark {
       --bg: #0f172a; --surface: #1e293b; --surface-alt: #263349;
       --text: #f1f5f9; --text-muted: #94a3b8; --border: #334155;
       --primary: #3b82f6; --primary-hover: #60a5fa;
-      --danger: #f87171; --danger-bg: #450a0a;
-      --warning: #fbbf24; --warning-bg: #451a03;
-      --property: #2dd4bf; --property-bg: #042f2e;
+      --danger: #f87171; --danger-bg: #450a0a; --danger-box-bg: #5c1111; --danger-border: #f87171;
+      --warning: #fbbf24; --warning-bg: #451a03; --warning-box-bg: #5c2606; --warning-border: #fbbf24;
+      --property: #2dd4bf; --property-bg: #042f2e; --property-box-bg: #084442; --property-border: #2dd4bf;
       --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
     }
     * { box-sizing: border-box; }
@@ -58,13 +58,22 @@
     }
     .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
     .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      background: var(--surface); border: 2px solid var(--border); border-radius: 12px;
       padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column;
       justify-content: space-between; gap: 14px;
     }
-    .card.tier-death { border-top: 4px solid var(--danger); }
-    .card.tier-injury { border-top: 4px solid var(--warning); }
-    .card.tier-property { border-top: 4px solid var(--property); }
+    .card.tier-death {
+      border-color: var(--danger-border);
+      box-shadow: 0 4px 12px rgba(185, 28, 28, 0.12);
+    }
+    .card.tier-injury {
+      border-color: var(--warning-border);
+      box-shadow: 0 4px 12px rgba(180, 83, 9, 0.12);
+    }
+    .card.tier-property {
+      border-color: var(--property-border);
+      box-shadow: 0 4px 12px rgba(15, 118, 110, 0.10);
+    }
     .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
     .office-tag {
       font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
@@ -74,11 +83,36 @@
     .ignition-time { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); text-align: right; }
     .card-title { margin: 10px 0 6px; font-size: 1.15rem; font-weight: 700; }
     .card-location { font-size: 0.98rem; color: var(--text-muted); margin: 0; }
-    .damage-box { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pill { font-size: 0.92rem; font-weight: 700; padding: 6px 12px; border-radius: 8px; }
-    .pill-death { background: var(--danger-bg); color: var(--danger); }
-    .pill-injury { background: var(--warning-bg); color: var(--warning); }
-    .pill-property { background: var(--property-bg); color: var(--property); }
+    .damage-box {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface-alt);
+    }
+    .damage-box.tier-death {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+    }
+    .damage-box.tier-injury {
+      background: var(--warning-bg);
+      border-color: var(--warning-border);
+    }
+    .damage-box.tier-property {
+      background: var(--property-bg);
+      border-color: var(--property-border);
+    }
+    .pill {
+      font-size: 0.92rem; font-weight: 700; padding: 6px 12px; border-radius: 8px;
+      border: 1px solid transparent;
+    }
+    .pill-death {
+      background: var(--danger-box-bg); color: var(--danger); border-color: var(--danger-border);
+    }
+    .pill-injury {
+      background: var(--warning-box-bg); color: var(--warning); border-color: var(--warning-border);
+    }
+    .pill-property {
+      background: var(--property-box-bg); color: var(--property); border-color: var(--property-border);
+    }
     .card-summary { margin: 0; font-size: 0.98rem; }
     .news-link {
       display: inline-flex; align-items: center; justify-content: center;
@@ -264,7 +298,7 @@
                   <h3 class="card-title">${item.title}</h3>
                   <p class="card-location">📍 ${item.sido} ${item.sigungu}</p>
                 </div>
-                <div class="damage-box">${pills.join("")}</div>
+                <div class="damage-box ${tierClass}">${pills.join("")}</div>
                 <p class="card-summary">${item.summary}</p>
                 <a class="news-link" href="${item.newsUrl}" target="_blank" rel="noopener noreferrer">
                   📰 관련 뉴스 기사 보기 (${item.newsSource}) ↗
