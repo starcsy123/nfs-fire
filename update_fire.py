@@ -113,4 +113,4 @@ def fetch_news():
         '("공장" OR "창고" OR "주택" OR "아파트") "화재" when:3d',
     ]
     for q in google_queries:
-        url = f"
+        url = f"https://news.google.com/rss/search?q={quote(q)}&hl=ko&gl=KR&ceid=KR:ko"
