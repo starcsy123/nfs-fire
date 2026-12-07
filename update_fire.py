@@ -17,7 +17,7 @@ def get_candidate_models():
     resp.raise_for_status()
     models = resp.json().get("models", [])
 
-    exclude_words = ["tts", "image", "audio", "video", "embedding", "robotics", "computer-use", "thinking", "learnlm"]
+    exclude_words = ["tts", "image", "audio", "video", "embedding", "robotics", "computer-use", "thinking", "learnlm", "transcribe", "nano"]
     valid = [
         m["name"] for m in models
         if "generateContent" in m.get("supportedGenerationMethods", [])
@@ -25,19 +25,17 @@ def get_candidate_models():
         and not any(ex in m["name"].lower() for ex in exclude_words)
     ]
 
-    # 안정적인 텍스트 모델 우선 정렬
+    # 로그에서 확인된 최신 고속 모델 최우선 정렬
     priority = [
-        "models/gemini-2.5-flash-lite",
-        "models/gemini-2.0-flash",
+        "models/gemini-3.5-flash-lite",
+        "models/gemini-3.5-flash",
+        "models/gemini-3.1-flash-lite",
+        "models/gemini-flash-lite-latest",
         "models/gemini-flash-latest",
-        "models/gemini-2.5-flash",
-        "models/gemini-2.5-pro",
-        "models/gemini-2.0-flash-lite",
-        "models/gemini-1.5-flash",
     ]
     ordered = [m for m in priority if m in valid]
     ordered += [m for m in valid if m not in ordered]
-    print(f"Candidate models: {ordered}")
+    print(f"Candidate models: {ordered[:8]}")
     return ordered
 
 
@@ -49,7 +47,7 @@ def fetch_google_news_rss():
 
     root = ET.fromstring(resp.content)
     items = []
-    for item in root.findall("./channel/item")[:45]:
+    for item in root.findall("./channel/item")[:30]:
         title = item.findtext("title", "").strip()
         link = item.findtext("link", "").strip()
         pub_date = item.findtext("pubDate", "").strip()
@@ -110,15 +108,19 @@ def analyze_with_gemini(news_items):
     for model_name in candidates:
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
         print(f"Trying model: {model_name}")
-        resp = requests.post(endpoint, json=payload, timeout=60)
-        if resp.status_code == 200:
-            print(f"Success with model: {model_name}")
-            text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
-            return json.loads(text)
-        else:
-            print(f"Failed ({resp.status_code}) with {model_name}: {resp.text[:200]}")
-            last_error = f"{model_name} -> {resp.status_code}"
+        try:
+            resp = requests.post(endpoint, json=payload, timeout=120)
+            if resp.status_code == 200:
+                print(f"Success with model: {model_name}")
+                text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+                return json.loads(text)
+            else:
+                print(f"Failed ({resp.status_code}) with {model_name}: {resp.text[:200]}")
+                last_error = f"{model_name} -> {resp.status_code}"
+        except requests.exceptions.RequestException as e:
+            print(f"Request error with {model_name}: {e}")
+            last_error = f"{model_name} -> {e}"
 
     raise RuntimeError(f"모든 모델 호출 실패. 마지막 오류: {last_error}")
 
