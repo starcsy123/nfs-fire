@@ -4,6 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>전국 주요 화재 현황 브리핑(국립과학수사연구원)</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://starcsy123.github.io/nfs-fire/" />
+  <meta property="og:title" content="전국 주요 화재 현황 브리핑(국립과학수사연구원)" />
+  <meta property="og:description" content="최근 72시간 전국 주요 화재 발생 현황 및 관할별 브리핑" />
   <style>
     :root {
       --bg: #f4f6f9; --surface: #ffffff; --surface-alt: #f8fafc;
@@ -26,41 +30,54 @@
     * { box-sizing: border-box; }
     body {
       margin: 0; font-family: "Pretendard", "Malgun Gothic", sans-serif;
-      background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.6;
+      background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.55;
     }
     header {
       background: var(--surface); border-bottom: 1px solid var(--border);
-      padding: 20px 24px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow);
+      padding: 18px 20px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow);
     }
     .header-inner {
       max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap;
-      justify-content: space-between; align-items: center; gap: 16px;
+      justify-content: space-between; align-items: center; gap: 12px;
     }
-    .title-group h1 { margin: 0; font-size: 1.45rem; font-weight: 800; }
-    .meta-time { margin-top: 4px; font-size: 0.95rem; color: var(--text-muted); }
-    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    .title-group { min-width: 0; }
+    .title-group h1 {
+      margin: 0;
+      font-size: clamp(0.98rem, 4.15vw, 1.45rem);
+      font-weight: 800;
+      white-space: nowrap;
+      letter-spacing: -0.03em;
+    }
+    .meta-time { margin-top: 4px; font-size: 0.88rem; color: var(--text-muted); }
+    .controls { display: flex; gap: 8px; flex-wrap: nowrap; }
     button {
-      font-family: inherit; font-size: 0.95rem; font-weight: 600; padding: 10px 16px;
+      font-family: inherit; font-size: 0.92rem; font-weight: 600; padding: 9px 14px;
       border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt);
-      color: var(--text); cursor: pointer;
+      color: var(--text); cursor: pointer; white-space: nowrap;
     }
     button:hover { border-color: var(--primary); color: var(--primary); }
     button.primary-btn { background: var(--primary); color: #fff; border-color: var(--primary); }
     button.primary-btn:hover { background: var(--primary-hover); color: #fff; }
-    main { max-width: 1200px; margin: 24px auto 60px; padding: 0 20px; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .tab-btn { padding: 10px 18px; font-size: 1rem; border-radius: 999px; background: var(--surface); }
+    main { max-width: 1200px; margin: 20px auto 60px; padding: 0 16px; }
+    .tabs {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+    }
+    .tab-btn { padding: 9px 16px; font-size: 0.95rem; border-radius: 999px; background: var(--surface); }
     .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .sort-legend {
-      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
-      margin-bottom: 18px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
-      font-size: 0.95rem; font-weight: 700; color: var(--text-muted);
+      display: flex; align-items: center; flex-wrap: nowrap; gap: 6px;
+      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
+      font-size: 0.9rem; font-weight: 700; color: var(--text-muted);
+      white-space: nowrap; overflow-x: auto;
     }
-    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
+    .sort-legend .pill {
+      font-size: 0.85rem; padding: 4px 10px; border-radius: 6px;
+    }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
     .card {
       background: var(--surface); border: 2px solid var(--border); border-radius: 12px;
-      padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column;
-      justify-content: space-between; gap: 14px;
+      padding: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      justify-content: space-between; gap: 12px;
     }
     .card.tier-death {
       border-color: var(--danger-border);
@@ -76,13 +93,13 @@
     }
     .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
     .office-tag {
-      font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
+      font-size: 0.84rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
       background: var(--surface-alt); border: 1px solid var(--border); color: var(--primary);
       white-space: nowrap;
     }
-    .ignition-time { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); text-align: right; }
-    .card-title { margin: 10px 0 6px; font-size: 1.15rem; font-weight: 700; }
-    .card-location { font-size: 0.98rem; color: var(--text-muted); margin: 0; }
+    .ignition-time { font-size: 0.88rem; font-weight: 600; color: var(--text-muted); text-align: right; }
+    .card-title { margin: 10px 0 6px; font-size: 1.1rem; font-weight: 700; }
+    .card-location { font-size: 0.95rem; color: var(--text-muted); margin: 0; }
     .damage-box {
       display: flex; flex-wrap: wrap; gap: 8px;
       padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
@@ -101,8 +118,8 @@
       border-color: var(--property-border);
     }
     .pill {
-      font-size: 0.92rem; font-weight: 700; padding: 6px 12px; border-radius: 8px;
-      border: 1px solid transparent;
+      font-size: 0.9rem; font-weight: 700; padding: 5px 11px; border-radius: 8px;
+      border: 1px solid transparent; white-space: nowrap;
     }
     .pill-death {
       background: var(--danger-box-bg); color: var(--danger); border-color: var(--danger-border);
@@ -113,17 +130,69 @@
     .pill-property {
       background: var(--property-box-bg); color: var(--property); border-color: var(--property-border);
     }
-    .card-summary { margin: 0; font-size: 0.98rem; }
+    .card-summary { margin: 0; font-size: 0.95rem; }
     .news-link {
       display: inline-flex; align-items: center; justify-content: center;
-      text-decoration: none; font-size: 0.95rem; font-weight: 700; padding: 10px 14px;
+      text-decoration: none; font-size: 0.92rem; font-weight: 700; padding: 10px 14px;
       border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border);
       color: var(--primary);
     }
     .news-link:hover { background: var(--primary); color: #fff; }
     .empty-state {
       background: var(--surface); border: 1px dashed var(--border); border-radius: 12px;
-      padding: 32px; text-align: center; color: var(--text-muted); font-size: 1.05rem;
+      padding: 28px; text-align: center; color: var(--text-muted); font-size: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 12px 12px; }
+      .header-inner { gap: 8px; }
+      .title-group { width: 100%; }
+      .title-group h1 {
+        font-size: clamp(0.88rem, 4.35vw, 1.15rem);
+        letter-spacing: -0.04em;
+      }
+      .meta-time { font-size: 0.76rem; line-height: 1.35; }
+      .controls {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+      }
+      .controls button {
+        padding: 7px 4px;
+        font-size: 0.78rem;
+        text-align: center;
+        letter-spacing: -0.03em;
+      }
+      main { margin-top: 14px; padding: 0 12px; }
+      .tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 5px;
+        margin-bottom: 12px;
+        padding-bottom: 2px;
+      }
+      .tabs::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+        flex: 0 0 auto;
+      }
+      .sort-legend {
+        gap: 4px;
+        font-size: 0.72rem;
+        letter-spacing: -0.03em;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+      }
+      .sort-legend .pill {
+        font-size: 0.7rem;
+        padding: 3px 6px;
+        border-radius: 5px;
+      }
+      .card-grid { grid-template-columns: 1fr; gap: 12px; }
     }
   </style>
 </head>
@@ -136,7 +205,7 @@
       </div>
       <div class="controls">
         <button class="primary-btn" id="refreshBtn" type="button">🔄 새로고침</button>
-        <button id="downloadOfflineBtn" type="button">💾 오프라인용 HTML 저장</button>
+        <button id="downloadOfflineBtn" type="button">💾 오프라인 저장</button>
         <button id="themeToggleBtn" type="button">🌙 다크모드</button>
       </div>
     </div>
@@ -145,10 +214,12 @@
   <main>
     <div class="tabs" id="officeTabs"></div>
     <div class="sort-legend">
-      정렬 기준:
-      <span class="pill pill-death">1. 사망자 발생</span> →
-      <span class="pill pill-injury">2. 부상자만 발생</span> →
-      <span class="pill pill-property">3. 재산피해만 발생 (피해액 큰 순)</span>
+      <span>정렬:</span>
+      <span class="pill pill-death">1. 사망</span>
+      <span>→</span>
+      <span class="pill pill-injury">2. 부상</span>
+      <span>→</span>
+      <span class="pill pill-property">3. 재산피해(금액순)</span>
     </div>
     <div id="incidentContainer"></div>
   </main>
