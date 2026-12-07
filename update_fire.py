@@ -114,6 +114,8 @@ def fetch_news():
         ("연합뉴스", "https://www.yna.co.kr/rss/society.xml"),
         ("연합뉴스", "https://www.yna.co.kr/rss/local.xml"),
         ("SBS", "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER"),
+        ("MBC", "https://imnews.imbc.com/rss/news/news_00.xml"),
+        ("KBS", "https://news.kbs.co.kr/api/v1/rss/society"),
         ("매일경제", "https://www.mk.co.kr/rss/50400012/"),
         ("동아일보", "https://rss.donga.com/national.xml"),
         ("경향신문", "https://www.khan.co.kr/rss/rssdata/society_news.xml"),
@@ -202,11 +204,7 @@ def fetch_news():
     return indexed_items
 
 
-def analyze_with_gemini(news_items):
-    if not news_items:
-        return []
-    candidates = get_candidate_models()
-
+def call_gemini_for_chunk(chunk_items, candidates):
     prompt_payload = [
         {
             "idx": it["idx"],
@@ -216,7 +214,7 @@ def analyze_with_gemini(news_items):
             "content": it["content"],
             "timeHints": it["timeHints"]
         }
-        for it in news_items
+        for it in chunk_items
     ]
 
     prompt = f"""
@@ -277,7 +275,7 @@ def analyze_with_gemini(news_items):
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
                 text = re.sub(rf"^{fence}(?:json)?\s*|\s*{fence}$", "", text)
                 parsed = json.loads(text)
-                return attach_verified_sources(parsed, news_items)
+                return attach_verified_sources(parsed, chunk_items)
             else:
                 print(f"Failed ({resp.status_code}) with {model_name}: {resp.text[:200]}")
                 last_error = f"{model_name} -> {resp.status_code}"
@@ -286,6 +284,20 @@ def analyze_with_gemini(news_items):
             last_error = f"{model_name} -> {e}"
 
     raise RuntimeError(f"모든 모델 호출 실패. 마지막 오류: {last_error}")
+
+
+def analyze_with_gemini(news_items):
+    if not news_items:
+        return []
+    candidates = get_candidate_models()
+    chunk_size = 60
+    all_parsed = []
+    for start in range(0, len(news_items), chunk_size):
+        chunk = news_items[start:start + chunk_size]
+        print(f"Analyzing chunk {start // chunk_size + 1} ({len(chunk)} items)...")
+        chunk_result = call_gemini_for_chunk(chunk, candidates)
+        all_parsed.extend(chunk_result)
+    return all_parsed
 
 
 def attach_verified_sources(parsed_incidents, news_items):
@@ -306,7 +318,7 @@ def attach_verified_sources(parsed_incidents, news_items):
     return attached
 
 
-def parse_local_pubdate_str(pub_str):
+def parse_pubdate_kst_from_local(pub_str):
     if not pub_str:
         return None
     m = re.match(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2})", pub_str.strip())
@@ -337,7 +349,7 @@ def filter_72h(incidents):
                 pass
 
         ign_date_str = item.get("ignitionDate")
-        pub_dt = parse_local_pubdate_str(item.get("_pubDate", ""))
+        pub_dt = parse_pubdate_kst_from_local(item.get("_pubDate", ""))
         if ign_date_str:
             try:
                 d = datetime.strptime(ign_date_str[:10], "%Y-%m-%d").replace(tzinfo=KST)
@@ -375,10 +387,12 @@ def load_existing_incidents():
 
 def incident_dedup_key(item):
     sido = re.sub(r"\s+", "", item.get("sido", ""))[:4]
-    sigungu = re.sub(r"\s+", "", item.get("sigungu", ""))[:4]
-    date_part = (item.get("ignitionTime") or item.get("ignitionDate") or "")[:10]
-    title_core = re.sub(r"[^가-힣0-9]", "", item.get("title", ""))[:10]
-    return f"{sido}_{sigungu}_{date_part}_{title_core}"
+    sigungu = re.sub(r"\s+", "", item.get("sigungu", ""))[:5]
+    ign_time = item.get("ignitionTime") or ""
+    date_part = (ign_time or item.get("ignitionDate") or "")[:10]
+    time_part = ign_time[11:16] if len(ign_time) >= 16 else re.sub(r"\s+", "", item.get("timeNote") or "")[:8]
+    title_core = re.sub(r"[^가-힣0-9]", "", item.get("title", ""))[:12]
+    return f"{sido}_{sigungu}_{date_part}_{time_part}_{title_core}"
 
 
 def merge_incidents(existing_list, new_list):
@@ -389,7 +403,6 @@ def merge_incidents(existing_list, new_list):
         key = incident_dedup_key(item)
         if key in merged:
             prev = merged[key]
-            # 기존보다 인명/재산피해가 구체화되었거나 시각이 확정된 경우 최신 정보로 갱신
             item["deaths"] = max(int(prev.get("deaths", 0)), int(item.get("deaths", 0)))
             item["injuries"] = max(int(prev.get("injuries", 0)), int(item.get("injuries", 0)))
             item["propertyDamageManwon"] = max(
