@@ -1,0 +1,75 @@
+{
+  "updatedAt": "2026-12-07 14:43",
+  "incidents": [
+    {
+      "id": "fire-20261207-yeosu",
+      "title": "여수 오천산단 도계공장 화재",
+      "sido": "전라남도",
+      "sigungu": "여수시 오천동",
+      "ignitionTime": "2026-12-07T08:50:00+09:00",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "여수시 오천산업단지 내 도계공장에서 화재가 발생해 소방 당국이 진화 작업에 나섰으며 인명피해는 없었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XUHZ5RjllVVJyMkFIZWVzd2RSbzJlOEdXRnRSUE9RVkltVUhvLVh1UWNPSGc2LW9fb3NjdFAza0Q0RnlGN3M4VWcyVGxJaGtVLXp2YXVONTdub2llb2xlMNIBYEFVX3lxTE9XUHZ5RjllVVJyMkFIZWVzd2RSbzJlOEdXRnRSUE9RVkltVUhvLVh1UWNPSGc2LW9fb3NjdFAza0Q0RnlGN3M4VWcyVGxJaGtVLXp2YXVONTdub2llb2xlMA?oc=5",
+      "newsSource": "연합뉴스"
+    },
+    {
+      "id": "fire-20261207-daegu",
+      "title": "대구 고교 현관 크리스마스트리 화재",
+      "sido": "대구광역시",
+      "sigungu": "미상",
+      "ignitionTime": "2026-12-07T10:00:00+09:00",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "대구의 한 고등학교 현관에 설치된 크리스마스트리 조명에서 발화한 것으로 추정되는 화재가 발생했습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNF9iRndyZFZaSUpuaU9LRVJ0VU45OThQNV9xZjBPRVVQN1cxeVFFT1ZtczN1RlRTcm9YdTJmakJMMjMwd21UckUwTHhtRk4zQkF4UEV5VnlxQlNFODBBdVItMlFsV28?oc=5",
+      "newsSource": "연합뉴스TV"
+    },
+    {
+      "id": "fire-20261207-busan",
+      "title": "부산 부산진구 아파트 화재",
+      "sido": "부산광역시",
+      "sigungu": "부산진구",
+      "ignitionTime": "2026-12-07T09:40:00+09:00",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "부산 부산진구의 한 아파트에서 화재가 발생하여 1명이 심정지 상태로 병원에 이송되었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43TldkZDhxOUt2WVFYazY4MEpxVjBUQVBnaW5rVnZhSDRHemRITzlPQTIxV1laenBMSHpYWHR3SXdxdU9t?oc=5",
+      "newsSource": "FPN-소방방재신문"
+    },
+    {
+      "id": "fire-20261207-seoul",
+      "title": "성수동 자동차검사소 화재",
+      "sido": "서울특별시",
+      "sigungu": "성동구 성수동",
+      "ignitionTime": "2026-12-07T10:30:00+09:00",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "서울 성동구 성수동의 자동차검사소에서 화재가 발생해 연기가 치솟았으나 인명피해 없이 진화되었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoMHBQdFNSekhXZkdNY3hlbWhYbDIwaHRXWThWZTlwM241aXdlYjRNZWZzcVJyVVZtQmp2eE9HOWsyQjJ4U045RGVNb0c4WURsYU92MHlpMlo3TjTSAWBBVV95cUxQVjJJTzA4b0MtUWo4bVhvdERuUTBkTjFGREw2NDZxSS0yZ2doOUpGeEo1anJudUhXc3NTSnZFdVM3WXZxUEJhZlJqNEUwWXh0TlV2M202a3E4Y1pmVHRNTjQ?oc=5",
+      "newsSource": "연합뉴스"
+    },
+    {
+      "id": "fire-20261206-uljin",
+      "title": "울진군 평해읍 창고 및 주택 화재",
+      "sido": "경상북도",
+      "sigungu": "울진군 평해읍",
+      "ignitionTime": "2026-12-06T18:00:00+09:00",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "건물 3동 전소 (피해액 조사 중)",
+      "summary": "경북 울진군 평해읍에서 창고와 주택 화재가 잇따라 발생해 건물 3동이 전소되었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2d5aUp6LUpQcXRpT2J6b0E0TEJ3WG1zbFd0anZsaHY3SkVpQ0gtSUhCVThzT2VFMW5QOFFXd0h3eVpYT0VLQXQzUU9ZWDlfQThvX3ZzSnp3azFyYVBTdEgyeVR2N2JMN00wZ25SaW5OMlBDa0NjOXhsUEFac0hQc0txamNIQQ?oc=5",
+      "newsSource": "Tbc.co.kr"
+    }
+  ]
+}
