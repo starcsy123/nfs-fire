@@ -230,7 +230,7 @@ def call_gemini_for_chunk(chunk_items, candidates):
    - `content`와 `timeHints`를 대조해 화재 발생·신고 시각을 찾아내.
    - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
    - 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두고 `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `pubDate`의 날짜)를, `timeNote`에 `"시각 미상"` 또는 시간대(예: `"오전 시간대"`)를 적어.
-4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘. (서로 다른 지역·시간의 별개 사건은 절대 하나로 합치지 마.)
+4. 같은 화재 사건을 다룬 중복 기사는 **반드시 1건으로 합치고**, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘. (서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.)
 5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
@@ -385,41 +385,134 @@ def load_existing_incidents():
         return []
 
 
-def incident_dedup_key(item):
-    sido = re.sub(r"\s+", "", item.get("sido", ""))[:4]
-    sigungu = re.sub(r"\s+", "", item.get("sigungu", ""))[:5]
+def extract_tokens(text):
+    cleaned = re.sub(r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|억|만원|명|층|동|호|시|군|구|읍|면|리)", " ", text or "")
+    words = re.findall(r"[가-힣A-Za-z0-9]{2,}", cleaned)
+    return set(words)
+
+
+def get_date_key(item):
     ign_time = item.get("ignitionTime") or ""
-    date_part = (ign_time or item.get("ignitionDate") or "")[:10]
-    time_part = ign_time[11:16] if len(ign_time) >= 16 else re.sub(r"\s+", "", item.get("timeNote") or "")[:8]
-    title_core = re.sub(r"[^가-힣0-9]", "", item.get("title", ""))[:12]
-    return f"{sido}_{sigungu}_{date_part}_{time_part}_{title_core}"
+    if len(ign_time) >= 10:
+        return ign_time[:10]
+    ign_date = item.get("ignitionDate") or ""
+    if len(ign_date) >= 10:
+        return ign_date[:10]
+    return ""
+
+
+def get_time_minutes(item):
+    ign_time = item.get("ignitionTime") or ""
+    if len(ign_time) >= 16:
+        try:
+            hh = int(ign_time[11:13])
+            mm = int(ign_time[14:16])
+            return hh * 60 + mm
+        except Exception:
+            pass
+    return None
+
+
+def is_duplicate_incident(a, b):
+    sido_a = re.sub(r"\s+", "", a.get("sido", ""))[:3]
+    sido_b = re.sub(r"\s+", "", b.get("sido", ""))[:3]
+    sig_a = re.sub(r"\s+", "", a.get("sigungu", ""))[:4]
+    sig_b = re.sub(r"\s+", "", b.get("sigungu", ""))[:4]
+
+    if sido_a and sido_b and sido_a != sido_b:
+        return False
+    if sig_a and sig_b and sig_a != sig_b:
+        return False
+
+    date_a = get_date_key(a)
+    date_b = get_date_key(b)
+    if date_a and date_b and date_a != date_b:
+        return False
+
+    # 두 사건 모두 구체적 발화 시각이 있다면 4시간(240분) 이상 차이 나면 별개 사건으로 간주
+    min_a = get_time_minutes(a)
+    min_b = get_time_minutes(b)
+    if min_a is not None and min_b is not None and date_a == date_b:
+        if abs(min_a - min_b) > 240:
+            return False
+
+    # 제목이나 지역/요약 토큰 교집합 확인
+    tokens_a = extract_tokens(f"{a.get('sigungu', '')} {a.get('title', '')}")
+    tokens_b = extract_tokens(f"{b.get('sigungu', '')} {b.get('title', '')}")
+    if not tokens_a or not tokens_b:
+        return False
+
+    overlap = tokens_a & tokens_b
+    # 같은 시군구 + 같은 날이면서 핵심 키워드(장소/시설/대상명)가 1개 이상 겹치면 동일 사건으로 간주
+    if len(overlap) >= 1:
+        return True
+
+    # 제목 정규화 문자열 유사도(포함 관계)
+    norm_a = re.sub(r"[^가-힣0-9]", "", a.get("title", ""))
+    norm_b = re.sub(r"[^가-힣0-9]", "", b.get("title", ""))
+    if norm_a and norm_b and (norm_a in norm_b or norm_b in norm_a):
+        return True
+
+    return False
+
+
+def choose_better_incident(prev, curr):
+    # 더 구체적인 정보(사상자·피해액·발화시각·상세 요약)를 우선으로 통합
+    merged = dict(curr)
+    merged["deaths"] = max(int(prev.get("deaths", 0)), int(curr.get("deaths", 0)))
+    merged["injuries"] = max(int(prev.get("injuries", 0)), int(curr.get("injuries", 0)))
+    merged["propertyDamageManwon"] = max(
+        int(prev.get("propertyDamageManwon", 0)),
+        int(curr.get("propertyDamageManwon", 0))
+    )
+    if not merged.get("ignitionTime") and prev.get("ignitionTime"):
+        merged["ignitionTime"] = prev["ignitionTime"]
+    if not merged.get("ignitionDate") and prev.get("ignitionDate"):
+        merged["ignitionDate"] = prev["ignitionDate"]
+    if (not merged.get("timeNote") or merged.get("timeNote") == "시각 미상") and prev.get("timeNote"):
+        merged["timeNote"] = prev["timeNote"]
+    if len(curr.get("summary", "")) < len(prev.get("summary", "")):
+        merged["summary"] = prev["summary"]
+    return merged
+
+
+def deduplicate_incidents(items):
+    unique_list = []
+    for item in items:
+        matched_idx = None
+        for idx, existing in enumerate(unique_list):
+            if is_duplicate_incident(existing, item):
+                matched_idx = idx
+                break
+        if matched_idx is not None:
+            unique_list[matched_idx] = choose_better_incident(unique_list[matched_idx], item)
+        else:
+            unique_list.append(item)
+    return unique_list
+
+
+def load_existing_incidents():
+    if not os.path.exists("data.json"):
+        return []
+    try:
+        with open("data.json", "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data.get("incidents", [])
+    except Exception:
+        return []
 
 
 def merge_incidents(existing_list, new_list):
-    merged = {}
-    for item in existing_list:
-        merged[incident_dedup_key(item)] = item
-    for item in new_list:
-        key = incident_dedup_key(item)
-        if key in merged:
-            prev = merged[key]
-            item["deaths"] = max(int(prev.get("deaths", 0)), int(item.get("deaths", 0)))
-            item["injuries"] = max(int(prev.get("injuries", 0)), int(item.get("injuries", 0)))
-            item["propertyDamageManwon"] = max(
-                int(prev.get("propertyDamageManwon", 0)),
-                int(item.get("propertyDamageManwon", 0))
-            )
-            if not item.get("ignitionTime") and prev.get("ignitionTime"):
-                item["ignitionTime"] = prev["ignitionTime"]
-        merged[key] = item
-    return filter_72h(list(merged.values()))
+    combined = list(existing_list) + list(new_list)
+    deduped = deduplicate_incidents(combined)
+    return filter_72h(deduped)
 
 
 def main():
     existing_incidents = load_existing_incidents()
     news_items = fetch_news()
     raw_incidents = analyze_with_gemini(news_items)
-    new_verified = filter_72h(raw_incidents)
+    new_verified = deduplicate_incidents(filter_72h(raw_incidents))
     final_incidents = merge_incidents(existing_incidents, new_verified)
 
     output = {
