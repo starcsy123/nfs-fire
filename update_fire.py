@@ -54,11 +54,45 @@ def clean_html(raw_text):
     return " ".join(soup.get_text(separator=" ").split())
 
 
+def parse_pubdate_kst(pub_date_str):
+    if not pub_date_str:
+        return None
+    try:
+        dt = parsedate_to_datetime(pub_date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=KST)
+        return dt.astimezone(KST)
+    except Exception:
+        return None
+
+
+def extract_time_hints(text):
+    if not text:
+        return []
+    patterns = [
+        r"(?:오늘|어제|그제|전날|당일|\d{1,2}월\s*\d{1,2}일|\d{4}[-./]\d{1,2}[-./]\d{1,2})\s*(?:오전|오후|새벽|밤|낮)?\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?",
+        r"(?:오전|오후|새벽|밤|낮)\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?(?:\s*(?:쯤|께|경|무렵))?",
+        r"\b\d{1,2}:\d{2}\b",
+        r"(?:오늘|어제|그제)\s*(?:오전|오후|새벽|밤|낮|초반|중반|말)?",
+    ]
+    found = []
+    seen = set()
+    for pat in patterns:
+        for m in re.findall(pat, text):
+            cleaned = " ".join(m.split())
+            if cleaned and cleaned not in seen:
+                seen.add(cleaned)
+                found.append(cleaned)
+            if len(found) >= 8:
+                return found
+    return found
+
+
 def fetch_direct_article_body(url):
     if not url or "news.google.com" in url:
         return ""
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=6)
+        resp = requests.get(url, headers=HEADERS, timeout=7)
         if resp.status_code != 200:
             return ""
         resp.encoding = resp.apparent_encoding or "utf-8"
@@ -66,7 +100,7 @@ def fetch_direct_article_body(url):
         for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside"]):
             tag.decompose()
         text = " ".join(soup.get_text(separator=" ").split())
-        return text[:1000]
+        return text[:1400]
     except Exception:
         return ""
 
@@ -101,12 +135,16 @@ def fetch_news():
                     continue
                 seen_titles.add(title)
                 body = fetch_direct_article_body(link)
+                content = body if len(body) >= 120 else desc
+                pub_raw = item.findtext("pubDate", "").strip()
+                pub_kst = parse_pubdate_kst(pub_raw)
                 items.append({
                     "title": title,
                     "link": link,
-                    "pubDate": item.findtext("pubDate", "").strip(),
+                    "pubDate": pub_kst.strftime("%Y-%m-%d %H:%M KST") if pub_kst else pub_raw,
                     "source": source_name,
-                    "content": body if len(body) >= 120 else desc
+                    "content": content,
+                    "timeHints": extract_time_hints(f"{title} {content}")
                 })
         except Exception as e:
             print(f"Feed warning [{source_name}]: {e}")
@@ -131,12 +169,16 @@ def fetch_news():
                 if not title or not link or title in seen_titles:
                     continue
                 seen_titles.add(title)
+                desc = clean_html(item.findtext("description", ""))
+                pub_raw = item.findtext("pubDate", "").strip()
+                pub_kst = parse_pubdate_kst(pub_raw)
                 items.append({
                     "title": title,
                     "link": link,
-                    "pubDate": item.findtext("pubDate", "").strip(),
+                    "pubDate": pub_kst.strftime("%Y-%m-%d %H:%M KST") if pub_kst else pub_raw,
                     "source": item.findtext("source", "언론사").strip(),
-                    "content": clean_html(item.findtext("description", ""))
+                    "content": desc,
+                    "timeHints": extract_time_hints(f"{title} {desc}")
                 })
         except Exception as e:
             print(f"Google RSS warning [{q}]: {e}")
@@ -149,6 +191,7 @@ def fetch_news():
             "pubDate": item["pubDate"],
             "source": item["source"],
             "content": item["content"],
+            "timeHints": item["timeHints"],
             "_link": item["link"]
         })
 
@@ -167,7 +210,8 @@ def analyze_with_gemini(news_items):
             "title": it["title"],
             "pubDate": it["pubDate"],
             "source": it["source"],
-            "content": it["content"]
+            "content": it["content"],
+            "timeHints": it["timeHints"]
         }
         for it in news_items
     ]
@@ -181,10 +225,12 @@ def analyze_with_gemini(news_items):
 [검증 규칙]
 1. **과거 사건 철저 제외**: 본문(content)이나 제목에 "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 **무조건 제외**해.
 2. 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
-3. **발화 시각 엄격 표기 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
-   - 본문/요약에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`)이 명확히 적힌 경우만** `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
-   - 본문에 구체적인 시·분이 없고 날짜나 시간대만 있거나 아예 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두어.
-   - 대신 `ignitionDate`에는 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `null`)를 적고, `timeNote`에는 `"시각 미상"` 또는 본문 기준 시간대(예: `"오전 중 추정"`, `"발화 시각 미상"`)를 적어.
+3. **발화 날짜·시각 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
+   - `content`와 `timeHints`를 꼼꼼히 대조해 화재 발생·신고 시각을 찾아내.
+   - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 명시되어 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
+   - 예를 들어 기사가 2026-12-07에 보도되었고 본문에 "어제 오후 10시 15분께"라고 되어 있으면 `2026-12-06T22:15:00+09:00`으로 계산해.
+   - 본문이나 `timeHints`에 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두어.
+   - 대신 `ignitionDate`에는 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `null`)를 적고, `timeNote`에는 `"시각 미상"` 또는 본문에서 확인된 시간대 단서(예: `"오전 중 추정"`, `"발화 시각 미상"`)를 적어.
 4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
 5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
@@ -259,16 +305,16 @@ def attach_verified_sources(parsed_incidents, news_items):
     return attached
 
 
-def parse_pubdate_kst(pub_date_str):
-    if not pub_date_str:
+def parse_local_pubdate_str(pub_str):
+    if not pub_str:
         return None
-    try:
-        dt = parsedate_to_datetime(pub_date_str)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=KST)
-        return dt.astimezone(KST)
-    except Exception:
-        return None
+    m = re.match(r"^(\d{4}-\d{2}-\d{2} \d{2}:\d{2})", pub_str.strip())
+    if m:
+        try:
+            return datetime.strptime(m.group(1), "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+        except Exception:
+            pass
+    return parse_pubdate_kst(pub_str)
 
 
 def filter_72h(incidents):
@@ -289,9 +335,8 @@ def filter_72h(incidents):
             except Exception:
                 pass
 
-        # ignitionTime이 null인 경우: ignitionDate 또는 보도일시(_pubDate)가 최근 72시간 이내인지 확인
         ign_date_str = item.get("ignitionDate")
-        pub_dt = parse_pubdate_kst(item.get("_pubDate", ""))
+        pub_dt = parse_local_pubdate_str(item.get("_pubDate", ""))
         if ign_date_str:
             try:
                 d = datetime.strptime(ign_date_str[:10], "%Y-%m-%d").replace(tzinfo=KST)
