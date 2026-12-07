@@ -44,7 +44,9 @@
       border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt);
       color: var(--text); cursor: pointer;
     }
+    button:hover { border-color: var(--primary); color: var(--primary); }
     button.primary-btn { background: var(--primary); color: #fff; border-color: var(--primary); }
+    button.primary-btn:hover { background: var(--primary-hover); color: #fff; }
     main { max-width: 1200px; margin: 24px auto 60px; padding: 0 20px; }
     .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
     .tab-btn { padding: 10px 18px; font-size: 1rem; border-radius: 999px; background: var(--surface); }
@@ -98,7 +100,8 @@
         <div class="meta-time" id="baseTimeDisplay">데이터 불러오는 중...</div>
       </div>
       <div class="controls">
-        <button class="primary-btn" id="refreshBtn" type="button">🔄 새로고침 (최신 데이터)</button>
+        <button class="primary-btn" id="refreshBtn" type="button">🔄 새로고침</button>
+        <button id="downloadOfflineBtn" type="button">💾 오프라인용 HTML 저장</button>
         <button id="themeToggleBtn" type="button">🌙 다크모드</button>
       </div>
     </div>
@@ -116,10 +119,14 @@
   </main>
 
   <script>
+    // 오프라인 저장 시 데이터가 자동 주입되는 자리
+    const EMBEDDED_DATA = null;
+
     const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
     let selectedOffice = "전체";
     let incidents = [];
     let lastUpdatedAt = "";
+    let isOfflineSnapshot = false;
 
     function getJurisdiction(sido, sigungu) {
       const r = (sido || "").trim(), c = (sigungu || "").trim();
@@ -182,13 +189,16 @@
     }
 
     function renderList() {
-      const now = new Date();
-      const cutoff = new Date(now.getTime() - 72 * 60 * 60 * 1000);
+      // 오프라인 스냅샷은 저장 당시 시각 기준으로 72시간 유지 (며칠 뒤 열어도 유지됨)
+      const baseDate = isOfflineSnapshot && EMBEDDED_DATA?.savedAt
+        ? new Date(EMBEDDED_DATA.savedAt)
+        : new Date();
+      const cutoff = new Date(baseDate.getTime() - 72 * 60 * 60 * 1000);
 
       const sorted = incidents
         .filter(item => {
           const dt = new Date(item.ignitionTime);
-          const within3Days = !isNaN(dt) && dt >= cutoff && dt <= now;
+          const within3Days = !isNaN(dt) && dt >= cutoff && dt <= baseDate;
           const matchOffice = selectedOffice === "전체" || getJurisdiction(item.sido, item.sigungu) === selectedOffice;
           return within3Days && matchOffice;
         })
@@ -232,6 +242,18 @@
 
     async function loadData() {
       const display = document.getElementById("baseTimeDisplay");
+      if (EMBEDDED_DATA) {
+        isOfflineSnapshot = true;
+        incidents = EMBEDDED_DATA.incidents || [];
+        lastUpdatedAt = EMBEDDED_DATA.updatedAt || "";
+        display.textContent = `[오프라인 저장본] 데이터 기준: ${lastUpdatedAt} | 저장 시각: ${formatDateTime(new Date(EMBEDDED_DATA.savedAt))}`;
+        document.getElementById("refreshBtn").style.display = "none";
+        document.getElementById("downloadOfflineBtn").style.display = "none";
+        renderTabs();
+        renderList();
+        return;
+      }
+
       display.textContent = "최신 데이터 불러오는 중...";
       try {
         const res = await fetch(`./data.json?t=${Date.now()}`);
@@ -247,6 +269,32 @@
       }
     }
 
+    function downloadOfflineHTML() {
+      if (!incidents.length) {
+        alert("저장할 데이터가 아직 로드되지 않았습니다.");
+        return;
+      }
+      const snapshotPayload = {
+        updatedAt: lastUpdatedAt,
+        savedAt: new Date().toISOString(),
+        incidents: incidents
+      };
+      const htmlSource = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const injectedHtml = htmlSource.replace(
+        "const EMBEDDED_DATA = null;",
+        `const EMBEDDED_DATA = ${JSON.stringify(snapshotPayload)};`
+      );
+      const blob = new Blob([injectedHtml], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const now = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      a.href = url;
+      a.download = `nfs_fire_briefing_${now.getFullYear()}${pad(now.getMonth()+1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}.html`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
     const themeBtn = document.getElementById("themeToggleBtn");
     function applyTheme(isDark) {
       document.body.classList.toggle("dark", isDark);
@@ -255,6 +303,7 @@
     }
     themeBtn.addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
     document.getElementById("refreshBtn").addEventListener("click", loadData);
+    document.getElementById("downloadOfflineBtn").addEventListener("click", downloadOfflineHTML);
 
     applyTheme(localStorage.getItem("nfs_fire_theme") === "dark");
     loadData();
