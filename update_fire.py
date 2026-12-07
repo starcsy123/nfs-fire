@@ -3,6 +3,7 @@ import re
 import json
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
 from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
@@ -160,7 +161,6 @@ def analyze_with_gemini(news_items):
         return []
     candidates = get_candidate_models()
 
-    # 프롬프트에는 원본 링크(_link)를 넘기지 않고 idx만 전달해 링크 혼동을 원천 차단
     prompt_payload = [
         {
             "idx": it["idx"],
@@ -181,8 +181,11 @@ def analyze_with_gemini(news_items):
 [검증 규칙]
 1. **과거 사건 철저 제외**: 본문(content)이나 제목에 "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 **무조건 제외**해.
 2. 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
-3. 실제 발화 시각(ignitionTime)은 content(본문/요약)에 적힌 발화 일시를 최우선으로 반영하고, 본문에 구체적 시각이 없으면 pubDate(보도일시) 기준으로 최근 72시간 이내 실제 속보 화재임이 명확할 때만 반영해. ISO 8601 형식(예: "2026-12-06T01:59:00+09:00")으로 작성해.
-4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘. (다른 사건 기사의 `idx`를 절대 섞지 마.)
+3. **발화 시각 엄격 표기 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
+   - 본문/요약에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`)이 명확히 적힌 경우만** `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
+   - 본문에 구체적인 시·분이 없고 날짜나 시간대만 있거나 아예 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두어.
+   - 대신 `ignitionDate`에는 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `null`)를 적고, `timeNote`에는 `"시각 미상"` 또는 본문 기준 시간대(예: `"오전 중 추정"`, `"발화 시각 미상"`)를 적어.
+4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
 5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
@@ -194,6 +197,8 @@ def analyze_with_gemini(news_items):
     "sido": "시/도 (예: 서울특별시, 경기도, 경상북도)",
     "sigungu": "시/군/구 및 상세지역 (예: 용인시 처인구)",
     "ignitionTime": "YYYY-MM-DDTHH:MM:00+09:00",
+    "ignitionDate": "YYYY-MM-DD",
+    "timeNote": "발화 시각 비고",
     "deaths": 0,
     "injuries": 0,
     "propertyDamageManwon": 0,
@@ -249,19 +254,65 @@ def attach_verified_sources(parsed_incidents, news_items):
             continue
         item["newsUrl"] = src["_link"]
         item["newsSource"] = src["source"]
+        item["_pubDate"] = src.get("pubDate", "")
         attached.append(item)
     return attached
+
+
+def parse_pubdate_kst(pub_date_str):
+    if not pub_date_str:
+        return None
+    try:
+        dt = parsedate_to_datetime(pub_date_str)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=KST)
+        return dt.astimezone(KST)
+    except Exception:
+        return None
 
 
 def filter_72h(incidents):
     valid = []
     for item in incidents:
-        try:
-            dt = datetime.fromisoformat(item["ignitionTime"])
-            if CUTOFF_KST <= dt <= NOW_KST:
-                valid.append(item)
-        except Exception:
-            continue
+        ign_str = item.get("ignitionTime")
+        if ign_str:
+            try:
+                dt = datetime.fromisoformat(ign_str)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=KST)
+                else:
+                    dt = dt.astimezone(KST)
+                if CUTOFF_KST <= dt <= NOW_KST:
+                    item["ignitionTime"] = dt.isoformat()
+                    valid.append(item)
+                continue
+            except Exception:
+                pass
+
+        # ignitionTime이 null인 경우: ignitionDate 또는 보도일시(_pubDate)가 최근 72시간 이내인지 확인
+        ign_date_str = item.get("ignitionDate")
+        pub_dt = parse_pubdate_kst(item.get("_pubDate", ""))
+        if ign_date_str:
+            try:
+                d = datetime.strptime(ign_date_str[:10], "%Y-%m-%d").replace(tzinfo=KST)
+                day_end = d + timedelta(hours=23, minutes=59)
+                if d <= NOW_KST and day_end >= CUTOFF_KST:
+                    item["ignitionTime"] = None
+                    valid.append(item)
+                    continue
+            except Exception:
+                pass
+
+        if pub_dt and CUTOFF_KST <= pub_dt <= NOW_KST:
+            item["ignitionTime"] = None
+            if not item.get("ignitionDate"):
+                item["ignitionDate"] = pub_dt.strftime("%Y-%m-%d")
+            if not item.get("timeNote"):
+                item["timeNote"] = "시각 미상"
+            valid.append(item)
+
+    for item in valid:
+        item.pop("_pubDate", None)
     return valid
 
 
