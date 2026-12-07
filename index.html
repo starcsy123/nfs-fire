@@ -48,7 +48,12 @@
       white-space: nowrap;
       letter-spacing: -0.03em;
     }
-    .meta-time { margin-top: 4px; font-size: 0.88rem; color: var(--text-muted); }
+    .meta-time {
+      margin-top: 4px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      white-space: pre-line;
+    }
     .controls { display: flex; gap: 8px; flex-wrap: nowrap; }
     button {
       font-family: inherit; font-size: 0.92rem; font-weight: 600; padding: 9px 14px;
@@ -151,7 +156,12 @@
         font-size: clamp(0.88rem, 4.35vw, 1.15rem);
         letter-spacing: -0.04em;
       }
-      .meta-time { font-size: 0.76rem; line-height: 1.35; }
+      .meta-time {
+        margin-top: 3px;
+        font-size: 0.74rem;
+        line-height: 1.38;
+        letter-spacing: -0.02em;
+      }
       .controls {
         width: 100%;
         display: grid;
@@ -233,6 +243,10 @@
     let lastUpdatedAt = "";
     let isOfflineSnapshot = false;
 
+    function isMobileView() {
+      return window.matchMedia("(max-width: 640px)").matches;
+    }
+
     function getJurisdiction(sido, sigungu) {
       const r = (sido || "").trim(), c = (sigungu || "").trim();
       if (r.includes("제주")) return "제주분원";
@@ -263,6 +277,19 @@
       if (!(date instanceof Date) || isNaN(date)) return "시각 미상";
       const pad = n => String(n).padStart(2, "0");
       return `${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+    }
+
+    function formatMetaDisplay() {
+      const nowStr = formatDateTime(new Date());
+      if (isOfflineSnapshot && EMBEDDED_DATA?.savedAt) {
+        const savedStr = formatDateTime(new Date(EMBEDDED_DATA.savedAt));
+        return isMobileView()
+          ? `오프라인 기준: ${lastUpdatedAt}\n저장 시각: ${savedStr}`
+          : `[오프라인 저장본] 데이터 기준: ${lastUpdatedAt} | 저장 시각: ${savedStr}`;
+      }
+      return isMobileView()
+        ? `자동갱신: ${lastUpdatedAt} (매시간 자동)\n조회기준: ${nowStr} (최근 72시간)`
+        : `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${nowStr} (최근 72시간 · 매시간 자동 갱신)`;
     }
 
     function formatIgnitionLabel(item) {
@@ -385,7 +412,7 @@
         isOfflineSnapshot = true;
         incidents = EMBEDDED_DATA.incidents || [];
         lastUpdatedAt = EMBEDDED_DATA.updatedAt || "";
-        display.textContent = `[오프라인 저장본] 데이터 기준: ${lastUpdatedAt} | 저장 시각: ${formatDateTime(new Date(EMBEDDED_DATA.savedAt))}`;
+        display.textContent = formatMetaDisplay();
         document.getElementById("refreshBtn").style.display = "none";
         document.getElementById("downloadOfflineBtn").style.display = "none";
         renderTabs();
@@ -400,7 +427,7 @@
         const data = await res.json();
         incidents = data.incidents || [];
         lastUpdatedAt = data.updatedAt || "";
-        display.textContent = `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())} (최근 72시간 · 매시간 자동 갱신)`;
+        display.textContent = formatMetaDisplay();
         renderTabs();
         renderList();
       } catch (e) {
@@ -443,6 +470,11 @@
     themeBtn.addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
     document.getElementById("refreshBtn").addEventListener("click", loadData);
     document.getElementById("downloadOfflineBtn").addEventListener("click", downloadOfflineHTML);
+    window.addEventListener("resize", () => {
+      if (lastUpdatedAt) {
+        document.getElementById("baseTimeDisplay").textContent = formatMetaDisplay();
+      }
+    });
 
     applyTheme(localStorage.getItem("nfs_fire_theme") === "dark");
     loadData();
