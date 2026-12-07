@@ -25,7 +25,6 @@ def get_candidate_models():
         and not any(ex in m["name"].lower() for ex in exclude_words)
     ]
 
-    # 로그에서 확인된 최신 고속 모델 최우선 정렬
     priority = [
         "models/gemini-3.5-flash-lite",
         "models/gemini-3.5-flash",
@@ -40,25 +39,40 @@ def get_candidate_models():
 
 
 def fetch_google_news_rss():
-    query = quote('("화재" OR "불이 나") when:3d')
-    url = f"https://news.google.com/rss/search?q={query}&hl=ko&gl=KR&ceid=KR:ko"
-    resp = requests.get(url, timeout=20)
-    resp.raise_for_status()
+    # 전국 지방지·방송사 화재 기사까지 촘촘하게 수집하기 위한 다중 키워드
+    queries = [
+        '("화재" "진화" OR "완진") when:3d',
+        '("화재" "사망" OR "부상" OR "화상" OR "연기 흡입") when:3d',
+        '("주택" OR "아파트" OR "빌라" OR "상가") "화재" when:3d',
+        '("공장" OR "창고" OR "축사" OR "식당") "화재" when:3d',
+        '("차량" OR "전기차" OR "배터리") "화재" when:3d',
+    ]
 
-    root = ET.fromstring(resp.content)
+    seen_titles = set()
     items = []
-    for item in root.findall("./channel/item")[:30]:
-        title = item.findtext("title", "").strip()
-        link = item.findtext("link", "").strip()
-        pub_date = item.findtext("pubDate", "").strip()
-        source = item.findtext("source", "언론사").strip()
-        items.append({
-            "title": title,
-            "link": link,
-            "pubDate": pub_date,
-            "source": source
-        })
-    return items
+
+    for q in queries:
+        url = f"https://news.google.com/rss/search?q={quote(q)}&hl=ko&gl=KR&ceid=KR:ko"
+        try:
+            resp = requests.get(url, timeout=20)
+            resp.raise_for_status()
+            root = ET.fromstring(resp.content)
+            for item in root.findall("./channel/item")[:25]:
+                title = item.findtext("title", "").strip()
+                if not title or title in seen_titles:
+                    continue
+                seen_titles.add(title)
+                items.append({
+                    "title": title,
+                    "link": item.findtext("link", "").strip(),
+                    "pubDate": item.findtext("pubDate", "").strip(),
+                    "source": item.findtext("source", "언론사").strip()
+                })
+        except Exception as e:
+            print(f"RSS fetch warning for query [{q}]: {e}")
+
+    print(f"Total unique RSS articles fetched: {len(items)}")
+    return items[:100]
 
 
 def analyze_with_gemini(news_items):
@@ -66,7 +80,7 @@ def analyze_with_gemini(news_items):
     prompt = f"""
 너는 대한민국 국립과학수사연구원 화재 브리핑 담당 AI야.
 현재 시각은 {NOW_KST.strftime('%Y-%m-%d %H:%M')} (KST)이야.
-아래 구글 뉴스 목록에서 **실제 대한민국에서 발생한 화재 사건**만 골라내어 JSON 배열로 정리해 줘.
+아래 구글 뉴스 목록에서 **실제 대한민국에서 발생한 화재 사건**을 빠짐없이 골라내어 JSON 배열로 정리해 줘.
 
 규칙:
 1. 단순 산불(임야 화재), 해외 화재, 과거 사건 회고, 화재 예방 캠페인·훈련 기사는 제외해.
