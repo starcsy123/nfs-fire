@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -8,6 +9,27 @@ import requests
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 KST = timezone(timedelta(hours=9))
 NOW_KST = datetime.now(KST)
+
+
+def get_available_model():
+    url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+    resp = requests.get(url, timeout=20)
+    resp.raise_for_status()
+    models = resp.json().get("models", [])
+    valid = [
+        m["name"] for m in models
+        if "generateContent" in m.get("supportedGenerationMethods", [])
+    ]
+    for keyword in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "flash"]:
+        for name in valid:
+            if keyword in name and "lite" not in name and "thinking" not in name:
+                print(f"Selected model: {name}")
+                return name
+    for name in valid:
+        if "gemini" in name:
+            print(f"Selected fallback model: {name}")
+            return name
+    raise RuntimeError(f"사용 가능한 Gemini 모델을 찾을 수 없습니다: {valid}")
 
 
 def fetch_google_news_rss():
@@ -33,6 +55,7 @@ def fetch_google_news_rss():
 
 
 def analyze_with_gemini(news_items):
+    model_name = get_available_model()
     prompt = f"""
 너는 대한민국 국립과학수사연구원 화재 브리핑 담당 AI야.
 현재 시각은 {NOW_KST.strftime('%Y-%m-%d %H:%M')} (KST)이야.
@@ -66,7 +89,7 @@ def analyze_with_gemini(news_items):
 뉴스 목록:
 {json.dumps(news_items, ensure_ascii=False)}
 """
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -76,7 +99,8 @@ def analyze_with_gemini(news_items):
     }
     resp = requests.post(endpoint, json=payload, timeout=60)
     resp.raise_for_status()
-    text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
+    text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     return json.loads(text)
 
 
