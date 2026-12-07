@@ -150,12 +150,14 @@ def fetch_news():
             print(f"Feed warning [{source_name}]: {e}")
 
     google_queries = [
-        '("화재" "진화" OR "완진") when:3d',
-        '("화재" "사망" OR "부상" OR "화상") when:3d',
+        '"화재" when:3d',
+        '("화재" "진화" OR "완진" OR "대피") when:3d',
+        '("화재" "사망" OR "부상" OR "화상" OR "소방") when:3d',
         '("공장" OR "창고" OR "제조" OR "물류") "화재" when:3d',
         '("주택" OR "아파트" OR "빌라" OR "상가") "화재" when:3d',
         '("차량" OR "전기차" OR "배터리" OR "축사") "화재" when:3d',
         '("부산" OR "경남" OR "울산" OR "광주" OR "전남" OR "전북") "화재" when:3d',
+        '("대구" OR "경북" OR "대전" OR "충남" OR "충북" OR "강원" OR "제주") "화재" when:3d',
     ]
 
     for q in google_queries:
@@ -164,7 +166,7 @@ def fetch_news():
             resp = requests.get(url, headers=HEADERS, timeout=15)
             resp.raise_for_status()
             root = ET.fromstring(resp.content)
-            for item in root.findall("./channel/item")[:20]:
+            for item in root.findall("./channel/item")[:25]:
                 title = clean_html(item.findtext("title", ""))
                 link = item.findtext("link", "").strip()
                 if not title or not link or title in seen_titles:
@@ -185,7 +187,7 @@ def fetch_news():
             print(f"Google RSS warning [{q}]: {e}")
 
     indexed_items = []
-    for idx, item in enumerate(items[:140]):
+    for idx, item in enumerate(items[:180]):
         indexed_items.append({
             "idx": idx,
             "title": item["title"],
@@ -221,18 +223,16 @@ def analyze_with_gemini(news_items):
 너는 대한민국 국립과학수사연구원 화재 브리핑 검증 AI야.
 현재 시각은 {NOW_KST.strftime('%Y-%m-%d %H:%M')} (KST)이고, 허용되는 실제 화재 발생 범위는 {CUTOFF_KST.strftime('%Y-%m-%d %H:%M')} ~ {NOW_KST.strftime('%Y-%m-%d %H:%M')} (최근 72시간)이야.
 
-아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 화재 사건**만 골라 JSON 배열로 정리해 줘.
+아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
 
 [검증 규칙]
-1. **과거 사건 철저 제외**: 본문(content)이나 제목에 "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 **무조건 제외**해.
+1. **과거 사건 제외**: 본문(content)이나 제목에 "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
 2. 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
 3. **발화 날짜·시각 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
-   - `content`와 `timeHints`를 꼼꼼히 대조해 화재 발생·신고 시각을 찾아내.
-   - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 명시되어 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
-   - 예를 들어 기사가 2026-12-07에 보도되었고 본문에 "어제 오후 10시 15분께"라고 되어 있으면 `2026-12-06T22:15:00+09:00`으로 계산해.
-   - 본문이나 `timeHints`에 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두어.
-   - 대신 `ignitionDate`에는 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `null`)를 적고, `timeNote`에는 `"시각 미상"` 또는 본문에서 확인된 시간대 단서(예: `"오전 중 추정"`, `"발화 시각 미상"`)를 적어.
-4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
+   - `content`와 `timeHints`를 대조해 화재 발생·신고 시각을 찾아내.
+   - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
+   - 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두고 `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `pubDate`의 날짜)를, `timeNote`에 `"시각 미상"` 또는 시간대(예: `"오전 시간대"`)를 적어.
+4. 같은 화재 사건을 다룬 중복 기사는 1건으로 합치고, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘. (서로 다른 지역·시간의 별개 사건은 절대 하나로 합치지 마.)
 5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
@@ -362,18 +362,60 @@ def filter_72h(incidents):
     return valid
 
 
+def load_existing_incidents():
+    if not os.path.exists("data.json"):
+        return []
+    try:
+        with open("data.json", "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data.get("incidents", [])
+    except Exception:
+        return []
+
+
+def incident_dedup_key(item):
+    sido = re.sub(r"\s+", "", item.get("sido", ""))[:4]
+    sigungu = re.sub(r"\s+", "", item.get("sigungu", ""))[:4]
+    date_part = (item.get("ignitionTime") or item.get("ignitionDate") or "")[:10]
+    title_core = re.sub(r"[^가-힣0-9]", "", item.get("title", ""))[:10]
+    return f"{sido}_{sigungu}_{date_part}_{title_core}"
+
+
+def merge_incidents(existing_list, new_list):
+    merged = {}
+    for item in existing_list:
+        merged[incident_dedup_key(item)] = item
+    for item in new_list:
+        key = incident_dedup_key(item)
+        if key in merged:
+            prev = merged[key]
+            # 기존보다 인명/재산피해가 구체화되었거나 시각이 확정된 경우 최신 정보로 갱신
+            item["deaths"] = max(int(prev.get("deaths", 0)), int(item.get("deaths", 0)))
+            item["injuries"] = max(int(prev.get("injuries", 0)), int(item.get("injuries", 0)))
+            item["propertyDamageManwon"] = max(
+                int(prev.get("propertyDamageManwon", 0)),
+                int(item.get("propertyDamageManwon", 0))
+            )
+            if not item.get("ignitionTime") and prev.get("ignitionTime"):
+                item["ignitionTime"] = prev["ignitionTime"]
+        merged[key] = item
+    return filter_72h(list(merged.values()))
+
+
 def main():
+    existing_incidents = load_existing_incidents()
     news_items = fetch_news()
     raw_incidents = analyze_with_gemini(news_items)
-    verified_incidents = filter_72h(raw_incidents)
+    new_verified = filter_72h(raw_incidents)
+    final_incidents = merge_incidents(existing_incidents, new_verified)
 
     output = {
         "updatedAt": NOW_KST.strftime("%Y-%m-%d %H:%M"),
-        "incidents": verified_incidents
+        "incidents": final_incidents
     }
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Saved {len(verified_incidents)} incidents to data.json")
+    print(f"Merged: existing={len(existing_incidents)}, new={len(new_verified)}, final={len(final_incidents)}")
 
 
 if __name__ == "__main__":
