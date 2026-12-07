@@ -16,20 +16,41 @@ def get_available_model():
     resp = requests.get(url, timeout=20)
     resp.raise_for_status()
     models = resp.json().get("models", [])
+
+    # 특수 목적 모델(음성, 이미지, 임베딩 등) 제외
+    exclude_words = ["tts", "image", "audio", "video", "embedding", "robotics", "computer-use", "thinking"]
     valid = [
         m["name"] for m in models
         if "generateContent" in m.get("supportedGenerationMethods", [])
+        and "gemini" in m["name"]
+        and not any(ex in m["name"].lower() for ex in exclude_words)
     ]
-    for keyword in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash", "flash"]:
-        for name in valid:
-            if keyword in name and "lite" not in name and "thinking" not in name:
-                print(f"Selected model: {name}")
-                return name
+
+    # 1순위: 정확한 기본 모델명 우선 탐색
+    preferred_exact = [
+        "models/gemini-2.5-flash",
+        "models/gemini-flash-latest",
+        "models/gemini-2.0-flash",
+        "models/gemini-2.5-pro",
+        "models/gemini-1.5-flash",
+    ]
+    for exact in preferred_exact:
+        if exact in valid:
+            print(f"Selected model: {exact}")
+            return exact
+
+    # 2순위: flash가 포함된 일반 텍스트 모델
     for name in valid:
-        if "gemini" in name:
-            print(f"Selected fallback model: {name}")
+        if "flash" in name and "lite" not in name:
+            print(f"Selected model: {name}")
             return name
-    raise RuntimeError(f"사용 가능한 Gemini 모델을 찾을 수 없습니다: {valid}")
+
+    # 3순위: 남은 사용 가능 모델 중 첫 번째
+    if valid:
+        print(f"Selected fallback model: {valid[0]}")
+        return valid[0]
+
+    raise RuntimeError("사용 가능한 텍스트용 Gemini 모델을 찾을 수 없습니다.")
 
 
 def fetch_google_news_rss():
