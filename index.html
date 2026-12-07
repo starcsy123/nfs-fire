@@ -65,12 +65,13 @@
     .card.tier-death { border-top: 4px solid var(--danger); }
     .card.tier-injury { border-top: 4px solid var(--warning); }
     .card.tier-property { border-top: 4px solid var(--property); }
-    .card-top { display: flex; justify-content: space-between; gap: 10px; }
+    .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
     .office-tag {
       font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
       background: var(--surface-alt); border: 1px solid var(--border); color: var(--primary);
+      white-space: nowrap;
     }
-    .ignition-time { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); }
+    .ignition-time { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); text-align: right; }
     .card-title { margin: 10px 0 6px; font-size: 1.15rem; font-weight: 700; }
     .card-location { font-size: 0.98rem; color: var(--text-muted); margin: 0; }
     .damage-box { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -119,7 +120,6 @@
   </main>
 
   <script>
-    // 오프라인 저장 시 데이터가 자동 주입되는 자리
     const EMBEDDED_DATA = null;
 
     const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
@@ -155,9 +155,35 @@
     }
 
     function formatDateTime(date) {
-      if (isNaN(date)) return "시각 미상";
+      if (!(date instanceof Date) || isNaN(date)) return "시각 미상";
       const pad = n => String(n).padStart(2, "0");
       return `${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+    }
+
+    function formatIgnitionLabel(item) {
+      const note = (item.timeNote || "").trim();
+      if (item.ignitionTime) {
+        const dt = new Date(item.ignitionTime);
+        if (!isNaN(dt)) {
+          return `발화: ${formatDateTime(dt)}`;
+        }
+      }
+      if (item.ignitionDate) {
+        return `발화: ${item.ignitionDate} (${note || "시각 미상"})`;
+      }
+      return `발화: ${note || "시각 미상"}`;
+    }
+
+    function getSortTimestamp(item) {
+      if (item.ignitionTime) {
+        const dt = new Date(item.ignitionTime);
+        if (!isNaN(dt)) return dt.getTime();
+      }
+      if (item.ignitionDate) {
+        const dt = new Date(`${item.ignitionDate}T12:00:00+09:00`);
+        if (!isNaN(dt)) return dt.getTime();
+      }
+      return 0;
     }
 
     function formatDamageLabel(item) {
@@ -189,7 +215,6 @@
     }
 
     function renderList() {
-      // 오프라인 스냅샷은 저장 당시 시각 기준으로 72시간 유지 (며칠 뒤 열어도 유지됨)
       const baseDate = isOfflineSnapshot && EMBEDDED_DATA?.savedAt
         ? new Date(EMBEDDED_DATA.savedAt)
         : new Date();
@@ -197,8 +222,17 @@
 
       const sorted = incidents
         .filter(item => {
-          const dt = new Date(item.ignitionTime);
-          const within3Days = !isNaN(dt) && dt >= cutoff && dt <= baseDate;
+          let within3Days = false;
+          if (item.ignitionTime) {
+            const dt = new Date(item.ignitionTime);
+            within3Days = !isNaN(dt) && dt >= cutoff && dt <= baseDate;
+          } else if (item.ignitionDate) {
+            const dayStart = new Date(`${item.ignitionDate}T00:00:00+09:00`);
+            const dayEnd = new Date(`${item.ignitionDate}T23:59:59+09:00`);
+            within3Days = !isNaN(dayStart) && dayStart <= baseDate && dayEnd >= cutoff;
+          } else {
+            within3Days = true;
+          }
           const matchOffice = selectedOffice === "전체" || getJurisdiction(item.sido, item.sigungu) === selectedOffice;
           return within3Days && matchOffice;
         })
@@ -208,7 +242,7 @@
           if (b.deaths !== a.deaths) return b.deaths - a.deaths;
           if (b.injuries !== a.injuries) return b.injuries - a.injuries;
           if (b.propertyDamageManwon !== a.propertyDamageManwon) return b.propertyDamageManwon - a.propertyDamageManwon;
-          return new Date(b.ignitionTime) - new Date(a.ignitionTime);
+          return getSortTimestamp(b) - getSortTimestamp(a);
         });
 
       const container = document.getElementById("incidentContainer");
@@ -225,7 +259,7 @@
                 <div>
                   <div class="card-top">
                     <span class="office-tag">${getJurisdiction(item.sido, item.sigungu)}</span>
-                    <span class="ignition-time">발화: ${formatDateTime(new Date(item.ignitionTime))}</span>
+                    <span class="ignition-time">${formatIgnitionLabel(item)}</span>
                   </div>
                   <h3 class="card-title">${item.title}</h3>
                   <p class="card-location">📍 ${item.sido} ${item.sigungu}</p>
@@ -261,7 +295,7 @@
         const data = await res.json();
         incidents = data.incidents || [];
         lastUpdatedAt = data.updatedAt || "";
-        display.textContent = `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())} (최근 72시간)`;
+        display.textContent = `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())} (최근 72시간 · 매시간 자동 갱신)`;
         renderTabs();
         renderList();
       } catch (e) {
