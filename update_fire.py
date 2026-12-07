@@ -195,4 +195,5 @@ def analyze_with_gemini(news_items):
             if resp.status_code == 200:
                 print(f"Success with model: {model_name}")
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-                text = re.sub(r"^```(?:json)?\s
+                fence = chr(96) * 3
+                text = re.sub(rf"^{fence}(?:json)?\s*|\s*{fence}$", "", text)
