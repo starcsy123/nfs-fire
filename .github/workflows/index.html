@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>국립과학수사연구원 화재 이력 브리핑 (최근 3일)</title>
+  <style>
+    :root {
+      --bg: #f4f6f9; --surface: #ffffff; --surface-alt: #f8fafc;
+      --text: #111827; --text-muted: #4b5563; --border: #d1d5db;
+      --primary: #1d4ed8; --primary-hover: #1e40af;
+      --danger: #b91c1c; --danger-bg: #fef2f2;
+      --warning: #b45309; --warning-bg: #fffbeb;
+      --property: #0f766e; --property-bg: #f0fdfa;
+      --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    body.dark {
+      --bg: #0f172a; --surface: #1e293b; --surface-alt: #263349;
+      --text: #f1f5f9; --text-muted: #94a3b8; --border: #334155;
+      --primary: #3b82f6; --primary-hover: #60a5fa;
+      --danger: #f87171; --danger-bg: #450a0a;
+      --warning: #fbbf24; --warning-bg: #451a03;
+      --property: #2dd4bf; --property-bg: #042f2e;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: "Pretendard", "Malgun Gothic", sans-serif;
+      background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.6;
+    }
+    header {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 20px 24px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow);
+    }
+    .header-inner {
+      max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center; gap: 16px;
+    }
+    .title-group h1 { margin: 0; font-size: 1.45rem; font-weight: 800; }
+    .meta-time { margin-top: 4px; font-size: 0.95rem; color: var(--text-muted); }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; }
+    button {
+      font-family: inherit; font-size: 0.95rem; font-weight: 600; padding: 10px 16px;
+      border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt);
+      color: var(--text); cursor: pointer;
+    }
+    button.primary-btn { background: var(--primary); color: #fff; border-color: var(--primary); }
+    main { max-width: 1200px; margin: 24px auto 60px; padding: 0 20px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tab-btn { padding: 10px 18px; font-size: 1rem; border-radius: 999px; background: var(--surface); }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .sort-legend {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 18px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
+      font-size: 0.95rem; font-weight: 700; color: var(--text-muted);
+    }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      justify-content: space-between; gap: 14px;
+    }
+    .card.tier-death { border-top: 4px solid var(--danger); }
+    .card.tier-injury { border-top: 4px solid var(--warning); }
+    .card.tier-property { border-top: 4px solid var(--property); }
+    .card-top { display: flex; justify-content: space-between; gap: 10px; }
+    .office-tag {
+      font-size: 0.85rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
+      background: var(--surface-alt); border: 1px solid var(--border); color: var(--primary);
+    }
+    .ignition-time { font-size: 0.92rem; font-weight: 600; color: var(--text-muted); }
+    .card-title { margin: 10px 0 6px; font-size: 1.15rem; font-weight: 700; }
+    .card-location { font-size: 0.98rem; color: var(--text-muted); margin: 0; }
+    .damage-box { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill { font-size: 0.92rem; font-weight: 700; padding: 6px 12px; border-radius: 8px; }
+    .pill-death { background: var(--danger-bg); color: var(--danger); }
+    .pill-injury { background: var(--warning-bg); color: var(--warning); }
+    .pill-property { background: var(--property-bg); color: var(--property); }
+    .card-summary { margin: 0; font-size: 0.98rem; }
+    .news-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; font-size: 0.95rem; font-weight: 700; padding: 10px 14px;
+      border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border);
+      color: var(--primary);
+    }
+    .news-link:hover { background: var(--primary); color: #fff; }
+    .empty-state {
+      background: var(--surface); border: 1px dashed var(--border); border-radius: 12px;
+      padding: 32px; text-align: center; color: var(--text-muted); font-size: 1.05rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="title-group">
+        <h1>국립과학수사연구원 화재 이력 브리핑</h1>
+        <div class="meta-time" id="baseTimeDisplay">데이터 불러오는 중...</div>
+      </div>
+      <div class="controls">
+        <button class="primary-btn" id="refreshBtn" type="button">🔄 새로고침 (최신 데이터)</button>
+        <button id="themeToggleBtn" type="button">🌙 다크모드</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="tabs" id="officeTabs"></div>
+    <div class="sort-legend">
+      정렬 기준:
+      <span class="pill pill-death">1. 사망자 발생</span> →
+      <span class="pill pill-injury">2. 부상자만 발생</span> →
+      <span class="pill pill-property">3. 재산피해만 발생 (피해액 큰 순)</span>
+    </div>
+    <div id="incidentContainer"></div>
+  </main>
+
+  <script>
+    const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
+    let selectedOffice = "전체";
+    let incidents = [];
+    let lastUpdatedAt = "";
+
+    function getJurisdiction(sido, sigungu) {
+      const r = (sido || "").trim(), c = (sigungu || "").trim();
+      if (r.includes("제주")) return "제주분원";
+      if (r.includes("서울") || r.includes("인천")) return "서울연구소";
+      if (r.includes("경기")) {
+        if (["안성", "평택"].some(k => c.includes(k))) return "대전연구소";
+        if (["용인", "광주", "이천", "여주", "가평", "양평"].some(k => c.includes(k))) return "본원";
+        return "서울연구소";
+      }
+      if (r.includes("부산") || r.includes("울산")) return "부산연구소";
+      if (r.includes("경남") || r.includes("경상남도")) {
+        return ["함양", "산청", "거창"].some(k => c.includes(k)) ? "대구연구소" : "부산연구소";
+      }
+      if (r.includes("대구")) return "대구연구소";
+      if (r.includes("경북") || r.includes("경상북도")) {
+        return ["봉화", "문경", "영주", "예천"].some(k => c.includes(k)) ? "본원" : "대구연구소";
+      }
+      if (r.includes("광주") || r.includes("전남") || r.includes("전라남도")) return "광주연구소";
+      if (r.includes("전북") || r.includes("전라북도")) return c.includes("무주") ? "대전연구소" : "광주연구소";
+      if (r.includes("대전") || r.includes("세종") || r.includes("충남") || r.includes("충청남도")) return "대전연구소";
+      if (r.includes("충북") || r.includes("충청북도")) {
+        return ["충주", "제천", "단양", "음성"].some(k => c.includes(k)) ? "본원" : "대전연구소";
+      }
+      return "본원";
+    }
+
+    function formatDateTime(date) {
+      if (isNaN(date)) return "시각 미상";
+      const pad = n => String(n).padStart(2, "0");
+      return `${date.getFullYear()}-${pad(date.getMonth()+1)}-${pad(date.getDate())} ${pad(date.getHours())}:${pad(date.getMinutes())}`;
+    }
+
+    function formatDamageLabel(item) {
+      if (item.propertyDamageManwon > 0) {
+        if (item.propertyDamageManwon >= 10000) {
+          return `재산피해 약 ${(item.propertyDamageManwon / 10000).toFixed(1).replace(/\.0$/, "")}억 원`;
+        }
+        return `재산피해 약 ${item.propertyDamageManwon.toLocaleString("ko-KR")}만 원`;
+      }
+      return item.propertyDamageText || "재산피해 조사 중";
+    }
+
+    function getSeverityTier(item) {
+      if (item.deaths > 0) return 1;
+      if (item.injuries > 0) return 2;
+      return 3;
+    }
+
+    function renderTabs() {
+      document.getElementById("officeTabs").innerHTML = OFFICES.map(o =>
+        `<button type="button" class="tab-btn ${o === selectedOffice ? "active" : ""}" onclick="selectOffice('${o}')">${o}</button>`
+      ).join("");
+    }
+
+    function selectOffice(office) {
+      selectedOffice = office;
+      renderTabs();
+      renderList();
+    }
+
+    function renderList() {
+      const now = new Date();
+      const cutoff = new Date(now.getTime() - 72 * 60 * 60 * 1000);
+
+      const sorted = incidents
+        .filter(item => {
+          const dt = new Date(item.ignitionTime);
+          const within3Days = !isNaN(dt) && dt >= cutoff && dt <= now;
+          const matchOffice = selectedOffice === "전체" || getJurisdiction(item.sido, item.sigungu) === selectedOffice;
+          return within3Days && matchOffice;
+        })
+        .sort((a, b) => {
+          const tA = getSeverityTier(a), tB = getSeverityTier(b);
+          if (tA !== tB) return tA - tB;
+          if (b.deaths !== a.deaths) return b.deaths - a.deaths;
+          if (b.injuries !== a.injuries) return b.injuries - a.injuries;
+          if (b.propertyDamageManwon !== a.propertyDamageManwon) return b.propertyDamageManwon - a.propertyDamageManwon;
+          return new Date(b.ignitionTime) - new Date(a.ignitionTime);
+        });
+
+      const container = document.getElementById("incidentContainer");
+      container.innerHTML = sorted.length
+        ? `<div class="card-grid">${sorted.map(item => {
+            const tier = getSeverityTier(item);
+            const tierClass = tier === 1 ? "tier-death" : tier === 2 ? "tier-injury" : "tier-property";
+            const pills = [];
+            if (item.deaths > 0) pills.push(`<span class="pill pill-death">사망 ${item.deaths}명</span>`);
+            if (item.injuries > 0) pills.push(`<span class="pill pill-injury">부상 ${item.injuries}명</span>`);
+            pills.push(`<span class="pill pill-property">${formatDamageLabel(item)}</span>`);
+            return `
+              <article class="card ${tierClass}">
+                <div>
+                  <div class="card-top">
+                    <span class="office-tag">${getJurisdiction(item.sido, item.sigungu)}</span>
+                    <span class="ignition-time">발화: ${formatDateTime(new Date(item.ignitionTime))}</span>
+                  </div>
+                  <h3 class="card-title">${item.title}</h3>
+                  <p class="card-location">📍 ${item.sido} ${item.sigungu}</p>
+                </div>
+                <div class="damage-box">${pills.join("")}</div>
+                <p class="card-summary">${item.summary}</p>
+                <a class="news-link" href="${item.newsUrl}" target="_blank" rel="noopener noreferrer">
+                  📰 관련 뉴스 기사 보기 (${item.newsSource}) ↗
+                </a>
+              </article>`;
+          }).join("")}</div>`
+        : `<div class="empty-state">선택한 관할구역(${selectedOffice}) 내 최근 3일간 발생한 화재 사건이 없습니다.</div>`;
+    }
+
+    async function loadData() {
+      const display = document.getElementById("baseTimeDisplay");
+      display.textContent = "최신 데이터 불러오는 중...";
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("data.json 없음");
+        const data = await res.json();
+        incidents = data.incidents || [];
+        lastUpdatedAt = data.updatedAt || "";
+        display.textContent = `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())} (최근 72시간)`;
+        renderTabs();
+        renderList();
+      } catch (e) {
+        display.textContent = "데이터를 불러올 수 없습니다. (GitHub Actions를 먼저 1회 실행해 주세요)";
+      }
+    }
+
+    const themeBtn = document.getElementById("themeToggleBtn");
+    function applyTheme(isDark) {
+      document.body.classList.toggle("dark", isDark);
+      themeBtn.textContent = isDark ? "☀️ 일반모드" : "🌙 다크모드";
+      localStorage.setItem("nfs_fire_theme", isDark ? "dark" : "light");
+    }
+    themeBtn.addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
+    document.getElementById("refreshBtn").addEventListener("click", loadData);
+
+    applyTheme(localStorage.getItem("nfs_fire_theme") === "dark");
+    loadData();
+  </script>
+</body>
+</html>
