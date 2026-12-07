@@ -2,8 +2,8 @@ name: Update Fire Data
 
 on:
   schedule:
-    - cron: "0 */3 * * *" # 3시간마다 자동 실행
-  workflow_dispatch:      # 수동 실행 버튼 활성화
+    - cron: '0 * * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -18,10 +18,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 googlenewsdecoder
+        run: pip install requests beautifulsoup4
 
       - name: Run fire news updater
         env:
