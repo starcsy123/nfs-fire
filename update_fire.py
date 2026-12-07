@@ -11,46 +11,34 @@ KST = timezone(timedelta(hours=9))
 NOW_KST = datetime.now(KST)
 
 
-def get_available_model():
+def get_candidate_models():
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
     resp = requests.get(url, timeout=20)
     resp.raise_for_status()
     models = resp.json().get("models", [])
 
-    # 특수 목적 모델(음성, 이미지, 임베딩 등) 제외
-    exclude_words = ["tts", "image", "audio", "video", "embedding", "robotics", "computer-use", "thinking"]
+    exclude_words = ["tts", "image", "audio", "video", "embedding", "robotics", "computer-use", "thinking", "learnlm"]
     valid = [
         m["name"] for m in models
         if "generateContent" in m.get("supportedGenerationMethods", [])
-        and "gemini" in m["name"]
+        and "gemini" in m["name"].lower()
         and not any(ex in m["name"].lower() for ex in exclude_words)
     ]
 
-    # 1순위: 정확한 기본 모델명 우선 탐색
-    preferred_exact = [
-        "models/gemini-2.5-flash",
-        "models/gemini-flash-latest",
+    # 안정적인 텍스트 모델 우선 정렬
+    priority = [
+        "models/gemini-2.5-flash-lite",
         "models/gemini-2.0-flash",
+        "models/gemini-flash-latest",
+        "models/gemini-2.5-flash",
         "models/gemini-2.5-pro",
+        "models/gemini-2.0-flash-lite",
         "models/gemini-1.5-flash",
     ]
-    for exact in preferred_exact:
-        if exact in valid:
-            print(f"Selected model: {exact}")
-            return exact
-
-    # 2순위: flash가 포함된 일반 텍스트 모델
-    for name in valid:
-        if "flash" in name and "lite" not in name:
-            print(f"Selected model: {name}")
-            return name
-
-    # 3순위: 남은 사용 가능 모델 중 첫 번째
-    if valid:
-        print(f"Selected fallback model: {valid[0]}")
-        return valid[0]
-
-    raise RuntimeError("사용 가능한 텍스트용 Gemini 모델을 찾을 수 없습니다.")
+    ordered = [m for m in priority if m in valid]
+    ordered += [m for m in valid if m not in ordered]
+    print(f"Candidate models: {ordered}")
+    return ordered
 
 
 def fetch_google_news_rss():
@@ -76,7 +64,7 @@ def fetch_google_news_rss():
 
 
 def analyze_with_gemini(news_items):
-    model_name = get_available_model()
+    candidates = get_candidate_models()
     prompt = f"""
 너는 대한민국 국립과학수사연구원 화재 브리핑 담당 AI야.
 현재 시각은 {NOW_KST.strftime('%Y-%m-%d %H:%M')} (KST)이야.
@@ -110,7 +98,6 @@ def analyze_with_gemini(news_items):
 뉴스 목록:
 {json.dumps(news_items, ensure_ascii=False)}
 """
-    endpoint = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -118,11 +105,22 @@ def analyze_with_gemini(news_items):
             "temperature": 0.1
         }
     }
-    resp = requests.post(endpoint, json=payload, timeout=60)
-    resp.raise_for_status()
-    text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
-    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
-    return json.loads(text)
+
+    last_error = None
+    for model_name in candidates:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
+        print(f"Trying model: {model_name}")
+        resp = requests.post(endpoint, json=payload, timeout=60)
+        if resp.status_code == 200:
+            print(f"Success with model: {model_name}")
+            text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+            return json.loads(text)
+        else:
+            print(f"Failed ({resp.status_code}) with {model_name}: {resp.text[:200]}")
+            last_error = f"{model_name} -> {resp.status_code}"
+
+    raise RuntimeError(f"모든 모델 호출 실패. 마지막 오류: {last_error}")
 
 
 def main():
