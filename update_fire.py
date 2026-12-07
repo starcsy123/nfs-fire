@@ -155,6 +155,7 @@ def fetch_news():
         '("공장" OR "창고" OR "제조" OR "물류") "화재" when:3d',
         '("주택" OR "아파트" OR "빌라" OR "상가") "화재" when:3d',
         '("차량" OR "전기차" OR "배터리" OR "축사") "화재" when:3d',
+        '("부산" OR "경남" OR "울산" OR "광주" OR "전남" OR "전북") "화재" when:3d',
     ]
 
     for q in google_queries:
@@ -184,7 +185,7 @@ def fetch_news():
             print(f"Google RSS warning [{q}]: {e}")
 
     indexed_items = []
-    for idx, item in enumerate(items[:110]):
+    for idx, item in enumerate(items[:140]):
         indexed_items.append({
             "idx": idx,
             "title": item["title"],
