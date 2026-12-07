@@ -374,80 +374,89 @@ def filter_72h(incidents):
     return valid
 
 
-def load_existing_incidents():
-    if not os.path.exists("data.json"):
-        return []
-    try:
-        with open("data.json", "r", encoding="utf-8") as f:
-            data = json.load(f)
-        return data.get("incidents", [])
-    except Exception:
-        return []
+def normalize_sido(sido):
+    s = re.sub(r"\s+", "", sido or "")
+    for suffix in ["특별시", "광역시", "특별자치시", "특별자치도", "도"]:
+        if s.endswith(suffix) and len(s) > len(suffix):
+            s = s[: -len(suffix)]
+    return s[:2]
 
 
-def extract_tokens(text):
-    cleaned = re.sub(r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|억|만원|명|층|동|호|시|군|구|읍|면|리)", " ", text or "")
-    words = re.findall(r"[가-힣A-Za-z0-9]{2,}", cleaned)
-    return set(words)
+def is_vague_sigungu(sigungu):
+    s = re.sub(r"\s+", "", sigungu or "")
+    if not s:
+        return True
+    vague_keywords = ["미상", "불명", "상세", "일대", "전역", "시내", "군내", "대구시", "부산시", "광주시", "대전시", "울산시", "서울시", "인천시"]
+    return any(k in s for k in vague_keywords)
 
 
-def get_date_key(item):
+def extract_content_tokens(text):
+    cleaned = re.sub(
+        r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|억|만원|명|층|동|호|시|군|구|읍|면|리|시간대|시각|미상|상세지역|인명피해|없음)",
+        " ",
+        text or ""
+    )
+    return set(re.findall(r"[가-힣A-Za-z0-9]{2,}", cleaned))
+
+
+def parse_dt_safe(item):
     ign_time = item.get("ignitionTime") or ""
-    if len(ign_time) >= 10:
-        return ign_time[:10]
-    ign_date = item.get("ignitionDate") or ""
-    if len(ign_date) >= 10:
-        return ign_date[:10]
-    return ""
-
-
-def get_time_minutes(item):
-    ign_time = item.get("ignitionTime") or ""
-    if len(ign_time) >= 16:
+    if ign_time:
         try:
-            hh = int(ign_time[11:13])
-            mm = int(ign_time[14:16])
-            return hh * 60 + mm
+            dt = datetime.fromisoformat(ign_time)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=KST)
+            return dt.astimezone(KST), True
         except Exception:
             pass
-    return None
+    ign_date = (item.get("ignitionDate") or "")[:10]
+    if len(ign_date) == 10:
+        try:
+            dt = datetime.strptime(ign_date, "%Y-%m-%d").replace(tzinfo=KST)
+            return dt, False
+        except Exception:
+            pass
+    return None, False
 
 
 def is_duplicate_incident(a, b):
-    sido_a = re.sub(r"\s+", "", a.get("sido", ""))[:3]
-    sido_b = re.sub(r"\s+", "", b.get("sido", ""))[:3]
-    sig_a = re.sub(r"\s+", "", a.get("sigungu", ""))[:4]
-    sig_b = re.sub(r"\s+", "", b.get("sigungu", ""))[:4]
-
+    sido_a = normalize_sido(a.get("sido", ""))
+    sido_b = normalize_sido(b.get("sido", ""))
     if sido_a and sido_b and sido_a != sido_b:
         return False
-    if sig_a and sig_b and sig_a != sig_b:
-        return False
 
-    date_a = get_date_key(a)
-    date_b = get_date_key(b)
-    if date_a and date_b and date_a != date_b:
-        return False
+    dt_a, has_time_a = parse_dt_safe(a)
+    dt_b, has_time_b = parse_dt_safe(b)
 
-    # 두 사건 모두 구체적 발화 시각이 있다면 4시간(240분) 이상 차이 나면 별개 사건으로 간주
-    min_a = get_time_minutes(a)
-    min_b = get_time_minutes(b)
-    if min_a is not None and min_b is not None and date_a == date_b:
-        if abs(min_a - min_b) > 240:
-            return False
+    if dt_a and dt_b:
+        if has_time_a and has_time_b:
+            # 둘 다 구체적 시각이 있으면 12시간 이상 차이나면 별개 사건으로 간주
+            if abs((dt_a - dt_b).total_seconds()) > 12 * 3600:
+                return False
+        else:
+            # 날짜만 있거나 시간대가 모호한 경우 2일 이상 차이나면 별개 사건으로 간주
+            if abs((dt_a.date() - dt_b.date()).days) > 2:
+                return False
 
-    # 제목이나 지역/요약 토큰 교집합 확인
-    tokens_a = extract_tokens(f"{a.get('sigungu', '')} {a.get('title', '')}")
-    tokens_b = extract_tokens(f"{b.get('sigungu', '')} {b.get('title', '')}")
-    if not tokens_a or not tokens_b:
-        return False
+    sig_a = re.sub(r"\s+", "", a.get("sigungu", ""))
+    sig_b = re.sub(r"\s+", "", b.get("sigungu", ""))
+    vague_a = is_vague_sigungu(sig_a)
+    vague_b = is_vague_sigungu(sig_b)
 
+    tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}")
+    tokens_b = extract_content_tokens(f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}")
     overlap = tokens_a & tokens_b
-    # 같은 시군구 + 같은 날이면서 핵심 키워드(장소/시설/대상명)가 1개 이상 겹치면 동일 사건으로 간주
-    if len(overlap) >= 1:
+
+    # 시군구 둘 다 명확히 다르면(예: 남구 vs 달서구) 별개 사건 가능성 높으므로 3개 이상 겹칠 때만 동일 사건 처리
+    if not vague_a and not vague_b and sig_a[:3] != sig_b[:3]:
+        return len(overlap) >= 3
+
+    # 한쪽이 시/미상/상세지역미상이거나 시군구 앞부분이 같을 때:
+    # 핵심 키워드(장소·시설·지명·피해액 등)가 2개 이상 겹치면 동일 사건으로 간주
+    if len(overlap) >= 2:
         return True
 
-    # 제목 정규화 문자열 유사도(포함 관계)
+    # 제목 정규화 문자열 포함 관계 확인
     norm_a = re.sub(r"[^가-힣0-9]", "", a.get("title", ""))
     norm_b = re.sub(r"[^가-힣0-9]", "", b.get("title", ""))
     if norm_a and norm_b and (norm_a in norm_b or norm_b in norm_a):
@@ -457,23 +466,31 @@ def is_duplicate_incident(a, b):
 
 
 def choose_better_incident(prev, curr):
-    # 더 구체적인 정보(사상자·피해액·발화시각·상세 요약)를 우선으로 통합
-    merged = dict(curr)
-    merged["deaths"] = max(int(prev.get("deaths", 0)), int(curr.get("deaths", 0)))
-    merged["injuries"] = max(int(prev.get("injuries", 0)), int(curr.get("injuries", 0)))
-    merged["propertyDamageManwon"] = max(
+    # 구체 시각·구체 시군구·큰 피해 수치·상세 요약을 우선으로 병합
+    prev_has_time = bool(prev.get("ignitionTime"))
+    curr_has_time = bool(curr.get("ignitionTime"))
+    base = dict(curr if curr_has_time or not prev_has_time else prev)
+    other = dict(prev if base is not curr else curr)
+
+    if is_vague_sigungu(base.get("sigungu", "")) and not is_vague_sigungu(other.get("sigungu", "")):
+        base["sigungu"] = other["sigungu"]
+
+    if not base.get("ignitionTime") and other.get("ignitionTime"):
+        base["ignitionTime"] = other["ignitionTime"]
+    if not base.get("ignitionDate") and other.get("ignitionDate"):
+        base["ignitionDate"] = other["ignitionDate"]
+    if (not base.get("timeNote") or "미상" in base.get("timeNote", "")) and other.get("timeNote") and "미상" not in other.get("timeNote", ""):
+        base["timeNote"] = other["timeNote"]
+
+    base["deaths"] = max(int(prev.get("deaths", 0)), int(curr.get("deaths", 0)))
+    base["injuries"] = max(int(prev.get("injuries", 0)), int(curr.get("injuries", 0)))
+    base["propertyDamageManwon"] = max(
         int(prev.get("propertyDamageManwon", 0)),
         int(curr.get("propertyDamageManwon", 0))
     )
-    if not merged.get("ignitionTime") and prev.get("ignitionTime"):
-        merged["ignitionTime"] = prev["ignitionTime"]
-    if not merged.get("ignitionDate") and prev.get("ignitionDate"):
-        merged["ignitionDate"] = prev["ignitionDate"]
-    if (not merged.get("timeNote") or merged.get("timeNote") == "시각 미상") and prev.get("timeNote"):
-        merged["timeNote"] = prev["timeNote"]
-    if len(curr.get("summary", "")) < len(prev.get("summary", "")):
-        merged["summary"] = prev["summary"]
-    return merged
+    if len(other.get("summary", "")) > len(base.get("summary", "")):
+        base["summary"] = other["summary"]
+    return base
 
 
 def deduplicate_incidents(items):
