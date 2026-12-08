@@ -275,15 +275,22 @@
     }
 
     function formatIgnitionLabel(item) {
-      const note = (item.timeNote || "").trim();
       if (item.ignitionTime) {
         const dt = new Date(item.ignitionTime);
         if (!isNaN(dt)) return `발생시각: ${formatDateTime(dt)}`;
       }
-      if (item.ignitionDate) {
-        return `발생시각: ${item.ignitionDate} (${note || "시각 미상"})`;
+      const rawNote = (item.timeNote || "").trim();
+      const ignDate = (item.ignitionDate || "").trim();
+      const isDateOnlyNote = !rawNote
+        || rawNote === ignDate
+        || /^\d{4}[-./]\d{1,2}[-./]\d{1,2}$/.test(rawNote)
+        || /^\d{1,2}월\s*\d{1,2}일$/.test(rawNote);
+      const cleanNote = isDateOnlyNote ? "시각 미상" : rawNote;
+
+      if (ignDate) {
+        return `발생시각: ${ignDate} (${cleanNote})`;
       }
-      return `발생시각: ${note || "시각 미상"}`;
+      return `발생시각: ${cleanNote}`;
     }
 
     function isNewIncident(item, baseDate) {
