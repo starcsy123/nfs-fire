@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08 18:05",
+  "updatedAt": "2026-12-08 18:23",
   "incidents": [
     {
-      "id": "fire-2026-12-08-wonju",
+      "id": "fire_2026_12_08_004",
       "sourceIdx": 4,
       "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
       "sido": "강원특별자치도",
@@ -13,8 +13,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "소방서 추산 800여 만원",
-      "summary": "원주시 단구동 음식점 주방에서 불이 나 60대 여성 2명이 부상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "음식점 주방 및 집기 소실 (소방서 추산 800여 만원)",
+      "summary": "원주시 단구동 한 음식점 주방에서 불이 나 60대 여성 2명이 부상을 입고 16분 만에 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
       "newsSource": "뉴시스",
       "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
@@ -22,7 +22,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-08-hwaseong",
+      "id": "fire_2026_12_08_006",
       "sourceIdx": 6,
       "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
       "sido": "경기도",
@@ -31,30 +31,30 @@
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 1,
+      "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 화재 및 진화 작업 중 소방대원 부상",
-      "summary": "화성시 3층 주택 건물에서 화재가 발생해 진화 작업 중 소방관 1명이 부상을 입었습니다.",
+      "propertyDamageText": "건물 주택 및 판매시설 일부 피해",
+      "summary": "화성시 만세구 3층 주택 건물에서 화재가 발생해 진화 작업 중 소방관 1명이 추락 부상함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900227",
       "newsSource": "뉴시스",
       "newsTitle": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyamlxWjlGQURWREozSzExY1ZoNE5SRzlQMTRQM2NkX3NqVnl4U2RrZTlhYV9HbzdRVkdrNEhtUTNKLTNFalk5a2s1WEwycFdFX3ZxZmgxMmM3NkE?oc=5",
-          "source": "KBS 뉴스",
-          "title": "화성시 3층 주택서 화재…1명 부상 - KBS 뉴스"
+          "url": "https://www.kyeongin.com/article/1776210",
+          "source": "경인일보",
+          "title": "화성시 주택 건물 3층에서 화재…소방관 1명 낙상 - 경인일보"
         },
         {
-          "url": "https://www.chosun.com/national/national_general/2026/12/08/F7VMFUMA3FFMHDIJEU7DDAFXCE/",
-          "source": "조선일보",
-          "title": "화성 주택서 화재 발생…진화 작업 중 소방대원 추락 부상 - 조선일보"
+          "url": "https://www.news1.kr/local/gyeonggi/6379689",
+          "source": "뉴스1",
+          "title": "화성 우정읍 주택서 화재…진화 나선 소방대원 1명 추락 부상 - 뉴스1"
         }
       ]
     },
     {
-      "id": "fire-2026-12-08-yongin",
-      "sourceIdx": 20,
+      "id": "fire_2026_12_08_021",
+      "sourceIdx": 21,
       "title": "용인 기흥구 상가건물 화재 7시간 만에 완진…인명피해 없어",
       "sido": "경기도",
       "sigungu": "용인시 기흥구 언남동",
@@ -64,8 +64,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가건물 화재 (7시간 만에 완진)",
-      "summary": "용인시 기흥구 언남동의 2층짜리 근린생활시설에서 불이 나 7시간여 만에 진화되었으며 건물 1동이 전소되었습니다.",
+      "propertyDamageText": "상가건물 1개 동 전소",
+      "summary": "용인시 기흥구 언남동 2층 상가건물에서 불이 나 7시간여 만에 완진되었으며 인명피해는 없음.",
       "newsUrl": "https://www.segye.com/newsView/20261208505736",
       "newsSource": "세계일보",
       "newsTitle": "용인 기흥구 상가건물 화재 7시간 만에 완진…인명피해 없어 - 세계일보",
@@ -115,8 +115,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-08-icheon",
-      "sourceIdx": 28,
+      "id": "fire_2026_12_08_025",
+      "sourceIdx": 25,
       "title": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소",
       "sido": "경기도",
       "sigungu": "이천시 갈산동",
@@ -126,8 +126,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연면적 467㎡ 철골조 건물 1개 동 전소 및 기계류 소실 (금액 미상)",
-      "summary": "이천시 갈산동의 사료제조 공장에서 불이 나 건물 1개 동이 전소되고 내부 기계류 등이 소실되었습니다.",
+      "propertyDamageText": "지상 1층 철골조 건물 1개 동 전소 및 내부 기계류 소실",
+      "summary": "이천시 갈산동 사료제조 공장에서 불이 나 건물 1개 동이 전소되었으며 인명피해는 없음.",
       "newsUrl": "https://www.kyeonggi.com/article/20261208580022",
       "newsSource": "경기일보",
       "newsTitle": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소 - 경기일보",
@@ -324,24 +324,61 @@
       ]
     },
     {
-      "id": "fire-20261208-157",
-      "sourceIdx": 157,
+      "id": "fire_2026_12_08_045",
+      "sourceIdx": 45,
       "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
       "sido": "충청북도",
-      "sigungu": "음성군",
+      "sigungu": "음성군 음성읍",
       "ignitionTime": "2026-12-08T08:47:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "작업자 1명 사망",
-      "summary": "충북 음성군의 사무실 신축 공사현장에서 불이 나 현장에 있던 작업자 1명이 숨졌다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYjRBVEpadjhISWQtSlhnNEpaWi1ibGEtT0FZVGl5cl91T09nY2R1M2hFLVd3Z1AwU1YxSnc1dXotVEk5VVVnWXRYVm5hSWVOUGhfRVlOOELSAWhBVV95cUxPR1JBOHIwVVhQbFdHOWVEbTNPU0dTTDRxYU9sVFdrRFpNQ3VpcVhmSUU1NW45anVBR0pJSEo2bUlNeHEyRWd2TzJNRFRWdV9OMWhJWEpWb2tkNDlPQ2JPRGljTXp2ZFVuOA?oc=5",
+      "propertyDamageText": "단층 건물 1개 동 전소",
+      "summary": "음성군 사무실 신축 공사현장에서 화재가 발생해 작업자 1명이 사망하고 단층 건물 1개 동이 전소됨.",
+      "newsUrl": "https://idsn.co.kr/news/view/1065581415091364",
       "newsSource": "매일안전신문",
       "newsTitle": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망 - 매일안전신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYjRBVEpadjhISWQtSlhnNEpaWi1ibGEtT0FZVGl5cl91T09nY2R1M2hFLVd3Z1AwU1YxSnc1dXotVEk5VVVnWXRYVm5hSWVOUGhfRVlOOELSAWhBVV95cUxPR1JBOHIwVVhQbFdHOWVEbTNPU0dTTDRxYU9sVFdrRFpNQ3VpcVhmSUU1NW45anVBR0pJSEo2bUlNeHEyRWd2TzJNRFRWdV9OMWhJWEpWb2tkNDlPQ2JPRGljTXp2ZFVuOA?oc=5",
+          "source": "매일안전신문",
+          "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망 - 매일안전신문"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261207_daegu_tree",
+      "sourceIdx": 167,
+      "title": "대구 고교 크리스마스트리서 화재…600만원 재산 피해",
+      "sido": "대구광역시",
+      "sigungu": "남구",
+      "ignitionTime": "2026-12-07T11:22:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 600,
+      "propertyDamageText": "600만 원 재산 피해",
+      "summary": "대구 남구의 한 고등학교 현관 크리스마스트리 조명에서 불이 시작되어 10여 분 만에 진화되었으며 600만 원의 재산 피해가 발생했다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdVRjYk9kakdmMGRwaU1BdGp5aDFyWW9PTW9CRTUwQ3ZrZzZ6YlpjQzhielI4S0tIaFlaQWRGRDNXcUdtR3RQVXlaRGNPN0I3a09mZEpLbklOeDdLOS1MRUF3S19td9IBZkFVX3lxTE9SdVRjYk9kakdmMGRwaU1BdGp5aDFyWW9PTW9CRTUwQ3ZrZzZ6YlpjQzhielI4S0tIaFlaQWRGRDNXcUdtR3RQVXlaRGNPN0I3a09mZEpLbklOeDdLOS1MRUF3S19tdw?oc=5",
+      "newsSource": "동아일보",
+      "newsTitle": "대구 고교 크리스마스트리서 화재…600만원 재산 피해 - 동아일보",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNF9iRndyZFZaSUpuaU9LRVJ0VU45OThQNV9xZjBPRVVQN1cxeVFFT1ZtczN1RlRTcm9YdTJmakJMMjMwd21UckUwTHhtRk4zQkF4UEV5VnlxQlNFODBBdVItMlFsV28?oc=5",
+          "source": "연합뉴스TV",
+          "title": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정 - 연합뉴스TV"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5bC1OSlVSbkhlZ1NuZDdNRDNrWlN3YzlJa3dmdl85OWZKWktGQkVSUUY2Zmhhd2ozWmhLRHhRdTBMcjFqUG5IVW8zdGN1MVZhS3pBbkJoT3dLZw?oc=5",
+          "source": "경북매일",
+          "title": "대구 남구 고교서 크리스마스트리 화재…13분 만에 진화 - 경북매일"
+        }
+      ]
     }
   ]
 }
