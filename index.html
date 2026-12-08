@@ -16,16 +16,8 @@
       --danger: #b91c1c; --danger-bg: #fef2f2; --danger-box-bg: #fee2e2; --danger-border: #ef4444;
       --warning: #b45309; --warning-bg: #fffbeb; --warning-box-bg: #fef3c7; --warning-border: #f59e0b;
       --property: #0f766e; --property-bg: #f0fdfa; --property-box-bg: #ccfbf1; --property-border: #14b8a6;
+      --new-bg: #dc2626;
       --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-    }
-    body.dark {
-      --bg: #0f172a; --surface: #1e293b; --surface-alt: #263349;
-      --text: #f1f5f9; --text-muted: #94a3b8; --border: #334155;
-      --primary: #3b82f6; --primary-hover: #60a5fa;
-      --danger: #f87171; --danger-bg: #450a0a; --danger-box-bg: #5c1111; --danger-border: #f87171;
-      --warning: #fbbf24; --warning-bg: #451a03; --warning-box-bg: #5c2606; --warning-border: #fbbf24;
-      --property: #2dd4bf; --property-bg: #042f2e; --property-box-bg: #084442; --property-border: #2dd4bf;
-      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
     }
     * { box-sizing: border-box; }
     body {
@@ -34,12 +26,9 @@
     }
     header {
       background: var(--surface); border-bottom: 1px solid var(--border);
-      padding: 18px 20px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow);
+      padding: 16px 20px; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow);
     }
-    .header-inner {
-      max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap;
-      justify-content: space-between; align-items: center; gap: 12px;
-    }
+    .header-inner { max-width: 1200px; margin: 0 auto; }
     .title-group { min-width: 0; }
     .title-group h1 {
       margin: 0;
@@ -54,30 +43,45 @@
       color: var(--text-muted);
       white-space: pre-line;
     }
-    .controls { display: flex; gap: 8px; flex-wrap: nowrap; }
     button {
-      font-family: inherit; font-size: 0.92rem; font-weight: 600; padding: 9px 14px;
+      font-family: inherit; font-size: 0.92rem; font-weight: 600; padding: 8px 14px;
       border-radius: 8px; border: 1px solid var(--border); background: var(--surface-alt);
       color: var(--text); cursor: pointer; white-space: nowrap;
     }
     button:hover { border-color: var(--primary); color: var(--primary); }
-    button.primary-btn { background: var(--primary); color: #fff; border-color: var(--primary); }
-    button.primary-btn:hover { background: var(--primary-hover); color: #fff; }
     main { max-width: 1200px; margin: 20px auto 60px; padding: 0 16px; }
     .tabs {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
     }
-    .tab-btn { padding: 9px 16px; font-size: 0.95rem; border-radius: 999px; background: var(--surface); }
+    .tab-btn {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; font-size: 0.94rem; border-radius: 999px; background: var(--surface);
+    }
+    .tab-count {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 800;
+      background: #e2e8f0; color: #334155;
+    }
     .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .tab-btn.active .tab-count { background: rgba(255, 255, 255, 0.24); color: #fff; }
+    .toolbar-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
+    }
     .sort-legend {
       display: flex; align-items: center; flex-wrap: nowrap; gap: 6px;
-      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
       font-size: 0.9rem; font-weight: 700; color: var(--text-muted);
       white-space: nowrap; overflow-x: auto;
     }
     .sort-legend .pill {
-      font-size: 0.85rem; padding: 4px 10px; border-radius: 6px;
+      font-size: 0.84rem; padding: 4px 10px; border-radius: 6px;
     }
+    .copy-all-btn {
+      background: var(--primary); color: #fff; border-color: var(--primary);
+      font-size: 0.86rem; padding: 7px 12px; flex-shrink: 0;
+    }
+    .copy-all-btn:hover { background: var(--primary-hover); color: #fff; border-color: var(--primary-hover); }
     .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
     .card {
       background: var(--surface); border: 2px solid var(--border); border-radius: 12px;
@@ -96,11 +100,16 @@
       border-color: var(--property-border);
       box-shadow: 0 4px 12px rgba(15, 118, 110, 0.10);
     }
-    .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+    .card-top { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+    .card-badges { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .office-tag {
       font-size: 0.84rem; font-weight: 700; padding: 4px 10px; border-radius: 6px;
       background: var(--surface-alt); border: 1px solid var(--border); color: var(--primary);
       white-space: nowrap;
+    }
+    .badge-new {
+      font-size: 0.72rem; font-weight: 800; padding: 3px 7px; border-radius: 999px;
+      background: var(--new-bg); color: #ffffff; letter-spacing: 0.03em; white-space: nowrap;
     }
     .ignition-time { font-size: 0.88rem; font-weight: 600; color: var(--text-muted); text-align: right; }
     .card-title { margin: 10px 0 6px; font-size: 1.1rem; font-weight: 700; }
@@ -110,48 +119,55 @@
       padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
       background: var(--surface-alt);
     }
-    .damage-box.tier-death {
-      background: var(--danger-bg);
-      border-color: var(--danger-border);
-    }
-    .damage-box.tier-injury {
-      background: var(--warning-bg);
-      border-color: var(--warning-border);
-    }
-    .damage-box.tier-property {
-      background: var(--property-bg);
-      border-color: var(--property-border);
-    }
+    .damage-box.tier-death { background: var(--danger-bg); border-color: var(--danger-border); }
+    .damage-box.tier-injury { background: var(--warning-bg); border-color: var(--warning-border); }
+    .damage-box.tier-property { background: var(--property-bg); border-color: var(--property-border); }
     .pill {
       font-size: 0.9rem; font-weight: 700; padding: 5px 11px; border-radius: 8px;
       border: 1px solid transparent; white-space: nowrap;
     }
-    .pill-death {
-      background: var(--danger-box-bg); color: var(--danger); border-color: var(--danger-border);
-    }
-    .pill-injury {
-      background: var(--warning-box-bg); color: var(--warning); border-color: var(--warning-border);
-    }
-    .pill-property {
-      background: var(--property-box-bg); color: var(--property); border-color: var(--property-border);
-    }
+    .pill-death { background: var(--danger-box-bg); color: var(--danger); border-color: var(--danger-border); }
+    .pill-injury { background: var(--warning-box-bg); color: var(--warning); border-color: var(--warning-border); }
+    .pill-property { background: var(--property-box-bg); color: var(--property); border-color: var(--property-border); }
     .card-summary { margin: 0; font-size: 0.95rem; }
+    .card-footer { display: flex; flex-direction: column; gap: 8px; }
+    .primary-actions { display: flex; gap: 6px; }
     .news-link {
-      display: inline-flex; align-items: center; justify-content: center;
-      text-decoration: none; font-size: 0.92rem; font-weight: 700; padding: 10px 14px;
+      flex: 1; display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; font-size: 0.9rem; font-weight: 700; padding: 10px 12px;
       border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border);
-      color: var(--primary);
+      color: var(--primary); min-width: 0;
     }
-    .news-link:hover { background: var(--primary); color: #fff; }
+    .news-link:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .card-copy-btn {
+      font-size: 0.84rem; padding: 0 11px; border-radius: 8px;
+      background: var(--surface-alt); color: var(--text-muted); flex-shrink: 0;
+    }
+    .related-links {
+      display: flex; flex-wrap: wrap; gap: 6px;
+    }
+    .related-link {
+      display: inline-flex; align-items: center; gap: 4px;
+      text-decoration: none; font-size: 0.8rem; font-weight: 600;
+      padding: 5px 10px; border-radius: 6px;
+      background: #f1f5f9; border: 1px solid #cbd5e1; color: #334155;
+    }
+    .related-link:hover { border-color: var(--primary); color: var(--primary); background: #eff6ff; }
     .empty-state {
       background: var(--surface); border: 1px dashed var(--border); border-radius: 12px;
       padding: 28px; text-align: center; color: var(--text-muted); font-size: 1rem;
     }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: #111827; color: #ffffff; padding: 10px 18px; border-radius: 999px;
+      font-size: 0.88rem; font-weight: 600; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+      opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999; white-space: nowrap;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     @media (max-width: 640px) {
       header { padding: 12px 12px; }
-      .header-inner { gap: 8px; }
-      .title-group { width: 100%; }
       .title-group h1 {
         font-size: clamp(0.88rem, 4.35vw, 1.15rem);
         letter-spacing: -0.04em;
@@ -162,45 +178,48 @@
         line-height: 1.38;
         letter-spacing: -0.02em;
       }
-      .controls {
-        width: 100%;
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 6px;
-      }
-      .controls button {
-        padding: 7px 4px;
-        font-size: 0.78rem;
-        text-align: center;
-        letter-spacing: -0.03em;
-      }
-      main { margin-top: 14px; padding: 0 12px; }
+      main { margin-top: 12px; padding: 0 12px; }
       .tabs {
         flex-wrap: nowrap;
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
         gap: 5px;
-        margin-bottom: 12px;
+        margin-bottom: 10px;
         padding-bottom: 2px;
       }
       .tabs::-webkit-scrollbar { display: none; }
       .tab-btn {
-        padding: 6px 10px;
-        font-size: 0.8rem;
+        padding: 6px 9px;
+        font-size: 0.78rem;
+        gap: 4px;
         flex: 0 0 auto;
+      }
+      .tab-count {
+        min-width: 17px; height: 17px; padding: 0 5px; font-size: 0.7rem;
+      }
+      .toolbar-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
       }
       .sort-legend {
         gap: 4px;
         font-size: 0.72rem;
         letter-spacing: -0.03em;
-        padding-bottom: 8px;
-        margin-bottom: 12px;
       }
       .sort-legend .pill {
         font-size: 0.7rem;
         padding: 3px 6px;
         border-radius: 5px;
+      }
+      .copy-all-btn {
+        width: 100%;
+        padding: 7px 10px;
+        font-size: 0.8rem;
+        text-align: center;
       }
       .card-grid { grid-template-columns: 1fr; gap: 12px; }
     }
@@ -213,38 +232,77 @@
         <h1>전국 주요 화재 현황 브리핑(국립과학수사연구원)</h1>
         <div class="meta-time" id="baseTimeDisplay">데이터 불러오는 중...</div>
       </div>
-      <div class="controls">
-        <button class="primary-btn" id="refreshBtn" type="button">🔄 새로고침</button>
-        <button id="downloadOfflineBtn" type="button">💾 오프라인 저장</button>
-        <button id="themeToggleBtn" type="button">🌙 다크모드</button>
-      </div>
     </div>
   </header>
 
   <main>
     <div class="tabs" id="officeTabs"></div>
-    <div class="sort-legend">
-      <span>정렬:</span>
-      <span class="pill pill-death">1. 사망</span>
-      <span>→</span>
-      <span class="pill pill-injury">2. 부상</span>
-      <span>→</span>
-      <span class="pill pill-property">3. 재산피해(금액순)</span>
+    <div class="toolbar-row">
+      <div class="sort-legend">
+        <span>정렬:</span>
+        <span class="pill pill-death">1. 사망</span>
+        <span>→</span>
+        <span class="pill pill-injury">2. 부상</span>
+        <span>→</span>
+        <span class="pill pill-property">3. 재산피해(금액순)</span>
+      </div>
+      <button type="button" class="copy-all-btn" id="copyBriefingBtn">📋 현재 관할 브리핑 복사</button>
     </div>
     <div id="incidentContainer"></div>
   </main>
 
-  <script>
-    const EMBEDDED_DATA = null;
+  <div class="toast" id="toastMessage"></div>
 
+  <script>
     const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
     let selectedOffice = "전체";
     let incidents = [];
+    let currentRenderedList = [];
     let lastUpdatedAt = "";
-    let isOfflineSnapshot = false;
+    let toastTimer = null;
 
     function isMobileView() {
       return window.matchMedia("(max-width: 640px)").matches;
+    }
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toastMessage");
+      el.textContent = message;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    async function copyTextToClipboard(text) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+      } catch (e) {}
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        return ok;
+      } catch (e) {
+        return false;
+      }
     }
 
     function getJurisdiction(sido, sigungu) {
@@ -281,12 +339,6 @@
 
     function formatMetaDisplay() {
       const nowStr = formatDateTime(new Date());
-      if (isOfflineSnapshot && EMBEDDED_DATA?.savedAt) {
-        const savedStr = formatDateTime(new Date(EMBEDDED_DATA.savedAt));
-        return isMobileView()
-          ? `오프라인 기준: ${lastUpdatedAt}\n저장 시각: ${savedStr}`
-          : `[오프라인 저장본] 데이터 기준: ${lastUpdatedAt} | 저장 시각: ${savedStr}`;
-      }
       return isMobileView()
         ? `자동갱신: ${lastUpdatedAt} (매시간 자동)\n조회기준: ${nowStr} (최근 72시간)`
         : `데이터 자동 갱신 시각: ${lastUpdatedAt} | 조회 기준: ${nowStr} (최근 72시간 · 매시간 자동 갱신)`;
@@ -296,14 +348,20 @@
       const note = (item.timeNote || "").trim();
       if (item.ignitionTime) {
         const dt = new Date(item.ignitionTime);
-        if (!isNaN(dt)) {
-          return `발화: ${formatDateTime(dt)}`;
-        }
+        if (!isNaN(dt)) return `발화: ${formatDateTime(dt)}`;
       }
       if (item.ignitionDate) {
         return `발화: ${item.ignitionDate} (${note || "시각 미상"})`;
       }
       return `발화: ${note || "시각 미상"}`;
+    }
+
+    function isNewIncident(item, baseDate) {
+      if (!item.ignitionTime) return false;
+      const dt = new Date(item.ignitionTime);
+      if (isNaN(dt)) return false;
+      const diffMs = baseDate.getTime() - dt.getTime();
+      return diffMs >= 0 && diffMs <= 6 * 60 * 60 * 1000;
     }
 
     function getSortTimestamp(item) {
@@ -328,46 +386,99 @@
       return item.propertyDamageText || "재산피해 조사 중";
     }
 
+    function formatDamageSummaryText(item) {
+      const parts = [];
+      if (item.deaths > 0) parts.push(`사망 ${item.deaths}명`);
+      if (item.injuries > 0) parts.push(`부상 ${item.injuries}명`);
+      parts.push(formatDamageLabel(item));
+      return parts.join(" / ");
+    }
+
     function getSeverityTier(item) {
       if (item.deaths > 0) return 1;
       if (item.injuries > 0) return 2;
       return 3;
     }
 
-    function renderTabs() {
+    function getValid72hIncidents(baseDate) {
+      const cutoff = new Date(baseDate.getTime() - 72 * 60 * 60 * 1000);
+      return incidents.filter(item => {
+        if (item.ignitionTime) {
+          const dt = new Date(item.ignitionTime);
+          return !isNaN(dt) && dt >= cutoff && dt <= baseDate;
+        }
+        if (item.ignitionDate) {
+          const dayStart = new Date(`${item.ignitionDate}T00:00:00+09:00`);
+          const dayEnd = new Date(`${item.ignitionDate}T23:59:59+09:00`);
+          return !isNaN(dayStart) && dayStart <= baseDate && dayEnd >= cutoff;
+        }
+        return true;
+      });
+    }
+
+    function renderTabs(validIncidents) {
+      const counts = { "전체": validIncidents.length };
+      OFFICES.slice(1).forEach(o => { counts[o] = 0; });
+      validIncidents.forEach(item => {
+        const office = getJurisdiction(item.sido, item.sigungu);
+        counts[office] = (counts[office] || 0) + 1;
+      });
+
       document.getElementById("officeTabs").innerHTML = OFFICES.map(o =>
-        `<button type="button" class="tab-btn ${o === selectedOffice ? "active" : ""}" onclick="selectOffice('${o}')">${o}</button>`
+        `<button type="button" class="tab-btn ${o === selectedOffice ? "active" : ""}" onclick="selectOffice('${o}')">
+          <span>${o}</span><span class="tab-count">${counts[o] || 0}</span>
+        </button>`
       ).join("");
     }
 
     function selectOffice(office) {
       selectedOffice = office;
-      renderTabs();
-      renderList();
+      renderAll();
     }
 
-    function renderList() {
-      const baseDate = isOfflineSnapshot && EMBEDDED_DATA?.savedAt
-        ? new Date(EMBEDDED_DATA.savedAt)
-        : new Date();
-      const cutoff = new Date(baseDate.getTime() - 72 * 60 * 60 * 1000);
+    function buildSingleBriefingText(item, indexNum) {
+      const office = getJurisdiction(item.sido, item.sigungu);
+      const prefix = indexNum != null ? `${indexNum}. ` : "";
+      const lines = [
+        `${prefix}[${office}] ${item.title}`,
+        ` - 일시/위치: ${formatIgnitionLabel(item)} | ${item.sido} ${item.sigungu}`,
+        ` - 피해현황: ${formatDamageSummaryText(item)}`,
+        ` - 내용요약: ${item.summary}`,
+        ` - 대표기사(${item.newsSource}): ${item.newsUrl}`
+      ];
+      const extras = (item.relatedNews || []).filter(r => r && r.url && r.url !== item.newsUrl).slice(0, 2);
+      extras.forEach((rel, i) => {
+        lines.push(` - 관련기사 ${i + 2}(${rel.source || "언론사"}): ${rel.url}`);
+      });
+      return lines.join("\n");
+    }
 
-      const sorted = incidents
-        .filter(item => {
-          let within3Days = false;
-          if (item.ignitionTime) {
-            const dt = new Date(item.ignitionTime);
-            within3Days = !isNaN(dt) && dt >= cutoff && dt <= baseDate;
-          } else if (item.ignitionDate) {
-            const dayStart = new Date(`${item.ignitionDate}T00:00:00+09:00`);
-            const dayEnd = new Date(`${item.ignitionDate}T23:59:59+09:00`);
-            within3Days = !isNaN(dayStart) && dayStart <= baseDate && dayEnd >= cutoff;
-          } else {
-            within3Days = true;
-          }
-          const matchOffice = selectedOffice === "전체" || getJurisdiction(item.sido, item.sigungu) === selectedOffice;
-          return within3Days && matchOffice;
-        })
+    async function copySingleIncident(idx) {
+      const item = currentRenderedList[idx];
+      if (!item) return;
+      const text = buildSingleBriefingText(item, null);
+      const ok = await copyTextToClipboard(text);
+      showToast(ok ? "해당 화재 브리핑이 복사되었습니다." : "복사에 실패했습니다.");
+    }
+
+    async function copyCurrentBriefing() {
+      if (!currentRenderedList.length) {
+        showToast("복사할 화재 사건이 없습니다.");
+        return;
+      }
+      const header = `[전국 주요 화재 현황 브리핑 - ${selectedOffice} (${currentRenderedList.length}건)]\n데이터 갱신: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())}\n`;
+      const body = currentRenderedList.map((item, idx) => buildSingleBriefingText(item, idx + 1)).join("\n\n");
+      const ok = await copyTextToClipboard(`${header}\n${body}`);
+      showToast(ok ? `${selectedOffice} 브리핑 ${currentRenderedList.length}건이 복사되었습니다.` : "복사에 실패했습니다.");
+    }
+
+    function renderAll() {
+      const baseDate = new Date();
+      const validIncidents = getValid72hIncidents(baseDate);
+      renderTabs(validIncidents);
+
+      const sorted = validIncidents
+        .filter(item => selectedOffice === "전체" || getJurisdiction(item.sido, item.sigungu) === selectedOffice)
         .sort((a, b) => {
           const tA = getSeverityTier(a), tB = getSeverityTier(b);
           if (tA !== tB) return tA - tB;
@@ -377,49 +488,62 @@
           return getSortTimestamp(b) - getSortTimestamp(a);
         });
 
+      currentRenderedList = sorted;
+      document.getElementById("copyBriefingBtn").textContent = `📋 ${selectedOffice} 브리핑 복사 (${sorted.length}건)`;
+
       const container = document.getElementById("incidentContainer");
       container.innerHTML = sorted.length
-        ? `<div class="card-grid">${sorted.map(item => {
+        ? `<div class="card-grid">${sorted.map((item, idx) => {
             const tier = getSeverityTier(item);
             const tierClass = tier === 1 ? "tier-death" : tier === 2 ? "tier-injury" : "tier-property";
+            const office = getJurisdiction(item.sido, item.sigungu);
+            const newBadge = isNewIncident(item, baseDate) ? `<span class="badge-new">NEW</span>` : "";
+
             const pills = [];
             if (item.deaths > 0) pills.push(`<span class="pill pill-death">사망 ${item.deaths}명</span>`);
             if (item.injuries > 0) pills.push(`<span class="pill pill-injury">부상 ${item.injuries}명</span>`);
-            pills.push(`<span class="pill pill-property">${formatDamageLabel(item)}</span>`);
+            pills.push(`<span class="pill pill-property">${escapeHtml(formatDamageLabel(item))}</span>`);
+
+            const extras = (item.relatedNews || [])
+              .filter(r => r && r.url && r.url !== item.newsUrl)
+              .slice(0, 2);
+            const relatedHtml = extras.length
+              ? `<div class="related-links">${extras.map((rel, rIdx) =>
+                  `<a class="related-link" href="${escapeHtml(rel.url)}" target="_blank" rel="noopener noreferrer">📎 관련 기사 ${rIdx + 2} (${escapeHtml(rel.source || "언론사")}) ↗</a>`
+                ).join("")}</div>`
+              : "";
+
             return `
               <article class="card ${tierClass}">
                 <div>
                   <div class="card-top">
-                    <span class="office-tag">${getJurisdiction(item.sido, item.sigungu)}</span>
-                    <span class="ignition-time">${formatIgnitionLabel(item)}</span>
+                    <div class="card-badges">
+                      <span class="office-tag">${escapeHtml(office)}</span>
+                      ${newBadge}
+                    </div>
+                    <span class="ignition-time">${escapeHtml(formatIgnitionLabel(item))}</span>
                   </div>
-                  <h3 class="card-title">${item.title}</h3>
-                  <p class="card-location">📍 ${item.sido} ${item.sigungu}</p>
+                  <h3 class="card-title">${escapeHtml(item.title)}</h3>
+                  <p class="card-location">📍 ${escapeHtml(item.sido)} ${escapeHtml(item.sigungu)}</p>
                 </div>
                 <div class="damage-box ${tierClass}">${pills.join("")}</div>
-                <p class="card-summary">${item.summary}</p>
-                <a class="news-link" href="${item.newsUrl}" target="_blank" rel="noopener noreferrer">
-                  📰 관련 뉴스 기사 보기 (${item.newsSource}) ↗
-                </a>
+                <p class="card-summary">${escapeHtml(item.summary)}</p>
+                <div class="card-footer">
+                  <div class="primary-actions">
+                    <a class="news-link" href="${escapeHtml(item.newsUrl)}" target="_blank" rel="noopener noreferrer">
+                      📰 대표 기사 보기 (${escapeHtml(item.newsSource)}) ↗
+                    </a>
+                    <button type="button" class="card-copy-btn" onclick="copySingleIncident(${idx})">📋 복사</button>
+                  </div>
+                  ${relatedHtml}
+                </div>
               </article>`;
           }).join("")}</div>`
-        : `<div class="empty-state">선택한 관할구역(${selectedOffice}) 내 최근 3일간 발생한 화재 사건이 없습니다.</div>`;
+        : `<div class="empty-state">선택한 관할구역(${escapeHtml(selectedOffice)}) 내 최근 3일간 발생한 화재 사건이 없습니다.</div>`;
     }
 
     async function loadData() {
       const display = document.getElementById("baseTimeDisplay");
-      if (EMBEDDED_DATA) {
-        isOfflineSnapshot = true;
-        incidents = EMBEDDED_DATA.incidents || [];
-        lastUpdatedAt = EMBEDDED_DATA.updatedAt || "";
-        display.textContent = formatMetaDisplay();
-        document.getElementById("refreshBtn").style.display = "none";
-        document.getElementById("downloadOfflineBtn").style.display = "none";
-        renderTabs();
-        renderList();
-        return;
-      }
-
       display.textContent = "최신 데이터 불러오는 중...";
       try {
         const res = await fetch(`./data.json?t=${Date.now()}`);
@@ -428,55 +552,19 @@
         incidents = data.incidents || [];
         lastUpdatedAt = data.updatedAt || "";
         display.textContent = formatMetaDisplay();
-        renderTabs();
-        renderList();
+        renderAll();
       } catch (e) {
         display.textContent = "데이터를 불러올 수 없습니다. (GitHub Actions를 먼저 1회 실행해 주세요)";
       }
     }
 
-    function downloadOfflineHTML() {
-      if (!incidents.length) {
-        alert("저장할 데이터가 아직 로드되지 않았습니다.");
-        return;
-      }
-      const snapshotPayload = {
-        updatedAt: lastUpdatedAt,
-        savedAt: new Date().toISOString(),
-        incidents: incidents
-      };
-      const htmlSource = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-      const injectedHtml = htmlSource.replace(
-        "const EMBEDDED_DATA = null;",
-        `const EMBEDDED_DATA = ${JSON.stringify(snapshotPayload)};`
-      );
-      const blob = new Blob([injectedHtml], { type: "text/html;charset=utf-8" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      const now = new Date();
-      const pad = n => String(n).padStart(2, "0");
-      a.href = url;
-      a.download = `nfs_fire_briefing_${now.getFullYear()}${pad(now.getMonth()+1)}${pad(now.getDate())}_${pad(now.getHours())}${pad(now.getMinutes())}.html`;
-      a.click();
-      URL.revokeObjectURL(url);
-    }
-
-    const themeBtn = document.getElementById("themeToggleBtn");
-    function applyTheme(isDark) {
-      document.body.classList.toggle("dark", isDark);
-      themeBtn.textContent = isDark ? "☀️ 일반모드" : "🌙 다크모드";
-      localStorage.setItem("nfs_fire_theme", isDark ? "dark" : "light");
-    }
-    themeBtn.addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
-    document.getElementById("refreshBtn").addEventListener("click", loadData);
-    document.getElementById("downloadOfflineBtn").addEventListener("click", downloadOfflineHTML);
+    document.getElementById("copyBriefingBtn").addEventListener("click", copyCurrentBriefing);
     window.addEventListener("resize", () => {
       if (lastUpdatedAt) {
         document.getElementById("baseTimeDisplay").textContent = formatMetaDisplay();
       }
     });
 
-    applyTheme(localStorage.getItem("nfs_fire_theme") === "dark");
     loadData();
   </script>
 </body>
