@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08 18:23",
+  "updatedAt": "2026-12-08 19:00",
   "incidents": [
     {
-      "id": "fire_2026_12_08_004",
+      "id": "fire_20261208_wonju_01",
       "sourceIdx": 4,
       "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
       "sido": "강원특별자치도",
@@ -13,8 +13,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "음식점 주방 및 집기 소실 (소방서 추산 800여 만원)",
-      "summary": "원주시 단구동 한 음식점 주방에서 불이 나 60대 여성 2명이 부상을 입고 16분 만에 진화됨.",
+      "propertyDamageText": "음식점 주방 및 집기 소실 (소방서 추산 800만 원)",
+      "summary": "강원 원주시 단구동의 한 음식점 주방에서 조리 중 불이 나 60대 여성 2명이 화상을 입고 800만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
       "newsSource": "뉴시스",
       "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
@@ -22,8 +22,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_12_08_006",
-      "sourceIdx": 6,
+      "id": "fire_20261208_hwaseong_01",
+      "sourceIdx": 5,
       "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
       "sido": "경기도",
       "sigungu": "화성시 만세구",
@@ -33,8 +33,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 주택 및 판매시설 일부 피해",
-      "summary": "화성시 만세구 3층 주택 건물에서 화재가 발생해 진화 작업 중 소방관 1명이 추락 부상함.",
+      "propertyDamageText": "3층 주택 건물 일부 소실 및 소방관 진화 중 부상",
+      "summary": "경기 화성시 만세구의 3층 주택 건물에서 불이 나 진화 작업 중이던 소방관 1명이 사다리에서 추락해 부상을 입었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900227",
       "newsSource": "뉴시스",
       "newsTitle": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
@@ -298,28 +298,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261208-148",
-      "sourceIdx": 148,
-      "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져",
+      "id": "fire_20261208_uljin_01",
+      "sourceIdx": 10,
+      "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생",
       "sido": "경상북도",
-      "sigungu": "울진군 근남면",
+      "sigungu": "울진군 근남면 진복리",
       "ignitionTime": "2026-12-08T00:04:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "스킨스쿠버 체험장 건물 피해",
-      "summary": "경북 울진군 근남면의 스쿠버 체험실습장에서 화재가 발생해 소방당국에 의해 1시간여 만에 진화됐다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MHdNcHl4SkVjM0F1Z1AyVFdsanFNSVlpYU1iLVNNcUhUUzZGZUwzeW9NTWhDTXBDcFBsTXNNRjNzVlRHUVlzZ2VPV0U?oc=5",
-      "newsSource": "대구MBC",
-      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
+      "propertyDamageText": "건물 약 80㎡ 및 스쿠버 장비 등 전소",
+      "summary": "경북 울진군 근남면 진복리의 스킨스쿠버 체험시설에서 불이 나 경량철골조 건물 1동과 장비 등이 모두 탔습니다.",
+      "newsUrl": "https://www.imaeil.com/page/view/2026120808331263675",
+      "newsSource": "매일신문",
+      "newsTitle": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZkxsY1NNYlFMckg0S1dxVVJZTlZiMmF1TUVxS1NZX09jcmJNMlhCQUtIYmpJam44TWx6VzRiZ3hKT0NMeVRiZ1QxSEo0a3pVU1BvbUpCdGNYdjdUcGhsa2dB?oc=5",
-          "source": "매일신문",
-          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
+          "url": "https://dgmbc.com/NewsArticle/877577",
+          "source": "대구MBC",
+          "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MHdNcHl4SkVjM0F1Z1AyVFdsanFNSVlpYU1iLVNNcUhUUzZGZUwzeW9NTWhDTXBDcFBsTXNNRjNzVlRHUVlzZ2VPV0U?oc=5",
+          "source": "대구MBC",
+          "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC"
         }
       ]
     },
@@ -377,6 +382,68 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5bC1OSlVSbkhlZ1NuZDdNRDNrWlN3YzlJa3dmdl85OWZKWktGQkVSUUY2Zmhhd2ozWmhLRHhRdTBMcjFqUG5IVW8zdGN1MVZhS3pBbkJoT3dLZw?oc=5",
           "source": "경북매일",
           "title": "대구 남구 고교서 크리스마스트리 화재…13분 만에 진화 - 경북매일"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261207_daegu_01",
+      "sourceIdx": 12,
+      "title": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정",
+      "sido": "대구광역시",
+      "sigungu": "남구 대명동",
+      "ignitionTime": "2026-12-07T01:48:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 600,
+      "propertyDamageText": "크리스마스트리 및 건물 내벽 일부 소실 (소방서 추산 600만 원)",
+      "summary": "대구 남구 대명동의 한 고등학교 중앙 현관에 설치된 크리스마스트리 조명에서 불이 나 내벽 일부를 태우고 13분 만에 진화되었습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261207105525AeB",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정 - 연합뉴스TV",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.ytn.co.kr/_ln/0115_202612071045454118",
+          "source": "YTN",
+          "title": "대구 고등학교서 크리스마스트리 화재...10여 분 만에 꺼져 - YTN"
+        },
+        {
+          "url": "https://www.donga.com/news/amp/all/20261207/135154373/2",
+          "source": "동아일보",
+          "title": "대구 고교 크리스마스트리서 화재…600만원 재산 피해 - 동아일보"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261207_yeosu_01",
+      "sourceIdx": 21,
+      "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계",
+      "sido": "전라남도",
+      "sigungu": "여수시 오천동",
+      "ignitionTime": "2026-12-07T08:30:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "리모델링 공사 중이던 공장 건물 1개 동 전소",
+      "summary": "전남 여수시 오천동의 한 육류/식품 가공 공장에서 용접 작업 중 불이 나 공장 건물 1개 동이 전소되었습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261207104034FK2",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.fpn119.co.kr/260561",
+          "source": "FPN-소방방재신문",
+          "title": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문"
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/PYH20261207050700054",
+          "source": "연합뉴스",
+          "title": "여수 공장화재 진화 중인 소방 당국 - 연합뉴스"
         }
       ]
     }
