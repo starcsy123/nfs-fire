@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import base64
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -31,6 +32,27 @@ SOFT_MULTI_FIRE_PATTERN = re.compile(
     r"(?:밤사이|주말\s*사이|휴일\s*사이|전국\s*곳곳|도내\s*곳곳|곳곳서\s*화재|잇단\s*화재|화재\s*잇따라)"
 )
 
+SIDO_PREFIX_MAP = [
+    ("서울", "서울"), ("부산", "부산"), ("대구", "대구"), ("인천", "인천"),
+    ("광주", "광주"), ("대전", "대전"), ("울산", "울산"), ("세종", "세종"),
+    ("경기", "경기"), ("강원", "강원"),
+    ("충청북", "충북"), ("충북", "충북"),
+    ("충청남", "충남"), ("충남", "충남"),
+    ("전라북", "전북"), ("전북", "전북"),
+    ("전라남", "전남"), ("전남", "전남"),
+    ("경상북", "경북"), ("경북", "경북"),
+    ("경상남", "경남"), ("경남", "경남"),
+    ("제주", "제주"),
+]
+
+REGION_GROUPS = [
+    {"서울", "인천", "경기"},
+    {"부산", "울산", "경남"},
+    {"대구", "경북"},
+    {"광주", "전남"},
+    {"대전", "세종", "충남"},
+]
+
 
 def is_roundup_article(title):
     t = (title or "").strip()
@@ -38,7 +60,6 @@ def is_roundup_article(title):
         return True
     if STRICT_ROUNDUP_PATTERN.search(t):
         return True
-    # 화재와 무관한 범죄·일반 사건이 제목에 함께 나열된 종합 기사 제외
     if NON_FIRE_MIX_PATTERN.search(t):
         return True
     return False
@@ -96,14 +117,92 @@ def parse_pubdate_kst(pub_date_str):
         return None
 
 
+def decode_google_news_url(gnews_url):
+    if not gnews_url or "news.google.com" not in gnews_url:
+        return gnews_url
+    m = re.search(r"/(?:articles|read)/([^?/#]+)", gnews_url)
+    if not m:
+        return gnews_url
+    article_id = m.group(1)
+
+    # 1) 구형 Base64 페이로드 직접 해독 시도
+    try:
+        padded = article_id + "=" * (-len(article_id) % 4)
+        decoded_bytes = base64.urlsafe_b64decode(padded)
+        decoded_str = decoded_bytes.decode("latin1", errors="ignore")
+        if "AU_yqL" not in decoded_str:
+            url_match = re.search(r"(https?://[^\s\x00-\x1f\"'<>\\]+)", decoded_str)
+            if url_match:
+                return url_match.group(1)
+    except Exception:
+        pass
+
+    # 2) 신형 Google News URL(batchexecute) 해독 시도
+    try:
+        page_resp = requests.get(
+            f"https://news.google.com/articles/{article_id}?hl=ko&gl=KR&ceid=KR:ko",
+            headers=HEADERS,
+            timeout=5
+        )
+        if page_resp.status_code != 200:
+            return gnews_url
+        soup = BeautifulSoup(page_resp.text, "html.parser")
+        data_el = soup.select_one("c-wiz > div[data-n-a-sg][data-n-a-ts]") or soup.find(attrs={"data-n-a-sg": True, "data-n-a-ts": True})
+        if not data_el:
+            return gnews_url
+        sg = data_el.get("data-n-a-sg")
+        ts = data_el.get("data-n-a-ts")
+        if not sg or not ts:
+            return gnews_url
+
+        inner_payload = json.dumps(["garturlreq", [["ko", "KR", ["FINANCE_TOP_INDICES", "WEB_TEST_1_0_0"], None, None, 1, 1, "KR:ko", None, 180, None, None, None, None, None, 0, None, None, [1608992183, 723341000]], "ko", "KR", 1, [2, 3, 4, 8], 1, 0, "655000234", 0, 0, None, 0], article_id, int(ts), sg])
+        req_body = {"f.req": json.dumps([[["Fbv4je", inner_payload, None, "generic"]]])}
+        batch_resp = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            headers={**HEADERS, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+            data=req_body,
+            timeout=5
+        )
+        if batch_resp.status_code == 200:
+            found_urls = re.findall(r'\\"garturlres\\",\\"(https?://[^\\"]+)\\"', batch_resp.text)
+            if found_urls:
+                return found_urls[0]
+    except Exception:
+        pass
+
+    return gnews_url
+
+
+def fetch_direct_article_body(url):
+    if not url or "news.google.com" in url:
+        return ""
+    try:
+        resp = requests.get(url, headers=HEADERS, timeout=6)
+        if resp.status_code != 200:
+            return ""
+        resp.encoding = resp.apparent_encoding or "utf-8"
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside", "figure"]):
+            tag.decompose()
+        # 기사 본문 영역 우선 탐색
+        article_node = (
+            soup.select_one("article")
+            or soup.select_one("#articleBodyContents, #newsEndContents, .article_body, .news_body, .story-news, .article-txt")
+            or soup.body
+        )
+        text = " ".join((article_node or soup).get_text(separator=" ").split())
+        return text[:1500]
+    except Exception:
+        return ""
+
+
 def extract_time_hints(text):
     if not text:
         return []
     patterns = [
-        r"(?:오늘|어제|그제|전날|당일|\d{1,2}월\s*\d{1,2}일|\d{4}[-./]\d{1,2}[-./]\d{1,2})\s*(?:오전|오후|새벽|밤|낮)?\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?",
-        r"(?:오전|오후|새벽|밤|낮)\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?(?:\s*(?:쯤|께|경|무렵))?",
+        r"(?:오늘|어제|그제|전날|당일|\d{1,2}월\s*\d{1,2}일|(?<!\d)\d{1,2}일|\d{4}[-./]\d{1,2}[-./]\d{1,2})\s*(?:\([^)]{1,6}\))?\s*(?:오전|오후|새벽|아침|낮|저녁|밤)?\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?",
+        r"(?:오전|오후|새벽|아침|낮|저녁|밤)\s*\d{1,2}\s*시\s*(?:\d{1,2}\s*분|반)?(?:\s*(?:쯤|께|경|무렵))?",
         r"\b\d{1,2}:\d{2}\b",
-        r"(?:오늘|어제|그제)\s*(?:오전|오후|새벽|밤|낮|초반|중반|말)?",
     ]
     found = []
     seen = set()
@@ -118,21 +217,140 @@ def extract_time_hints(text):
     return found
 
 
-def fetch_direct_article_body(url):
-    if not url or "news.google.com" in url:
-        return ""
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=7)
-        if resp.status_code != 200:
-            return ""
-        resp.encoding = resp.apparent_encoding or "utf-8"
-        soup = BeautifulSoup(resp.text, "html.parser")
-        for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside"]):
-            tag.decompose()
-        text = " ".join(soup.get_text(separator=" ").split())
-        return text[:1400]
-    except Exception:
-        return ""
+def resolve_korean_hour(ampm, hour_int):
+    if hour_int < 0 or hour_int > 24:
+        return None
+    if hour_int == 24:
+        return 0
+    if ampm in ("오후", "낮", "저녁", "밤"):
+        if ampm == "밤" and hour_int == 12:
+            return 0
+        if 1 <= hour_int <= 11:
+            return hour_int + 12
+        return hour_int
+    if ampm in ("오전", "새벽", "아침"):
+        if hour_int == 12:
+            return 0
+        return hour_int
+    return hour_int
+
+
+def resolve_anchor_date(date_token, anchor_dt):
+    base_date = anchor_dt.date()
+    if not date_token:
+        return base_date, False
+
+    t = date_token.strip()
+    if t in ("오늘", "당일"):
+        return base_date, True
+    if t in ("어제", "전날"):
+        return base_date - timedelta(days=1), True
+    if t in ("그제", "이틀 전"):
+        return base_date - timedelta(days=2), True
+
+    m_md = re.match(r"(\d{1,2})\s*월\s*(\d{1,2})\s*일", t)
+    if m_md:
+        month, day = int(m_md.group(1)), int(m_md.group(2))
+        year = base_date.year
+        if month == 12 and base_date.month == 1:
+            year -= 1
+        try:
+            return datetime(year, month, day).date(), True
+        except ValueError:
+            return base_date, False
+
+    m_d = re.match(r"(\d{1,2})\s*일", t)
+    if m_d:
+        day = int(m_d.group(1))
+        year, month = base_date.year, base_date.month
+        if day > base_date.day + 1:
+            if month == 1:
+                year -= 1
+                month = 12
+            else:
+                month -= 1
+        try:
+            return datetime(year, month, day).date(), True
+        except ValueError:
+            return base_date, False
+
+    return base_date, False
+
+
+def extract_verified_ignition_time(text, pub_dt):
+    """기사 본문에서 발생/신고 문맥의 정확한 발화 일시를 pubDate 기준으로 직접 파싱."""
+    if not text or not pub_dt:
+        return None
+
+    snippet = text[:900]
+    sentences = re.split(r"(?<=[.!?다])\s+", snippet)
+
+    ignition_ctx = re.compile(r"(?:불이|불나|화재|발화|신고|불길|연기|폭발)")
+    extinguish_only = re.compile(r"(?:진화됐|완진됐|꺼졌|잡혔|초진)")
+
+    # 발생/신고 문맥 문장을 앞쪽으로 정렬
+    prioritized = []
+    fallback = []
+    for s in sentences:
+        if ignition_ctx.search(s):
+            prioritized.append(s)
+        elif not extinguish_only.search(s):
+            fallback.append(s)
+
+    dt_pattern = re.compile(
+        r"(?:(?P<date>오늘|어제|그제|전날|당일|\d{1,2}\s*월\s*\d{1,2}\s*일|(?<!\d)\d{1,2}\s*일)\s*(?:\([^)]{1,8}\))?\s*)?"
+        r"(?P<ampm>오전|오후|새벽|아침|낮|저녁|밤)?\s*"
+        r"(?P<hour>\d{1,2})\s*시\s*(?:(?P<min>\d{1,2})\s*분|(?P<half>반))?"
+    )
+
+    for sent in prioritized + fallback:
+        for m in dt_pattern.finditer(sent):
+            # "1시간 20분 만에 진화" 같은 소요 시간 표현 오탐 차단
+            after_slice = sent[m.end():m.end() + 4]
+            if after_slice.startswith("간"):
+                continue
+            date_tok = m.group("date")
+            ampm = m.group("ampm")
+            hour_raw = int(m.group("hour"))
+            minute = 30 if m.group("half") else (int(m.group("min")) if m.group("min") else None)
+
+            # 분 단위까지 명시되지 않았고 ampm도 없으면 부정확할 수 있으므로 건너뜀
+            if minute is None and not ampm:
+                continue
+            if minute is None:
+                minute = 0
+
+            hour = resolve_korean_hour(ampm, hour_raw)
+            if hour is None or minute < 0 or minute > 59:
+                continue
+
+            # 날짜 토큰이 없으면 문장 앞부분에서 날짜 토큰 재탐색
+            if not date_tok:
+                prefix = sent[:m.start()]
+                d_prev = re.findall(r"(오늘|어제|그제|전날|당일|\d{1,2}\s*월\s*\d{1,2}\s*일|(?<!\d)\d{1,2}\s*일)", prefix)
+                if d_prev:
+                    date_tok = d_prev[-1]
+
+            resolved_date, has_explicit_date = resolve_anchor_date(date_tok, pub_dt)
+            candidate_dt = datetime(
+                resolved_date.year, resolved_date.month, resolved_date.day,
+                hour, minute, 0, tzinfo=KST
+            )
+
+            # 기사 송고 시각보다 미래라면 날짜 미명시 시 전날로 보정, 그래도 미래면 무효
+            if candidate_dt > pub_dt + timedelta(minutes=15):
+                if not has_explicit_date:
+                    candidate_dt -= timedelta(days=1)
+                if candidate_dt > pub_dt + timedelta(minutes=15):
+                    continue
+
+            # 기사 보도일보다 5일 이상 과거라면 과거 사건 인용이므로 무시
+            if (pub_dt - candidate_dt).total_seconds() > 5 * 86400:
+                continue
+
+            return candidate_dt.isoformat()
+
+    return None
 
 
 def fetch_news():
@@ -143,9 +361,14 @@ def fetch_news():
     direct_feeds = [
         ("연합뉴스", "https://www.yna.co.kr/rss/society.xml"),
         ("연합뉴스", "https://www.yna.co.kr/rss/local.xml"),
+        ("뉴시스", "https://www.newsis.com/RSS/sokbo.xml"),
+        ("뉴시스", "https://www.newsis.com/RSS/society.xml"),
+        ("뉴시스", "https://www.newsis.com/RSS/metropolitan.xml"),
+        ("뉴시스", "https://www.newsis.com/RSS/country.xml"),
         ("SBS", "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER"),
         ("MBC", "https://imnews.imbc.com/rss/news/news_00.xml"),
         ("KBS", "https://news.kbs.co.kr/api/v1/rss/society"),
+        ("노컷뉴스", "https://rss.nocutnews.co.kr/nocutnews.xml"),
         ("매일경제", "https://www.mk.co.kr/rss/50400012/"),
         ("동아일보", "https://rss.donga.com/national.xml"),
         ("경향신문", "https://www.khan.co.kr/rss/rssdata/society_news.xml"),
@@ -153,7 +376,7 @@ def fetch_news():
 
     for source_name, feed_url in direct_feeds:
         try:
-            resp = requests.get(feed_url, headers=HEADERS, timeout=12)
+            resp = requests.get(feed_url, headers=HEADERS, timeout=10)
             if resp.status_code != 200:
                 continue
             root = ET.fromstring(resp.content)
@@ -169,16 +392,20 @@ def fetch_news():
                     continue
                 seen_titles.add(title)
                 body = fetch_direct_article_body(link)
-                content = body if len(body) >= 120 else desc
+                has_body = len(body) >= 120
+                content = body if has_body else desc
                 pub_raw = item.findtext("pubDate", "").strip()
                 pub_kst = parse_pubdate_kst(pub_raw)
+                parsed_ign = extract_verified_ignition_time(content, pub_kst) if has_body else None
                 items.append({
                     "title": title,
                     "link": link,
                     "pubDate": pub_kst.strftime("%Y-%m-%d %H:%M KST") if pub_kst else pub_raw,
                     "source": source_name,
                     "content": content,
-                    "timeHints": extract_time_hints(f"{title} {content}")
+                    "timeHints": extract_time_hints(f"{title} {content}"),
+                    "parsedIgnitionTime": parsed_ign,
+                    "hasBody": has_body,
                 })
         except Exception as e:
             print(f"Feed warning [{source_name}]: {e}")
@@ -194,6 +421,7 @@ def fetch_news():
         '("대구" OR "경북" OR "대전" OR "충남" OR "충북" OR "강원" OR "제주") "화재" when:3d',
     ]
 
+    decoded_attempts = 0
     for q in google_queries:
         url = f"https://news.google.com/rss/search?q={quote(q)}&hl=ko&gl=KR&ceid=KR:ko"
         try:
@@ -202,8 +430,8 @@ def fetch_news():
             root = ET.fromstring(resp.content)
             for item in root.findall("./channel/item")[:25]:
                 title = clean_html(item.findtext("title", ""))
-                link = item.findtext("link", "").strip()
-                if not title or not link or title in seen_titles:
+                raw_link = item.findtext("link", "").strip()
+                if not title or not raw_link or title in seen_titles:
                     continue
                 if is_roundup_article(title):
                     continue
@@ -211,19 +439,39 @@ def fetch_news():
                 desc = clean_html(item.findtext("description", ""))
                 pub_raw = item.findtext("pubDate", "").strip()
                 pub_kst = parse_pubdate_kst(pub_raw)
+
+                final_link = raw_link
+                body = ""
+                if decoded_attempts < 45:
+                    decoded_attempts += 1
+                    decoded = decode_google_news_url(raw_link)
+                    if decoded and "news.google.com" not in decoded:
+                        final_link = decoded
+                        body = fetch_direct_article_body(decoded)
+
+                has_body = len(body) >= 120
+                content = body if has_body else desc
+                parsed_ign = extract_verified_ignition_time(content, pub_kst) if has_body else None
+
                 items.append({
                     "title": title,
-                    "link": link,
+                    "link": final_link,
                     "pubDate": pub_kst.strftime("%Y-%m-%d %H:%M KST") if pub_kst else pub_raw,
                     "source": item.findtext("source", "언론사").strip(),
-                    "content": desc,
-                    "timeHints": extract_time_hints(f"{title} {desc}")
+                    "content": content,
+                    "timeHints": extract_time_hints(f"{title} {content}"),
+                    "parsedIgnitionTime": parsed_ign,
+                    "hasBody": has_body,
                 })
         except Exception as e:
             print(f"Google RSS warning [{q}]: {e}")
 
-    # 단독 기사가 앞쪽 청크에 우선 배치되도록 정렬
-    items.sort(key=lambda x: (1 if is_soft_multi_fire(x["title"]) else 0))
+    # 본문 확보 + 단독 기사 우선 정렬
+    items.sort(key=lambda x: (
+        1 if is_soft_multi_fire(x["title"]) else 0,
+        0 if x["hasBody"] else 1,
+        0 if x["parsedIgnitionTime"] else 1
+    ))
 
     indexed_items = []
     for idx, item in enumerate(items[:180]):
@@ -234,10 +482,14 @@ def fetch_news():
             "source": item["source"],
             "content": item["content"],
             "timeHints": item["timeHints"],
+            "parsedIgnitionTime": item["parsedIgnitionTime"],
+            "_hasBody": item["hasBody"],
             "_link": item["link"]
         })
 
-    print(f"Total collected fire news candidates: {len(indexed_items)}")
+    body_ok = sum(1 for x in indexed_items if x["_hasBody"])
+    parsed_ok = sum(1 for x in indexed_items if x["parsedIgnitionTime"])
+    print(f"Total candidates: {len(indexed_items)} (body={body_ok}, parsedTime={parsed_ok})")
     return indexed_items
 
 
@@ -249,7 +501,8 @@ def call_gemini_for_chunk(chunk_items, candidates):
             "pubDate": it["pubDate"],
             "source": it["source"],
             "content": it["content"],
-            "timeHints": it["timeHints"]
+            "timeHints": it["timeHints"],
+            "parsedIgnitionTime": it["parsedIgnitionTime"]
         }
         for it in chunk_items
     ]
@@ -261,23 +514,27 @@ def call_gemini_for_chunk(chunk_items, candidates):
 아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
 
 [검증 규칙]
-1. **화재 단독 기사 최우선 선별 (모음·종합 기사 제외)**:
+1. **위치 확인 불가 기사 및 모음·종합 기사 제외**:
+   - 기사 제목과 본문에서 **최소한 시/도(서울·부산·경기·전남 등 17개 광역자치단체)조차 확인할 수 없는 기사**는 **무조건 제외**해.
    - 교통사고·범죄·기타 사건이 함께 묶여 있는 "사건사고 종합", "밤사이 사건사고", "간추린 뉴스", "주요뉴스" 형태의 기사는 **무조건 제외**해.
-   - 서로 다른 여러 화재를 한 기사에 몰아 적은 요약 기사도 가능한 제외하고, **개별 화재 1건만 다룬 화재 단독 기사**를 선별해.
+   - 개별 화재 1건만 다룬 화재 단독 기사를 최우선으로 선별해.
 2. **과거 사건 및 비대상 제외**:
    - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
    - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
-3. **발화 날짜·시각 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
-   - `content`와 `timeHints`를 대조해 화재 발생·신고 시각을 찾아내.
-   - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
-   - 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두고 `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `pubDate`의 날짜)를, `timeNote`에 `"시각 미상"` 또는 시간대(예: `"오전 시간대"`)를 적어.
+3. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
+   - **"오늘", "어제", "전날" 같은 상대 날짜는 절대 현재 시각({NOW_KST.strftime('%Y-%m-%d')}) 기준이 아니라, 반드시 해당 기사의 `pubDate`(보도일시)를 기준으로 계산해.**
+   - `parsedIgnitionTime` 값이 제공되어 있으면 본문(`content`)에서 직접 검증한 발생 시각이므로, 본문 내용과 모순이 없는 한 최우선으로 활용해.
+   - 진화/완진 시각이 아니라 **화재 발생·신고 접수 시각**을 넣어.
+   - 발생 시각은 절대 `pubDate`(보도 시각)보다 미래일 수 없어.
+   - 본문이나 `timeHints`에 구체적인 시·분이 없으면 **절대 `pubDate` 시각이나 `00:00`을 임의로 넣지 말고** `ignitionTime`을 `null`로 두고, `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`)를, `timeNote`에 `"시각 미상"` 또는 시간대(`"새벽 시간대"`, `"오전 시간대"` 등)를 적어.
 4. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
    - 같은 화재 사건을 다룬 기사가 여러 개면 **반드시 1건으로 합쳐**.
-   - 그중 발화 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
+   - 그중 `parsedIgnitionTime`이나 본문 발생 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
    - 같은 화재 사건을 다룬 나머지 단독 기사가 더 있다면 그 `idx`들을 최대 2개까지 `relatedSourceIdxs` 정수 배열로 함께 넣어줘. (없으면 `[]`)
    - 서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.
-5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
-6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
+5. `sido`에는 시/도만 적고, `sigungu`에는 시/도를 중복 반복하지 말고 시/군/구 및 상세지역만 적어.
+6. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
+7. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
 [
   {{
@@ -289,7 +546,7 @@ def call_gemini_for_chunk(chunk_items, candidates):
     "sigungu": "시/군/구 및 상세지역 (예: 용인시 처인구)",
     "ignitionTime": "YYYY-MM-DDTHH:MM:00+09:00",
     "ignitionDate": "YYYY-MM-DD",
-    "timeNote": "발화 시각 비고",
+    "timeNote": "발생 시각 비고",
     "deaths": 0,
     "injuries": 0,
     "propertyDamageManwon": 0,
@@ -365,6 +622,11 @@ def attach_verified_sources(parsed_incidents, news_items):
         item["newsTitle"] = src["title"]
         item["_pubDate"] = src.get("pubDate", "")
 
+        # 대표 기사 또는 관련 기사 중 본문에서 직접 파싱된 발생 시각 수집(크로스체크용)
+        parsed_times = []
+        if src.get("parsedIgnitionTime"):
+            parsed_times.append(src["parsedIgnitionTime"])
+
         related = []
         seen_urls = {src["_link"]}
         raw_rel = item.get("relatedSourceIdxs") or []
@@ -380,6 +642,8 @@ def attach_verified_sources(parsed_incidents, news_items):
                 if r_src["_link"] in seen_urls or is_roundup_article(r_src.get("title", "")):
                     continue
                 seen_urls.add(r_src["_link"])
+                if r_src.get("parsedIgnitionTime"):
+                    parsed_times.append(r_src["parsedIgnitionTime"])
                 related.append({
                     "url": r_src["_link"],
                     "source": r_src["source"],
@@ -387,6 +651,25 @@ def attach_verified_sources(parsed_incidents, news_items):
                 })
                 if len(related) >= 2:
                     break
+
+        # 파이썬 본문 파싱 시각으로 보강·검증
+        if parsed_times:
+            item["timeVerified"] = True
+            if not item.get("ignitionTime"):
+                item["ignitionTime"] = parsed_times[0]
+            else:
+                try:
+                    g_dt = datetime.fromisoformat(item["ignitionTime"])
+                    p_dt = datetime.fromisoformat(parsed_times[0])
+                    if g_dt.tzinfo is None:
+                        g_dt = g_dt.replace(tzinfo=KST)
+                    # Gemini가 날짜를 1일 이상 틀리게 잡았으면 본문 파싱 시각 우선 적용
+                    if abs((g_dt - p_dt).total_seconds()) > 3 * 3600:
+                        item["ignitionTime"] = parsed_times[0]
+                except Exception:
+                    item["ignitionTime"] = parsed_times[0]
+        else:
+            item["timeVerified"] = bool(src.get("_hasBody") and item.get("ignitionTime"))
 
         item["relatedNews"] = related
         item.pop("relatedSourceIdxs", None)
@@ -406,13 +689,70 @@ def parse_pubdate_kst_from_local(pub_str):
     return parse_pubdate_kst(pub_str)
 
 
+def normalize_sido(sido):
+    s = re.sub(r"\s+", "", sido or "")
+    for prefix, canonical in SIDO_PREFIX_MAP:
+        if s.startswith(prefix):
+            return canonical
+    return ""
+
+
+def is_same_region_group(sido_a, sido_b):
+    if not sido_a or not sido_b:
+        return False
+    if sido_a == sido_b:
+        return True
+    return any(sido_a in g and sido_b in g for g in REGION_GROUPS)
+
+
+def is_vague_sigungu(sigungu):
+    s = re.sub(r"\s+", "", sigungu or "")
+    if not s:
+        return True
+    vague_keywords = [
+        "미상", "불명", "상세", "일대", "일원", "전역", "곳곳", "시내", "군내",
+        "대구시", "부산시", "광주시", "대전시", "울산시", "서울시", "인천시"
+    ]
+    return any(k in s for k in vague_keywords)
+
+
+def is_vague_damage_text(text):
+    t = re.sub(r"\s+", "", text or "")
+    return not t or any(k in t for k in ["미상", "조사중", "파악중", "불명", "알수없음"])
+
+
+def clean_incident_fields(item):
+    sido = (item.get("sido") or "").strip()
+    sigungu = (item.get("sigungu") or "").strip()
+
+    if sido and sigungu.startswith(sido):
+        trimmed = sigungu[len(sido):].strip()
+        if trimmed:
+            sigungu = trimmed
+
+    if not sigungu or re.fullmatch(r"(?:미상|불명|알\s*수\s*없음|상세\s*지역\s*미상)", sigungu):
+        sigungu = "상세지역 미상"
+
+    item["sido"] = sido
+    item["sigungu"] = sigungu
+
+    dmg_text = (item.get("propertyDamageText") or "").strip()
+    if not dmg_text or dmg_text in ("미상", "불명", "피해 미상", "알 수 없음"):
+        item["propertyDamageText"] = "재산피해 조사 중"
+
+
 def filter_72h(incidents):
     valid = []
     for item in incidents:
         if is_roundup_article(item.get("newsTitle") or item.get("title", "")):
             continue
+        if not normalize_sido(item.get("sido", "")):
+            continue
         if "relatedNews" not in item or not isinstance(item["relatedNews"], list):
             item["relatedNews"] = []
+
+        clean_incident_fields(item)
+        pub_dt = parse_pubdate_kst_from_local(item.get("_pubDate", ""))
 
         ign_str = item.get("ignitionTime")
         if ign_str:
@@ -422,15 +762,29 @@ def filter_72h(incidents):
                     dt = dt.replace(tzinfo=KST)
                 else:
                     dt = dt.astimezone(KST)
-                if CUTOFF_KST <= dt <= NOW_KST:
-                    item["ignitionTime"] = dt.isoformat()
-                    valid.append(item)
-                continue
+
+                # 보도 시각보다 미래로 잘못 계산된 발생 시각 보정/차단
+                if pub_dt and dt > pub_dt + timedelta(minutes=15):
+                    shifted = dt - timedelta(days=1)
+                    if shifted <= pub_dt + timedelta(minutes=15) and CUTOFF_KST <= shifted <= NOW_KST:
+                        dt = shifted
+                    else:
+                        item["ignitionTime"] = None
+                        item["ignitionDate"] = pub_dt.strftime("%Y-%m-%d")
+                        if not item.get("timeNote"):
+                            item["timeNote"] = "시각 미상"
+                        dt = None
+
+                if dt is not None:
+                    if CUTOFF_KST <= dt <= NOW_KST:
+                        item["ignitionTime"] = dt.isoformat()
+                        item["ignitionDate"] = dt.strftime("%Y-%m-%d")
+                        valid.append(item)
+                    continue
             except Exception:
                 pass
 
         ign_date_str = item.get("ignitionDate")
-        pub_dt = parse_pubdate_kst_from_local(item.get("_pubDate", ""))
         if ign_date_str:
             try:
                 d = datetime.strptime(ign_date_str[:10], "%Y-%m-%d").replace(tzinfo=KST)
@@ -455,28 +809,9 @@ def filter_72h(incidents):
     return valid
 
 
-def normalize_sido(sido):
-    s = re.sub(r"\s+", "", sido or "")
-    for suffix in ["특별시", "광역시", "특별자치시", "특별자치도", "도"]:
-        if s.endswith(suffix) and len(s) > len(suffix):
-            s = s[: -len(suffix)]
-    return s[:2]
-
-
-def is_vague_sigungu(sigungu):
-    s = re.sub(r"\s+", "", sigungu or "")
-    if not s:
-        return True
-    vague_keywords = [
-        "미상", "불명", "상세", "일대", "전역", "시내", "군내",
-        "대구시", "부산시", "광주시", "대전시", "울산시", "서울시", "인천시"
-    ]
-    return any(k in s for k in vague_keywords)
-
-
 def extract_content_tokens(text):
     cleaned = re.sub(
-        r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|억|만원|명|층|동|호|시|군|구|읍|면|리|시간대|시각|미상|상세지역|인명피해|없음)",
+        r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|만원|시간대|시각|미상|상세지역|인명피해|없음|조사중|지역|일대|일원|으로|에서|인해)",
         " ",
         text or ""
     )
@@ -506,8 +841,6 @@ def parse_dt_safe(item):
 def is_duplicate_incident(a, b):
     sido_a = normalize_sido(a.get("sido", ""))
     sido_b = normalize_sido(b.get("sido", ""))
-    if sido_a and sido_b and sido_a != sido_b:
-        return False
 
     dt_a, has_time_a = parse_dt_safe(a)
     dt_b, has_time_b = parse_dt_safe(b)
@@ -526,12 +859,21 @@ def is_duplicate_incident(a, b):
     vague_b = is_vague_sigungu(sig_b)
 
     tokens_a = extract_content_tokens(
-        f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}"
+        f"{a.get('sido', '')} {a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}"
     )
     tokens_b = extract_content_tokens(
-        f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
+        f"{b.get('sido', '')} {b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
     )
     overlap = tokens_a & tokens_b
+
+    if sido_a and sido_b and sido_a != sido_b:
+        cross_mentioned = (
+            sido_a in f"{b.get('sigungu', '')} {b.get('title', '')}"
+            or sido_b in f"{a.get('sigungu', '')} {a.get('title', '')}"
+        )
+        if not (is_same_region_group(sido_a, sido_b) and (vague_a or vague_b or cross_mentioned)):
+            return False
+        return len(overlap) >= 3
 
     if not vague_a and not vague_b and sig_a[:3] != sig_b[:3]:
         return len(overlap) >= 3
@@ -551,11 +893,15 @@ def primary_score(item):
     score = 0
     if not is_soft_multi_fire(item.get("newsTitle") or item.get("title", "")):
         score += 4
-    if item.get("ignitionTime"):
-        score += 3
+    if item.get("timeVerified") and item.get("ignitionTime"):
+        score += 5
+    elif item.get("ignitionTime"):
+        score += 2
     if not is_vague_sigungu(item.get("sigungu", "")):
         score += 2
     if int(item.get("propertyDamageManwon", 0)) > 0:
+        score += 2
+    elif not is_vague_damage_text(item.get("propertyDamageText", "")):
         score += 1
     return score
 
@@ -579,7 +925,6 @@ def collect_related_news(base, other):
             if isinstance(rel, dict):
                 add_cand(rel.get("url"), rel.get("source"), rel.get("title", ""))
 
-    # 중복 URL 제거 및 가급적 다른 언론사 우선 최대 2건 선택
     seen_urls = {main_url}
     diff_source = []
     same_source = []
@@ -604,10 +949,18 @@ def choose_better_incident(prev, curr):
     if is_vague_sigungu(base.get("sigungu", "")) and not is_vague_sigungu(other.get("sigungu", "")):
         base["sigungu"] = other["sigungu"]
 
-    if not base.get("ignitionTime") and other.get("ignitionTime"):
+    if is_vague_damage_text(base.get("propertyDamageText", "")) and not is_vague_damage_text(other.get("propertyDamageText", "")):
+        base["propertyDamageText"] = other["propertyDamageText"]
+
+    # 본문 검증된 발생 시각이 있는 쪽을 최우선으로 덮어씀
+    if other.get("timeVerified") and other.get("ignitionTime") and not base.get("timeVerified"):
         base["ignitionTime"] = other["ignitionTime"]
-    if not base.get("ignitionDate") and other.get("ignitionDate"):
-        base["ignitionDate"] = other["ignitionDate"]
+        base["ignitionDate"] = other.get("ignitionDate")
+        base["timeVerified"] = True
+    elif not base.get("ignitionTime") and other.get("ignitionTime"):
+        base["ignitionTime"] = other["ignitionTime"]
+        base["ignitionDate"] = other.get("ignitionDate")
+
     if (not base.get("timeNote") or "미상" in base.get("timeNote", "")) and other.get("timeNote") and "미상" not in other.get("timeNote", ""):
         base["timeNote"] = other["timeNote"]
 
