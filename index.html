@@ -65,23 +65,15 @@
     }
     .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .tab-btn.active .tab-count { background: rgba(255, 255, 255, 0.24); color: #fff; }
-    .toolbar-row {
-      display: flex; justify-content: space-between; align-items: center; gap: 10px;
-      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
-    }
     .sort-legend {
       display: flex; align-items: center; flex-wrap: nowrap; gap: 6px;
+      margin-bottom: 16px; padding-bottom: 10px; border-bottom: 2px solid var(--border);
       font-size: 0.9rem; font-weight: 700; color: var(--text-muted);
       white-space: nowrap; overflow-x: auto;
     }
     .sort-legend .pill {
       font-size: 0.84rem; padding: 4px 10px; border-radius: 6px;
     }
-    .copy-all-btn {
-      background: var(--primary); color: #fff; border-color: var(--primary);
-      font-size: 0.86rem; padding: 7px 12px; flex-shrink: 0;
-    }
-    .copy-all-btn:hover { background: var(--primary-hover); color: #fff; border-color: var(--primary-hover); }
     .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
     .card {
       background: var(--surface); border: 2px solid var(--border); border-radius: 12px;
@@ -131,18 +123,13 @@
     .pill-property { background: var(--property-box-bg); color: var(--property); border-color: var(--property-border); }
     .card-summary { margin: 0; font-size: 0.95rem; }
     .card-footer { display: flex; flex-direction: column; gap: 8px; }
-    .primary-actions { display: flex; gap: 6px; }
     .news-link {
-      flex: 1; display: inline-flex; align-items: center; justify-content: center;
-      text-decoration: none; font-size: 0.9rem; font-weight: 700; padding: 10px 12px;
+      display: inline-flex; align-items: center; justify-content: center;
+      text-decoration: none; font-size: 0.92rem; font-weight: 700; padding: 10px 14px;
       border-radius: 8px; background: var(--surface-alt); border: 1px solid var(--border);
-      color: var(--primary); min-width: 0;
+      color: var(--primary);
     }
     .news-link:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .card-copy-btn {
-      font-size: 0.84rem; padding: 0 11px; border-radius: 8px;
-      background: var(--surface-alt); color: var(--text-muted); flex-shrink: 0;
-    }
     .related-links {
       display: flex; flex-wrap: wrap; gap: 6px;
     }
@@ -157,14 +144,6 @@
       background: var(--surface); border: 1px dashed var(--border); border-radius: 12px;
       padding: 28px; text-align: center; color: var(--text-muted); font-size: 1rem;
     }
-    .toast {
-      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
-      background: #111827; color: #ffffff; padding: 10px 18px; border-radius: 999px;
-      font-size: 0.88rem; font-weight: 600; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-      opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s ease;
-      z-index: 999; white-space: nowrap;
-    }
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     @media (max-width: 640px) {
       header { padding: 12px 12px; }
@@ -198,28 +177,17 @@
       .tab-count {
         min-width: 17px; height: 17px; padding: 0 5px; font-size: 0.7rem;
       }
-      .toolbar-row {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 8px;
-        padding-bottom: 8px;
-        margin-bottom: 12px;
-      }
       .sort-legend {
         gap: 4px;
         font-size: 0.72rem;
         letter-spacing: -0.03em;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
       }
       .sort-legend .pill {
         font-size: 0.7rem;
         padding: 3px 6px;
         border-radius: 5px;
-      }
-      .copy-all-btn {
-        width: 100%;
-        padding: 7px 10px;
-        font-size: 0.8rem;
-        text-align: center;
       }
       .card-grid { grid-template-columns: 1fr; gap: 12px; }
     }
@@ -237,29 +205,22 @@
 
   <main>
     <div class="tabs" id="officeTabs"></div>
-    <div class="toolbar-row">
-      <div class="sort-legend">
-        <span>정렬:</span>
-        <span class="pill pill-death">1. 사망</span>
-        <span>→</span>
-        <span class="pill pill-injury">2. 부상</span>
-        <span>→</span>
-        <span class="pill pill-property">3. 재산피해(금액순)</span>
-      </div>
-      <button type="button" class="copy-all-btn" id="copyBriefingBtn">📋 현재 관할 브리핑 복사</button>
+    <div class="sort-legend">
+      <span>정렬:</span>
+      <span class="pill pill-death">1. 사망</span>
+      <span>→</span>
+      <span class="pill pill-injury">2. 부상</span>
+      <span>→</span>
+      <span class="pill pill-property">3. 재산피해(금액순)</span>
     </div>
     <div id="incidentContainer"></div>
   </main>
-
-  <div class="toast" id="toastMessage"></div>
 
   <script>
     const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
     let selectedOffice = "전체";
     let incidents = [];
-    let currentRenderedList = [];
     let lastUpdatedAt = "";
-    let toastTimer = null;
 
     function isMobileView() {
       return window.matchMedia("(max-width: 640px)").matches;
@@ -272,37 +233,6 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
-    }
-
-    function showToast(message) {
-      const el = document.getElementById("toastMessage");
-      el.textContent = message;
-      el.classList.add("show");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
-    }
-
-    async function copyTextToClipboard(text) {
-      try {
-        if (navigator.clipboard && window.isSecureContext) {
-          await navigator.clipboard.writeText(text);
-          return true;
-        }
-      } catch (e) {}
-      try {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        ta.style.position = "fixed";
-        ta.style.left = "-9999px";
-        document.body.appendChild(ta);
-        ta.focus();
-        ta.select();
-        const ok = document.execCommand("copy");
-        document.body.removeChild(ta);
-        return ok;
-      } catch (e) {
-        return false;
-      }
     }
 
     function getJurisdiction(sido, sigungu) {
@@ -348,12 +278,12 @@
       const note = (item.timeNote || "").trim();
       if (item.ignitionTime) {
         const dt = new Date(item.ignitionTime);
-        if (!isNaN(dt)) return `발화: ${formatDateTime(dt)}`;
+        if (!isNaN(dt)) return `발생시각: ${formatDateTime(dt)}`;
       }
       if (item.ignitionDate) {
-        return `발화: ${item.ignitionDate} (${note || "시각 미상"})`;
+        return `발생시각: ${item.ignitionDate} (${note || "시각 미상"})`;
       }
-      return `발화: ${note || "시각 미상"}`;
+      return `발생시각: ${note || "시각 미상"}`;
     }
 
     function isNewIncident(item, baseDate) {
@@ -384,14 +314,6 @@
         return `재산피해 약 ${item.propertyDamageManwon.toLocaleString("ko-KR")}만 원`;
       }
       return item.propertyDamageText || "재산피해 조사 중";
-    }
-
-    function formatDamageSummaryText(item) {
-      const parts = [];
-      if (item.deaths > 0) parts.push(`사망 ${item.deaths}명`);
-      if (item.injuries > 0) parts.push(`부상 ${item.injuries}명`);
-      parts.push(formatDamageLabel(item));
-      return parts.join(" / ");
     }
 
     function getSeverityTier(item) {
@@ -436,42 +358,6 @@
       renderAll();
     }
 
-    function buildSingleBriefingText(item, indexNum) {
-      const office = getJurisdiction(item.sido, item.sigungu);
-      const prefix = indexNum != null ? `${indexNum}. ` : "";
-      const lines = [
-        `${prefix}[${office}] ${item.title}`,
-        ` - 일시/위치: ${formatIgnitionLabel(item)} | ${item.sido} ${item.sigungu}`,
-        ` - 피해현황: ${formatDamageSummaryText(item)}`,
-        ` - 내용요약: ${item.summary}`,
-        ` - 대표기사(${item.newsSource}): ${item.newsUrl}`
-      ];
-      const extras = (item.relatedNews || []).filter(r => r && r.url && r.url !== item.newsUrl).slice(0, 2);
-      extras.forEach((rel, i) => {
-        lines.push(` - 관련기사 ${i + 2}(${rel.source || "언론사"}): ${rel.url}`);
-      });
-      return lines.join("\n");
-    }
-
-    async function copySingleIncident(idx) {
-      const item = currentRenderedList[idx];
-      if (!item) return;
-      const text = buildSingleBriefingText(item, null);
-      const ok = await copyTextToClipboard(text);
-      showToast(ok ? "해당 화재 브리핑이 복사되었습니다." : "복사에 실패했습니다.");
-    }
-
-    async function copyCurrentBriefing() {
-      if (!currentRenderedList.length) {
-        showToast("복사할 화재 사건이 없습니다.");
-        return;
-      }
-      const header = `[전국 주요 화재 현황 브리핑 - ${selectedOffice} (${currentRenderedList.length}건)]\n데이터 갱신: ${lastUpdatedAt} | 조회 기준: ${formatDateTime(new Date())}\n`;
-      const body = currentRenderedList.map((item, idx) => buildSingleBriefingText(item, idx + 1)).join("\n\n");
-      const ok = await copyTextToClipboard(`${header}\n${body}`);
-      showToast(ok ? `${selectedOffice} 브리핑 ${currentRenderedList.length}건이 복사되었습니다.` : "복사에 실패했습니다.");
-    }
-
     function renderAll() {
       const baseDate = new Date();
       const validIncidents = getValid72hIncidents(baseDate);
@@ -488,12 +374,9 @@
           return getSortTimestamp(b) - getSortTimestamp(a);
         });
 
-      currentRenderedList = sorted;
-      document.getElementById("copyBriefingBtn").textContent = `📋 ${selectedOffice} 브리핑 복사 (${sorted.length}건)`;
-
       const container = document.getElementById("incidentContainer");
       container.innerHTML = sorted.length
-        ? `<div class="card-grid">${sorted.map((item, idx) => {
+        ? `<div class="card-grid">${sorted.map(item => {
             const tier = getSeverityTier(item);
             const tierClass = tier === 1 ? "tier-death" : tier === 2 ? "tier-injury" : "tier-property";
             const office = getJurisdiction(item.sido, item.sigungu);
@@ -529,12 +412,9 @@
                 <div class="damage-box ${tierClass}">${pills.join("")}</div>
                 <p class="card-summary">${escapeHtml(item.summary)}</p>
                 <div class="card-footer">
-                  <div class="primary-actions">
-                    <a class="news-link" href="${escapeHtml(item.newsUrl)}" target="_blank" rel="noopener noreferrer">
-                      📰 대표 기사 보기 (${escapeHtml(item.newsSource)}) ↗
-                    </a>
-                    <button type="button" class="card-copy-btn" onclick="copySingleIncident(${idx})">📋 복사</button>
-                  </div>
+                  <a class="news-link" href="${escapeHtml(item.newsUrl)}" target="_blank" rel="noopener noreferrer">
+                    📰 대표 기사 보기 (${escapeHtml(item.newsSource)}) ↗
+                  </a>
                   ${relatedHtml}
                 </div>
               </article>`;
@@ -558,7 +438,6 @@
       }
     }
 
-    document.getElementById("copyBriefingBtn").addEventListener("click", copyCurrentBriefing);
     window.addEventListener("resize", () => {
       if (lastUpdatedAt) {
         document.getElementById("baseTimeDisplay").textContent = formatMetaDisplay();
