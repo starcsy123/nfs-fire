@@ -32,6 +32,23 @@ SOFT_MULTI_FIRE_PATTERN = re.compile(
     r"(?:밤사이|주말\s*사이|휴일\s*사이|전국\s*곳곳|도내\s*곳곳|곳곳서\s*화재|잇단\s*화재|화재\s*잇따라)"
 )
 
+MINOR_SELF_EXTINGUISH_PATTERN = re.compile(
+    r"(?:자체\s*진화|자체적으로\s*진화|스스로\s*진화|"
+    r"소화기로\s*(?:초기\s*|자체\s*)?진화|"
+    r"(?:재산\s*)?피해(?:를)?\s*최소화|"
+    r"큰\s*피해(?:를)?\s*막|대형\s*화재(?:를)?\s*막|"
+    r"경미한\s*피해|단순\s*그을음|재산\s*피해\s*없|"
+    r"주택용\s*소방시설.*(?:빛|효과|덕분|초기\s*진화|자체\s*진화))"
+)
+
+FIRE_STATION_PR_PATTERN = re.compile(
+    r"소방서.*(?:초기\s*진화|신속\s*대응|자체\s*진화|큰\s*피해\s*막|빛났다|덕분)"
+)
+
+MAJOR_ESCALATION_PATTERN = re.compile(
+    r"(?:전소|반소|진화\s*실패|진화를\s*시도했으나|시도하다|불길이\s*번져|확산)"
+)
+
 SIDO_PREFIX_MAP = [
     ("서울", "서울"), ("부산", "부산"), ("대구", "대구"), ("인천", "인천"),
     ("광주", "광주"), ("대전", "대전"), ("울산", "울산"), ("세종", "세종"),
@@ -67,6 +84,30 @@ def is_roundup_article(title):
 
 def is_soft_multi_fire(title):
     return bool(SOFT_MULTI_FIRE_PATTERN.search(title or ""))
+
+
+def is_minor_self_extinguished(item):
+    # 인명피해가 1명이라도 있거나 재산피해 300만 원 이상이면 절대 제외하지 않음
+    if int(item.get("deaths", 0)) > 0 or int(item.get("injuries", 0)) > 0:
+        return False
+    damage_manwon = int(item.get("propertyDamageManwon", 0))
+    if damage_manwon >= 300:
+        return False
+
+    title_text = f"{item.get('title', '')} {item.get('newsTitle', '')}"
+    combined = f"{title_text} {item.get('propertyDamageText', '')} {item.get('summary', '')}"
+
+    # 자체 진화를 시도했으나 연소 확대·전소·반소로 이어진 건은 유지
+    if MAJOR_ESCALATION_PATTERN.search(combined):
+        return False
+
+    if MINOR_SELF_EXTINGUISH_PATTERN.search(combined):
+        return True
+
+    if damage_manwon == 0 and FIRE_STATION_PR_PATTERN.search(title_text):
+        return True
+
+    return False
 
 
 def get_candidate_models():
@@ -125,7 +166,6 @@ def decode_google_news_url(gnews_url):
         return gnews_url
     article_id = m.group(1)
 
-    # 1) 구형 Base64 페이로드 직접 해독 시도
     try:
         padded = article_id + "=" * (-len(article_id) % 4)
         decoded_bytes = base64.urlsafe_b64decode(padded)
@@ -137,7 +177,6 @@ def decode_google_news_url(gnews_url):
     except Exception:
         pass
 
-    # 2) 신형 Google News URL(batchexecute) 해독 시도
     try:
         page_resp = requests.get(
             f"https://news.google.com/articles/{article_id}?hl=ko&gl=KR&ceid=KR:ko",
@@ -184,7 +223,6 @@ def fetch_direct_article_body(url):
         soup = BeautifulSoup(resp.text, "html.parser")
         for tag in soup(["script", "style", "noscript", "header", "footer", "nav", "aside", "figure"]):
             tag.decompose()
-        # 기사 본문 영역 우선 탐색
         article_node = (
             soup.select_one("article")
             or soup.select_one("#articleBodyContents, #newsEndContents, .article_body, .news_body, .story-news, .article-txt")
@@ -278,7 +316,6 @@ def resolve_anchor_date(date_token, anchor_dt):
 
 
 def extract_verified_ignition_time(text, pub_dt):
-    """기사 본문에서 발생/신고 문맥의 정확한 발화 일시를 pubDate 기준으로 직접 파싱."""
     if not text or not pub_dt:
         return None
 
@@ -288,7 +325,6 @@ def extract_verified_ignition_time(text, pub_dt):
     ignition_ctx = re.compile(r"(?:불이|불나|화재|발화|신고|불길|연기|폭발)")
     extinguish_only = re.compile(r"(?:진화됐|완진됐|꺼졌|잡혔|초진)")
 
-    # 발생/신고 문맥 문장을 앞쪽으로 정렬
     prioritized = []
     fallback = []
     for s in sentences:
@@ -305,7 +341,6 @@ def extract_verified_ignition_time(text, pub_dt):
 
     for sent in prioritized + fallback:
         for m in dt_pattern.finditer(sent):
-            # "1시간 20분 만에 진화" 같은 소요 시간 표현 오탐 차단
             after_slice = sent[m.end():m.end() + 4]
             if after_slice.startswith("간"):
                 continue
@@ -314,7 +349,6 @@ def extract_verified_ignition_time(text, pub_dt):
             hour_raw = int(m.group("hour"))
             minute = 30 if m.group("half") else (int(m.group("min")) if m.group("min") else None)
 
-            # 분 단위까지 명시되지 않았고 ampm도 없으면 부정확할 수 있으므로 건너뜀
             if minute is None and not ampm:
                 continue
             if minute is None:
@@ -324,7 +358,6 @@ def extract_verified_ignition_time(text, pub_dt):
             if hour is None or minute < 0 or minute > 59:
                 continue
 
-            # 날짜 토큰이 없으면 문장 앞부분에서 날짜 토큰 재탐색
             if not date_tok:
                 prefix = sent[:m.start()]
                 d_prev = re.findall(r"(오늘|어제|그제|전날|당일|\d{1,2}\s*월\s*\d{1,2}\s*일|(?<!\d)\d{1,2}\s*일)", prefix)
@@ -337,14 +370,12 @@ def extract_verified_ignition_time(text, pub_dt):
                 hour, minute, 0, tzinfo=KST
             )
 
-            # 기사 송고 시각보다 미래라면 날짜 미명시 시 전날로 보정, 그래도 미래면 무효
             if candidate_dt > pub_dt + timedelta(minutes=15):
                 if not has_explicit_date:
                     candidate_dt -= timedelta(days=1)
                 if candidate_dt > pub_dt + timedelta(minutes=15):
                     continue
 
-            # 기사 보도일보다 5일 이상 과거라면 과거 사건 인용이므로 무시
             if (pub_dt - candidate_dt).total_seconds() > 5 * 86400:
                 continue
 
@@ -466,7 +497,6 @@ def fetch_news():
         except Exception as e:
             print(f"Google RSS warning [{q}]: {e}")
 
-    # 본문 확보 + 단독 기사 우선 정렬
     items.sort(key=lambda x: (
         1 if is_soft_multi_fire(x["title"]) else 0,
         0 if x["hasBody"] else 1,
@@ -511,30 +541,33 @@ def call_gemini_for_chunk(chunk_items, candidates):
 너는 대한민국 국립과학수사연구원 화재 브리핑 검증 AI야.
 현재 시각은 {NOW_KST.strftime('%Y-%m-%d %H:%M')} (KST)이고, 허용되는 실제 화재 발생 범위는 {CUTOFF_KST.strftime('%Y-%m-%d %H:%M')} ~ {NOW_KST.strftime('%Y-%m-%d %H:%M')} (최근 72시간)이야.
 
-아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
+아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 주요 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
 
 [검증 규칙]
 1. **위치 확인 불가 기사 및 모음·종합 기사 제외**:
    - 기사 제목과 본문에서 **최소한 시/도(서울·부산·경기·전남 등 17개 광역자치단체)조차 확인할 수 없는 기사**는 **무조건 제외**해.
    - 교통사고·범죄·기타 사건이 함께 묶여 있는 "사건사고 종합", "밤사이 사건사고", "간추린 뉴스", "주요뉴스" 형태의 기사는 **무조건 제외**해.
    - 개별 화재 1건만 다룬 화재 단독 기사를 최우선으로 선별해.
-2. **과거 사건 및 비대상 제외**:
+2. **자체진화·초기진화 경미 사건 및 소방서 홍보성 기사 제외**:
+   - 거주자·점주·관계자가 소화기나 주택용 소방시설(감지기·소화기)로 **자체 진화·초기 진화하여 인명피해가 없고 재산피해도 없거나 극히 미미한 사건**(예: "피해 최소화", "큰 피해를 막음", "단순 그을음", "OO소방서 신속 대응·소화기 덕분")은 **제외**해.
+   - 단, 자체 진화 중이라도 **사망·부상(화상·연기 흡입 등) 인명피해가 1명 이상** 발생했거나, **재산피해가 300만 원 이상·전소·반소** 등 실질적인 피해가 발생한 사건은 반드시 포함해.
+3. **과거 사건 및 비대상 제외**:
    - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
    - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
-3. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
+4. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
    - **"오늘", "어제", "전날" 같은 상대 날짜는 절대 현재 시각({NOW_KST.strftime('%Y-%m-%d')}) 기준이 아니라, 반드시 해당 기사의 `pubDate`(보도일시)를 기준으로 계산해.**
    - `parsedIgnitionTime` 값이 제공되어 있으면 본문(`content`)에서 직접 검증한 발생 시각이므로, 본문 내용과 모순이 없는 한 최우선으로 활용해.
    - 진화/완진 시각이 아니라 **화재 발생·신고 접수 시각**을 넣어.
    - 발생 시각은 절대 `pubDate`(보도 시각)보다 미래일 수 없어.
    - 본문이나 `timeHints`에 구체적인 시·분이 없으면 **절대 `pubDate` 시각이나 `00:00`을 임의로 넣지 말고** `ignitionTime`을 `null`로 두고, `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`)를, `timeNote`에 `"시각 미상"` 또는 시간대(`"새벽 시간대"`, `"오전 시간대"` 등)를 적어.
-4. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
+5. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
    - 같은 화재 사건을 다룬 기사가 여러 개면 **반드시 1건으로 합쳐**.
    - 그중 `parsedIgnitionTime`이나 본문 발생 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
    - 같은 화재 사건을 다룬 나머지 단독 기사가 더 있다면 그 `idx`들을 최대 2개까지 `relatedSourceIdxs` 정수 배열로 함께 넣어줘. (없으면 `[]`)
    - 서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.
-5. `sido`에는 시/도만 적고, `sigungu`에는 시/도를 중복 반복하지 말고 시/군/구 및 상세지역만 적어.
-6. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
-7. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
+6. `sido`에는 시/도만 적고, `sigungu`에는 시/도를 중복 반복하지 말고 시/군/구 및 상세지역만 적어.
+7. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
+8. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
 [
   {{
@@ -622,7 +655,6 @@ def attach_verified_sources(parsed_incidents, news_items):
         item["newsTitle"] = src["title"]
         item["_pubDate"] = src.get("pubDate", "")
 
-        # 대표 기사 또는 관련 기사 중 본문에서 직접 파싱된 발생 시각 수집(크로스체크용)
         parsed_times = []
         if src.get("parsedIgnitionTime"):
             parsed_times.append(src["parsedIgnitionTime"])
@@ -652,7 +684,6 @@ def attach_verified_sources(parsed_incidents, news_items):
                 if len(related) >= 2:
                     break
 
-        # 파이썬 본문 파싱 시각으로 보강·검증
         if parsed_times:
             item["timeVerified"] = True
             if not item.get("ignitionTime"):
@@ -663,7 +694,6 @@ def attach_verified_sources(parsed_incidents, news_items):
                     p_dt = datetime.fromisoformat(parsed_times[0])
                     if g_dt.tzinfo is None:
                         g_dt = g_dt.replace(tzinfo=KST)
-                    # Gemini가 날짜를 1일 이상 틀리게 잡았으면 본문 파싱 시각 우선 적용
                     if abs((g_dt - p_dt).total_seconds()) > 3 * 3600:
                         item["ignitionTime"] = parsed_times[0]
                 except Exception:
@@ -748,6 +778,8 @@ def filter_72h(incidents):
             continue
         if not normalize_sido(item.get("sido", "")):
             continue
+        if is_minor_self_extinguished(item):
+            continue
         if "relatedNews" not in item or not isinstance(item["relatedNews"], list):
             item["relatedNews"] = []
 
@@ -763,7 +795,6 @@ def filter_72h(incidents):
                 else:
                     dt = dt.astimezone(KST)
 
-                # 보도 시각보다 미래로 잘못 계산된 발생 시각 보정/차단
                 if pub_dt and dt > pub_dt + timedelta(minutes=15):
                     shifted = dt - timedelta(days=1)
                     if shifted <= pub_dt + timedelta(minutes=15) and CUTOFF_KST <= shifted <= NOW_KST:
@@ -952,7 +983,6 @@ def choose_better_incident(prev, curr):
     if is_vague_damage_text(base.get("propertyDamageText", "")) and not is_vague_damage_text(other.get("propertyDamageText", "")):
         base["propertyDamageText"] = other["propertyDamageText"]
 
-    # 본문 검증된 발생 시각이 있는 쪽을 최우선으로 덮어씀
     if other.get("timeVerified") and other.get("ignitionTime") and not base.get("timeVerified"):
         base["ignitionTime"] = other["ignitionTime"]
         base["ignitionDate"] = other.get("ignitionDate")
