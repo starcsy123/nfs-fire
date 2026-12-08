@@ -97,6 +97,38 @@ REGION_GROUPS = [
     {"대전", "세종", "충남"},
 ]
 
+FACILITY_CATEGORIES = {
+    "학교": re.compile(r"(?:고등학교|고교|중학교|초등학교|초교|대학교|대학|학교|유치원|어린이집|학원|기숙사)"),
+    "창고공장": re.compile(r"(?:창고|공장|물류센터|물류|제조|작업장|사업장|폐기물|자원순환|비닐하우스)"),
+    "주거": re.compile(r"(?:아파트|빌라|주택|단독주택|다세대|다가구|원룸|오피스텔|연립|고시원|주상복합|가정집)"),
+    "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
+    "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
+    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
+    "의료복지": re.compile(r"(?:병원|의원|요양원|요양병원|치과|약국|복지관)"),
+    "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
+    "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
+}
+
+TOKEN_STOPWORDS = {
+    "서울", "서울시", "서울특별시", "부산", "부산시", "부산광역시", "대구", "대구시", "대구광역시",
+    "인천", "인천시", "인천광역시", "광주", "광주시", "광주광역시", "대전", "대전시", "대전광역시",
+    "울산", "울산시", "울산광역시", "세종", "세종시", "세종특별자치시",
+    "경기", "경기도", "강원", "강원도", "강원특별자치도",
+    "충북", "충청북도", "충남", "충청남도",
+    "전북", "전라북도", "전북특별자치도", "전남", "전라남도",
+    "경북", "경상북도", "경남", "경상남도", "제주", "제주도", "제주특별자치도",
+    "화재", "불이", "불나", "불길", "진화", "완진", "초진", "사망", "부상", "대피",
+    "소방", "소방당국", "소방서", "경찰", "당국", "관계자", "주민",
+    "발생", "발생해", "발생했다", "발생함", "발생했으나", "발화", "신고",
+    "원인", "추정", "추정되는", "피해", "재산", "재산피해", "인명", "인명피해",
+    "없어", "없음", "없었다", "없었습니다", "없는", "조사", "조사중", "파악", "파악중",
+    "미상", "상세지역", "시간대", "시각", "지역", "일대", "일원", "곳곳", "새벽", "오전", "오후",
+    "만에", "꺼졌", "꺼졌습니다", "진화됐", "진화됐습니다", "전소", "반소", "일부", "소실",
+    "규모", "만원", "억원", "설치된", "잇따라", "잇단", "관련", "현장", "정확한", "경위", "불명",
+}
+
+PARTICLE_SUFFIX_PATTERN = re.compile(r"(?:에서|으로|까지|부터|에게|은|는|이|가|을|를|의|와|과|도)$")
+
 
 def is_roundup_article(title):
     t = (title or "").strip()
@@ -419,7 +451,6 @@ def resolve_anchor_date(date_token, anchor_dt):
 
 
 def extract_verified_ignition_time(text, pub_dt):
-    """기사 본문에서 발생/신고 문맥의 정확한 발화 일시를 pubDate 기준으로 직접 파싱."""
     if not text or not pub_dt:
         return None
 
@@ -429,7 +460,6 @@ def extract_verified_ignition_time(text, pub_dt):
     ignition_ctx = re.compile(r"(?:불이|불나|화재|발화|신고|불길|연기|폭발|접수|발생)")
     extinguish_ctx = re.compile(r"(?:진화|완진|꺼졌|잡혔|초진)")
 
-    # 한국어 시/분 표기 + 콜론(HH:MM) 표기 모두 지원
     dt_pattern = re.compile(
         r"(?:(?P<date>오늘|어제|그제|전날|당일|\d{4}[-./]\d{1,2}[-./]\d{1,2}|\d{1,2}\s*월\s*\d{1,2}\s*일|(?<!\d)\d{1,2}\s*일)\s*(?:\([^)]{1,8}\))?\s*)?"
         r"(?P<ampm>오전|오후|새벽|아침|낮|저녁|밤)?\s*"
@@ -494,7 +524,6 @@ def extract_verified_ignition_time(text, pub_dt):
             if (pub_dt - candidate_dt).total_seconds() > 5 * 86400:
                 continue
 
-            # 문맥 점수: 발생/신고 문맥 우대, 바로 뒤가 진화/완진이면 감점
             score = 0
             if has_ign:
                 score += 6
@@ -620,7 +649,6 @@ def fetch_news():
         except Exception as e:
             print(f"Google RSS warning [{q}]: {e}")
 
-    # 구글 뉴스 원문 해독 및 본문 수집을 병렬 처리(상위 80건)
     def process_gnews(entry, should_decode):
         pub_kst = parse_pubdate_kst(entry["pub_raw"])
         final_link = entry["raw_link"]
@@ -720,10 +748,10 @@ def call_gemini_for_chunk(chunk_items, candidates):
    - 본문이나 `timeHints`에 구체적인 시·분이 없으면 **절대 `pubDate` 시각이나 `00:00`을 임의로 넣지 말고** `ignitionTime`을 `null`로 두고, `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`)를 적어.
    - **`timeNote`에는 절대 날짜(`2026-12-07` 등)를 반복해서 적지 말고**, `"시각 미상"` 또는 시간대(`"새벽 시간대"`, `"오전 시간대"`, `"오후 시간대"`, `"밤 시간대"`)만 적어.
 5. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
-   - 같은 화재 사건을 다룬 기사가 여러 개면 **반드시 1건으로 합쳐**.
+   - 같은 화재 사건(같은 지역·같은 시설·같은 시간대)을 다룬 기사가 여러 개면 1건으로 합치되, **같은 시·도라도 시설(예: 창고 vs 고등학교)이나 구·군·시각이 다른 별개 사건은 절대 하나로 합치지 마.**
+   - `title`, `sigungu`, `propertyDamageText`, `summary`는 반드시 **동일한 단일 사건의 내용으로 일치**해야 해.
    - 그중 `parsedIgnitionTime`이나 본문 발생 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
    - 같은 화재 사건을 다룬 나머지 단독 기사가 더 있다면 그 `idx`들을 최대 2개까지 `relatedSourceIdxs` 정수 배열로 함께 넣어줘. (없으면 `[]`)
-   - 서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.
 6. `sido`에는 시/도만 적고, `sigungu`에는 시/도를 중복 반복하지 말고 시/군/구 및 상세지역만 적어.
 7. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 8. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
@@ -905,6 +933,26 @@ def is_vague_sigungu(sigungu):
     return any(k in s for k in vague_keywords)
 
 
+def extract_primary_sigungu(sigungu):
+    if is_vague_sigungu(sigungu):
+        return ""
+    parts = [p for p in re.split(r"\s+", (sigungu or "").strip()) if p]
+    for p in parts:
+        if p in TOKEN_STOPWORDS or normalize_sido(p):
+            continue
+        return p
+    return ""
+
+
+def extract_facility_categories(item):
+    title_text = f"{item.get('title', '')} {item.get('newsTitle', '')}"
+    cats = {name for name, pat in FACILITY_CATEGORIES.items() if pat.search(title_text)}
+    if cats:
+        return cats
+    summary_text = item.get("summary", "")
+    return {name for name, pat in FACILITY_CATEGORIES.items() if pat.search(summary_text)}
+
+
 def is_vague_damage_text(text):
     t = re.sub(r"\s+", "", text or "")
     return not t or any(k in t for k in ["미상", "조사중", "파악중", "불명", "알수없음"])
@@ -950,7 +998,6 @@ def clean_incident_fields(item):
 
 
 def enrich_missing_times(incidents):
-    """최종 사건 중 발생 시각이 비어 있는 건만 원문 기사를 직접 열어 시각을 보강."""
     targets = [it for it in incidents if not it.get("ignitionTime")]
     if not targets:
         return incidents
@@ -1086,12 +1133,18 @@ def filter_72h(incidents):
 
 
 def extract_content_tokens(text):
-    cleaned = re.sub(
-        r"(화재|불이|불나|진화|완진|사망|부상|대피|소방|경찰|당국|발생|원인|추정|피해|만원|시간대|시각|미상|상세지역|인명피해|없음|조사중|지역|일대|일원|으로|에서|인해)",
-        " ",
-        text or ""
-    )
-    return set(re.findall(r"[가-힣A-Za-z0-9]{2,}", cleaned))
+    raw_words = re.findall(r"[가-힣A-Za-z0-9]{2,}", text or "")
+    tokens = set()
+    for w in raw_words:
+        if w.isdigit():
+            continue
+        stem = PARTICLE_SUFFIX_PATTERN.sub("", w) if len(w) >= 3 else w
+        if len(stem) < 2:
+            stem = w
+        if stem in TOKEN_STOPWORDS or w in TOKEN_STOPWORDS:
+            continue
+        tokens.add(stem)
+    return tokens
 
 
 def parse_dt_safe(item):
@@ -1118,30 +1171,51 @@ def is_duplicate_incident(a, b):
     sido_a = normalize_sido(a.get("sido", ""))
     sido_b = normalize_sido(b.get("sido", ""))
 
+    # 1. 시간 차이 검증: 양쪽 다 구체 시각이 있으면 2시간 초과 시 별개 사건
     dt_a, has_time_a = parse_dt_safe(a)
     dt_b, has_time_b = parse_dt_safe(b)
 
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            if abs((dt_a - dt_b).total_seconds()) > 12 * 3600:
+            if abs((dt_a - dt_b).total_seconds()) > 2 * 3600:
                 return False
         else:
             if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
 
-    sig_a = re.sub(r"\s+", "", a.get("sigungu", ""))
-    sig_b = re.sub(r"\s+", "", b.get("sigungu", ""))
-    vague_a = is_vague_sigungu(sig_a)
-    vague_b = is_vague_sigungu(sig_b)
+    # 2. 시설·대상 유형 충돌 차단 (예: 창고 vs 고등학교)
+    cats_a = extract_facility_categories(a)
+    cats_b = extract_facility_categories(b)
+    if cats_a and cats_b and cats_a.isdisjoint(cats_b):
+        return False
+
+    # 3. 시·군·구 충돌 차단 (둘 다 구체 시·군·구가 있는데 서로 다르면 별개 사건)
+    prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
+    prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
+    vague_a = not prim_sig_a
+    vague_b = not prim_sig_b
+
+    if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
+        return False
+
+    # 4. 시·도명과 상투어를 제외한 실질 키워드 비교
+    title_tokens_a = extract_content_tokens(a.get("title", ""))
+    title_tokens_b = extract_content_tokens(b.get("title", ""))
+    title_overlap = title_tokens_a & title_tokens_b
 
     tokens_a = extract_content_tokens(
-        f"{a.get('sido', '')} {a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}"
+        f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}"
     )
     tokens_b = extract_content_tokens(
-        f"{b.get('sido', '')} {b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
+        f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
     )
     overlap = tokens_a & tokens_b
 
+    dmg_a = int(a.get("propertyDamageManwon", 0))
+    dmg_b = int(b.get("propertyDamageManwon", 0))
+    same_damage = dmg_a > 0 and dmg_a == dmg_b
+
+    # 시·도가 다를 경우: 같은 광역생활권(광주·전남 등) + 광역/상호 언급 시에만 통합
     if sido_a and sido_b and sido_a != sido_b:
         cross_mentioned = (
             sido_a in f"{b.get('sigungu', '')} {b.get('title', '')}"
@@ -1149,17 +1223,24 @@ def is_duplicate_incident(a, b):
         )
         if not (is_same_region_group(sido_a, sido_b) and (vague_a or vague_b or cross_mentioned)):
             return False
-        return len(overlap) >= 3
+        return len(overlap) >= 2 and len(title_overlap) >= 1
 
-    if not vague_a and not vague_b and sig_a[:3] != sig_b[:3]:
-        return len(overlap) >= 3
+    # 같은 시·도 내 한쪽이 상세지역 미상일 때: 제목 핵심어 겹침 또는 3개 이상 겹침 필요
+    if vague_a or vague_b:
+        if same_damage and (len(overlap) >= 1 or bool(cats_a & cats_b)):
+            return True
+        if len(overlap) >= 2 and len(title_overlap) >= 1:
+            return True
+        if len(overlap) >= 3:
+            return True
+        return False
 
+    # 같은 시·도 + 같은 시·군·구일 때
+    if same_damage and (len(overlap) >= 1 or bool(cats_a & cats_b)):
+        return True
     if len(overlap) >= 2:
         return True
-
-    norm_a = re.sub(r"[^가-힣0-9]", "", a.get("title", ""))
-    norm_b = re.sub(r"[^가-힣0-9]", "", b.get("title", ""))
-    if norm_a and norm_b and (norm_a in norm_b or norm_b in norm_a):
+    if len(title_overlap) >= 1 and bool(cats_a & cats_b):
         return True
 
     return False
@@ -1245,7 +1326,9 @@ def choose_better_incident(prev, curr):
         int(prev.get("propertyDamageManwon", 0)),
         int(curr.get("propertyDamageManwon", 0))
     )
-    if len(other.get("summary", "")) > len(base.get("summary", "")):
+
+    # 대표 기사의 제목과 본문 일관성을 지키기 위해 요약이 비어 있을 때만 보완
+    if len((base.get("summary") or "").strip()) < 15 and len((other.get("summary") or "").strip()) >= 15:
         base["summary"] = other["summary"]
 
     base["relatedNews"] = collect_related_news(base, other)
