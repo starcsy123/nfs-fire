@@ -89,6 +89,63 @@ SIDO_PREFIX_MAP = [
     ("제주", "제주"),
 ]
 
+# 시·도명이 생략된 지역 기사에서 시·군·구명만으로 시·도를 자동 역추론하기 위한 매핑
+SIGUNGU_TO_SIDO = {
+    # 대전연구소 관할 (충남·충북·평택·안성·무주 등)
+    "천안": "충청남도", "공주": "충청남도", "보령": "충청남도", "아산": "충청남도",
+    "서산": "충청남도", "논산": "충청남도", "계룡": "충청남도", "당진": "충청남도",
+    "금산": "충청남도", "부여": "충청남도", "서천": "충청남도", "청양": "충청남도",
+    "홍성": "충청남도", "예산": "충청남도", "태안": "충청남도",
+    "청주": "충청북도", "충주": "충청북도", "제천": "충청북도", "보은": "충청북도",
+    "옥천": "충청북도", "영동": "충청북도", "증평": "충청북도", "진천": "충청북도",
+    "괴산": "충청북도", "음성": "충청북도", "단양": "충청북도",
+    "무주": "전북특별자치도",
+    # 수도권 (경기·인천)
+    "수원": "경기도", "성남": "경기도", "의정부": "경기도", "안양": "경기도",
+    "부천": "경기도", "광명": "경기도", "평택": "경기도", "동두천": "경기도",
+    "안산": "경기도", "고양": "경기도", "과천": "경기도", "구리": "경기도",
+    "남양주": "경기도", "오산": "경기도", "시흥": "경기도", "군포": "경기도",
+    "의왕": "경기도", "하남": "경기도", "용인": "경기도", "파주": "경기도",
+    "이천": "경기도", "안성": "경기도", "김포": "경기도", "화성": "경기도",
+    "여주": "경기도", "양평": "경기도", "가평": "경기도", "연천": "경기도", "포천": "경기도",
+    "양주": "경기도",
+    "부평": "인천광역시", "계양": "인천광역시", "남동구": "인천광역시", "미추홀": "인천광역시",
+    "연수구": "인천광역시", "강화": "인천광역시", "옹진": "인천광역시",
+    # 강원
+    "춘천": "강원특별자치도", "원주": "강원특별자치도", "강릉": "강원특별자치도",
+    "동해": "강원특별자치도", "태백": "강원특별자치도", "속초": "강원특별자치도",
+    "삼척": "강원특별자치도", "홍천": "강원특별자치도", "횡성": "강원특별자치도",
+    "영월": "강원특별자치도", "평창": "강원특별자치도", "정선": "강원특별자치도",
+    "철원": "강원특별자치도", "화천": "강원특별자치도", "양구": "강원특별자치도",
+    "인제": "강원특별자치도", "양양": "강원특별자치도",
+    # 영남 (경북·경남)
+    "포항": "경상북도", "경주": "경상북도", "김천": "경상북도", "안동": "경상북도",
+    "구미": "경상북도", "영주": "경상북도", "영천": "경상북도", "상주": "경상북도",
+    "문경": "경상북도", "경산": "경상북도", "군위": "대구광역시", "의성": "경상북도",
+    "청송": "경상북도", "영양": "경상북도", "영덕": "경상북도", "청도": "경상북도",
+    "고령": "경상북도", "성주": "경상북도", "칠곡": "경상북도", "예천": "경상북도",
+    "봉화": "경상북도", "울진": "경상북도", "울릉": "경상북도", "달성": "대구광역시",
+    "창원": "경상남도", "진주": "경상남도", "통영": "경상남도", "사천": "경상남도",
+    "김해": "경상남도", "밀양": "경상남도", "거제": "경상남도", "양산": "경상남도",
+    "의령": "경상남도", "함안": "경상남도", "창녕": "경상남도", "하동": "경상남도",
+    "산청": "경상남도", "함양": "경상남도", "거창": "경상남도", "합천": "경상남도",
+    "기장": "부산광역시", "울주": "울산광역시",
+    # 호남 (전북·전남)
+    "전주": "전북특별자치도", "군산": "전북특별자치도", "익산": "전북특별자치도",
+    "정읍": "전북특별자치도", "남원": "전북특별자치도", "김제": "전북특별자치도",
+    "완주": "전북특별자치도", "진안": "전북특별자치도", "장수": "전북특별자치도",
+    "임실": "전북특별자치도", "순창": "전북특별자치도", "고창": "전북특별자치도",
+    "부안": "전북특별자치도",
+    "목포": "전라남도", "여수": "전라남도", "순천": "전라남도", "나주": "전라남도",
+    "광양": "전라남도", "담양": "전라남도", "곡성": "전라남도", "구례": "전라남도",
+    "고흥": "전라남도", "보성": "전라남도", "화순": "전라남도", "장흥": "전라남도",
+    "강진": "전라남도", "해남": "전라남도", "영암": "전라남도", "무안": "전라남도",
+    "함평": "전라남도", "영광": "전라남도", "장성": "전라남도", "완도": "전라남도",
+    "진도": "전라남도", "신안": "전라남도",
+    # 제주
+    "서귀포": "제주특별자치도",
+}
+
 REGION_GROUPS = [
     {"서울", "인천", "경기"},
     {"부산", "울산", "경남"},
@@ -613,6 +670,7 @@ def fetch_news():
         except Exception as e:
             print(f"Feed warning [{source_name}]: {e}")
 
+    # 권역별로 쿼리를 분리해 대전/충청·영남·호남·강원제주 기사가 상한에 밀리지 않도록 수집
     google_queries = [
         '"화재" when:3d',
         '("화재" "진화" OR "완진" OR "대피") when:3d',
@@ -620,8 +678,12 @@ def fetch_news():
         '("공장" OR "창고" OR "제조" OR "물류") "화재" when:3d',
         '("주택" OR "아파트" OR "빌라" OR "상가") "화재" when:3d',
         '("차량" OR "전기차" OR "배터리" OR "축사") "화재" when:3d',
-        '("부산" OR "경남" OR "울산" OR "광주" OR "전남" OR "전북") "화재" when:3d',
-        '("대구" OR "경북" OR "대전" OR "충남" OR "충북" OR "강원" OR "제주") "화재" when:3d',
+        '("대전" OR "세종" OR "충남" OR "충북" OR "천안" OR "청주" OR "아산" OR "서산" OR "당진") "화재" when:3d',
+        '("부산" OR "경남" OR "울산" OR "창원" OR "김해" OR "양산") "화재" when:3d',
+        '("대구" OR "경북" OR "포항" OR "구미" OR "경주" OR "안동") "화재" when:3d',
+        '("광주" OR "전남" OR "전북" OR "전주" OR "여수" OR "순천" OR "익산") "화재" when:3d',
+        '("강원" OR "춘천" OR "원주" OR "강릉" OR "제주" OR "서귀포") "화재" when:3d',
+        '("서울" OR "인천" OR "경기" OR "수원" OR "화성" OR "평택" OR "안성") "화재" when:3d',
     ]
 
     gnews_raw = []
@@ -631,7 +693,7 @@ def fetch_news():
             resp = requests.get(url, headers=HEADERS, timeout=15)
             resp.raise_for_status()
             root = ET.fromstring(resp.content)
-            for item in root.findall("./channel/item")[:25]:
+            for item in root.findall("./channel/item")[:22]:
                 title = clean_html(item.findtext("title", ""))
                 raw_link = item.findtext("link", "").strip()
                 if not title or not raw_link or title in seen_titles:
@@ -676,7 +738,7 @@ def fetch_news():
         }
 
     with ThreadPoolExecutor(max_workers=8) as ex:
-        futures = [ex.submit(process_gnews, entry, i < 80) for i, entry in enumerate(gnews_raw)]
+        futures = [ex.submit(process_gnews, entry, i < 130) for i, entry in enumerate(gnews_raw)]
         for f in futures:
             try:
                 items.append(f.result())
@@ -730,8 +792,9 @@ def call_gemini_for_chunk(chunk_items, candidates):
 아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 주요 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
 
 [검증 규칙]
-1. **위치 확인 불가 기사 및 모음·종합 기사 제외**:
-   - 기사 제목과 본문에서 **최소한 시/도(서울·부산·경기·전남 등 17개 광역자치단체)조차 확인할 수 없는 기사**는 **무조건 제외**해.
+1. **위치 확인 및 시·군·구 기반 시·도 보완**:
+   - 기사에 "충남", "충북" 같은 시/도 표기가 생략되고 **"천안", "청주", "아산", "수원", "포항" 등 시/군/구명만 있어도 반드시 해당하는 시/도(`충청남도`, `충청북도`, `경기도`, `경상북도` 등)를 채워 넣어.**
+   - 대한민국 어느 지역인지 전혀 확인할 수 없는 기사만 제외해.
    - 교통사고·범죄·기타 사건이 함께 묶여 있는 "사건사고 종합", "밤사이 사건사고", "간추린 뉴스", "주요뉴스" 형태의 기사는 **무조건 제외**해.
    - 개별 화재 1건만 다룬 화재 단독 기사를 최우선으로 선별해.
 2. **자체진화·초기진화 경미 사건 및 소방서 홍보성 기사 제외**:
@@ -914,6 +977,21 @@ def normalize_sido(sido):
     return ""
 
 
+def infer_sido_from_sigungu_or_title(item):
+    """sido가 누락되었을 때 sigungu·제목·요약의 시·군·구명으로 시·도를 자동 복원."""
+    search_space = " ".join([
+        item.get("sido", ""),
+        item.get("sigungu", ""),
+        item.get("title", ""),
+        item.get("newsTitle", ""),
+        item.get("summary", ""),
+    ])
+    for city_key, full_sido in SIGUNGU_TO_SIDO.items():
+        if city_key in search_space:
+            return full_sido
+    return ""
+
+
 def is_same_region_group(sido_a, sido_b):
     if not sido_a or not sido_b:
         return False
@@ -977,6 +1055,11 @@ def sanitize_time_note(item):
 
 def clean_incident_fields(item):
     sido = (item.get("sido") or "").strip()
+    if not normalize_sido(sido):
+        inferred = infer_sido_from_sigungu_or_title(item)
+        if inferred:
+            sido = inferred
+
     sigungu = (item.get("sigungu") or "").strip()
 
     if sido and sigungu.startswith(sido):
@@ -1068,6 +1151,7 @@ def filter_72h(incidents):
     for item in incidents:
         if is_roundup_article(item.get("newsTitle") or item.get("title", "")):
             continue
+        clean_incident_fields(item)
         if not normalize_sido(item.get("sido", "")):
             continue
         if is_minor_self_extinguished(item):
@@ -1075,7 +1159,6 @@ def filter_72h(incidents):
         if "relatedNews" not in item or not isinstance(item["relatedNews"], list):
             item["relatedNews"] = []
 
-        clean_incident_fields(item)
         pub_dt = parse_pubdate_kst_from_local(item.get("_pubDate", ""))
 
         ign_str = item.get("ignitionTime")
@@ -1171,7 +1254,6 @@ def is_duplicate_incident(a, b):
     sido_a = normalize_sido(a.get("sido", ""))
     sido_b = normalize_sido(b.get("sido", ""))
 
-    # 1. 시간 차이 검증: 양쪽 다 구체 시각이 있으면 2시간 초과 시 별개 사건
     dt_a, has_time_a = parse_dt_safe(a)
     dt_b, has_time_b = parse_dt_safe(b)
 
@@ -1183,13 +1265,11 @@ def is_duplicate_incident(a, b):
             if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
 
-    # 2. 시설·대상 유형 충돌 차단 (예: 창고 vs 고등학교)
     cats_a = extract_facility_categories(a)
     cats_b = extract_facility_categories(b)
     if cats_a and cats_b and cats_a.isdisjoint(cats_b):
         return False
 
-    # 3. 시·군·구 충돌 차단 (둘 다 구체 시·군·구가 있는데 서로 다르면 별개 사건)
     prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
     prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
     vague_a = not prim_sig_a
@@ -1198,7 +1278,6 @@ def is_duplicate_incident(a, b):
     if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
         return False
 
-    # 4. 시·도명과 상투어를 제외한 실질 키워드 비교
     title_tokens_a = extract_content_tokens(a.get("title", ""))
     title_tokens_b = extract_content_tokens(b.get("title", ""))
     title_overlap = title_tokens_a & title_tokens_b
@@ -1215,7 +1294,6 @@ def is_duplicate_incident(a, b):
     dmg_b = int(b.get("propertyDamageManwon", 0))
     same_damage = dmg_a > 0 and dmg_a == dmg_b
 
-    # 시·도가 다를 경우: 같은 광역생활권(광주·전남 등) + 광역/상호 언급 시에만 통합
     if sido_a and sido_b and sido_a != sido_b:
         cross_mentioned = (
             sido_a in f"{b.get('sigungu', '')} {b.get('title', '')}"
@@ -1225,7 +1303,6 @@ def is_duplicate_incident(a, b):
             return False
         return len(overlap) >= 2 and len(title_overlap) >= 1
 
-    # 같은 시·도 내 한쪽이 상세지역 미상일 때: 제목 핵심어 겹침 또는 3개 이상 겹침 필요
     if vague_a or vague_b:
         if same_damage and (len(overlap) >= 1 or bool(cats_a & cats_b)):
             return True
@@ -1235,7 +1312,6 @@ def is_duplicate_incident(a, b):
             return True
         return False
 
-    # 같은 시·도 + 같은 시·군·구일 때
     if same_damage and (len(overlap) >= 1 or bool(cats_a & cats_b)):
         return True
     if len(overlap) >= 2:
@@ -1327,7 +1403,6 @@ def choose_better_incident(prev, curr):
         int(curr.get("propertyDamageManwon", 0))
     )
 
-    # 대표 기사의 제목과 본문 일관성을 지키기 위해 요약이 비어 있을 때만 보완
     if len((base.get("summary") or "").strip()) < 15 and len((other.get("summary") or "").strip()) >= 15:
         base["summary"] = other["summary"]
 
