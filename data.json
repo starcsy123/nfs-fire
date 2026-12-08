@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08 17:18",
+  "updatedAt": "2026-12-08 17:42",
   "incidents": [
     {
-      "id": "fire_20261208_hwaseong_house",
-      "sourceIdx": 5,
+      "id": "fire-2026-12-08-002",
+      "sourceIdx": 6,
       "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
       "sido": "경기도",
-      "sigungu": "화성시",
+      "sigungu": "화성시 만세구",
       "ignitionTime": "2026-12-08T11:20:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "오전 11시 20분께",
@@ -31,26 +31,6 @@
           "title": "화성 주택서 화재 발생…진화 작업 중 소방대원 추락 부상 - 조선일보"
         }
       ]
-    },
-    {
-      "id": "fire_20261208_geomdan_battery",
-      "sourceIdx": 7,
-      "title": "검단소방서, 새벽 주택 보조배터리 화재 신속 대응",
-      "sido": "인천광역시",
-      "sigungu": "서구",
-      "ignitionTime": "2026-12-08T04:22:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "오전 4시 22분께",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "인천의 한 가정집 거실 소파 위에 놓여 있던 보조배터리에서 불이 났으나 거주자가 소화기로 자체 진화해 큰 피해를 막음.",
-      "newsUrl": "http://www.fpn119.co.kr/260611",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "검단소방서, 새벽 주택 보조배터리 화재 신속 대응 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261207_yongin_hardware",
@@ -100,26 +80,6 @@
       "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRVHNvVU12U3pXbkNOWV9ES2hHbjdSZmlXQ3h4a2NkeGFnY2JtSFFSa3BEcWM1TEVYMjlPTU5xQnFuZmJy?oc=5",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문",
-      "timeVerified": false,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-2026-12-08-yeoncheon",
-      "sourceIdx": 70,
-      "title": "연천소방서 편의점 화재 초기 진화",
-      "sido": "경기도",
-      "sigungu": "연천군",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-08",
-      "timeNote": "오후 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 최소화",
-      "summary": "연천의 한 편의점에서 화재가 발생했으나 점주가 소화기로 초기 진화하여 피해를 최소화했습니다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6REQzeWw5NGtvSTRpSWZ3R0NNNVV0SEpYMUNxOVZETUNfQWhlU2l0UFFiQTNabHZDdnlSeF9qM2hrVDlJNTJJTEoxNnN5UkE5UkNjeHk0WGYzOV84Ui0zS0ZpaU9abkJpdmlWVThn?oc=5",
-      "newsSource": "www.gukjenews.com",
-      "newsTitle": "연천소방서 편의점 화재, 점주 소화기로 초기 진화…재산피해 최소화 - www.gukjenews.com",
       "timeVerified": false,
       "relatedNews": []
     },
@@ -179,26 +139,6 @@
           "title": "서울 홍은동 단독주택 화재…60대 남성 1명 숨져 - OBS경인TV"
         }
       ]
-    },
-    {
-      "id": "fire-2026-12-07-sejong-apartment",
-      "sourceIdx": 123,
-      "title": "세종 조치원 아파트 보조배터리 화재…관리소 직원이 큰 피해 막아",
-      "sido": "세종특별자치시",
-      "sigungu": "조치원읍",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-07",
-      "timeNote": "2026-12-07",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 내용 미상",
-      "summary": "세종시 조치원읍의 한 아파트에서 보조배터리로 인한 화재가 발생했으나 관리소 직원의 신속한 대처로 큰 피해를 막음.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jOGZSaF9yT2JyNXZaNXQyUDRsYVpSdWI5cUpLbl82WUpoVGJZTUZXX0diRFVRWlVOUDRCamQ0S0NvQ2NwdVRNUlhNTVE5NlJfQU5J?oc=5",
-      "newsSource": "대전인터넷신문",
-      "newsTitle": "세종 조치원 아파트 보조배터리 화재…관리소 직원이 큰 피해 막아 - 대전인터넷신문",
-      "timeVerified": false,
-      "relatedNews": []
     },
     {
       "id": "fire-2026-12-05-iksan-ev",
@@ -337,6 +277,26 @@
           "title": "대구 고등학교서 크리스마스 트리 화재···10분 만에 꺼져 - 대구MBC"
         }
       ]
+    },
+    {
+      "id": "fire-2026-12-08-001",
+      "sourceIdx": 4,
+      "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
+      "sido": "강원특별자치도",
+      "sigungu": "원주시 단구동",
+      "ignitionTime": "2026-12-08T10:05:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "오전 10시 5분께",
+      "deaths": 0,
+      "injuries": 2,
+      "propertyDamageManwon": 800,
+      "propertyDamageText": "소방서 추산 800여 만원",
+      "summary": "강원 원주시 단구동의 한 건물 1층 음식점 주방에서 불이 나 60대 여성 2명이 화상을 입고 병원으로 이송되었으며 16분 만에 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
+      "newsSource": "뉴시스",
+      "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
