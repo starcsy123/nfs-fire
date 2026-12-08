@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09 04:58",
+  "updatedAt": "2026-12-09 05:52",
   "incidents": [
     {
-      "id": "fire_20261208_wonju_01",
-      "sourceIdx": 6,
+      "id": "FIRE_20261208_004",
+      "sourceIdx": 8,
       "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
       "sido": "강원특별자치도",
       "sigungu": "원주시 단구동",
@@ -13,8 +13,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "음식점 주방 및 집기류 소실, 소방서 추산 800여 만원 재산피해",
-      "summary": "강원 원주시 단구동의 한 음식점 주방에서 조리 중 불이 나 60대 여성 2명이 화상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "음식점 주방 및 집기류 소실",
+      "summary": "강원 원주시 단구동 음식점 주방에서 조리 중 불이 나 60대 여성 2명이 화상을 입고 800만 원 상당의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
       "newsSource": "뉴시스",
       "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
@@ -28,19 +28,19 @@
       ]
     },
     {
-      "id": "fire_20261208_hwaseong_01",
-      "sourceIdx": 5,
-      "title": "화성 주택 화재, 9시간 만에 완진…소방관 1명 부상",
+      "id": "FIRE_20261208_003",
+      "sourceIdx": 7,
+      "title": "화성 주택 화재, 9시간만 완진…소방관 1명 부상",
       "sido": "경기도",
-      "sigungu": "화성시 만세구 우정읍 주곡리",
+      "sigungu": "화성시 우정읍 주곡리",
       "ignitionTime": "2026-12-08T11:20:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "3층 상가주택 건물 소실, 소방관 1명 낙상 부상",
-      "summary": "경기 화성시 만세구의 3층 상가주택 건물에서 불이 나 9시간 만에 꺼졌으며, 진화 작업 중 소방관 1명이 사다리에서 추락해 부상을 입었습니다.",
+      "propertyDamageText": "3층 주택 건물 소실",
+      "summary": "경기 화성시 우정읍 3층짜리 상가주택에서 불이 나 9시간 만에 진화되었으며, 진화 작업 중이던 소방관 1명이 사다리에서 추락해 머리를 다쳤다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900986",
       "newsSource": "뉴시스",
       "newsTitle": "화성 주택 화재, 9시간만 완진…소방관 1명 부상(종합)",
@@ -59,8 +59,8 @@
       ]
     },
     {
-      "id": "fire_20261207_yongin_01",
-      "sourceIdx": 23,
+      "id": "FIRE_20261207_001",
+      "sourceIdx": 24,
       "title": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어",
       "sido": "경기도",
       "sigungu": "용인시 기흥구 언남동",
@@ -70,8 +70,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 상가건물(연면적 699㎡) 전체 전소",
-      "summary": "경기 용인시 기흥구 언남동 2층 상가건물 1층에서 불이 나 대응 1단계를 발령하여 7시간 만에 완진되었으며 상가 전체가 전소되었습니다.",
+      "propertyDamageText": "2층 상가건물(연면적 699㎡) 전소",
+      "summary": "경기 용인시 기흥구 언남동 상가건물 1층에서 발생한 불이 번져 대응 1단계 발령 끝에 2층 상가건물 전체가 소실됐다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208014400061",
       "newsSource": "연합뉴스",
       "newsTitle": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어 - 연합뉴스",
@@ -90,8 +90,8 @@
       ]
     },
     {
-      "id": "fire_20261207_yeosu_food_factory",
-      "sourceIdx": 30,
+      "id": "FIRE_20261207_002",
+      "sourceIdx": 32,
       "title": "전남 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어",
       "sido": "전라남도",
       "sigungu": "여수시 오천동",
@@ -101,9 +101,9 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 1개 동 전소",
-      "summary": "전남 여수시 오천동의 리모델링 중이던 육류가공 공장에서 용접 작업 중 불이 나 건물 1개 동이 전소되었으며 한때 소방 대응 1단계가 발령되었다.",
-      "newsUrl": "https://www.fpn119.co.kr/260561",
+      "propertyDamageText": "식품 가공 공장 건물 1개 동 전소",
+      "summary": "전남 여수시 오천동 오천산단 내 리모델링 공사 중이던 식품가공 공장에서 용접 작업 중 불이 나 공장 건물 1개 동이 전소됐다.",
+      "newsUrl": "http://www.fpn119.co.kr/260561",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문",
       "timeVerified": true,
@@ -114,15 +114,15 @@
           "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV"
         },
         {
-          "url": "https://www.etoday.co.kr/news/view/2657513",
-          "source": "이투데이",
-          "title": "[속보] 여수 오천동 공장 화재 발생 - 이투데이"
+          "url": "https://www.seoul.co.kr/news/society/2026/12/07/20261207500030",
+          "source": "서울신문",
+          "title": "여수시 오천산단 공장 화재 발생…다량의 연기 퍼져 - 서울신문"
         }
       ]
     },
     {
-      "id": "fire_20261208_icheon_01",
-      "sourceIdx": 27,
+      "id": "FIRE_20261208_005",
+      "sourceIdx": 28,
       "title": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소",
       "sido": "경기도",
       "sigungu": "이천시 갈산동",
@@ -132,8 +132,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연면적 467㎡ 1층 건물 1개 동 전소 및 내부 기계류 소실",
-      "summary": "경기 이천시 갈산동 사료제조 공장에서 불이 나 1시간 40여 분 만에 완진되었으며 건물 1개 동과 내부 기계류가 전소되었습니다.",
+      "propertyDamageText": "지상 1층 철골조 공장 건물 1개 동(467㎡) 및 기계류 전소",
+      "summary": "경기 이천시 갈산동 사료제조 공장에서 불이 나 지상 1층 건물 1개 동과 내부 집기 및 기계류가 모두 탔다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261208580022",
       "newsSource": "경기일보",
       "newsTitle": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소 - 경기일보",
@@ -264,9 +264,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261207_guro_01",
-      "sourceIdx": 41,
-      "title": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피",
+      "id": "FIRE_20261207_003",
+      "sourceIdx": 44,
+      "title": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조",
       "sido": "서울특별시",
       "sigungu": "구로구 오류동",
       "ignitionTime": "2026-12-07T19:26:00+09:00",
@@ -275,8 +275,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1000,
-      "propertyDamageText": "차량 1대 소실, 소방서 추산 약 1,000만원 재산피해",
-      "summary": "서울 구로구 오류동의 아파트 지하주차장에서 차량 화재가 발생해 주민 125명이 대피하고 차량 1대가 소실되었습니다.",
+      "propertyDamageText": "차량 1대 전소 (소방서 추산 약 1,000만 원)",
+      "summary": "서울 구로구 오류동 아파트 지하주차장에 주차된 차량에서 불이 나 차량 1대가 소실되고 아파트 주민 125명이 대피하는 소동이 벌어졌다.",
       "newsUrl": "http://www.fpn119.co.kr/260564",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문",
@@ -485,8 +485,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261208_yeosu_01",
-      "sourceIdx": 0,
+      "id": "FIRE_20261208_001",
+      "sourceIdx": 1,
       "title": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진",
       "sido": "전라남도",
       "sigungu": "여수시 주삼동",
@@ -496,8 +496,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화학 공정 실증 건물 1개 동 전소",
-      "summary": "전남 여수시 주삼동 화학연구소에서 무인 가동 중이던 건조 설비에서 불이 시작되어 건물 1개 동이 탔으나 인명피해 없이 1시간여 만에 완진되었습니다.",
+      "propertyDamageText": "화학 공정 실증 건물 1개 동 및 내부 설비 전소",
+      "summary": "전남 여수시 주삼동 화학연구소에서 무인 상태로 가동되던 건조 설비 발화로 추정되는 불이 나 실증 건물 1동이 전소됐다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208188851054",
       "newsSource": "연합뉴스",
       "newsTitle": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진(종합)",
@@ -509,16 +509,16 @@
           "title": "여수 연구기관 실증센터 불…인명피해 없어(종합)"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883715&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPeUlYRXN4S0VWbTlvVUpOcldmZy1TbVc0NDJGSlB5bm1LaWRLSlNJVFFVVHpPc1QtcDR4VGRoejUzVDhPZl9ITjJtVVdPeHc2QWtqdEJ6cnJ4WExENENaMktXdnBxTTdxalByZk5WNA?oc=5",
+          "source": "전남일보|진일보",
+          "title": "여수 화학연구소서 화재…큰 불길 잡고 진화 중 - 전남일보|진일보"
         }
       ]
     },
     {
-      "id": "fire_20261208_sunchang_01",
-      "sourceIdx": 4,
-      "title": "순창 양계장서 불…병아리 3만 마리 폐사",
+      "id": "FIRE_20261208_002",
+      "sourceIdx": 6,
+      "title": "순창 양계장서 불…병아리 3만마리 폐사",
       "sido": "전북특별자치도",
       "sigungu": "순창군 순창읍",
       "ignitionTime": "2026-12-08T17:15:00+09:00",
@@ -527,8 +527,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 8700,
-      "propertyDamageText": "양계장 1동 전소, 인접 동 일부 그을림, 병아리 3만여 마리 폐사 등 소방서 추산 8,700만 원 재산피해",
-      "summary": "전북 순창군 순창읍의 한 양계장에서 불이 나 건물 1동이 전소되고 병아리 3만여 마리가 폐사하여 8,700만 원 상당의 재산피해가 발생했습니다.",
+      "propertyDamageText": "양계장 1동(952㎡) 전소, 인접 동 그을음, 병아리 3만 마리 폐사",
+      "summary": "전북 순창군 순창읍의 양계장에서 화재가 발생해 계사 1동이 전소되고 병아리 3만여 마리가 폐사하여 소방서 추산 8천700만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003901020",
       "newsSource": "뉴시스",
       "newsTitle": "순창 양계장서 불…병아리 3만마리 폐사",
@@ -562,8 +562,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261206_icheon_01",
-      "sourceIdx": 37,
+      "id": "FIRE_20261206_001",
+      "sourceIdx": 39,
       "title": "경기 이천시 아파트 화재… 인명피해 없어",
       "sido": "경기도",
       "sigungu": "이천시 증포동",
@@ -573,8 +573,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "발화 세대 내부 및 가재도구 대부분 소실",
-      "summary": "경기 이천시 증포동의 한 아파트에서 불이 나 26분 만에 진화되었으며 세대 내부와 가재도구가 소실되었습니다.",
+      "propertyDamageText": "아파트 세대 내부 맟 가재도구 대부분 소실",
+      "summary": "경기 이천시 증포동의 한 아파트에서 화재가 발생해 세대 내부와 가재도구가 소실되었으나 출동한 소방대에 의해 26분 만에 완진됐다.",
       "newsUrl": "http://www.fpn119.co.kr/260563",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 이천시 아파트 화재… 인명피해 없어 - FPN-소방방재신문",
@@ -582,8 +582,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261208_seosan_01",
-      "sourceIdx": 131,
+      "id": "fire_20261208_seosan",
+      "sourceIdx": 133,
       "title": "서산 대산읍 음식점 화재, 식기세척기 등 일부 소실, 인명피해 없어",
       "sido": "충청남도",
       "sigungu": "서산시 대산읍",
@@ -592,9 +592,9 @@
       "timeNote": "시각 미상",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "식기세척기 등 일부 소실, 인명피해 없음",
-      "summary": "충남 서산시 대산읍의 한 음식점에서 화재가 발생하여 식기세척기 등이 소실되었으나 인명피해는 발생하지 않음.",
+      "propertyDamageManwon": 300,
+      "propertyDamageText": "식기세척기 등 일부 소실",
+      "summary": "충남 서산시 대산읍의 한 음식점에서 화재가 발생해 식기세척기 등이 소실되었으나 인명피해는 없음.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OWmFkSmZtZ3J6eEVzTFkzSFV0UXRrUVZUT0RRcUNuQmVJSHVrSWpibU1XZXRqQXFYUUpieWNwajJ6aEZHWk5zUmNNMlhPQ2x6RE9zSlNTaDJwUGtsQ0NFelBDSHE?oc=5",
       "newsSource": "중도일보",
       "newsTitle": "서산 대산읍 음식점 화재, 식기세척기 등 일부 소실, 인명피해 없어 - 중도일보",
@@ -633,24 +633,30 @@
       ]
     },
     {
-      "id": "fire_20261209_donghae_01",
-      "sourceIdx": 7,
-      "title": "동해 묵호항 어판장 화재…해경 대원 1명 부상",
+      "id": "FIRE_20261209_001",
+      "sourceIdx": 0,
+      "title": "동해 묵호항 어판장서 불…절반 소실·해경 1명 연기 흡입",
       "sido": "강원특별자치도",
-      "sigungu": "동해시 묵호항",
+      "sigungu": "동해시 묵호진동",
       "ignitionTime": "2026-12-09T02:30:00+09:00",
       "ignitionDate": "2026-12-09",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 화재, 해경 대원 1명 연기 흡입 경상",
-      "summary": "강원 동해시 묵호항 어판장에서 불이 나 소방 당국이 대응 1단계를 발령하여 진화했으며, 현장에서 해경 대원 1명이 연기를 흡입해 치료를 받았습니다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883838&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "동해 묵호항 어판장 화재…해경 대원 1명 부상",
+      "propertyDamageText": "어판장 건물 1천75㎡ 중 절반 소실",
+      "summary": "강원 동해시 묵호항 어판장에서 원인을 알 수 없는 불이 나 어판장 절반이 타고 선박 대피 조치를 하던 해경 대원 1명이 연기를 마셔 병원으로 이송됐다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261209007500062",
+      "newsSource": "연합뉴스",
+      "newsTitle": "동해 묵호항 어판장서 불…절반 소실·해경 1명 연기 흡입",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883838&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "동해 묵호항 어판장 화재…해경 대원 1명 부상"
+        }
+      ]
     }
   ]
 }
