@@ -17,6 +17,36 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
+STRICT_ROUNDUP_PATTERN = re.compile(
+    r"(?:\[?\s*사건\s*[·ㆍ,/]?\s*사고\s*\]?|간추린|주요\s*뉴스|이\s*시각|뉴스\s*브리핑|오늘의\s*뉴스|"
+    r"아침\s*뉴스|저녁\s*뉴스|뉴스\s*종합|종합\s*뉴스|한눈에|뉴스\s*픽|포토\s*뉴스|카드\s*뉴스|"
+    r"주말\s*사건|밤사이\s*사건|단신\s*모음|뉴스\s*광장|뉴스\s*특보\s*모음)"
+)
+
+NON_FIRE_MIX_PATTERN = re.compile(
+    r"(?:음주운전|절도|폭행|사기|보이스피싱|마약|살인|성범죄|익사|추락사|실종|변사|교통사고)"
+)
+
+SOFT_MULTI_FIRE_PATTERN = re.compile(
+    r"(?:밤사이|주말\s*사이|휴일\s*사이|전국\s*곳곳|도내\s*곳곳|곳곳서\s*화재|잇단\s*화재|화재\s*잇따라)"
+)
+
+
+def is_roundup_article(title):
+    t = (title or "").strip()
+    if not t:
+        return True
+    if STRICT_ROUNDUP_PATTERN.search(t):
+        return True
+    # 화재와 무관한 범죄·일반 사건이 제목에 함께 나열된 종합 기사 제외
+    if NON_FIRE_MIX_PATTERN.search(t):
+        return True
+    return False
+
+
+def is_soft_multi_fire(title):
+    return bool(SOFT_MULTI_FIRE_PATTERN.search(title or ""))
+
 
 def get_candidate_models():
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
@@ -133,6 +163,8 @@ def fetch_news():
                 link = item.findtext("link", "").strip()
                 if not title or not link or title in seen_titles:
                     continue
+                if is_roundup_article(title):
+                    continue
                 if not any(k in title or k in desc for k in fire_keywords):
                     continue
                 seen_titles.add(title)
@@ -173,6 +205,8 @@ def fetch_news():
                 link = item.findtext("link", "").strip()
                 if not title or not link or title in seen_titles:
                     continue
+                if is_roundup_article(title):
+                    continue
                 seen_titles.add(title)
                 desc = clean_html(item.findtext("description", ""))
                 pub_raw = item.findtext("pubDate", "").strip()
@@ -187,6 +221,9 @@ def fetch_news():
                 })
         except Exception as e:
             print(f"Google RSS warning [{q}]: {e}")
+
+    # 단독 기사가 앞쪽 청크에 우선 배치되도록 정렬
+    items.sort(key=lambda x: (1 if is_soft_multi_fire(x["title"]) else 0))
 
     indexed_items = []
     for idx, item in enumerate(items[:180]):
@@ -224,13 +261,21 @@ def call_gemini_for_chunk(chunk_items, candidates):
 아래 뉴스 목록에서 **실제 대한민국에서 최근 72시간 이내에 발생한 화재 사건**을 빠짐없이 골라 JSON 배열로 정리해 줘.
 
 [검증 규칙]
-1. **과거 사건 제외**: 본문(content)이나 제목에 "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
-2. 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
+1. **화재 단독 기사 최우선 선별 (모음·종합 기사 제외)**:
+   - 교통사고·범죄·기타 사건이 함께 묶여 있는 "사건사고 종합", "밤사이 사건사고", "간추린 뉴스", "주요뉴스" 형태의 기사는 **무조건 제외**해.
+   - 서로 다른 여러 화재를 한 기사에 몰아 적은 요약 기사도 가능한 제외하고, **개별 화재 1건만 다룬 화재 단독 기사**를 선별해.
+2. **과거 사건 및 비대상 제외**:
+   - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
+   - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
 3. **발화 날짜·시각 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
    - `content`와 `timeHints`를 대조해 화재 발생·신고 시각을 찾아내.
    - 본문이나 `timeHints`에 **구체적인 시·분(예: `오전 1시 59분`, `14시 20분`, `21:15`, `오후 3시 반` → 15:30)**이 있으면, `pubDate`(보도일시)와 현재 시각({NOW_KST.strftime('%Y-%m-%d %H:%M')} KST)을 기준으로 정확한 날짜와 시·분을 계산해 `ignitionTime`에 `"YYYY-MM-DDTHH:MM:00+09:00"` 형식으로 넣어.
    - 구체적인 시·분이 없고 날짜나 시간대(예: "오늘 오전", "어제 낮")만 있거나 시각이 전혀 없으면, **절대 `00:00`으로 임의 채우지 말고** `ignitionTime`을 `null`로 두고 `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`, 모르면 `pubDate`의 날짜)를, `timeNote`에 `"시각 미상"` 또는 시간대(예: `"오전 시간대"`)를 적어.
-4. 같은 화재 사건을 다룬 중복 기사는 **반드시 1건으로 합치고**, 해당 사건과 **정확히 일치하는 대표 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘. (서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.)
+4. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
+   - 같은 화재 사건을 다룬 기사가 여러 개면 **반드시 1건으로 합쳐**.
+   - 그중 발화 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
+   - 같은 화재 사건을 다룬 나머지 단독 기사가 더 있다면 그 `idx`들을 최대 2개까지 `relatedSourceIdxs` 정수 배열로 함께 넣어줘. (없으면 `[]`)
+   - 서로 다른 지역·시간·시설의 별개 사건은 하나로 합치지 마.
 5. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
 6. 마크다운 코드블록 없이 순수 JSON 배열만 출력해:
 
@@ -238,6 +283,7 @@ def call_gemini_for_chunk(chunk_items, candidates):
   {{
     "id": "고유문자열",
     "sourceIdx": 0,
+    "relatedSourceIdxs": [1, 2],
     "title": "사건 제목",
     "sido": "시/도 (예: 서울특별시, 경기도, 경상북도)",
     "sigungu": "시/군/구 및 상세지역 (예: 용인시 처인구)",
@@ -311,9 +357,39 @@ def attach_verified_sources(parsed_incidents, news_items):
         src = by_idx.get(src_idx)
         if not src or not src.get("_link"):
             continue
+        if is_roundup_article(src.get("title", "")):
+            continue
+
         item["newsUrl"] = src["_link"]
         item["newsSource"] = src["source"]
+        item["newsTitle"] = src["title"]
         item["_pubDate"] = src.get("pubDate", "")
+
+        related = []
+        seen_urls = {src["_link"]}
+        raw_rel = item.get("relatedSourceIdxs") or []
+        if isinstance(raw_rel, list):
+            for r_idx in raw_rel:
+                try:
+                    r_int = int(r_idx)
+                except (TypeError, ValueError):
+                    continue
+                r_src = by_idx.get(r_int)
+                if not r_src or not r_src.get("_link"):
+                    continue
+                if r_src["_link"] in seen_urls or is_roundup_article(r_src.get("title", "")):
+                    continue
+                seen_urls.add(r_src["_link"])
+                related.append({
+                    "url": r_src["_link"],
+                    "source": r_src["source"],
+                    "title": r_src["title"]
+                })
+                if len(related) >= 2:
+                    break
+
+        item["relatedNews"] = related
+        item.pop("relatedSourceIdxs", None)
         attached.append(item)
     return attached
 
@@ -333,6 +409,11 @@ def parse_pubdate_kst_from_local(pub_str):
 def filter_72h(incidents):
     valid = []
     for item in incidents:
+        if is_roundup_article(item.get("newsTitle") or item.get("title", "")):
+            continue
+        if "relatedNews" not in item or not isinstance(item["relatedNews"], list):
+            item["relatedNews"] = []
+
         ign_str = item.get("ignitionTime")
         if ign_str:
             try:
@@ -386,7 +467,10 @@ def is_vague_sigungu(sigungu):
     s = re.sub(r"\s+", "", sigungu or "")
     if not s:
         return True
-    vague_keywords = ["미상", "불명", "상세", "일대", "전역", "시내", "군내", "대구시", "부산시", "광주시", "대전시", "울산시", "서울시", "인천시"]
+    vague_keywords = [
+        "미상", "불명", "상세", "일대", "전역", "시내", "군내",
+        "대구시", "부산시", "광주시", "대전시", "울산시", "서울시", "인천시"
+    ]
     return any(k in s for k in vague_keywords)
 
 
@@ -430,11 +514,9 @@ def is_duplicate_incident(a, b):
 
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            # 둘 다 구체적 시각이 있으면 12시간 이상 차이나면 별개 사건으로 간주
             if abs((dt_a - dt_b).total_seconds()) > 12 * 3600:
                 return False
         else:
-            # 날짜만 있거나 시간대가 모호한 경우 2일 이상 차이나면 별개 사건으로 간주
             if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
 
@@ -443,20 +525,20 @@ def is_duplicate_incident(a, b):
     vague_a = is_vague_sigungu(sig_a)
     vague_b = is_vague_sigungu(sig_b)
 
-    tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}")
-    tokens_b = extract_content_tokens(f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}")
+    tokens_a = extract_content_tokens(
+        f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('propertyDamageText', '')} {a.get('summary', '')}"
+    )
+    tokens_b = extract_content_tokens(
+        f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
+    )
     overlap = tokens_a & tokens_b
 
-    # 시군구 둘 다 명확히 다르면(예: 남구 vs 달서구) 별개 사건 가능성 높으므로 3개 이상 겹칠 때만 동일 사건 처리
     if not vague_a and not vague_b and sig_a[:3] != sig_b[:3]:
         return len(overlap) >= 3
 
-    # 한쪽이 시/미상/상세지역미상이거나 시군구 앞부분이 같을 때:
-    # 핵심 키워드(장소·시설·지명·피해액 등)가 2개 이상 겹치면 동일 사건으로 간주
     if len(overlap) >= 2:
         return True
 
-    # 제목 정규화 문자열 포함 관계 확인
     norm_a = re.sub(r"[^가-힣0-9]", "", a.get("title", ""))
     norm_b = re.sub(r"[^가-힣0-9]", "", b.get("title", ""))
     if norm_a and norm_b and (norm_a in norm_b or norm_b in norm_a):
@@ -465,12 +547,59 @@ def is_duplicate_incident(a, b):
     return False
 
 
+def primary_score(item):
+    score = 0
+    if not is_soft_multi_fire(item.get("newsTitle") or item.get("title", "")):
+        score += 4
+    if item.get("ignitionTime"):
+        score += 3
+    if not is_vague_sigungu(item.get("sigungu", "")):
+        score += 2
+    if int(item.get("propertyDamageManwon", 0)) > 0:
+        score += 1
+    return score
+
+
+def collect_related_news(base, other):
+    main_url = base.get("newsUrl", "")
+    main_source = base.get("newsSource", "")
+    candidates = []
+
+    def add_cand(url, source, title=""):
+        if not url or url == main_url:
+            return
+        if is_roundup_article(title):
+            return
+        candidates.append({"url": url, "source": source or "언론사", "title": title or ""})
+
+    for src_item in (base, other):
+        if src_item.get("newsUrl") and src_item.get("newsUrl") != main_url:
+            add_cand(src_item.get("newsUrl"), src_item.get("newsSource"), src_item.get("newsTitle") or src_item.get("title", ""))
+        for rel in src_item.get("relatedNews", []):
+            if isinstance(rel, dict):
+                add_cand(rel.get("url"), rel.get("source"), rel.get("title", ""))
+
+    # 중복 URL 제거 및 가급적 다른 언론사 우선 최대 2건 선택
+    seen_urls = {main_url}
+    diff_source = []
+    same_source = []
+    for c in candidates:
+        if c["url"] in seen_urls:
+            continue
+        seen_urls.add(c["url"])
+        if c["source"] != main_source and not any(x["source"] == c["source"] for x in diff_source):
+            diff_source.append(c)
+        else:
+            same_source.append(c)
+
+    return (diff_source + same_source)[:2]
+
+
 def choose_better_incident(prev, curr):
-    # 구체 시각·구체 시군구·큰 피해 수치·상세 요약을 우선으로 병합
-    prev_has_time = bool(prev.get("ignitionTime"))
-    curr_has_time = bool(curr.get("ignitionTime"))
-    base = dict(curr if curr_has_time or not prev_has_time else prev)
-    other = dict(prev if base is not curr else curr)
+    if primary_score(curr) >= primary_score(prev):
+        base, other = dict(curr), dict(prev)
+    else:
+        base, other = dict(prev), dict(curr)
 
     if is_vague_sigungu(base.get("sigungu", "")) and not is_vague_sigungu(other.get("sigungu", "")):
         base["sigungu"] = other["sigungu"]
@@ -490,6 +619,8 @@ def choose_better_incident(prev, curr):
     )
     if len(other.get("summary", "")) > len(base.get("summary", "")):
         base["summary"] = other["summary"]
+
+    base["relatedNews"] = collect_related_news(base, other)
     return base
 
 
