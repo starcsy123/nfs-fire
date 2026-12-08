@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 11:18",
+  "updatedAt": "2026-12-08 12:54",
   "incidents": [
     {
       "id": "fire-20261207-paju",
@@ -36,7 +36,7 @@
       "newsSource": "동아일보"
     },
     {
-      "id": "fire-20261206-124",
+      "id": "fire-20261206-haenam",
       "sourceIdx": 124,
       "title": "해남서 축사 화재 잇따라…염소 350마리 폐사·건물 2동 전소",
       "sido": "전라남도",
@@ -53,7 +53,7 @@
       "newsSource": "연합뉴스"
     },
     {
-      "id": "fire-20261208-122",
+      "id": "fire-20261208-hanam",
       "sourceIdx": 122,
       "title": "경기 하남시 초이동서 차량 화재…인명피해 없어",
       "sido": "경기도",
@@ -64,7 +64,7 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 소실",
+      "propertyDamageText": "피해 내용 미상 (인명피해 없음)",
       "summary": "경기 하남시 덕풍동의 아파트 7층에서 새벽 시간대 불이 나 주민 2명이 경상을 입어 치료를 받았고 67명이 긴급 대피했습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SekJHQkM2OFUweGFVb2pOcWRRMUVlT25GYmJpRW1wRDViS0JtZnI4bHpObzV5T2dmMU1KTF9UUjhBaEFkRGVnTWN1Ym1jdGRwM0J5VVFYRnc3RTNLWE9kaDUtaHRPY0VvOFJGVU5B?oc=5",
       "newsSource": "국제뉴스"
@@ -87,42 +87,42 @@
       "newsSource": "중부일보"
     },
     {
-      "id": "fire-20261208-001",
-      "sourceIdx": 4,
+      "id": "fire-20261208-ulsan",
+      "sourceIdx": 8,
       "title": "울진 스쿠버 체험실습장서 불…인명피해 없어",
       "sido": "경상북도",
       "sigungu": "울진군 근남면",
       "ignitionTime": "2026-12-08T00:04:00+09:00",
       "ignitionDate": "2026-12-08",
-      "timeNote": "00:04경",
+      "timeNote": "오전 0시 4분께",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "실습장 건물 1동(79.33㎡) 전소",
+      "propertyDamageText": "실습장 79.33㎡ 소실",
       "summary": "경상북도 울진군 평해읍 일대의 주택과 창고에서 화재가 잇따라 발생하여 건물 3동이 전소되었으나 인명피해는 없음.",
       "newsUrl": "https://www.donga.com/news/Society/article/all/20261208/135159628/1",
       "newsSource": "동아일보"
     },
     {
-      "id": "fire-20261207-127",
-      "sourceIdx": 127,
-      "title": "마포구 주상복합 차량 화재…소방관 2명이 비상벨 듣고 진화",
+      "id": "fire-20261207-guro",
+      "sourceIdx": 47,
+      "title": "서울 구로구 아파트 지하주차장 차량 화재",
       "sido": "서울특별시",
-      "sigungu": "마포구",
+      "sigungu": "구로구",
       "ignitionTime": null,
       "ignitionDate": "2026-12-07",
-      "timeNote": "새벽 시간대",
+      "timeNote": "저녁 시간대",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 5,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 일부 소실",
+      "propertyDamageText": "차량 및 주차장 일부 그을림",
       "summary": "서울 구로구의 한 아파트 지하주차장 차량에서 불이 나 주민 125명이 대피하고 5명이 구조되었으며 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZjRKUzNCdll0d1FwdE40aldVdDRzaXI1QjhLdThINFowVUl3bG9DTU5pblJrb3FqcDJEdEcxZEk4LXlDNUpFZXVhaWVkYzhsLXI4d21pbHZMWHBUWjBmX9IBeEFVX3lxTFByZVZzWFJWQlJtWFpybnBJZnByMnN1ZWdBZHhLSVppRi1kMDAwaExyMGRHXzZpWmJTNHFyTkVFUUx0UTFjY1B5b3lkbzFiOGthLUY4QlA4ZktBRlVhaEdnNnRzd0hTSjh6Znd1aXFIc3VaODRaa0d2dQ?oc=5",
-      "newsSource": "뉴시스"
+      "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRVHNvVU12U3pXbkNOWV9ES2hHbjdSZmlXQ3h4a2NkeGFnY2JtSFFSa3BEcWM1TEVYMjlPTU5xQnFuZmJy?oc=5",
+      "newsSource": "FPN-소방방재신문"
     },
     {
-      "id": "fire-20261206-145",
-      "sourceIdx": 145,
+      "id": "fire-20261206-busan",
+      "sourceIdx": 142,
       "title": "주말 부산 아파트 화재…욕실서 심정지 상태로 구조된 50대 끝내 숨져",
       "sido": "부산광역시",
       "sigungu": "부산진구",
@@ -132,13 +132,13 @@
       "deaths": 1,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 내부 일부 소실",
+      "propertyDamageText": "인명피해 사망 1명",
       "summary": "부산 부산진구의 한 아파트에서 화재가 발생해 주민 1명이 심정지 상태로 발견되어 병원으로 이송되었다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQjIzR1RJTE9OZEdMQXplSnFuSVNBeURIcklGMW5KdlRUM1V5Z1hoX1pMWEl5c2tSMGZWQ0RrdUlBZk5sbFUyaFd3a2U4ejF1?oc=5",
       "newsSource": "문화일보"
     },
     {
-      "id": "fire-20261207-sejong-apt",
+      "id": "fire_20261207_15",
       "sourceIdx": 118,
       "title": "세종 조치원 아파트 보조배터리 화재",
       "sido": "세종특별자치시",
@@ -149,31 +149,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "관리소 직원 진화로 큰 피해 막음",
       "summary": "세종시 조치원읍 아파트에서 보조배터리로 인한 화재가 발생했으나 관리사무소 직원의 신속한 대응으로 큰 피해를 막았습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jOGZSaF9yT2JyNXZaNXQyUDRsYVpSdWI5cUpLbl82WUpoVGJZTUZXX0diRFVRWlVOUDRCamQ0S0NvQ2NwdVRNUlhNTVE5NlJfQU5J?oc=5",
       "newsSource": "대전인터넷신문"
     },
     {
-      "id": "fire-20261207-donghae-suv",
-      "sourceIdx": 116,
+      "id": "fire_20261207_14",
+      "sourceIdx": 117,
       "title": "동해 SUV 차량 화재",
       "sido": "강원특별자치도",
       "sigungu": "동해시",
       "ignitionTime": null,
       "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
+      "timeNote": "오후 시간대",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2500,
-      "propertyDamageText": "2,500만 원 재산 피해",
+      "propertyDamageText": "2500만원 재산 피해",
       "summary": "강원 동해시 천곡동의 한 주차장에 세워져 있던 SUV 차량에서 불이 나 출동한 소방대에 의해 30여 분 만에 진화되었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERjZIT0d4ZFNnTllnQ2dFSmZybDBnVjNvTlJ1NzlDWnJYMWxTZlVyT1NuT01YdXN1R1ZzMWZsSC0tNWZiQnE5Mm95cldlU1kyckFmeWlCdlhORldrV2RiaNIBeEFVX3lxTE1MdXRTQmYxWG9pazhYeGFOOHNxbHpBa0NObDR3QkZqRkZDemNXWktraXBlZVVwMUtSUWhlSlVHNGtmV0Y1UU5ReWVwR18wWjZDbDR5amFDNUdwODNNYlJaSUNnVllCLVhSaTJKNy1RZ3hSUnhIOWM5LQ?oc=5",
       "newsSource": "뉴시스"
     },
     {
-      "id": "fire-20261207-155",
-      "sourceIdx": 155,
+      "id": "fire-20261207-jeju",
+      "sourceIdx": 159,
       "title": "제주 한림읍 농기구수리점 화재…인명피해 없어",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
@@ -183,8 +183,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "농기구수리점 시설 일부 소실",
-      "summary": "제주 제주시 한림읍의 한 농기구수리점에서 화재가 발생했으나 인명피해 없이 진화됨.",
+      "propertyDamageText": "농기구수리점 소실 (인명피해 없음)",
+      "summary": "제주 제주시 한림읍의 한 농기구수리점에서 화재가 발생했으나 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sVF9zMFpKa0JkZlhzRFVkTU9YTllPOFdCM3o2REI2d2hHVHRURzUwNEtld1dYWkotM2ItVk1McDg5VzhjQkkzODBKaUZDOUdhOUhiMzhaMnpZaFl2OWc3bm1QSVVBZTg?oc=5",
       "newsSource": "제민일보"
     },
@@ -240,7 +240,7 @@
       "newsSource": "KBS 뉴스"
     },
     {
-      "id": "fire-20261207-dalseong-warehouse",
+      "id": "fire_20261207_06",
       "sourceIdx": 86,
       "title": "대구 달성군 창고 화재",
       "sido": "대구광역시",
@@ -251,7 +251,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상",
       "summary": "대구 달성군의 한 창고에서 화재가 발생해 소방당국이 진화 작업을 벌였으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qeHY1X2UxVy1kM0ZSbFBhZllhS19Pc253c1o5ZWxzbHl6cm1UUGMwZ01HX3NHeU9fY0JMUnI2b0xHNkhD?oc=5",
       "newsSource": "FPN-소방방재신문"
@@ -274,8 +274,8 @@
       "newsSource": "연합뉴스TV"
     },
     {
-      "id": "fire-20261207-icheon-shop",
-      "sourceIdx": 103,
+      "id": "fire_20261207_12",
+      "sourceIdx": 104,
       "title": "경기 이천시 상가주택 오토바이 수리점 화재",
       "sido": "경기도",
       "sigungu": "이천시",
@@ -285,7 +285,7 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상",
       "summary": "경기 이천시의 한 아파트에서 화재가 발생했으나 소방대에 의해 진화되었으며 인명피해는 없는 것으로 확인되었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HQ05FTmpUVDNDLWV2dUJjeUZCZDIwbGJpYVBoQ2dKd3hLY0hwajZaWFc5dGI1SzEyMVRRdGNrLVFuOWtDdmc?oc=5",
       "newsSource": "FPN-소방방재신문"
@@ -339,23 +339,6 @@
       "propertyDamageText": "상가건물 전소",
       "summary": "7일 오후 8시 58분께 용인시 기흥구 언남동의 2층 상가건물 1층 철물점에서 불이 나 소방 당국이 대응 1단계를 발령하고 진화 작업을 벌였다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261207166400061",
-      "newsSource": "연합뉴스"
-    },
-    {
-      "id": "fire_20261206_해남축사",
-      "sourceIdx": 122,
-      "title": "해남서 축사 화재 잇따라…염소 350마리 폐사·건물 2동 전소",
-      "sido": "전라남도",
-      "sigungu": "해남군",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-06",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 2동 전소, 염소 350마리 폐사",
-      "summary": "해남군 일대 축사에서 화재가 잇따라 발생해 축사 건물 2동이 전소하고 염소 350여 마리가 폐사했습니다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSSEpvWUNKWFNEZTdIRWtfdUVMNjBfNmRjN05aRWdyc1FudF9icVZCRjd1c19tS3FuT195akNsZGVoZVJFNUJzcTRwQ0x3MThZUy1Kd1BKLTIwanU5eUp2UtIBYEFVX3lxTFBSSEpvWUNKWFNEZTdIRWtfdUVMNjBfNmRjN05aRWdyc1FudF9icVZCRjd1c19tS3FuT195akNsZGVoZVJFNUJzcTRwQ0x3MThZUy1Kd1BKLTIwanU5eUp2Ug?oc=5",
       "newsSource": "연합뉴스"
     },
     {
@@ -461,20 +444,20 @@
       "newsSource": "YTN"
     },
     {
-      "id": "fire-20261207-ansan-villa",
-      "sourceIdx": 104,
-      "title": "경기 안산시 빌라 화재",
+      "id": "fire_20261207_08",
+      "sourceIdx": 90,
+      "title": "경기 군포시 플라스틱 사출공장 화재",
       "sido": "경기도",
-      "sigungu": "안산시",
+      "sigungu": "군포시",
       "ignitionTime": null,
       "ignitionDate": "2026-12-07",
       "timeNote": "시각 미상",
       "deaths": 0,
       "injuries": 38,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상, 38명 대피",
       "summary": "경기 군포시의 플라스틱 사출공장 지하 2층에서 불이 나 38명이 대피하고 인명피해는 발생하지 않음.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BeVlVVUxUQmdnMVZuN3lZOGgyVXZmcWw5LUFLd0Frc0FoZWJpSHBaYnBMSU03bDh4VGp6UFlDNzNZMmNqU2c?oc=5",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9yRUFMMW4xMjdPY19VWXlNT09SQzRueUozRThVeTVEaGJWdHF3VGZqZWRLX0FlUWlFdHFfdzV1RF81bE1SelE?oc=5",
       "newsSource": "FPN-소방방재신문"
     },
     {
@@ -495,25 +478,8 @@
       "newsSource": "뉴스1"
     },
     {
-      "id": "fire_20261207_126",
-      "sourceIdx": 126,
-      "title": "마포구 주상복합 차량 화재",
-      "sido": "서울특별시",
-      "sigungu": "마포구",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
-      "summary": "서울 마포구 주상복합 주차장에서 차량 화재가 발생했으나 비상벨을 들은 비번 소방관 2명이 초기 진화함.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZjRKUzNCdll0d1FwdE40aldVdDRzaXI1QjhLdThINFowVUl3bG9DTU5pblJrb3FqcDJEdEcxZEk4LXlDNUpFZXVhaWVkYzhsLXI4d21pbHZMWHBUWjBmX9IBeEFVX3lxTFByZVZzWFJWQlJtWFpybnBJZnByMnN1ZWdBZHhLSVppRi1kMDAwaExyMGRHXzZpWmJTNHFyTkVFUUx0UTFjY1B5b3lkbzFiOGthLUY4QlA4ZktBRlVhaEdnNnRzd0hTSjh6Znd1aXFIc3VaODRaa0d2dQ?oc=5",
-      "newsSource": "뉴시스"
-    },
-    {
-      "id": "fire-20261207-osan-parking",
-      "sourceIdx": 64,
+      "id": "fire_20261207_02",
+      "sourceIdx": 65,
       "title": "경기 오산시 휴게소 주차장 차량 화재",
       "sido": "경기도",
       "sigungu": "오산시",
@@ -529,8 +495,8 @@
       "newsSource": "FPN-소방방재신문"
     },
     {
-      "id": "fire-20261207-seongju-factory",
-      "sourceIdx": 83,
+      "id": "fire_20261207_05",
+      "sourceIdx": 81,
       "title": "성주군 선남면 플라스틱 공장 화재",
       "sido": "경상북도",
       "sigungu": "성주군 선남면",
@@ -540,10 +506,27 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6870,
-      "propertyDamageText": "6천870여만 원 피해",
+      "propertyDamageText": "6천870여만원 피해",
       "summary": "경북 성주군 선남면의 플라스틱 공장에서 화재가 발생해 약 6,870만 원의 재산 피해가 발생함.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Sc0h5N0ZwN3ZrMG9qOFQ2Y2RKM2V1QU1MREp5a0pUN1I5MFhqRDRuOS04Z0dQZ2FVR3FVY214eDVHbmhfM0pIWXFDU2pDcnFxd3Bhbm9EWQ?oc=5",
       "newsSource": "성주신문"
+    },
+    {
+      "id": "fire_20261207_13",
+      "sourceIdx": 107,
+      "title": "경기 안산시 빌라 화재",
+      "sido": "경기도",
+      "sigungu": "안산시",
+      "ignitionTime": null,
+      "ignitionDate": "2026-12-07",
+      "timeNote": "시각 미상",
+      "deaths": 0,
+      "injuries": 6,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 미상",
+      "summary": "경기 안산시 빌라 1층에서 불이 나 6명이 연기를 흡입함.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BeVlVVUxUQmdnMVZuN3lZOGgyVXZmcWw5LUFLd0Frc0FoZWJpSHBaYnBMSU03bDh4VGp6UFlDNzNZMmNqU2c?oc=5",
+      "newsSource": "FPN-소방방재신문"
     }
   ]
 }
