@@ -1,1 +1,347 @@
-{"updatedAt": "", "incidents": []}
+{
+  "updatedAt": "2026-12-08 18:05",
+  "incidents": [
+    {
+      "id": "fire-2026-12-08-wonju",
+      "sourceIdx": 4,
+      "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
+      "sido": "강원특별자치도",
+      "sigungu": "원주시 단구동",
+      "ignitionTime": "2026-12-08T10:05:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 2,
+      "propertyDamageManwon": 800,
+      "propertyDamageText": "소방서 추산 800여 만원",
+      "summary": "원주시 단구동 음식점 주방에서 불이 나 60대 여성 2명이 부상을 입고 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
+      "newsSource": "뉴시스",
+      "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-08-hwaseong",
+      "sourceIdx": 6,
+      "title": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
+      "sido": "경기도",
+      "sigungu": "화성시 만세구",
+      "ignitionTime": "2026-12-08T11:20:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "주택 화재 및 진화 작업 중 소방대원 부상",
+      "summary": "화성시 3층 주택 건물에서 화재가 발생해 진화 작업 중 소방관 1명이 부상을 입었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900227",
+      "newsSource": "뉴시스",
+      "newsTitle": "화성 3층 주택 화재…진화 중 소방관 1명 추락 부상",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyamlxWjlGQURWREozSzExY1ZoNE5SRzlQMTRQM2NkX3NqVnl4U2RrZTlhYV9HbzdRVkdrNEhtUTNKLTNFalk5a2s1WEwycFdFX3ZxZmgxMmM3NkE?oc=5",
+          "source": "KBS 뉴스",
+          "title": "화성시 3층 주택서 화재…1명 부상 - KBS 뉴스"
+        },
+        {
+          "url": "https://www.chosun.com/national/national_general/2026/12/08/F7VMFUMA3FFMHDIJEU7DDAFXCE/",
+          "source": "조선일보",
+          "title": "화성 주택서 화재 발생…진화 작업 중 소방대원 추락 부상 - 조선일보"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-12-08-yongin",
+      "sourceIdx": 20,
+      "title": "용인 기흥구 상가건물 화재 7시간 만에 완진…인명피해 없어",
+      "sido": "경기도",
+      "sigungu": "용인시 기흥구 언남동",
+      "ignitionTime": "2026-12-07T20:58:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "상가건물 화재 (7시간 만에 완진)",
+      "summary": "용인시 기흥구 언남동의 2층짜리 근린생활시설에서 불이 나 7시간여 만에 진화되었으며 건물 1동이 전소되었습니다.",
+      "newsUrl": "https://www.segye.com/newsView/20261208505736",
+      "newsSource": "세계일보",
+      "newsTitle": "용인 기흥구 상가건물 화재 7시간 만에 완진…인명피해 없어 - 세계일보",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.kyeonggi.com/article/20261208580014",
+          "source": "경기일보",
+          "title": "용인 철물점 화재 7시간여 만에 완진…1개동 전소 - 경기일보"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261208014400061",
+          "source": "연합뉴스",
+          "title": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어 - 연합뉴스"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-12-07-yeosu",
+      "sourceIdx": 33,
+      "title": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어",
+      "sido": "전남광주",
+      "sigungu": "여수시 오천동",
+      "ignitionTime": "2026-12-07T19:28:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "2052㎡ 규모 건물 1동 전소",
+      "summary": "여수시 오천동의 리모델링 공사 중이던 식품가공 공장에서 불이 나 1개 동이 전소되었습니다.",
+      "newsUrl": "https://www.fpn119.co.kr/260561",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/amp/view/PYH20261207050700054",
+          "source": "연합뉴스",
+          "title": "여수 공장화재 진화 중인 소방 당국 - 연합뉴스"
+        },
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207104034FK2",
+          "source": "연합뉴스TV",
+          "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-12-08-icheon",
+      "sourceIdx": 28,
+      "title": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소",
+      "sido": "경기도",
+      "sigungu": "이천시 갈산동",
+      "ignitionTime": "2026-12-08T05:55:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "연면적 467㎡ 철골조 건물 1개 동 전소 및 기계류 소실 (금액 미상)",
+      "summary": "이천시 갈산동의 사료제조 공장에서 불이 나 건물 1개 동이 전소되고 내부 기계류 등이 소실되었습니다.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261208580022",
+      "newsSource": "경기일보",
+      "newsTitle": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소 - 경기일보",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261208_seodaemun",
+      "sourceIdx": 116,
+      "title": "서울 서대문구 단독주택 화재로 60대 남성 숨져",
+      "sido": "서울특별시",
+      "sigungu": "서대문구 홍은동",
+      "ignitionTime": null,
+      "ignitionDate": "2026-12-08",
+      "timeNote": "새벽 시간대",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "단독주택 화재 및 인명피해(사망 1명)",
+      "summary": "서울 서대문구 홍은동의 한 단독주택에서 불이 나서 60대 남성 1명이 숨졌다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWMwVmRKT0s3aGtDaHE5S1FET1paTW4wU2toVmRMdElwZ3dSSk5RQ0ZSVjk2eWVYOUU0ajY3MFdYZTU2cWlSV0NqaEZtRWozc3h0aVBGelItWm9GQWJGaXFObER0emYwT2ZneGFhVXFSY1ZZU1EzcERDRVlVNHYxYU9mcUF1UQ?oc=5",
+      "newsSource": "news.sbs.co.kr",
+      "newsTitle": "서울 서대문구 단독주택 화재로 60대 남성 숨져 - news.sbs.co.kr",
+      "timeVerified": false,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTFFOd21xazRTcGp4SE1wbVYxNlpQV3FrWWk5RmNNSEZVWU9qYXB6bmhScHJuSVF3dU1tY2VvRUU1QXc4WUdFRXpDUHlTSHQxV2JoamxVbmxwSnNzeUhFa3ROcUlnV195ZDZ4SnRB?oc=5",
+          "source": "OBS경인TV",
+          "title": "서울 홍은동 단독주택 화재…60대 남성 1명 숨져 - OBS경인TV"
+        }
+      ]
+    },
+    {
+      "id": "fire-20261205-127",
+      "sourceIdx": 127,
+      "title": "익산서 주차된 전기차 화재…“배터리 열폭주 추정”",
+      "sido": "전북특별자치도",
+      "sigungu": "익산시 신동",
+      "ignitionTime": null,
+      "ignitionDate": "2026-12-05",
+      "timeNote": "밤 시간대",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "전기차 배터리 열폭주 추정 화재",
+      "summary": "전북 익산시 신동 주택가에 주차된 전기차에서 배터리 열폭주로 추정되는 화재가 발생했다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SWJ1WlEzRi15VHhuR1A1N2Z4SW56WFZHTV9McWVrVlcyU3BJSFlxTFlrcmZjYnJ1VS14aFYtZXdSa1NWaTZ4MDNsWDVQMWtMenJQVjdzMlRuMGc?oc=5",
+      "newsSource": "KBS 뉴스",
+      "newsTitle": "익산서 주차된 전기차 화재…“배터리 열폭주 추정” - KBS 뉴스",
+      "timeVerified": false,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VR1FDWldYaFNhRnotZEZMNHNxbnNGSk9GRXlmdUFtWDUya05WVzl1cDU0cG4wSXpCMFNGTVJpMGViSHcwTzQ0aHJWeVdJbHZiM1pON080c2Y2ZlBjNzNzNmNITGQ3NXlRX2NrVHZQcllMUQ?oc=5",
+          "source": "익산열린신문",
+          "title": "익산시 신동 주택가 주차 전기차 화재 - 익산열린신문"
+        }
+      ]
+    },
+    {
+      "id": "fire-20261206-125",
+      "sourceIdx": 125,
+      "title": "해남 염소 축사 화재…350마리 폐사",
+      "sido": "전라남도",
+      "sigungu": "해남군",
+      "ignitionTime": "2026-12-05T23:19:00+09:00",
+      "ignitionDate": "2026-12-05",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "염소 350마리 폐사, 축사 2동 전소",
+      "summary": "전남 해남군의 염소 축사에서 불이 나 염소 350마리가 폐사하고 축사 건물 2동이 전소됐다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xRGhoSkVGY1Nnb2JzVnFrdlhQVTZFOW5Zci14Qnl3WkpiMFUyZXRXMHV5LUpLX0MyVE5IUTltS0hwcXZJaUJDT0dUenNJWnlSc0oxeXN1MmxHbnfSAWBBVV95cUxNQjJ0WVRMSjNrQzYtYVpfUUp2UW42VFVXM0ltdFVBemR4OTk0MzlBMnV2eGZ4SC1fQzh4SFF2b2ZtLXNSQlNwVzNzdmhONjBad1FXMDRrYmRCLU5yek5nY2U?oc=5",
+      "newsSource": "연합뉴스",
+      "newsTitle": "해남 염소 축사 화재…350마리 폐사 - 연합뉴스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYXpUU3FMLVJvaXQzR1ozN2EzbGtpdUxQNlBiQ3ZlenlBNWRENUNLQ0dPM1FJNWlpRDBpUU9ROVNNMGFRZkp2dzliWElVMXdScm1hWHgtcWJzY3c?oc=5",
+          "source": "KBS 뉴스",
+          "title": "해남에서 축사 화재 잇따라…돼지·염소 등 폐사 - KBS 뉴스"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40YlUyaURSVXFfbHhqYXZfb1VJWllobHhtUHQxVGJYajJNRnVfeUlMYlVtcGd0UkxGTDUtVUZrWHNEcnAtT2F1Wlk5MWRvaXhvTjVqUDBFOFM4Z3PSAWBBVV95cUxQUkhKb1lDSlhTRGU3SEVrX3VFTDYwXzZkYzdOWkVncnNRbnRfYnFWQkY3dXNfbUtxbk9feWpDbGRlaGVSRTVCc3E0cENMdzE4WVMtSndQSi0yMGp1OXlKdlI?oc=5",
+          "source": "연합뉴스",
+          "title": "해남서 축사 화재 잇따라…염소 350마리 폐사·건물 2동 전소(종합) - 연합뉴스"
+        }
+      ]
+    },
+    {
+      "id": "fire-20261206-164",
+      "sourceIdx": 164,
+      "title": "울진 평해읍서 주택·창고 화재 잇따라...인명피해 없어",
+      "sido": "경상북도",
+      "sigungu": "울진군 평해읍",
+      "ignitionTime": "2026-12-07T09:22:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "목조 주택 1동 전소, 컨테이너 1동 및 냉동창고 1동 전소",
+      "summary": "경북 울진군 평해읍 일대에서 주택과 냉동창고 화재가 잇따라 발생해 주택과 창고 등이 전소됐다.",
+      "newsUrl": "https://www.newspim.com/news/view/20261207000190",
+      "newsSource": "뉴스핌",
+      "newsTitle": "울진 평해읍서 주택·창고 화재 잇따라...인명피해 없어 - 뉴스핌",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261207-144",
+      "sourceIdx": 144,
+      "title": "부산 부산진구 아파트 화재… 1명 심정지",
+      "sido": "부산광역시",
+      "sigungu": "부산진구",
+      "ignitionTime": "2026-12-07T10:39:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "1명 심정지 상태로 병원 이송",
+      "summary": "부산 부산진구의 한 아파트에서 화재가 발생해 거주자 1명이 심정지 상태로 병원에 이송됐다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5TNHNRUlcyWWhzRWJLdjRSNGNwTlN6SElraXZwWmcwa2ZKbUZ4aVZJcmhNM1JhMFpPay1ISGpBN0k4QUJzQWc?oc=5",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "부산 부산진구 아파트 화재… 1명 심정지 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261207-128",
+      "sourceIdx": 128,
+      "title": "경기 오산시 휴게소 주차장 차량 화재… 1대 전소, 인명피해 없어",
+      "sido": "경기도",
+      "sigungu": "오산시",
+      "ignitionTime": "2026-12-07T19:24:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "차량 1대 전소",
+      "summary": "경기 오산시 휴게소 주차장에 주차되어 있던 차량에 불이 나 차량 1대가 전소됐다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02blc0S04wWGpzUWRybkZFUlNGa3k5LTVpSE11SkJiQWpvUkVlT2xKS0pvZEZDWmpydVR1NkJxRXdEbmU0blE?oc=5",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "경기 오산시 휴게소 주차장 차량 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261207-129",
+      "sourceIdx": 129,
+      "title": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조",
+      "sido": "서울특별시",
+      "sigungu": "구로구",
+      "ignitionTime": "2026-12-07T19:26:00+09:00",
+      "ignitionDate": "2026-12-07",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "지하주차장 차량 화재, 주민 125명 대피",
+      "summary": "서울 구로구 아파트 지하주차장에 있던 차량에서 불이 나 주민 125명이 대피하고 5명이 구조됐다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRVHNvVU12U3pXbkNOWV9ES2hHbjdSZmlXQ3h4a2NkeGFnY2JtSFFSa3BEcWM1TEVYMjlPTU5xQnFuZmJy?oc=5",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261208-148",
+      "sourceIdx": 148,
+      "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져",
+      "sido": "경상북도",
+      "sigungu": "울진군 근남면",
+      "ignitionTime": "2026-12-08T00:04:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "스킨스쿠버 체험장 건물 피해",
+      "summary": "경북 울진군 근남면의 스쿠버 체험실습장에서 화재가 발생해 소방당국에 의해 1시간여 만에 진화됐다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MHdNcHl4SkVjM0F1Z1AyVFdsanFNSVlpYU1iLVNNcUhUUzZGZUwzeW9NTWhDTXBDcFBsTXNNRjNzVlRHUVlzZ2VPV0U?oc=5",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZkxsY1NNYlFMckg0S1dxVVJZTlZiMmF1TUVxS1NZX09jcmJNMlhCQUtIYmpJam44TWx6VzRiZ3hKT0NMeVRiZ1QxSEo0a3pVU1BvbUpCdGNYdjdUcGhsa2dB?oc=5",
+          "source": "매일신문",
+          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
+        }
+      ]
+    },
+    {
+      "id": "fire-20261208-157",
+      "sourceIdx": 157,
+      "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
+      "sido": "충청북도",
+      "sigungu": "음성군",
+      "ignitionTime": "2026-12-08T08:47:00+09:00",
+      "ignitionDate": "2026-12-08",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "작업자 1명 사망",
+      "summary": "충북 음성군의 사무실 신축 공사현장에서 불이 나 현장에 있던 작업자 1명이 숨졌다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYjRBVEpadjhISWQtSlhnNEpaWi1ibGEtT0FZVGl5cl91T09nY2R1M2hFLVd3Z1AwU1YxSnc1dXotVEk5VVVnWXRYVm5hSWVOUGhfRVlOOELSAWhBVV95cUxPR1JBOHIwVVhQbFdHOWVEbTNPU0dTTDRxYU9sVFdrRFpNQ3VpcVhmSUU1NW45anVBR0pJSEo2bUlNeHEyRWd2TzJNRFRWdV9OMWhJWEpWb2tkNDlPQ2JPRGljTXp2ZFVuOA?oc=5",
+      "newsSource": "매일안전신문",
+      "newsTitle": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망 - 매일안전신문",
+      "timeVerified": true,
+      "relatedNews": []
+    }
+  ]
+}
