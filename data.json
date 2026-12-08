@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08 08:49",
+  "updatedAt": "2026-12-08 09:55",
   "incidents": [
     {
       "id": "fire-20261207-paju",
@@ -36,14 +36,14 @@
       "newsSource": "동아일보"
     },
     {
-      "id": "fire-20261207-yeosu-factory",
-      "sourceIdx": 76,
+      "id": "fire_20261207_yeosu_factory",
+      "sourceIdx": 81,
       "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계",
       "sido": "전라남도",
       "sigungu": "여수시 오천동",
       "ignitionTime": null,
       "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
+      "timeNote": "오전 시간대 (초진 1시간 20분 소요)",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
@@ -53,8 +53,8 @@
       "newsSource": "연합뉴스TV"
     },
     {
-      "id": "fire-20261207-hanam-apt",
-      "sourceIdx": 101,
+      "id": "fire_20261207_hanam_apt",
+      "sourceIdx": 107,
       "title": "하남 덕풍동 아파트 7층서 화재… 주민 67명 대피",
       "sido": "경기도",
       "sigungu": "하남시 덕풍동",
@@ -62,9 +62,9 @@
       "ignitionDate": "2026-12-07",
       "timeNote": "오전 시간대",
       "deaths": 0,
-      "injuries": 2,
+      "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상 (주민 67명 대피)",
+      "propertyDamageText": "피해 미상",
       "summary": "경기 하남시 덕풍동의 아파트 7층에서 새벽 시간대 불이 나 주민 2명이 경상을 입어 치료를 받았고 67명이 긴급 대피했습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81SHRvV24xNElnSlRMMHpxSTdmdkRvUGViM1RIeDk5LWs2WmVqajZFZk5HeVZQaDVwUUkyUVhaZ2huOWJMTS1BSkJxV250ZV9WSVE?oc=5",
       "newsSource": "경인일보"
@@ -87,8 +87,8 @@
       "newsSource": "중부일보"
     },
     {
-      "id": "uljin-scuba-fire-20261208",
-      "sourceIdx": 10,
+      "id": "fire_20261208_uljin",
+      "sourceIdx": 7,
       "title": "울진 스쿠버 체험실습장서 불…인명피해 없어",
       "sido": "경상북도",
       "sigungu": "울진군 근남면 진복리",
@@ -138,8 +138,8 @@
       "newsSource": "FPN-소방방재신문"
     },
     {
-      "id": "fire-20261207-010",
-      "sourceIdx": 106,
+      "id": "fire_20261207_sejong_battery",
+      "sourceIdx": 115,
       "title": "세종 조치원 아파트 보조배터리 화재…관리소 직원이 큰 피해 막아",
       "sido": "세종특별자치시",
       "sigungu": "조치원읍",
@@ -149,14 +149,14 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 미상",
+      "propertyDamageText": "피해 미상",
       "summary": "세종시 조치원읍 아파트에서 보조배터리로 인한 화재가 발생했으나 관리사무소 직원의 신속한 대응으로 큰 피해를 막았습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jOGZSaF9yT2JyNXZaNXQyUDRsYVpSdWI5cUpLbl82WUpoVGJZTUZXX0diRFVRWlVOUDRCamQ0S0NvQ2NwdVRNUlhNTVE5NlJfQU5J?oc=5",
       "newsSource": "대전인터넷신문"
     },
     {
-      "id": "fire-20261207-donghae-suv",
-      "sourceIdx": 113,
+      "id": "fire_20261207_donghae_suv",
+      "sourceIdx": 114,
       "title": "동해서 SUV차량 화재…2500만원 재산 피해",
       "sido": "강원특별자치도",
       "sigungu": "동해시",
@@ -166,15 +166,15 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2500,
-      "propertyDamageText": "2,500만원",
+      "propertyDamageText": "2500만원 재산 피해",
       "summary": "강원 동해시 천곡동의 한 주차장에 세워져 있던 SUV 차량에서 불이 나 출동한 소방대에 의해 30여 분 만에 진화되었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERjZIT0d4ZFNnTllnQ2dFSmZybDBnVjNvTlJ1NzlDWnJYMWxTZlVyT1NuT01YdXN1R1ZzMWZsSC0tNWZiQnE5Mm95cldlU1kyckFmeWlCdlhORldrV2RiaNIBeEFVX3lxTE1MdXRTQmYxWG9pazhYeGFOOHNxbHpBa0NObDR3QkZqRkZDemNXWktraXBlZVVwMUtSUWhlSlVHNGtmV0Y1UU5ReWVwR18wWjZDbDR5amFDNUdwODNNYlJaSUNnVllCLVhSaTJKNy1RZ3hSUnhIOWM5LQ?oc=5",
       "newsSource": "뉴시스"
     },
     {
-      "id": "fire_20261207_제주농기구수리점",
-      "sourceIdx": 156,
-      "title": "제주 한림읍 농기구수리점 화재…인명피해 없어",
+      "id": "fire_20261207_161",
+      "sourceIdx": 161,
+      "title": "제주 한림읍 농기구수리점 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
       "ignitionTime": null,
@@ -183,7 +183,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음",
+      "propertyDamageText": "미상",
       "summary": "제주 제주시 한림읍의 한 농기구수리점에서 화재가 발생했으나 인명피해 없이 진화됨.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sVF9zMFpKa0JkZlhzRFVkTU9YTllPOFdCM3o2REI2d2hHVHRURzUwNEtld1dYWkotM2ItVk1McDg5VzhjQkkzODBKaUZDOUdhOUhiMzhaMnpZaFl2OWc3bm1QSVVBZTg?oc=5",
       "newsSource": "제민일보"
@@ -206,8 +206,8 @@
       "newsSource": "충남일보"
     },
     {
-      "id": "fire-20261207-jongno-officetel",
-      "sourceIdx": 65,
+      "id": "fire_20261207_jongno_officetel",
+      "sourceIdx": 67,
       "title": "종로소방서, 숭인동 오피스텔 화재 신속 진압… 인명피해 없어",
       "sido": "서울특별시",
       "sigungu": "종로구 숭인동",
@@ -217,7 +217,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상",
       "summary": "서울 종로구 숭인동의 한 오피스텔에서 화재가 발생했으나 출동한 소방대에 의해 신속히 진압되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE03MzVVRWI5bWFKMmFyTVZ3d3J1dDZoeF81ZXNsU0hSeHRzakxlZVVuMWJQa0JEcFdNdnFMbExPS3lyeWlwLXc?oc=5",
       "newsSource": "FPN-소방방재신문"
@@ -240,8 +240,8 @@
       "newsSource": "KBS 뉴스"
     },
     {
-      "id": "fire-20261207-dalseong-warehouse",
-      "sourceIdx": 83,
+      "id": "fire_20261207_daegu_storage",
+      "sourceIdx": 85,
       "title": "대구 달성군 창고 화재… 인명피해 없어",
       "sido": "대구광역시",
       "sigungu": "달성군",
@@ -251,7 +251,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상",
       "summary": "대구 달성군의 한 창고에서 화재가 발생해 소방당국이 진화 작업을 벌였으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qeHY1X2UxVy1kM0ZSbFBhZllhS19Pc253c1o5ZWxzbHl6cm1UUGMwZ01HX3NHeU9fY0JMUnI2b0xHNkhD?oc=5",
       "newsSource": "FPN-소방방재신문"
@@ -274,8 +274,8 @@
       "newsSource": "연합뉴스TV"
     },
     {
-      "id": "fire-20261207-icheon-shop",
-      "sourceIdx": 99,
+      "id": "fire_20261207_icheon_motorcycle",
+      "sourceIdx": 103,
       "title": "경기 이천시 상가주택 1층 오토바이 수리점서 불… 2명 2도 화상",
       "sido": "경기도",
       "sigungu": "이천시",
@@ -285,7 +285,7 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "미상",
+      "propertyDamageText": "피해 미상",
       "summary": "경기 이천시의 한 아파트에서 화재가 발생했으나 소방대에 의해 진화되었으며 인명피해는 없는 것으로 확인되었습니다.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HQ05FTmpUVDNDLWV2dUJjeUZCZDIwbGJpYVBoQ2dKd3hLY0hwajZaWFc5dGI1SzEyMVRRdGNrLVFuOWtDdmc?oc=5",
       "newsSource": "FPN-소방방재신문"
@@ -325,20 +325,20 @@
       "newsSource": "연합뉴스TV"
     },
     {
-      "id": "yongin-sangga-fire-20261207",
-      "sourceIdx": 0,
-      "title": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어",
+      "id": "fire_20261207_yongin",
+      "sourceIdx": 1,
+      "title": "용인 기흥구 2층짜리 상가건물서 불…대응 1단계 발령 진화 중",
       "sido": "경기도",
       "sigungu": "용인시 기흥구 언남동",
       "ignitionTime": "2026-12-07T20:58:00+09:00",
       "ignitionDate": "2026-12-07",
-      "timeNote": "전날 오후 8시 58분",
+      "timeNote": "오후 8시 58분께",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가건물 1개동 전소",
+      "propertyDamageText": "상가건물 전소",
       "summary": "7일 오후 8시 58분께 용인시 기흥구 언남동의 2층 상가건물 1층 철물점에서 불이 나 소방 당국이 대응 1단계를 발령하고 진화 작업을 벌였다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261208014400061",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261207166400061",
       "newsSource": "연합뉴스"
     },
     {
@@ -427,8 +427,8 @@
       "newsSource": "MBC 뉴스"
     },
     {
-      "id": "seodaemun-house-fire-20261207",
-      "sourceIdx": 5,
+      "id": "fire_20261207_seodaemun",
+      "sourceIdx": 4,
       "title": "서울 서대문구 단독주택 화재로 60대 남성 숨져",
       "sido": "서울특별시",
       "sigungu": "서대문구 홍은동",
@@ -495,9 +495,9 @@
       "newsSource": "뉴스1"
     },
     {
-      "id": "fire_20261207_마포구차량",
-      "sourceIdx": 125,
-      "title": "마포구 주상복합 차량 화재…소방관 2명이 비상벨 듣고 진화",
+      "id": "fire_20261207_126",
+      "sourceIdx": 126,
+      "title": "마포구 주상복합 차량 화재",
       "sido": "서울특별시",
       "sigungu": "마포구",
       "ignitionTime": null,
