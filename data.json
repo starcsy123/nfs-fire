@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 15:32",
+  "updatedAt": "2026-12-09 17:59",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -496,8 +496,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261208_21",
-      "sourceIdx": 21,
+      "id": "fire_20261208_2052_yeosu",
+      "sourceIdx": 20,
       "title": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진",
       "sido": "전라남도",
       "sigungu": "여수시 주삼동",
@@ -507,8 +507,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화학공정 실증 건물 1개 동 소실",
-      "summary": "전남 여수시 주삼동의 한 화학연구소에서 건조 설비 무인 가동 중 불이 나 건물 1개 동이 소실되었습니다.",
+      "propertyDamageText": "화학 공정 실증 건물 1개 동 소실",
+      "summary": "전남 여수시 주삼동의 한 화학연구소에서 무인 상태의 건조 설비가 장시간 가동되다 화재가 발생해 건물 1개 동이 불에 탔으나 인명피해 없이 1시간여 만에 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208188851054",
       "newsSource": "연합뉴스",
       "newsTitle": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진(종합) - 연합뉴스",
@@ -520,7 +520,7 @@
           "title": "여수 한국화학연구원서 야간 화재…100명 투입해 69분 만에 진화 - 더파워"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55a1RTai1zd3hCdkhYUUozQ2VUbmY4NE9IY0RrZnZmNnNGRnRiUXdCQ2cxeGZWbkNmdFJVa2ZCcE5HdkZ0dWJpQ1BaRFZDaW15Nkt2eEVkVkNhT29ZaW9oXzljV2xDTmFEbDQwZ1NGeFJzMWvSAXZBVV95cUxOdllCOGZ0bURObW1hSFdSLUhHS1Y2NHpmaXdKNXF1UjgyX0I2bUNBY2JVTnhqbWZOZ2duUHg3cEFBaHU1dXNXTk1JSU5IbVd5R0VudDA3NmYySVgzUjlZbUd5WHFPWnFGQjVFN2RnRDVtbkNaV25B?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52WUI4ZnRtRE5tbWFIV1ItSEdLVjY0emZpd0o1cXVSODJfQjZtQ0FjYlVOeGptZk5nZ25QeDdwQUFodTV1c1dOTUlJTkhtV3lHRW50MDc2ZjJJWDNSOVltR3lYcU9acUZCNUU3ZGdENW1uQ1pXbkHSAXZBVV95cUxOdllCOGZ0bURObW1hSFdSLUhHS1Y2NHpmaXdKNXF1UjgyX0I2bUNBY2JVTnhqbWZOZ2duUHg3cEFBaHU1dXNXTk1JSU5IbVd5R0VudDA3NmYySVgzUjlZbUd5WHFPWnFGQjVFN2RnRDVtbkNaV25B?oc=5",
           "source": "LG헬로비전",
           "title": "여수 화학연구소서 화재…1시간 만에 진압 - LG헬로비전"
         }
@@ -680,9 +680,9 @@
       ]
     },
     {
-      "id": "fire_20261209_09",
-      "sourceIdx": 9,
-      "title": "서울 마포구 주택 화재‥3명 병원 이송",
+      "id": "fire_20261209_0529_mapo",
+      "sourceIdx": 30,
+      "title": "새벽 마포구 주택 화재…3명 병원 이송",
       "sido": "서울특별시",
       "sigungu": "마포구 상수동",
       "ignitionTime": "2026-12-09T05:29:00+09:00",
@@ -692,21 +692,21 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 일부 소실",
-      "summary": "서울 마포구 상수동의 4층 주택 건물 2층에서 화재가 발생해 3명이 연기를 마셔 병원으로 이송되었습니다.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/6872020_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "서울 마포구 주택 화재‥3명 병원 이송 - MBC 뉴스",
+      "summary": "서울 마포구 상수동의 4층 주택 건물 2층에서 불이 나 10대 2명과 80대 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261209015200004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "새벽 마포구 주택 화재…3명 병원 이송 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261209015200004",
-          "source": "연합뉴스",
-          "title": "새벽 마포구 주택 화재…3명 병원 이송 - 연합뉴스"
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872020_36918.html",
+          "source": "MBC 뉴스",
+          "title": "서울 마포구 주택 화재‥3명 병원 이송 - MBC 뉴스"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261209/135166339/2",
-          "source": "동아일보",
-          "title": "서울 마포구 건물서 화재…3명 병원 이송 - 동아일보"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kVDg2TVpUWFZ1dy1RTk1FVWZfMGd6TUQ2QVVxU0FhZW1FclN4RFVNdG5TVk5tRjR6OXZINEYyLVU5clluN2ctSlFfcXlINmoyaEVwNmRtV1lkZnBJWHdHcVBBdUNWdHRHdWc?oc=5",
+          "source": "SBS 뉴스",
+          "title": "새벽 마포구 주택 화재…3명 병원 이송 - SBS 뉴스"
         }
       ]
     },
@@ -731,8 +731,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_03",
-      "sourceIdx": 3,
+      "id": "fire_20261209_0230_donghae",
+      "sourceIdx": 5,
       "title": "거센 불길 휩싸인 동해 묵호항 어판장…점포 20곳 잿더미",
       "sido": "강원특별자치도",
       "sigungu": "동해시 묵호진동",
@@ -742,8 +742,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20여 곳 소실",
-      "summary": "강원도 동해시 묵호항 어판장에서 불이 나 점포 20여 곳이 소실되고 해경 2명이 부상당했습니다.",
+      "propertyDamageText": "어판장 철골조 단층 건물 절반가량 소실, 점포 20여곳 소실 추정",
+      "summary": "강원 동해시 묵호항 어판장에서 새벽 화재가 발생해 점포 20여 곳이 소실되고 해경 2명이 연기 흡입 등으로 부상을 입었으나 1시간 20여 분 만에 완진되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261209_0003901631",
       "newsSource": "뉴시스",
       "newsTitle": "거센 불길 휩싸인 동해 묵호항 어판장…점포 20곳 잿더미(영상)",
@@ -755,9 +755,9 @@
           "title": "동해 묵호항 어판장서 불 점포 20곳 소실 추정···1시간 20여 분 만에 완진"
         },
         {
-          "url": "https://www.kwnews.co.kr/article/20261209500036",
-          "source": "강원일보",
-          "title": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보"
+          "url": "https://www.newspim.com/news/view/20261209000734",
+          "source": "뉴스핌",
+          "title": "동해해경, 묵호항 새벽 화재에 어선 15척 긴급 대피…\"대형 참사 막았다\" - 뉴스핌"
         }
       ]
     },
@@ -788,8 +788,8 @@
       ]
     },
     {
-      "id": "fire_20261209_001",
-      "sourceIdx": 124,
+      "id": "fire_20261209_01",
+      "sourceIdx": 121,
       "title": "충남 천안서 차량 화재...인명피해 없어",
       "sido": "충청남도",
       "sigungu": "천안시",
@@ -800,7 +800,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명피해 없음",
-      "summary": "충남 천안에서 달리던 승용차 등에 화재가 발생했으나 인명피해는 없었습니다.",
+      "summary": "충남 천안시에서 달리던 승용차에 불이 났으나 인명피해 없이 진화됨.",
       "newsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV3UxTlowc2FzU3FPZjg4cUtQY1A4MWZLRU9TZFY2SGdGUW9OTDNBRjZTUE45Y2trYkxONGFaZ2VHZGpYZ0NQdzJGUk5RUnNrSk9GcENFY0FLRGdfcGlRcFBFOXBPc0J4dmc?oc=5",
       "newsSource": "금강일보",
       "newsTitle": "충남 천안서 차량 화재...인명피해 없어 - 금강일보",
@@ -901,6 +901,26 @@
       "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VS0dyaURXcHB5ZW92TWhEX1RJSmhxdFROSkJHbnJnNUhlTjhaNW5HNnloWVVXZGhqcklseVhIczBKS0JVdGd2OHNaVndfYXQtN29LbjFfV2lPZjE4MHMwTUZvMVJlVTg?oc=5",
       "newsSource": "청년일보",
       "newsTitle": "강원 바닷가 수산시장 '새벽 화재'…상가 약 20곳 전소 - 청년일보",
+      "timeVerified": false,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261209_003",
+      "sourceIdx": 116,
+      "title": "울산 남구서 차량 화재…30대 남성 경상",
+      "sido": "울산광역시",
+      "sigungu": "남구",
+      "ignitionTime": null,
+      "ignitionDate": "2026-12-09",
+      "timeNote": "시각 미상",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "차량 화재 및 30대 남성 경상",
+      "summary": "울산 남구에서 차량 화재가 발생하여 30대 남성 1명이 경상을 입었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fSTJKdFpHLTFBTWl0bWc3Tnp1M0VpMTUtTUZ1ZVctU0tRMWRsSTVlQ0NicVZXTjlXSkRaVExVWUZTeERCeTVjWWZOM2MtaEl2OGVFcDhpdkhDY0tRRFBzMm55d1VyS3hsd2fSAW5BVV95cUxNYWw5VUM2YWg5aFpOckllU09rQWw3Vm56cGN3Y1FfTzlwM2ZMT184TmFOdlBqMERueG1fZk9vTkswaHA5VDdmOWdmMGx1Vk44OXhDbTlhLWZBRXVGdGRtOVJoWHNFSUZKaWttOVR6Zw?oc=5",
+      "newsSource": "울산매일 - 울산최초, 최고의 조간신문",
+      "newsTitle": "울산 남구서 차량 화재…30대 남성 경상 - 울산매일 - 울산최초, 최고의 조간신문",
       "timeVerified": false,
       "relatedNews": []
     }
