@@ -1,107 +1,24 @@
 [
   {
-    "version": "v1.20",
+    "version": "v1.2",
     "updatedAt": "26.12.09. 21:07",
     "changes": [
       "버전 및 패치노트 추가, 동일 화재 중복 통합 조건 개선"
     ]
   },
   {
-    "version": "v1.19",
-    "updatedAt": "26.12.09. 21:02",
+    "version": "v1.1",
+    "updatedAt": "26.12.07. 14:51",
     "changes": [
-      "Update index.html"
+      "Rename .github/workflows/index.html to index.html"
     ]
   },
   {
-    "version": "v1.18",
-    "updatedAt": "26.12.09. 19:38",
+    "version": "v1.0",
+    "updatedAt": "26.12.08. 18:00",
     "changes": [
-      "Update index.html"
-    ]
-  },
-  {
-    "version": "v1.17",
-    "updatedAt": "26.12.08. 18:19",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.16",
-    "updatedAt": "26.12.08. 18:10",
-    "changes": [
-      "Update index.html"
-    ]
-  },
-  {
-    "version": "v1.15",
-    "updatedAt": "26.12.08. 18:02",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.14",
-    "updatedAt": "26.12.08. 17:50",
-    "changes": [
-      "Update index.html"
-    ]
-  },
-  {
-    "version": "v1.13",
-    "updatedAt": "26.12.08. 17:50",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.12",
-    "updatedAt": "26.12.08. 17:38",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.11",
-    "updatedAt": "26.12.08. 17:16",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.10",
-    "updatedAt": "26.12.08. 17:15",
-    "changes": [
-      "Update index.html"
-    ]
-  },
-  {
-    "version": "v1.9",
-    "updatedAt": "26.12.08. 16:51",
-    "changes": [
-      "Update index.html"
-    ]
-  },
-  {
-    "version": "v1.8",
-    "updatedAt": "26.12.08. 16:50",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.7",
-    "updatedAt": "26.12.07. 17:29",
-    "changes": [
-      "Update update_fire.py"
-    ]
-  },
-  {
-    "version": "v1.6",
-    "updatedAt": "26.12.07. 17:20",
-    "changes": [
-      "Update update_fire.py"
+      "전국 주요 화재 현황 브리핑(국립과학수사연구원) 초기 오픈",
+      "7개 소속기관 관할 분류·피해 규모별 정렬 및 매시간 자동 갱신 적용"
     ]
   }
 ]
