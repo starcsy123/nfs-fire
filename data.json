@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 23:47",
+  "updatedAt": "2026-12-10 01:34",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -568,26 +568,6 @@
       ]
     },
     {
-      "id": "fire-20261206-gimhae-haenam",
-      "sourceIdx": 167,
-      "title": "12월 돈사 화재 멈출 줄 모른다…일요일 김해·해남서 또 불",
-      "sido": "경상남도",
-      "sigungu": "김해시 및 해남군 일대",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-06",
-      "timeNote": "오후 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 시설 및 돼지 소실 등 대형 재산피해",
-      "summary": "일요일 경남 김해와 전남 해남 등에서 돈사 화재가 잇따라 발생해 축산시설 피해가 발생했다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvQUlZM2t1a0Q3bjNEekt5M3pycUVfVnZhcklFcWs2RUJQY2NLYzdMYVBuV3lNcVp6LXYxQVZOSHZmWVY5X3VjdTN4SzZSMVZ5RWgyVndmREdUSHBaVFBwbzR3?oc=5",
-      "newsSource": "돼지와사람",
-      "newsTitle": "12월 돈사 화재 멈출 줄 모른다…일요일 김해·해남서 또 불 - 돼지와사람",
-      "timeVerified": false,
-      "relatedNews": []
-    },
-    {
       "id": "fire-2026-12-09-songpa-ic",
       "sourceIdx": 37,
       "title": "[속보] 수도권제1순환고속도로 송파IC 인근 차량 화재 발생",
@@ -608,8 +588,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_donghae_market",
-      "sourceIdx": 26,
+      "id": "donghae-mukhohang-market-fire-20261209",
+      "sourceIdx": 28,
       "title": "동해시 묵호항 어판장 화재",
       "sido": "강원특별자치도",
       "sigungu": "동해시 묵호진동",
@@ -619,8 +599,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20곳 소실 추정",
-      "summary": "강원 동해시 묵호진동 묵호항 어판장에서 불이 나 점포 20곳이 소실되고 현장에 출동한 해양경찰관 1명이 연기를 마셔 병원으로 이송되었다.",
+      "propertyDamageText": "어판장 점포 20곳 소실",
+      "summary": "강원도 동해시 묵호항 어판장에서 화재가 발생해 점포 20곳이 불에 타고 해경 2명이 연기를 마셔 병원으로 이송되거나 응급처치를 받았습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261209500036",
       "newsSource": "강원일보",
       "newsTitle": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보",
@@ -659,9 +639,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_guro_factory",
-      "sourceIdx": 0,
-      "title": "구로구 공장 화재",
+      "id": "guro-factory-fire-20261209",
+      "sourceIdx": 7,
+      "title": "구로구 구로동 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
       "ignitionTime": "2026-12-09T17:53:00+09:00",
@@ -670,17 +650,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 절반 소실, 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동 공장에서 불이 나 공장 건물 5개 동이 불에 타고 작업자 등 50여 명이 대피했다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
+      "propertyDamageText": "공장 건물 2개 동 절반 및 3개 동 일부 소실",
+      "summary": "서울 구로구 구로동의 한 공장에서 불이 나 1시간여 만에 진화되었으며, 50여 명이 대피하고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261209_0003902705",
+      "newsSource": "뉴시스",
+      "newsTitle": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261209_0003902705",
-          "source": "뉴시스",
-          "title": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261209173951004",
+          "source": "연합뉴스",
+          "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)"
         },
         {
           "url": "https://www.mt.co.kr/society/2026/12/09/2026120920065483244",
