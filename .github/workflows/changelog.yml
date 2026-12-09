@@ -1,11 +1,13 @@
 name: Update Changelog
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
     paths:
       - 'index.html'
       - 'update_fire.py'
+      - '.github/workflows/changelog.yml'
 
 permissions:
   contents: write
@@ -24,15 +26,23 @@ jobs:
         run: |
           python3 - << 'EOF'
           import json
+          import re
           import subprocess
 
           cmd = [
-              "git", "log", "-n", "20",
+              "git", "log", "-n", "50",
               "--date=format-local:%y.%m.%d. %H:%M",
               "--pretty=format:%ad|||%s",
               "--", "index.html", "update_fire.py"
           ]
           raw = subprocess.check_output(cmd, text=True).strip()
+
+          # GitHub 웹 기본 메시지 및 자동 봇 메시지 자동 제외
+          ignore_pattern = re.compile(
+              r"^(?:Update\s+(?:index\.html|update_fire\.py|changelog|data)|"
+              r"Create\s+|Delete\s+|Add files via upload|Initial commit|Auto-update)",
+              re.IGNORECASE
+          )
 
           filtered = []
           for line in raw.splitlines():
@@ -40,7 +50,7 @@ jobs:
                   continue
               dt_str, msg = line.split("|||", 1)
               msg = msg.strip()
-              if not msg or msg.startswith("Update changelog") or msg.startswith("Update data"):
+              if not msg or ignore_pattern.search(msg):
                   continue
               filtered.append((dt_str.strip(), msg))
 
@@ -53,6 +63,16 @@ jobs:
                   "updatedAt": dt_str,
                   "changes": [msg]
               })
+
+          # 과거 작업은 v1.0 기본 항목으로 통합 표시
+          entries.append({
+              "version": "v1.0",
+              "updatedAt": "26.12.08. 18:00",
+              "changes": [
+                  "전국 주요 화재 현황 브리핑(국립과학수사연구원) 초기 오픈",
+                  "7개 소속기관 관할 분류·피해 규모별 정렬 및 매시간 자동 갱신 적용"
+              ]
+          })
 
           with open("changelog.json", "w", encoding="utf-8") as f:
               json.dump(entries, f, ensure_ascii=False, indent=2)
