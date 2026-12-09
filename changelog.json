@@ -1,5 +1,12 @@
 [
   {
+    "version": "v1.3",
+    "updatedAt": "26.12.09. 21:31",
+    "changes": [
+      "중복 사건 배제 조건 업데이트"
+    ]
+  },
+  {
     "version": "v1.2",
     "updatedAt": "26.12.09. 21:07",
     "changes": [
