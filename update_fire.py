@@ -160,7 +160,7 @@ FACILITY_CATEGORIES = {
     "주거": re.compile(r"(?:아파트|빌라|주택|단독주택|다세대|다가구|원룸|오피스텔|연립|고시원|주상복합|가정집)"),
     "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
     "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
-    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|활어회센터|회센터|횟집|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
+   "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|활어회센터|회센터|횟집|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
     "의료복지": re.compile(r"(?:병원(?!\s*(?:이송|으로|에\s*이송|후송|치료))|의원|요양원|요양병원|치과|약국|복지관)"),
     "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
     "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
@@ -194,6 +194,14 @@ EVAC_PR_PATTERN = re.compile(
     r"^(?:[가-힣]{0,5}(?:해경|해양경찰|소방서|소방본부|경찰서|지자체))[,:\s].*(?:대피|탈출|구조|막았|대응))"
 )
 
+AFTERMATH_EMOTIONAL_PATTERN = re.compile(
+    r"(?:망연자실|눈물바다|울음바다|눈물\s*훔|잿더미|폐허로|삶의\s*터전|생계\s*막막|"
+    r"피해\s*복구|복구\s*안간힘|복구\s*총력|성금|온정|합동\s*감식|원인\s*규명\s*착수|"
+    r"날벼락|아수라장|화마\s*할퀸|참혹한\s*현장)"
+)
+
+CORE_FIRE_KEYWORD_PATTERN = re.compile(r"(?:화재|불이|불나|불길|전소|반소|진화|완진|초진|발화)")
+
 
 def is_roundup_article(title):
     t = (title or "").strip()
@@ -205,8 +213,9 @@ def is_roundup_article(title):
         return True
     if EVAC_PR_PATTERN.search(t):
         return True
+    if AFTERMATH_EMOTIONAL_PATTERN.search(t):
+        return True
     return False
-
 
 def is_soft_multi_fire(title):
     return bool(SOFT_MULTI_FIRE_PATTERN.search(title or ""))
@@ -813,7 +822,7 @@ def call_gemini_for_chunk(chunk_items, candidates):
 3. **과거 사건 및 비대상 제외**:
    - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
    - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
-   - 해경·소방·경찰 등의 대응 성과나 선박·주민 대피·극적 탈출("긴급 대피", "대형 참사 막았다", "탈출기" 등)을 중심으로 다룬 사후 홍보·화제성 기사는 제외하고, 화재 발생 및 피해 사실 자체를 다룬 순수 화재 사건 기사만 선별해.
+   - "망연자실", "눈물", "잿더미", "삶의 터전", "피해 복구", "합동감식", "긴급 대피", "참사 막았다" 등 상인 반응·감성 르포·기관 홍보·사후 복구 기사는 제외하고, **화재 발생 및 피해 사실 자체를 다룬 순수 화재 보도**만 선별해.
 4. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
    - **"오늘", "어제", "전날" 같은 상대 날짜는 절대 현재 시각({NOW_KST.strftime('%Y-%m-%d')}) 기준이 아니라, 반드시 해당 기사의 `pubDate`(보도일시)를 기준으로 계산해.**
    - `parsedIgnitionTime` 값이 제공되어 있으면 본문(`content`)에서 직접 검증한 발생 시각이므로, 본문 내용과 모순이 없는 한 최우선으로 활용해.
@@ -821,10 +830,10 @@ def call_gemini_for_chunk(chunk_items, candidates):
    - 발생 시각은 절대 `pubDate`(보도 시각)보다 미래일 수 없어.
    - 본문이나 `timeHints`에 구체적인 시·분이 없으면 **절대 `pubDate` 시각이나 `00:00`을 임의로 넣지 말고** `ignitionTime`을 `null`로 두고, `ignitionDate`에 확인된 날짜(`"YYYY-MM-DD"`)를 적어.
    - **`timeNote`에는 절대 날짜(`2026-12-07` 등)를 반복해서 적지 말고**, `"시각 미상"` 또는 시간대(`"새벽 시간대"`, `"오전 시간대"`, `"오후 시간대"`, `"밤 시간대"`)만 적어.
-5. **중복 기사 통합 및 관련 기사 연결 (`sourceIdx`, `relatedSourceIdxs`)**:
+5. **중복 기사 통합 및 제목 표준화 (`title`, `sourceIdx`, `relatedSourceIdxs`)**:
    - 같은 화재 사건(같은 지역·같은 시설·같은 시간대)을 다룬 기사가 여러 개면 1건으로 합치되, **같은 시·도라도 시설(예: 창고 vs 고등학교)이나 구·군·시각이 다른 별개 사건은 절대 하나로 합치지 마.**
-   - `title`, `sigungu`, `propertyDamageText`, `summary`는 반드시 **동일한 단일 사건의 내용으로 일치**해야 해.
-   - 그중 `parsedIgnitionTime`이나 본문 발생 시각·위치·피해가 가장 명확한 **화재 단독 기사 1개의 `idx`를 `sourceIdx`에 정수**로 넣어줘.
+   - `title`은 언론사 자극적 제목을 그대로 쓰지 말고, 반드시 **`"[시/군/구] [대상물/장소] 화재"` 형태의 간결하고 건조한 사건명**(예: `"동해시 묵호항 어판장 화재"`, `"음성군 사무실 신축 공사현장 화재"`)으로 작성해. 따옴표나 감정적 표현은 절대 넣지 마.
+   - `sourceIdx`에는 `"화재"`, `"불"`, `"진화"`, `"전소"` 등 핵심 화재 키워드가 포함된 가장 객관적인 스트레이트 기사의 `idx`를 정수로 넣어줘.
    - 같은 화재 사건을 다룬 나머지 단독 기사가 더 있다면 그 `idx`들을 최대 2개까지 `relatedSourceIdxs` 정수 배열로 함께 넣어줘. (없으면 `[]`)
 6. `sido`에는 시/도만 적고, `sigungu`에는 시/도를 중복 반복하지 말고 시/군/구 및 상세지역만 적어.
 7. 사망자(deaths), 부상자(injuries)는 정수(없으면 0), 재산피해액(propertyDamageManwon)은 만원 단위 정수(미상이면 0)로 작성해.
@@ -1268,6 +1277,36 @@ def parse_dt_safe(item):
     return None, False
 
 
+LANDMARK_TOKEN_PATTERN = re.compile(
+    r"^[가-힣A-Za-z0-9]{2,}(?:항|포구|시장|어판장|회센터|공단|산단|산업단지|마을|아파트|빌라|오피스텔|타워|빌딩|초교|초등학교|중학교|고교|고등학교|대학교|병원|요양원|사찰|터널|역|IC|JC)$"
+)
+DONG_TOKEN_PATTERN = re.compile(r"^[가-힣]{2,}(?:동|읍|면|리)$")
+GENERIC_LANDMARKS = {
+    "전통시장", "수산시장", "어판장", "활어회센터", "회센터", "공판장", "산업단지",
+    "단독주택", "공동주택", "주상복합", "초등학교", "중학교", "고등학교", "대학교", "요양병원"
+}
+
+
+def extract_landmark_tokens(item):
+    text = f"{item.get('sigungu', '')} {item.get('title', '')} {item.get('summary', '')}"
+    raw_words = re.findall(r"[가-힣A-Za-z0-9]{2,}", text)
+    landmarks = set()
+    for w in raw_words:
+        stem = PARTICLE_SUFFIX_PATTERN.sub("", w) if len(w) >= 3 else w
+        if stem in TOKEN_STOPWORDS or stem in GENERIC_LANDMARKS or normalize_sido(stem):
+            continue
+        if LANDMARK_TOKEN_PATTERN.match(stem) or DONG_TOKEN_PATTERN.match(stem):
+            landmarks.add(stem)
+    return landmarks
+
+
+def extract_gu_token(sigungu):
+    for p in re.split(r"\s+", (sigungu or "").strip()):
+        if len(p) >= 2 and p.endswith("구") and p not in ("상세지역", "지구"):
+            return p
+    return ""
+
+
 def is_duplicate_incident(a, b):
     sido_a = normalize_sido(a.get("sido", ""))
     sido_b = normalize_sido(b.get("sido", ""))
@@ -1275,14 +1314,12 @@ def is_duplicate_incident(a, b):
     dt_a, has_time_a = parse_dt_safe(a)
     dt_b, has_time_b = parse_dt_safe(b)
 
-    wide_time_gap = False
+    diff_hours = None
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            diff_sec = abs((dt_a - dt_b).total_seconds())
-            if diff_sec > 24 * 3600:
+            diff_hours = abs((dt_a - dt_b).total_seconds()) / 3600.0
+            if diff_hours > 48:
                 return False
-            if diff_sec > 3 * 3600:
-                wide_time_gap = True
         else:
             if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
@@ -1291,6 +1328,15 @@ def is_duplicate_incident(a, b):
     cats_b = extract_facility_categories(b)
     if cats_a and cats_b and cats_a.isdisjoint(cats_b):
         return False
+
+    # 1. 같은 시·도 내 48시간 이내에 고유 지명/랜드마크(예: 묵호항, 묵호진동)가 겹치면 즉시 동일 사건
+    if sido_a and sido_a == sido_b:
+        lm_a = extract_landmark_tokens(a)
+        lm_b = extract_landmark_tokens(b)
+        if lm_a & lm_b:
+            return True
+        if any(x[:2] == y[:2] for x in lm_a for y in lm_b if len(x) >= 3 and len(y) >= 3):
+            return True
 
     title_tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')}")
     title_tokens_b = extract_content_tokens(f"{b.get('sigungu', '')} {b.get('title', '')}")
@@ -1304,14 +1350,22 @@ def is_duplicate_incident(a, b):
     )
     overlap = tokens_a & tokens_b
 
-    # 3~24시간 차이 나는 경우(후속·브리핑 기사 등)는 같은 시·도에서 핵심 지명/시설 토큰이 2개 이상 겹칠 때만 병합
-    if wide_time_gap:
-        return bool(sido_a and sido_a == sido_b and len(title_overlap) >= 2)
-
     prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
     prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
     vague_a = not prim_sig_a
     vague_b = not prim_sig_b
+
+    # 2. 같은 시·군·구 + 같은 특정 시설군(상가/시장, 공장/창고, 학교, 병원, 숙박, 선박, 축사) + 36시간 이내
+    if sido_a and sido_a == sido_b and not vague_a and not vague_b and prim_sig_a[:2] == prim_sig_b[:2]:
+        gu_a = extract_gu_token(a.get("sigungu", ""))
+        gu_b = extract_gu_token(b.get("sigungu", ""))
+        same_gu_ok = not (gu_a and gu_b and gu_a != gu_b)
+        specific_cats = (cats_a & cats_b) - {"주거", "차량"}
+        if same_gu_ok and specific_cats and (diff_hours is None or diff_hours <= 36):
+            return True
+
+    if diff_hours is not None and diff_hours > 3:
+        return bool(sido_a and sido_a == sido_b and len(title_overlap) >= 2)
 
     if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
         if not (sido_a == sido_b and len(title_overlap) >= 2):
@@ -1350,10 +1404,18 @@ def is_duplicate_incident(a, b):
 
     return False
 
+
 def primary_score(item):
+    raw_title = item.get("newsTitle") or item.get("title", "")
     score = 0
-    if not is_soft_multi_fire(item.get("newsTitle") or item.get("title", "")):
+    if not is_soft_multi_fire(raw_title):
         score += 4
+    if CORE_FIRE_KEYWORD_PATTERN.search(raw_title):
+        score += 4
+    if not re.search(r"['\"‘’“”…]", raw_title):
+        score += 3
+    if AFTERMATH_EMOTIONAL_PATTERN.search(raw_title) or EVAC_PR_PATTERN.search(raw_title):
+        score -= 8
     if item.get("timeVerified") and item.get("ignitionTime"):
         score += 5
     elif item.get("ignitionTime"):
@@ -1365,7 +1427,6 @@ def primary_score(item):
     elif not is_vague_damage_text(item.get("propertyDamageText", "")):
         score += 1
     return score
-
 
 def collect_related_news(base, other):
     main_url = base.get("newsUrl", "")
@@ -1485,7 +1546,7 @@ def is_potentially_same_incident(a, b):
 
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            if abs((dt_a - dt_b).total_seconds()) > 24 * 3600:
+           if abs((dt_a - dt_b).total_seconds()) > 48 * 3600:
                 return False
         else:
             if abs((dt_a.date() - dt_b.date()).days) > 1:
