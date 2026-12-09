@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 21:26",
+  "updatedAt": "2026-12-09 21:35",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -95,28 +95,28 @@
       ]
     },
     {
-      "id": "fire_20261207_002",
-      "sourceIdx": 39,
-      "title": "전남 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어",
+      "id": "fire-2026-12-07-yeosu-food",
+      "sourceIdx": 35,
+      "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계",
       "sido": "전라남도",
       "sigungu": "여수시 오천동",
-      "ignitionTime": "2026-12-07T19:28:00+09:00",
+      "ignitionTime": "2026-12-07T08:30:00+09:00",
       "ignitionDate": "2026-12-07",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 건물 1개 동 전소",
-      "summary": "전남 여수시 오천동의 리모델링 공사 중이던 육류가공 공장에서 용접 작업 부주의로 추정되는 불이 나 1개 동이 전소되었습니다.",
-      "newsUrl": "http://www.fpn119.co.kr/260561",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문",
+      "summary": "전남 여수시 오천동의 식품 가공 공장에서 용접 작업 중 불이 나 1개 동이 전소되고 한때 대응 1단계가 발령되었습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261207104034FK2",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207104034FK2",
-          "source": "연합뉴스TV",
-          "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV"
+          "url": "http://www.fpn119.co.kr/260561",
+          "source": "FPN-소방방재신문",
+          "title": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문"
         },
         {
           "url": "https://www.yna.co.kr/amp/view/PYH20261207050700054",
@@ -209,28 +209,33 @@
       ]
     },
     {
-      "id": "fire-20261206-164",
-      "sourceIdx": 164,
-      "title": "울진 평해읍서 주택·창고 화재 잇따라...인명피해 없어",
+      "id": "fire_20261208_55",
+      "sourceIdx": 55,
+      "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져",
       "sido": "경상북도",
-      "sigungu": "울진군 평해읍",
+      "sigungu": "울진군 근남면",
       "ignitionTime": "2026-12-07T09:22:00+09:00",
       "ignitionDate": "2026-12-07",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "목조 주택 1동 전소, 컨테이너 1동 및 냉동창고 1동 전소",
-      "summary": "경북 울진군 평해읍 일대에서 주택과 냉동창고 화재가 잇따라 발생해 주택과 창고 등이 전소됐다.",
-      "newsUrl": "https://www.newspim.com/news/view/20261207000190",
-      "newsSource": "뉴스핌",
-      "newsTitle": "울진 평해읍서 주택·창고 화재 잇따라...인명피해 없어 - 뉴스핌",
+      "propertyDamageText": "경량 철골 구조 실습장 1동 및 장비 소실",
+      "summary": "경북 울진군 근남면의 한 스쿠버 체험 실습장에서 불이 나 실습장 1동과 장비를 태우고 1시간 만에 꺼짐.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/877577",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92MHdNcHl4SkVjM0F1Z1AyVFdsanFNSVlpYU1iLVNNcUhUUzZGZUwzeW9NTWhDTXBDcFBsTXNNRjNzVlRHUVlzZ2VPV0U?oc=5",
-          "source": "대구MBC",
-          "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZkxsY1NNYlFMckg0S1dxVVJZTlZiMmF1TUVxS1NZX09jcmJNMlhCQUtIYmpJam44TWx6VzRiZ3hKT0NMeVRiZ1QxSEo0a3pVU1BvbUpCdGNYdjdUcGhsa2dB?oc=5",
+          "source": "매일신문",
+          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSa2ltMHJrR3pNbUxBQmhiQ0IzUFBGcXBCZnNZdTlYSzNjWTZzbXJWd2ttSEN5ZmVMMjdSa0Y3UGhVZjlDVXFIT1g2TzZEa2RtYXFxX3ltZTllNWxT?oc=5",
+          "source": "뉴스핌",
+          "title": "울진 스쿠버체험실장 화재...인명피해 없어 - 뉴스핌"
         }
       ]
     },
@@ -307,37 +312,6 @@
       ]
     },
     {
-      "id": "fire_20261208_55",
-      "sourceIdx": 55,
-      "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져",
-      "sido": "경상북도",
-      "sigungu": "울진군 근남면",
-      "ignitionTime": "2026-12-08T00:04:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "경량 철골 구조 실습장 1동 및 장비 소실",
-      "summary": "경북 울진군 근남면의 한 스쿠버 체험 실습장에서 불이 나 실습장 1동과 장비를 태우고 1시간 만에 꺼짐.",
-      "newsUrl": "https://dgmbc.com/NewsArticle/877577",
-      "newsSource": "대구MBC",
-      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZkxsY1NNYlFMckg0S1dxVVJZTlZiMmF1TUVxS1NZX09jcmJNMlhCQUtIYmpJam44TWx6VzRiZ3hKT0NMeVRiZ1QxSEo0a3pVU1BvbUpCdGNYdjdUcGhsa2dB?oc=5",
-          "source": "매일신문",
-          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSa2ltMHJrR3pNbUxBQmhiQ0IzUFBGcXBCZnNZdTlYSzNjWTZzbXJWd2ttSEN5ZmVMMjdSa0Y3UGhVZjlDVXFIT1g2TzZEa2RtYXFxX3ltZTllNWxT?oc=5",
-          "source": "뉴스핌",
-          "title": "울진 스쿠버체험실장 화재...인명피해 없어 - 뉴스핌"
-        }
-      ]
-    },
-    {
       "id": "fire_2026_12_08_045",
       "sourceIdx": 45,
       "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
@@ -369,37 +343,6 @@
       ]
     },
     {
-      "id": "fire_20261207_daegu_tree",
-      "sourceIdx": 167,
-      "title": "대구 고교 크리스마스트리서 화재…600만원 재산 피해",
-      "sido": "대구광역시",
-      "sigungu": "남구",
-      "ignitionTime": "2026-12-07T11:22:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 600,
-      "propertyDamageText": "600만 원 재산 피해",
-      "summary": "대구 남구의 한 고등학교 현관 크리스마스트리 조명에서 불이 시작되어 10여 분 만에 진화되었으며 600만 원의 재산 피해가 발생했다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdVRjYk9kakdmMGRwaU1BdGp5aDFyWW9PTW9CRTUwQ3ZrZzZ6YlpjQzhielI4S0tIaFlaQWRGRDNXcUdtR3RQVXlaRGNPN0I3a09mZEpLbklOeDdLOS1MRUF3S19td9IBZkFVX3lxTE9SdVRjYk9kakdmMGRwaU1BdGp5aDFyWW9PTW9CRTUwQ3ZrZzZ6YlpjQzhielI4S0tIaFlaQWRGRDNXcUdtR3RQVXlaRGNPN0I3a09mZEpLbklOeDdLOS1MRUF3S19tdw?oc=5",
-      "newsSource": "동아일보",
-      "newsTitle": "대구 고교 크리스마스트리서 화재…600만원 재산 피해 - 동아일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yNF9iRndyZFZaSUpuaU9LRVJ0VU45OThQNV9xZjBPRVVQN1cxeVFFT1ZtczN1RlRTcm9YdTJmakJMMjMwd21UckUwTHhtRk4zQkF4UEV5VnlxQlNFODBBdVItMlFsV28?oc=5",
-          "source": "연합뉴스TV",
-          "title": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정 - 연합뉴스TV"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5bC1OSlVSbkhlZ1NuZDdNRDNrWlN3YzlJa3dmdl85OWZKWktGQkVSUUY2Zmhhd2ozWmhLRHhRdTBMcjFqUG5IVW8zdGN1MVZhS3pBbkJoT3dLZw?oc=5",
-          "source": "경북매일",
-          "title": "대구 남구 고교서 크리스마스트리 화재…13분 만에 진화 - 경북매일"
-        }
-      ]
-    },
-    {
       "id": "fire_20261207_daegu_01",
       "sourceIdx": 12,
       "title": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정",
@@ -427,37 +370,6 @@
           "url": "https://www.donga.com/news/amp/all/20261207/135154373/2",
           "source": "동아일보",
           "title": "대구 고교 크리스마스트리서 화재…600만원 재산 피해 - 동아일보"
-        }
-      ]
-    },
-    {
-      "id": "fire-2026-12-07-yeosu-food",
-      "sourceIdx": 35,
-      "title": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계",
-      "sido": "전라남도",
-      "sigungu": "여수시 오천동",
-      "ignitionTime": "2026-12-07T08:30:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 1개 동 전소",
-      "summary": "전남 여수시 오천동의 식품 가공 공장에서 용접 작업 중 불이 나 1개 동이 전소되고 한때 대응 1단계가 발령되었습니다.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261207104034FK2",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "여수 식품가공 공장 화재 1시간 20분만에 초진…한 때 대응 1단계 - 연합뉴스TV",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "http://www.fpn119.co.kr/260561",
-          "source": "FPN-소방방재신문",
-          "title": "전남광주 여수시 육류가공 공장 화재… 1개 동 전소, 인명피해 없어 - FPN-소방방재신문"
-        },
-        {
-          "url": "https://www.yna.co.kr/amp/view/PYH20261207050700054",
-          "source": "연합뉴스",
-          "title": "여수 공장화재 진화 중인 소방 당국 - 연합뉴스"
         }
       ]
     },
@@ -641,28 +553,28 @@
       ]
     },
     {
-      "id": "fire_20261209_02",
-      "sourceIdx": 11,
-      "title": "\"넉 달 만에 또\" 새벽 날벼락…연말 대목 코앞 '망연자실'",
+      "id": "fire_20261209_donghae_01",
+      "sourceIdx": 65,
+      "title": "동해 묵호항 어판장 새벽 대형 화재…어선 222척 긴급 대피 문자",
       "sido": "강원특별자치도",
-      "sigungu": "동해시 묵호진동",
-      "ignitionTime": "2026-12-09T02:30:00+09:00",
+      "sigungu": "동해시 묵호항",
+      "ignitionTime": "2026-12-09T00:00:00+09:00",
       "ignitionDate": "2026-12-09",
       "timeNote": "",
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20여 개 소실",
-      "summary": "강원도 동해시 묵호항 어판장에서 불이 나 점포 20여 개가 소실되고 해경 2명이 연기를 흡입했습니다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885591&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "\"넉 달 만에 또\" 새벽 날벼락…연말 대목 코앞 '망연자실'",
+      "propertyDamageText": "점포 20곳 소실 추정",
+      "summary": "강원도 동해시 묵호항 어판장에서 화재가 발생해 점포 20곳이 소실되고 해경 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261209500192",
+      "newsSource": "강원일보",
+      "newsTitle": "[영상] 동해 묵호항 어판장 새벽 대형 화재…어선 222척 긴급 대피 문자 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261209000734",
-          "source": "뉴스핌",
-          "title": "동해해경, 묵호항 새벽 화재에 어선 15척 긴급 대피…\"대형 참사 막았다\" - 뉴스핌"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885591&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "\"넉 달 만에 또\" 새벽 날벼락…연말 대목 코앞 '망연자실'"
         },
         {
           "url": "https://www.kwnews.co.kr/article/20261209500036",
@@ -672,8 +584,8 @@
       ]
     },
     {
-      "id": "fire_20261209_03",
-      "sourceIdx": 40,
+      "id": "fire_20261209_mapo",
+      "sourceIdx": 37,
       "title": "새벽 마포구 주택 화재…3명 병원 이송",
       "sido": "서울특별시",
       "sigungu": "마포구 상수동",
@@ -683,8 +595,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 건물 일부 소실 및 3명 부상",
-      "summary": "서울 마포구 상수동의 한 4층 주택에서 불이 나 10대 2명과 80대 1명이 연기를 마셔 병원으로 이송되었습니다.",
+      "propertyDamageText": "주택 건물 일부 소실",
+      "summary": "서울 마포구 상수동의 4층 주택에서 불이 나서 10대 2명과 80대 1명이 연기를 흡입해 병원으로 이송되고 주민 5명이 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261209015200004",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 마포구 주택 화재…3명 병원 이송 - 연합뉴스",
@@ -723,24 +635,29 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_02",
-      "sourceIdx": 179,
-      "title": "강원 삼척 묵호항 어판장서 화재…점포 약 20곳 전소·해경 1명 병원 이송",
+      "id": "fire_20261209_001",
+      "sourceIdx": 69,
+      "title": "동해 묵호항 어판장 화재",
       "sido": "강원특별자치도",
-      "sigungu": "삼척시 묵호항",
+      "sigungu": "동해시 묵호항",
       "ignitionTime": "2026-12-09T02:30:00+09:00",
       "ignitionDate": "2026-12-09",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "점포 약 20곳 전소",
-      "summary": "삼척시 묵호항 어판장에서 새벽 시간대 화재가 발생해 상가 약 20곳이 전소되고 해경 1명이 병원으로 이송되었습니다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbjJhRGVOSUpHelJqTWJ6bVhrZXA0OHgxaExNSVRDd3VxWG8tbjlHRkJfdU0zQ3VibnVUandJYzl1b3pMWFZDbDN6VkFyaml1M2hJRWRoazF3V0g0TGV1cUJfMWM1ZkF5aTlrZUdCUXJwaXVPZDlabmllbzlHY2VyWWZ5eFItY1FaQmJza0tfbkpZX0tiMi1iSXJoNW16QVdraEh4bVg1cFl1UlZqUE1aUVQ4UDgyYmZqMXoydHBMckJSX2hnX19zbE41Yk5MRjdmYXMyWDkzMHI0WGxQRUE5cWZOSDlKSHl2eHpybXZfRGxfZmhyUll5Z2x3SDVOYkVEQV82d0FnNHEwQm55WVhhR0VySlo1ems?oc=5",
-      "newsSource": "데일리안",
-      "newsTitle": "강원 삼척 묵호항 어판장서 화재…점포 약 20곳 전소·해경 1명 병원 이송 - 데일리안",
+      "propertyDamageText": "점포 20곳 소실",
+      "summary": "강원도 동해시 묵호항 어판장에서 화재가 발생해 점포 20곳이 소실되고 해양경찰관 1명이 부상당했습니다.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261209500192",
+      "newsSource": "강원일보",
+      "newsTitle": "[영상] 동해 묵호항 어판장 새벽 대형 화재…어선 222척 긴급 대피 문자 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbjJhRGVOSUpHelJqTWJ6bVhrZXA0OHgxaExNSVRDd3VxWG8tbjlHRkJfdU0zQ3VibnVUandJYzl1b3pMWFZDbDN6VkFyaml1M2hJRWRoazF3V0g0TGV1cUJfMWM1ZkF5aTlrZUdCUXJwaXVPZDlabmllbzlHY2VyWWZ5eFItY1FaQmJza0tfbkpZX0tiMi1iSXJoNW16QVdraEh4bVg1cFl1UlZqUE1aUVQ4UDgyYmZqMXoydHBMckJSX2hnX19zbE41Yk5MRjdmYXMyWDkzMHI0WGxQRUE5cWZOSDlKSHl2eHpybXZfRGxfZmhyUll5Z2x3SDVOYkVEQV82d0FnNHEwQm55WVhhR0VySlo1ems?oc=5",
+          "source": "데일리안",
+          "title": "강원 삼척 묵호항 어판장서 화재…점포 약 20곳 전소·해경 1명 병원 이송 - 데일리안"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VS0dyaURXcHB5ZW92TWhEX1RJSmhxdFROSkJHbnJnNUhlTjhaNW5HNnloWVVXZGhqcklseVhIczBKS0JVdGd2OHNaVndfYXQtN29LbjFfV2lPZjE4MHMwTUZvMVJlVTg?oc=5",
           "source": "청년일보",
@@ -749,9 +666,9 @@
       ]
     },
     {
-      "id": "fire_20261209_cheonan_car",
-      "sourceIdx": 132,
-      "title": "천안서 달리던 승용차 화재...인명피해 없어",
+      "id": "fire_20261209_천안차량",
+      "sourceIdx": 122,
+      "title": "충남 천안서 차량 화재...인명피해 없어",
       "sido": "충청남도",
       "sigungu": "천안시",
       "ignitionTime": null,
@@ -761,16 +678,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명피해 없음",
-      "summary": "충남 천안시에서 달리던 승용차에 불이 났으나 인명피해 없이 진화됨.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01NnF4aGlCeHE2V1RPdUhTUzJuLUR0Tk85dmFMN0REMEhjZXhtcXZYQjA0dmpkVnB0VUZ5d3gzYmMwYm9xSTdBU21fTTBWRzc1M1ZDUG5qZGtxVDhJb2lUMllLX1FuNlFmcFI1OE1kSzhPeE3SAXdBVV95cUxPRS14S0dTVURvcUZmT0NuN0hxQnBFYmhTUW9FVEdXTkFRQWpnODVOTXVrM2toNjUycEVJMDB5a3pmaWxMaVNiRlNSNW4yU0lrU3k5dTAzSFd0cFNudHdmdUM4NUNWWmpmaWhmQmVsMFF4MTBrQ2d2SQ?oc=5",
-      "newsSource": "뉴스프리존",
-      "newsTitle": "천안서 달리던 승용차 화재...인명피해 없어 - 뉴스프리존",
+      "summary": "충남 천안에서 달리던 승용차 등 차량 화재가 발생했으나 인명피해는 발생하지 않음.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV3UxTlowc2FzU3FPZjg4cUtQY1A4MWZLRU9TZFY2SGdGUW9OTDNBRjZTUE45Y2trYkxONGFaZ2VHZGpYZ0NQdzJGUk5RUnNrSk9GcENFY0FLRGdfcGlRcFBFOXBPc0J4dmc?oc=5",
+      "newsSource": "금강일보",
+      "newsTitle": "충남 천안서 차량 화재...인명피해 없어 - 금강일보",
       "timeVerified": false,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xV3UxTlowc2FzU3FPZjg4cUtQY1A4MWZLRU9TZFY2SGdGUW9OTDNBRjZTUE45Y2trYkxONGFaZ2VHZGpYZ0NQdzJGUk5RUnNrSk9GcENFY0FLRGdfcGlRcFBFOXBPc0J4dmc?oc=5",
-          "source": "금강일보",
-          "title": "충남 천안서 차량 화재...인명피해 없어 - 금강일보"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01NnF4aGlCeHE2V1RPdUhTUzJuLUR0Tk85dmFMN0REMEhjZXhtcXZYQjA0dmpkVnB0VUZ5d3gzYmMwYm9xSTdBU21fTTBWRzc1M1ZDUG5qZGtxVDhJb2lUMllLX1FuNlFmcFI1OE1kSzhPeE3SAXdBVV95cUxPRS14S0dTVURvcUZmT0NuN0hxQnBFYmhTUW9FVEdXTkFRQWpnODVOTXVrM2toNjUycEVJMDB5a3pmaWxMaVNiRlNSNW4yU0lrU3k5dTAzSFd0cFNudHdmdUM4NUNWWmpmaWhmQmVsMFF4MTBrQ2d2SQ?oc=5",
+          "source": "뉴스프리존",
+          "title": "천안서 달리던 승용차 화재...인명피해 없어 - 뉴스프리존"
         }
       ]
     },
@@ -855,28 +772,28 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_01",
-      "sourceIdx": 0,
-      "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
+      "id": "fire_20261209_guro",
+      "sourceIdx": 6,
+      "title": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
-      "ignitionTime": "2026-12-09T17:55:00+09:00",
+      "ignitionTime": "2026-12-09T17:53:00+09:00",
       "ignitionDate": "2026-12-09",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 건물 2개 동 절반 및 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동 캔두원 공장에서 불이 나 50여명이 대피하고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
+      "summary": "서울 구로구 구로동 공장에서 불이 나 50여 명이 대피하고 1명이 연기를 흡입해 응급 처치를 받았으며 1시간여 만에 완진됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261209_0003902705",
+      "newsSource": "뉴시스",
+      "newsTitle": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261209_0003902705",
-          "source": "뉴시스",
-          "title": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261209173951004",
+          "source": "연합뉴스",
+          "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Mei1uSlVPNXp1NEh4M2pYOG1TbUktTHdJaF9mdi12eG81alhuekl5dlJMVGtNSFFqRldoRnRjaW5hVERNQUI5SXRBOVR4VmtBVXVGMUdJcTNNcVpyQ1dmVXpaeHYta1FxWFNfX1h5dm45cWdN?oc=5",
@@ -906,65 +823,8 @@
       "relatedNews": []
     },
     {
-      "id": "mukhohang-wharf-fire-20261209",
-      "sourceIdx": 26,
-      "title": "동해해경, 묵호항 새벽 화재에 어선 15척 긴급 대피…\"대형 참사 막았다\"",
-      "sido": "강원특별자치도",
-      "sigungu": "동해시 묵호진동 묵호항",
-      "ignitionTime": "2026-12-09T13:35:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 절반가량(20여 개 점포) 소실",
-      "summary": "강원 동해시 묵호항 활어회센터(어판장)에서 화재가 발생해 점포 20여 곳이 소실되고 해경 2명이 부상당했으며 어선 15척이 긴급 대피함.",
-      "newsUrl": "https://www.newspim.com/news/view/20261209000734",
-      "newsSource": "뉴스핌",
-      "newsTitle": "동해해경, 묵호항 새벽 화재에 어선 15척 긴급 대피…\"대형 참사 막았다\" - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kwnews.co.kr/article/20261209500101",
-          "source": "강원일보",
-          "title": "동해해경, 묵호항 화재 신속 대응…어선 15척 대피시켜 대형 참사 막아 - 강원일보"
-        },
-        {
-          "url": "https://www.kwnews.co.kr/article/20261209500036",
-          "source": "강원일보",
-          "title": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261209_001",
-      "sourceIdx": 69,
-      "title": "동해 묵호항 어판장 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "동해시 묵호항",
-      "ignitionTime": "2026-12-09T09:00:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "점포 20곳 소실",
-      "summary": "강원도 동해시 묵호항 어판장에서 화재가 발생해 점포 20곳이 소실되고 해양경찰관 1명이 부상당했습니다.",
-      "newsUrl": "https://www.kwnews.co.kr/article/20261209500192",
-      "newsSource": "강원일보",
-      "newsTitle": "[영상] 동해 묵호항 어판장 새벽 대형 화재…어선 222척 긴급 대피 문자 - 강원일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EVXg0R1lDUVJFUnJvdzlVUjNlMzlPN0Z0NE9UUDRWUWY3MkJkVDBfSVNreDZOS2hQSTIxR3dRNkVWRVdsQnR4ejNQZHpfcFFoUmZaQjhfemFjcXJZbFB0ZWllYjZDWlhZ?oc=5",
-          "source": "강원신문",
-          "title": "동해해경, 묵호항 화재 속 어선 15척 긴급 대피…해상 대형 참사 막았다 - 강원신문"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261209_gyeongju_factory",
-      "sourceIdx": 161,
+      "id": "fire_20261209_경주공장",
+      "sourceIdx": 151,
       "title": "경북 경주 공장서 화재…폐기물 더미 100톤 불에 타",
       "sido": "경상북도",
       "sigungu": "경주시",
@@ -975,7 +835,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "폐기물 더미 100톤 소실",
-      "summary": "경북 경주의 한 공장에서 화재가 발생해 폐기물 더미 100톤이 불에 탐.",
+      "summary": "경상북도 경주의 한 공장에서 화재가 발생하여 폐기물 더미 100톤이 불에 탐.",
       "newsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01STU1eGh3Y05KLWNYNkNJVVhaZXVlSEhLbFRMMTNCcjJwYnBESVEwXzAtb1Bva3hFUWFBM1RUbXBSX3R3U3JMZ0NjVWluRkY0ZFduQ2RQT0FKQ1dqUzg4UTR4ZHYzdDFZaHhtQ0otRHVRalo1UVFWYg?oc=5",
       "newsSource": "서울Pn",
       "newsTitle": "경북 경주 공장서 화재…폐기물 더미 100톤 불에 타 - 서울Pn",
