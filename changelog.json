@@ -1,5 +1,12 @@
 [
   {
+    "version": "v1.4",
+    "updatedAt": "26.12.09. 21:44",
+    "changes": [
+      "장소·일시 유사 화재 AI 2차 중복 검증 로직 추가"
+    ]
+  },
+  {
     "version": "v1.3",
     "updatedAt": "26.12.09. 21:31",
     "changes": [
