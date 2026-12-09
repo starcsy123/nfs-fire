@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 22:18",
+  "updatedAt": "2026-12-09 23:47",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -210,7 +210,7 @@
     },
     {
       "id": "fire_20261208_uljin_scuba",
-      "sourceIdx": 49,
+      "sourceIdx": 44,
       "title": "울진군 스쿠버 체험실습장 화재",
       "sido": "경상북도",
       "sigungu": "울진군 근남면",
@@ -221,7 +221,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "실습장 1동(79㎡) 및 장비 전소",
-      "summary": "경북 울진군 근남면의 스쿠버 체험 실습장에서 불이 나 경량 철골 구조 건물 1동과 장비가 전소됐다.",
+      "summary": "경북 울진군 근남면의 스쿠버 체험 실습장에서 불이 나 실습장 건물 1동과 내부 장비가 탔다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/877577",
       "newsSource": "대구MBC",
       "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
@@ -286,8 +286,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261207_guro_apartment_parking",
-      "sourceIdx": 40,
+      "id": "fire_20261207_guro_parking",
+      "sourceIdx": 37,
       "title": "구로구 아파트 지하주차장 차량 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 오류동",
@@ -297,8 +297,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1000,
-      "propertyDamageText": "차량 1대 소실(소방 추산 1천만원)",
-      "summary": "서울 구로구 오류동의 아파트 지하주차장에서 차량 화재가 발생해 주민 125명이 대피하고 차량 1대가 소실됐다.",
+      "propertyDamageText": "차량 1대 소실 (소방서 추산 약 1,000만 원)",
+      "summary": "서울 구로구 오류동 아파트 지하주차장에서 차량 화재가 발생해 차량 1대가 소실되고 주민 125명이 대피했다.",
       "newsUrl": "http://www.fpn119.co.kr/260564",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문",
@@ -343,9 +343,9 @@
       ]
     },
     {
-      "id": "fire_20261207_daegu_tree",
-      "sourceIdx": 48,
-      "title": "대구 남구 고등학교 크리스마스트리 화재",
+      "id": "fire_20261207_daegu_school",
+      "sourceIdx": 45,
+      "title": "남구 고등학교 크리스마스트리 화재",
       "sido": "대구광역시",
       "sigungu": "남구 대명동",
       "ignitionTime": "2026-12-07T01:48:00+09:00",
@@ -354,22 +354,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 600,
-      "propertyDamageText": "크리스마스트리 및 건물 내벽 일부 소실(소방 추산 600만원)",
-      "summary": "대구 남구 대명동의 한 고등학교 현관 크리스마스트리 조명에서 전기적 요인으로 추정되는 불이 나 600만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "크리스마스트리 및 건물 내벽 일부 소실 (소방서 추산 600만 원)",
+      "summary": "대구 남구 대명동의 한 고등학교 중앙 현관에 설치된 크리스마스트리 조명에서 불이 나 건물 내벽 일부가 타고 600만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261207105525AeB",
       "newsSource": "연합뉴스TV",
       "newsTitle": "대구 고교 현관 크리스마스트리 화재…조명서 발화 추정 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.kbmaeil.com/article/20261207500174",
+          "source": "경북매일",
+          "title": "대구 남구 고교서 크리스마스트리 화재…13분 만에 진화 - 경북매일"
+        },
+        {
           "url": "https://www.ytn.co.kr/_ln/0115_202612071045454118",
           "source": "YTN",
           "title": "대구 고등학교서 크리스마스트리 화재...10여 분 만에 꺼져 - YTN"
-        },
-        {
-          "url": "https://www.donga.com/news/amp/all/20261207/135154373/2",
-          "source": "동아일보",
-          "title": "대구 고교 크리스마스트리서 화재…600만원 재산 피해 - 동아일보"
         }
       ]
     },
@@ -609,7 +609,7 @@
     },
     {
       "id": "fire_20261209_donghae_market",
-      "sourceIdx": 28,
+      "sourceIdx": 26,
       "title": "동해시 묵호항 어판장 화재",
       "sido": "강원특별자치도",
       "sigungu": "동해시 묵호진동",
@@ -619,8 +619,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20곳 소실",
-      "summary": "강원 동해시 묵호진동 묵호항 어판장에서 불이 나 점포 20곳이 소실되고 해경 2명이 연기를 흡입해 병원 이송 및 응급처치를 받았다.",
+      "propertyDamageText": "어판장 점포 20곳 소실 추정",
+      "summary": "강원 동해시 묵호진동 묵호항 어판장에서 불이 나 점포 20곳이 소실되고 현장에 출동한 해양경찰관 1명이 연기를 마셔 병원으로 이송되었다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261209500036",
       "newsSource": "강원일보",
       "newsTitle": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보",
@@ -661,7 +661,7 @@
     {
       "id": "fire_20261209_guro_factory",
       "sourceIdx": 0,
-      "title": "구로구 구로동 공장 화재",
+      "title": "구로구 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
       "ignitionTime": "2026-12-09T17:53:00+09:00",
@@ -671,7 +671,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 건물 2개 동 절반 소실, 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동의 한 공장에서 불이 나 50여 명이 대피하고 1명이 연기를 마셨으며 건물 5개 동이 피해를 입은 뒤 1시간여 만에 완진됐다.",
+      "summary": "서울 구로구 구로동 공장에서 불이 나 공장 건물 5개 동이 불에 타고 작업자 등 50여 명이 대피했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
       "newsSource": "연합뉴스",
       "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
