@@ -160,7 +160,7 @@ FACILITY_CATEGORIES = {
     "주거": re.compile(r"(?:아파트|빌라|주택|단독주택|다세대|다가구|원룸|오피스텔|연립|고시원|주상복합|가정집)"),
     "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
     "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
-   "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|활어회센터|회센터|횟집|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
+    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|활어회센터|회센터|횟집|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
     "의료복지": re.compile(r"(?:병원(?!\s*(?:이송|으로|에\s*이송|후송|치료))|의원|요양원|요양병원|치과|약국|복지관)"),
     "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
     "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
@@ -202,6 +202,140 @@ AFTERMATH_EMOTIONAL_PATTERN = re.compile(
 
 CORE_FIRE_KEYWORD_PATTERN = re.compile(r"(?:화재|불이|불나|불길|전소|반소|진화|완진|초진|발화)")
 
+LEGAL_FOLLOWUP_PATTERN = re.compile(
+    r"(?:[123]심|항소심|상고심|대법원|고등법원|지방법원|재판부|공판|결심|선고|구형|판결|"
+    r"징역\s*\d+|금고\s*\d+|집행유예|벌금\s*\d+|실형|"
+    r"불구속\s*기소|구속\s*기소|재판에\s*넘겨|중대재해처벌법|업무상\s*과실치사|"
+    r"손해배상|국가배상|\d+주기|추모식|위령제|국정조사|청문회|참사\s*유족|화재\s*유족)"
+)
+
+FIRE_CTX_PATTERN = re.compile(r"(?:화재|불이|불나|발화|참사|숨진|사망|전소|반소|진화|완진)")
+BUILDING_AGE_PATTERN = re.compile(r"(?:준공|개관|설립|지어진|건축|완공|연식|출고|허가|등록|개업)")
+PAST_RELATIVE_FIRE_PATTERN = re.compile(r"(?:지난해|작년|재작년|지난달|석\s*달\s*전|두\s*달\s*전|한\s*달\s*전|수개월\s*전|몇\s*달\s*전)")
+
+LANDMARK_TOKEN_PATTERN = re.compile(
+    r"^[가-힣A-Za-z0-9]{2,}(?:항|포구|시장|어판장|회센터|공단|산단|산업단지|마을|아파트|빌라|오피스텔|타워|빌딩|초교|초등학교|중학교|고교|고등학교|대학교|병원|요양원|사찰|터널|역|IC|JC)$"
+)
+DONG_TOKEN_PATTERN = re.compile(r"^[가-힣]{2,}(?:동|읍|면|리)$")
+GENERIC_LANDMARKS = {
+    "전통시장", "수산시장", "어판장", "활어회센터", "회센터", "공판장", "산업단지",
+    "단독주택", "공동주택", "주상복합", "초등학교", "중학교", "고등학교", "대학교", "요양병원"
+}
+GENERIC_LANDMARK_PREFIXES = {
+    "중앙", "신흥", "평화", "용산", "남부", "북부", "동부", "서부", "신촌",
+    "송정", "대신", "대흥", "태평", "문화", "삼성", "현대", "대림", "주공"
+}
+
+
+def _resolve_md_date(month, day):
+    year = NOW_KST.year
+    if month > NOW_KST.month + 1:
+        year -= 1
+    try:
+        return datetime(year, month, day, tzinfo=KST).date()
+    except ValueError:
+        return None
+
+
+def has_old_fire_date_evidence(text):
+    """문장 내 실제 발화일자가 72시간 이전 과거 시점으로 명시되어 있는지 크로스체크."""
+    if not text:
+        return False
+
+    cutoff_date = CUTOFF_KST.date()
+    now_date = NOW_KST.date()
+    allowed_months = {cutoff_date.month, now_date.month}
+
+    found_old_date = False
+    found_recent_date = False
+
+    for sent in re.split(r"(?<=[.!?다])\s+", text[:1600]):
+        if not FIRE_CTX_PATTERN.search(sent):
+            continue
+
+        if PAST_RELATIVE_FIRE_PATTERN.search(sent):
+            found_old_date = True
+
+        for m_prev in re.finditer(r"지난\s*(\d{1,2})\s*월", sent):
+            if int(m_prev.group(1)) not in allowed_months:
+                found_old_date = True
+
+        for m_y in re.finditer(r"(20\d{2})\s*년(?:\s*(\d{1,2})\s*월(?:\s*(\d{1,2})\s*일)?)?", sent):
+            if BUILDING_AGE_PATTERN.search(sent[m_y.end():m_y.end() + 14]):
+                continue
+            y = int(m_y.group(1))
+            mo = int(m_y.group(2)) if m_y.group(2) else None
+            da = int(m_y.group(3)) if m_y.group(3) else None
+            if y < cutoff_date.year:
+                found_old_date = True
+            elif mo and da:
+                try:
+                    d = datetime(y, mo, da, tzinfo=KST).date()
+                    if d < cutoff_date:
+                        found_old_date = True
+                    elif cutoff_date <= d <= now_date:
+                        found_recent_date = True
+                except ValueError:
+                    pass
+            elif mo and (y, mo) < (cutoff_date.year, cutoff_date.month):
+                found_old_date = True
+
+        for m_md in re.finditer(r"(?<!\d)(\d{1,2})\s*월\s*(\d{1,2})\s*일", sent):
+            if BYLINE_PREFIX_PATTERN.search(sent[max(0, m_md.start() - 16):m_md.start()]):
+                continue
+            d = _resolve_md_date(int(m_md.group(1)), int(m_md.group(2)))
+            if not d:
+                continue
+            if d < cutoff_date:
+                found_old_date = True
+            elif cutoff_date <= d <= now_date:
+                found_recent_date = True
+
+        if re.search(r"(?:오늘|어제|그제|밤사이)", sent):
+            found_recent_date = True
+
+    return found_old_date and not found_recent_date
+
+
+def has_recent_ignition_anchor(text):
+    """발생 시각(시:분)이 없을 때, 기사 본문에 72시간 내 실제 발화 근거가 있는지 확인."""
+    if not text:
+        return False
+    cutoff_date = CUTOFF_KST.date()
+    now_date = NOW_KST.date()
+    recent_days = {(cutoff_date + timedelta(days=i)).day for i in range((now_date - cutoff_date).days + 1)}
+
+    for sent in re.split(r"(?<=[.!?다])\s+", text[:1400]):
+        if not FIRE_CTX_PATTERN.search(sent):
+            continue
+        if re.search(r"(?:오늘|어제|그제|당일|밤사이)", sent):
+            return True
+        for m_md in re.finditer(r"(?<!\d)(\d{1,2})\s*월\s*(\d{1,2})\s*일", sent):
+            if BYLINE_PREFIX_PATTERN.search(sent[max(0, m_md.start() - 16):m_md.start()]):
+                continue
+            d = _resolve_md_date(int(m_md.group(1)), int(m_md.group(2)))
+            if d and cutoff_date <= d <= now_date:
+                return True
+        for m_d in re.finditer(r"(?<!\d)(\d{1,2})\s*일\s*(?:오전|오후|새벽|아침|낮|저녁|밤|\d{1,2}\s*시)", sent):
+            if int(m_d.group(1)) in recent_days:
+                return True
+    return False
+
+
+def is_past_or_followup_item(item, extra_body=""):
+    text = " ".join([
+        item.get("title", ""),
+        item.get("newsTitle", ""),
+        item.get("summary", ""),
+        item.get("_content", ""),
+        extra_body or "",
+    ])
+    if LEGAL_FOLLOWUP_PATTERN.search(text):
+        return True
+    if has_old_fire_date_evidence(text):
+        return True
+    return False
+
 
 def is_roundup_article(title):
     t = (title or "").strip()
@@ -215,7 +349,10 @@ def is_roundup_article(title):
         return True
     if AFTERMATH_EMOTIONAL_PATTERN.search(t):
         return True
+    if LEGAL_FOLLOWUP_PATTERN.search(t):
+        return True
     return False
+
 
 def is_soft_multi_fire(title):
     return bool(SOFT_MULTI_FIRE_PATTERN.search(title or ""))
@@ -689,7 +826,6 @@ def fetch_news():
         except Exception as e:
             print(f"Feed warning [{source_name}]: {e}")
 
-    # 권역별로 쿼리를 분리해 대전/충청·영남·호남·강원제주 기사가 상한에 밀리지 않도록 수집
     google_queries = [
         '"화재" when:3d',
         '("화재" "진화" OR "완진" OR "대피") when:3d',
@@ -820,7 +956,8 @@ def call_gemini_for_chunk(chunk_items, candidates):
    - 거주자·점주·관계자가 소화기나 주택용 소방시설(감지기·소화기)로 **자체 진화·초기 진화하여 인명피해가 없고 재산피해도 없거나 극히 미미한 사건**(예: "피해 최소화", "큰 피해를 막음", "단순 그을음", "OO소방서 신속 대응·소화기 덕분")은 **제외**해.
    - 단, 자체 진화 중이라도 **사망·부상(화상·연기 흡입 등) 인명피해가 1명 이상** 발생했거나, **재산피해가 300만 원 이상·전소·반소** 등 실질적인 피해가 발생한 사건은 반드시 포함해.
 3. **과거 사건 및 비대상 제외**:
-   - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
+   - **기사 보도일(`pubDate`)이 최근이라도 실제 화재 발생일이 72시간 이전인 과거 화재**(재판·1심·항소심·징역·선고·기소·중대재해처벌법·배상·추모·원인규명 결과 발표·과거 화재 회고 등)는 **절대 포함하지 마.**
+   - 본문에서 **실제 화재가 최근 72시간 내에 발생했다는 날짜/시각 근거가 확인되지 않으면** 보도일을 `ignitionDate`로 대체하지 말고 해당 기사를 제외해.
    - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
    - "망연자실", "눈물", "잿더미", "삶의 터전", "피해 복구", "합동감식", "긴급 대피", "참사 막았다" 등 상인 반응·감성 르포·기관 홍보·사후 복구 기사는 제외하고, **화재 발생 및 피해 사실 자체를 다룬 순수 화재 보도**만 선별해.
 4. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
@@ -931,6 +1068,7 @@ def attach_verified_sources(parsed_incidents, news_items):
         item["newsSource"] = src["source"]
         item["newsTitle"] = src["title"]
         item["_pubDate"] = src.get("pubDate", "")
+        item["_content"] = src.get("content", "")
 
         parsed_times = []
         if src.get("parsedIgnitionTime"):
@@ -1108,11 +1246,15 @@ def clean_incident_fields(item):
 
 
 def enrich_missing_times(incidents):
-    targets = [it for it in incidents if not it.get("ignitionTime")]
+    targets = [it for it in incidents if not it.get("ignitionTime") or not it.get("timeVerified")]
     if not targets:
         return incidents
 
     def enrich_one(item):
+        if is_past_or_followup_item(item):
+            item["_dropOld"] = True
+            return False
+
         urls = []
         if item.get("newsUrl"):
             urls.append(item["newsUrl"])
@@ -1129,6 +1271,9 @@ def enrich_missing_times(incidents):
             except Exception:
                 pass
 
+        fetched_any_body = False
+        has_recent_anchor = False
+
         for raw_url in urls:
             target_url = decode_google_news_url(raw_url) if "news.google.com" in raw_url else raw_url
             if not target_url or "news.google.com" in target_url:
@@ -1136,6 +1281,14 @@ def enrich_missing_times(incidents):
             body, meta_pub = fetch_article_body_and_pubdate(target_url)
             if len(body) < 80:
                 continue
+
+            fetched_any_body = True
+            if is_past_or_followup_item(item, extra_body=body):
+                item["_dropOld"] = True
+                return False
+
+            if has_recent_ignition_anchor(f"{item.get('title', '')} {body}"):
+                has_recent_anchor = True
 
             anchor = meta_pub or fallback_anchor
             parsed_iso = extract_verified_ignition_time(body, anchor)
@@ -1159,6 +1312,10 @@ def enrich_missing_times(incidents):
                 tod = extract_time_of_day_note(body)
                 if tod:
                     item["timeNote"] = tod
+
+        if fetched_any_body and not item.get("ignitionTime") and not has_recent_anchor:
+            item["_dropOld"] = True
+
         return False
 
     recovered = 0
@@ -1169,14 +1326,19 @@ def enrich_missing_times(incidents):
 
     for it in incidents:
         sanitize_time_note(it)
-    print(f"Enriched missing times: recovered={recovered}/{len(targets)}")
+    dropped = sum(1 for it in incidents if it.get("_dropOld"))
+    print(f"Enriched & crosschecked: recovered={recovered}/{len(targets)}, dropped_old={dropped}")
     return incidents
 
 
 def filter_72h(incidents):
     valid = []
     for item in incidents:
+        if item.get("_dropOld"):
+            continue
         if is_roundup_article(item.get("title", "")) or (item.get("newsTitle") and is_roundup_article(item.get("newsTitle", ""))):
+            continue
+        if is_past_or_followup_item(item):
             continue
         clean_incident_fields(item)
         if not normalize_sido(item.get("sido", "")):
@@ -1203,8 +1365,6 @@ def filter_72h(incidents):
                         dt = shifted
                     else:
                         item["ignitionTime"] = None
-                        item["ignitionDate"] = pub_dt.strftime("%Y-%m-%d")
-                        sanitize_time_note(item)
                         dt = None
 
                 if dt is not None:
@@ -1223,6 +1383,9 @@ def filter_72h(incidents):
                 d = datetime.strptime(ign_date_str[:10], "%Y-%m-%d").replace(tzinfo=KST)
                 day_end = d + timedelta(hours=23, minutes=59)
                 if d <= NOW_KST and day_end >= CUTOFF_KST:
+                    body_txt = item.get("_content", "")
+                    if body_txt and not has_recent_ignition_anchor(f"{item.get('title', '')} {body_txt}"):
+                        continue
                     item["ignitionTime"] = None
                     sanitize_time_note(item)
                     valid.append(item)
@@ -1230,15 +1393,10 @@ def filter_72h(incidents):
             except Exception:
                 pass
 
-        if pub_dt and CUTOFF_KST <= pub_dt <= NOW_KST:
-            item["ignitionTime"] = None
-            if not item.get("ignitionDate"):
-                item["ignitionDate"] = pub_dt.strftime("%Y-%m-%d")
-            sanitize_time_note(item)
-            valid.append(item)
-
     for item in valid:
         item.pop("_pubDate", None)
+        item.pop("_content", None)
+        item.pop("_dropOld", None)
     return valid
 
 
@@ -1275,16 +1433,6 @@ def parse_dt_safe(item):
         except Exception:
             pass
     return None, False
-
-
-LANDMARK_TOKEN_PATTERN = re.compile(
-    r"^[가-힣A-Za-z0-9]{2,}(?:항|포구|시장|어판장|회센터|공단|산단|산업단지|마을|아파트|빌라|오피스텔|타워|빌딩|초교|초등학교|중학교|고교|고등학교|대학교|병원|요양원|사찰|터널|역|IC|JC)$"
-)
-DONG_TOKEN_PATTERN = re.compile(r"^[가-힣]{2,}(?:동|읍|면|리)$")
-GENERIC_LANDMARKS = {
-    "전통시장", "수산시장", "어판장", "활어회센터", "회센터", "공판장", "산업단지",
-    "단독주택", "공동주택", "주상복합", "초등학교", "중학교", "고등학교", "대학교", "요양병원"
-}
 
 
 def extract_landmark_tokens(item):
@@ -1329,13 +1477,17 @@ def is_duplicate_incident(a, b):
     if cats_a and cats_b and cats_a.isdisjoint(cats_b):
         return False
 
-    # 1. 같은 시·도 내 48시간 이내에 고유 지명/랜드마크(예: 묵호항, 묵호진동)가 겹치면 즉시 동일 사건
+    # 1. 같은 시·도 내 48시간 이내 고유 지명·랜드마크(예: 묵호항, 묵호진동) 겹침
     if sido_a and sido_a == sido_b:
         lm_a = extract_landmark_tokens(a)
         lm_b = extract_landmark_tokens(b)
         if lm_a & lm_b:
             return True
-        if any(x[:2] == y[:2] for x in lm_a for y in lm_b if len(x) >= 3 and len(y) >= 3):
+        if any(
+            x[:2] == y[:2] and x[:2] not in GENERIC_LANDMARK_PREFIXES
+            for x in lm_a for y in lm_b
+            if len(x) >= 3 and len(y) >= 3
+        ):
             return True
 
     title_tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')}")
@@ -1355,7 +1507,7 @@ def is_duplicate_incident(a, b):
     vague_a = not prim_sig_a
     vague_b = not prim_sig_b
 
-    # 2. 같은 시·군·구 + 같은 특정 시설군(상가/시장, 공장/창고, 학교, 병원, 숙박, 선박, 축사) + 36시간 이내
+    # 2. 같은 시·군·구 + 같은 특정 시설군(시장/어판장, 공장/창고 등) + 36시간 이내
     if sido_a and sido_a == sido_b and not vague_a and not vague_b and prim_sig_a[:2] == prim_sig_b[:2]:
         gu_a = extract_gu_token(a.get("sigungu", ""))
         gu_b = extract_gu_token(b.get("sigungu", ""))
@@ -1428,6 +1580,7 @@ def primary_score(item):
         score += 1
     return score
 
+
 def collect_related_news(base, other):
     main_url = base.get("newsUrl", "")
     main_source = base.get("newsSource", "")
@@ -1482,7 +1635,6 @@ def choose_better_incident(prev, curr):
         base["ignitionTime"] = other["ignitionTime"]
         base["ignitionDate"] = other.get("ignitionDate")
 
-    # ▼ 여기 6줄이 새로 추가된 부분 (합칠 때 더 이른 실제 발화 시각 유지)
     if base.get("ignitionTime") and other.get("ignitionTime"):
         dt_base, _ = parse_dt_safe(base)
         dt_other, _ = parse_dt_safe(other)
@@ -1506,6 +1658,7 @@ def choose_better_incident(prev, curr):
     base["relatedNews"] = collect_related_news(base, other)
     sanitize_time_note(base)
     return base
+
 
 def deduplicate_incidents(items):
     unique_list = []
@@ -1546,10 +1699,10 @@ def is_potentially_same_incident(a, b):
 
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-           if abs((dt_a - dt_b).total_seconds()) > 48 * 3600:
+            if abs((dt_a - dt_b).total_seconds()) > 48 * 3600:
                 return False
         else:
-            if abs((dt_a.date() - dt_b.date()).days) > 1:
+            if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
 
     sido_a = normalize_sido(a.get("sido", ""))
@@ -1716,6 +1869,7 @@ def main():
     new_verified = deduplicate_incidents(filter_72h(raw_incidents))
     final_incidents = merge_incidents(existing_incidents, new_verified)
     final_incidents = enrich_missing_times(final_incidents)
+    final_incidents = filter_72h(final_incidents)
     final_incidents = deduplicate_incidents(final_incidents)
     final_incidents = recheck_duplicates_with_gemini(final_incidents)
     final_incidents = filter_72h(final_incidents)
