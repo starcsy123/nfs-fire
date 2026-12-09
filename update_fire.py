@@ -160,7 +160,7 @@ FACILITY_CATEGORIES = {
     "주거": re.compile(r"(?:아파트|빌라|주택|단독주택|다세대|다가구|원룸|오피스텔|연립|고시원|주상복합|가정집)"),
     "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
     "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
-    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
+    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|활어회센터|회센터|횟집|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
     "의료복지": re.compile(r"(?:병원(?!\s*(?:이송|으로|에\s*이송|후송|치료))|의원|요양원|요양병원|치과|약국|복지관)"),
     "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
     "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
@@ -1478,6 +1478,176 @@ def merge_incidents(existing_list, new_list):
     return filter_72h(deduped)
 
 
+def is_potentially_same_incident(a, b):
+    """장소와 일시가 유사해 동일 사건인지 AI 재검증이 필요한 쌍인지 판별."""
+    dt_a, has_time_a = parse_dt_safe(a)
+    dt_b, has_time_b = parse_dt_safe(b)
+
+    if dt_a and dt_b:
+        if has_time_a and has_time_b:
+            if abs((dt_a - dt_b).total_seconds()) > 24 * 3600:
+                return False
+        else:
+            if abs((dt_a.date() - dt_b.date()).days) > 1:
+                return False
+
+    sido_a = normalize_sido(a.get("sido", ""))
+    sido_b = normalize_sido(b.get("sido", ""))
+    prim_a = extract_primary_sigungu(a.get("sigungu", ""))
+    prim_b = extract_primary_sigungu(b.get("sigungu", ""))
+
+    tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')} {a.get('summary', '')}")
+    tokens_b = extract_content_tokens(f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('summary', '')}")
+    shared_tokens = tokens_a & tokens_b
+
+    if sido_a and sido_a == sido_b:
+        if not prim_a or not prim_b or prim_a[:2] == prim_b[:2]:
+            return True
+        cats_a = extract_facility_categories(a)
+        cats_b = extract_facility_categories(b)
+        if bool(cats_a & cats_b) or len(shared_tokens) >= 1:
+            return True
+        if (int(a.get("deaths", 0)) > 0 and a.get("deaths") == b.get("deaths")) or (
+            int(a.get("injuries", 0)) > 0 and a.get("injuries") == b.get("injuries")
+        ):
+            return True
+        return False
+
+    if sido_a and sido_b and is_same_region_group(sido_a, sido_b):
+        if (not prim_a or not prim_b) and len(shared_tokens) >= 1:
+            return True
+
+    return False
+
+
+def recheck_duplicates_with_gemini(incidents):
+    """장소·일시가 유사한 후보군만 추려 Gemini로 동일 사건 여부를 2차 검증 후 병합."""
+    if len(incidents) < 2:
+        return incidents
+
+    suspicious_indices = set()
+    for i in range(len(incidents)):
+        for j in range(i + 1, len(incidents)):
+            if is_potentially_same_incident(incidents[i], incidents[j]):
+                suspicious_indices.add(i)
+                suspicious_indices.add(j)
+
+    if not suspicious_indices:
+        return incidents
+
+    check_payload = [
+        {
+            "idx": idx,
+            "title": incidents[idx].get("title", ""),
+            "sido": incidents[idx].get("sido", ""),
+            "sigungu": incidents[idx].get("sigungu", ""),
+            "ignitionTime": incidents[idx].get("ignitionTime") or incidents[idx].get("ignitionDate") or "",
+            "deaths": incidents[idx].get("deaths", 0),
+            "injuries": incidents[idx].get("injuries", 0),
+            "propertyDamageText": incidents[idx].get("propertyDamageText", ""),
+            "summary": incidents[idx].get("summary", ""),
+        }
+        for idx in sorted(suspicious_indices)
+    ]
+
+    prompt = f"""
+너는 대한민국 화재 사건 중복 판별 검증 AI야.
+아래 화재 목록에는 발생 지역과 일시가 비슷한 사건들이 들어 있어.
+실제로 **물리적으로 동일한 하나의 화재 사건**을 다르게 표현한 항목들을 찾아 `idx`끼리 묶어 줘.
+
+[판별 기준]
+1. 같은 화재라도 언론사마다 장소·시설 표현이 다를 수 있어 (예: "어판장" vs "활어회센터" vs "바닷가 수산시장", "공장" vs "제조업체 작업장").
+2. 같은 항구·산단·건물인데 인접 시·군명이 잘못 기재되었거나(예: 동해시 묵호항 vs 삼척시 묵호항), 초기 속보와 낮 브리핑 기사의 시각이 몇 시간 차이 나더라도 실제 같은 화재면 반드시 하나로 묶어.
+3. 반대로 같은 시·군·구에서 같은 날 났더라도 시설 종류나 동네가 명확히 다른 별개 사건(예: 아파트 화재 vs 차량 화재, 서로 다른 읍·면의 주택 화재)은 절대 묶지 마.
+4. 2개 이상이 중복된 그룹만 2차원 정수 배열로 출력해. 중복이 없으면 `[]`만 출력해.
+예시: [[0, 3, 5], [2, 4]]
+
+목록:
+{json.dumps(check_payload, ensure_ascii=False)}
+"""
+
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "temperature": 0.0
+        }
+    }
+
+    groups = None
+    fence = chr(96) * 3
+    try:
+        candidates = get_candidate_models()
+        for model_name in candidates:
+            endpoint = f"https://generativelanguage.googleapis.com/v1beta/{model_name}:generateContent?key={GEMINI_API_KEY}"
+            try:
+                resp = requests.post(endpoint, json=payload, timeout=60)
+                if resp.status_code == 200:
+                    text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+                    text = re.sub(rf"^{fence}(?:json)?\s*|\s*{fence}$", "", text)
+                    parsed = json.loads(text)
+                    if isinstance(parsed, dict):
+                        for key in ("groups", "duplicates", "merged", "items"):
+                            if isinstance(parsed.get(key), list):
+                                parsed = parsed[key]
+                                break
+                    if isinstance(parsed, list):
+                        groups = parsed
+                        break
+            except Exception as e:
+                print(f"Recheck warning [{model_name}]: {e}")
+    except Exception as e:
+        print(f"Recheck skipped: {e}")
+        return incidents
+
+    if not groups:
+        return incidents
+
+    parent = {i: i for i in range(len(incidents))}
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(x, y):
+        rx, ry = find(x), find(y)
+        if rx != ry:
+            if rx < ry:
+                parent[ry] = rx
+            else:
+                parent[rx] = ry
+
+    for group in groups:
+        if not isinstance(group, list):
+            continue
+        valid_idxs = []
+        for x in group:
+            try:
+                xi = int(x)
+                if xi in suspicious_indices:
+                    valid_idxs.append(xi)
+            except (TypeError, ValueError):
+                continue
+        for k in range(1, len(valid_idxs)):
+            union(valid_idxs[0], valid_idxs[k])
+
+    grouped = {}
+    for i in range(len(incidents)):
+        grouped.setdefault(find(i), []).append(incidents[i])
+
+    merged_result = []
+    for group_items in grouped.values():
+        acc = group_items[0]
+        for other in group_items[1:]:
+            acc = choose_better_incident(acc, other)
+        merged_result.append(acc)
+
+    print(f"AI 2nd-pass dedup: {len(incidents)} -> {len(merged_result)} (checked={len(suspicious_indices)})")
+    return merged_result
+
+
 def main():
     existing_incidents = load_existing_incidents()
     news_items = fetch_news()
@@ -1485,6 +1655,8 @@ def main():
     new_verified = deduplicate_incidents(filter_72h(raw_incidents))
     final_incidents = merge_incidents(existing_incidents, new_verified)
     final_incidents = enrich_missing_times(final_incidents)
+    final_incidents = deduplicate_incidents(final_incidents)
+    final_incidents = recheck_duplicates_with_gemini(final_incidents)
     final_incidents = filter_72h(final_incidents)
 
     output = {
