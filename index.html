@@ -37,6 +37,32 @@
       white-space: nowrap;
       letter-spacing: -0.03em;
     }
+    .version-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .version-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      cursor: pointer;
+    }
+    .version-badge:hover {
+      background: #dbeafe;
+      border-color: var(--primary);
+    }
     .meta-time {
       margin-top: 4px;
       font-size: 0.88rem;
@@ -153,11 +179,104 @@
       padding: 28px; text-align: center; color: var(--text-muted); font-size: 1rem;
     }
 
+    /* 패치노트 모달 */
+    .patch-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.5);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .patch-modal.open {
+      display: flex;
+    }
+    .patch-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      max-width: 500px;
+      width: 100%;
+      max-height: 80vh;
+      overflow-y: auto;
+      padding: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    }
+    .patch-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .patch-header h3 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .patch-close {
+      padding: 4px 10px;
+      font-size: 0.9rem;
+      border-radius: 6px;
+    }
+    .patch-item {
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .patch-item:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+    .patch-item-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .patch-ver-tag {
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+    }
+    .patch-date {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .patch-item ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .patch-item li + li {
+      margin-top: 3px;
+    }
+
     @media (max-width: 640px) {
       header { padding: 12px 12px; }
       .title-group h1 {
         font-size: clamp(0.88rem, 4.35vw, 1.15rem);
         letter-spacing: -0.04em;
+      }
+      .version-bar {
+        margin-top: 4px;
+        gap: 6px;
+        font-size: 0.74rem;
+      }
+      .version-badge {
+        padding: 2px 8px;
+        font-size: 0.72rem;
       }
       .meta-time {
         margin-top: 3px;
@@ -206,6 +325,10 @@
     <div class="header-inner">
       <div class="title-group">
         <h1>전국 주요 화재 현황 브리핑(국립과학수사연구원)</h1>
+        <div class="version-bar">
+          <button type="button" class="version-badge" id="versionBtn" onclick="togglePatchModal(true)">패치노트</button>
+          <span id="codeUpdatedDisplay">최근 업데이트 : -</span>
+        </div>
         <div class="meta-time" id="baseTimeDisplay">데이터 불러오는 중...</div>
       </div>
     </div>
@@ -224,7 +347,38 @@
     <div id="incidentContainer"></div>
   </main>
 
+  <div id="patchModal" class="patch-modal" onclick="if (event.target === this) togglePatchModal(false)">
+    <div class="patch-box" role="dialog" aria-modal="true" aria-labelledby="patchModalTitle">
+      <div class="patch-header">
+        <h3 id="patchModalTitle">업데이트 내역 (패치노트)</h3>
+        <button type="button" class="patch-close" onclick="togglePatchModal(false)">닫기 ✕</button>
+      </div>
+      <div id="patchList"></div>
+    </div>
+  </div>
+
   <script>
+    // 코드를 수정할 때마다 이 배열 맨 위에 새 버전 객체를 추가하세요.
+    const PATCH_NOTES = [
+      {
+        version: "v1.3",
+        updatedAt: "26.12.09. 19:37",
+        changes: [
+          "코드 수정 기준 버전 표기 및 패치노트 팝업 추가",
+          "헤더 영역 최근 업데이트 일시 표시 적용"
+        ]
+      },
+      {
+        version: "v1.2",
+        updatedAt: "26.12.08. 18:00",
+        changes: [
+          "7개 소속기관별 관할구역 자동 분류 및 탭 카운트 적용",
+          "사망·부상·재산피해 규모별 카드 테두리 및 색상 구분",
+          "6시간 이내 발생 화재 NEW 뱃지 및 관련 기사 묶음 표시"
+        ]
+      }
+    ];
+
     const OFFICES = ["전체", "본원", "서울연구소", "부산연구소", "대구연구소", "광주연구소", "대전연구소", "제주분원"];
     let selectedOffice = "전체";
     let incidents = [];
@@ -242,6 +396,35 @@
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
     }
+
+    function renderPatchNotes() {
+      if (!PATCH_NOTES.length) return;
+      const latest = PATCH_NOTES[0];
+      document.getElementById("versionBtn").textContent = `${latest.version} 패치노트`;
+      document.getElementById("codeUpdatedDisplay").textContent = `최근 업데이트 : ${latest.updatedAt}`;
+
+      document.getElementById("patchList").innerHTML = PATCH_NOTES.map(entry => `
+        <div class="patch-item">
+          <div class="patch-item-title">
+            <span class="patch-ver-tag">${escapeHtml(entry.version)}</span>
+            <span class="patch-date">${escapeHtml(entry.updatedAt)}</span>
+          </div>
+          <ul>
+            ${entry.changes.map(c => `<li>${escapeHtml(c)}</li>`).join("")}
+          </ul>
+        </div>
+      `).join("");
+    }
+
+    function togglePatchModal(show) {
+      const modal = document.getElementById("patchModal");
+      if (show) modal.classList.add("open");
+      else modal.classList.remove("open");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") togglePatchModal(false);
+    });
 
     function getJurisdiction(sido, sigungu) {
       const r = (sido || "").trim(), c = (sigungu || "").trim();
@@ -459,6 +642,7 @@
       }
     });
 
+    renderPatchNotes();
     loadData();
   </script>
 </body>
