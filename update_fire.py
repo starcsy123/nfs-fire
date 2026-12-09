@@ -161,7 +161,7 @@ FACILITY_CATEGORIES = {
     "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
     "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
     "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
-    "의료복지": re.compile(r"(?:병원|의원|요양원|요양병원|치과|약국|복지관)"),
+    "의료복지": re.compile(r"(?:병원(?!\s*(?:이송|으로|에\s*이송|후송|치료))|의원|요양원|요양병원|치과|약국|복지관)"),
     "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
     "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
 }
@@ -184,7 +184,15 @@ TOKEN_STOPWORDS = {
     "규모", "만원", "억원", "설치된", "잇따라", "잇단", "관련", "현장", "정확한", "경위", "불명",
 }
 
-PARTICLE_SUFFIX_PATTERN = re.compile(r"(?:에서|으로|까지|부터|에게|은|는|이|가|을|를|의|와|과|도)$")
+PARTICLE_SUFFIX_PATTERN = re.compile(r"(?:에서|으로|까지|부터|에게|서|로|에|은|는|이|가|을|를|의|와|과|도)$")
+
+EVAC_PR_PATTERN = re.compile(
+    r"(?:대형\s*참사(?:를)?\s*막|큰\s*(?:참사|화재|피해)(?:를)?\s*막|"
+    r"신속(?:한)?\s*(?:대응|대피|조치)|극적\s*(?:탈출|구조|대피)|"
+    r"긴급\s*대피시켜|대피\s*작전|대피\s*유도|탈출기|구사일생|화마\s*뚫고|"
+    r"인명\s*피해(?:를)?\s*막|해상\s*피해(?:를)?\s*막|빛난\s*(?:대응|활약)|"
+    r"^(?:[가-힣]{0,5}(?:해경|해양경찰|소방서|소방본부|경찰서|지자체))[,:\s].*(?:대피|탈출|구조|막았|대응))"
+)
 
 
 def is_roundup_article(title):
@@ -194,6 +202,8 @@ def is_roundup_article(title):
     if STRICT_ROUNDUP_PATTERN.search(t):
         return True
     if NON_FIRE_MIX_PATTERN.search(t):
+        return True
+    if EVAC_PR_PATTERN.search(t):
         return True
     return False
 
@@ -803,6 +813,7 @@ def call_gemini_for_chunk(chunk_items, candidates):
 3. **과거 사건 및 비대상 제외**:
    - "지난달", "지난 11월", "앞서", "미담", "표창", "재판", "기소" 등 72시간 이전 과거 화재를 뒤늦게 다룬 기사는 제외해.
    - 단순 산불(임야 화재), 해외 화재, 화재 예방 캠페인·훈련 기사는 제외해.
+   - 해경·소방·경찰 등의 대응 성과나 선박·주민 대피·극적 탈출("긴급 대피", "대형 참사 막았다", "탈출기" 등)을 중심으로 다룬 사후 홍보·화제성 기사는 제외하고, 화재 발생 및 피해 사실 자체를 다룬 순수 화재 사건 기사만 선별해.
 4. **발생 일자·시각 초정밀 추출 (`ignitionTime` / `ignitionDate` / `timeNote`)**:
    - **"오늘", "어제", "전날" 같은 상대 날짜는 절대 현재 시각({NOW_KST.strftime('%Y-%m-%d')}) 기준이 아니라, 반드시 해당 기사의 `pubDate`(보도일시)를 기준으로 계산해.**
    - `parsedIgnitionTime` 값이 제공되어 있으면 본문(`content`)에서 직접 검증한 발생 시각이므로, 본문 내용과 모순이 없는 한 최우선으로 활용해.
@@ -1156,7 +1167,7 @@ def enrich_missing_times(incidents):
 def filter_72h(incidents):
     valid = []
     for item in incidents:
-        if is_roundup_article(item.get("newsTitle") or item.get("title", "")):
+        if is_roundup_article(item.get("title", "")) or (item.get("newsTitle") and is_roundup_article(item.get("newsTitle", ""))):
             continue
         clean_incident_fields(item)
         if not normalize_sido(item.get("sido", "")):
@@ -1264,10 +1275,14 @@ def is_duplicate_incident(a, b):
     dt_a, has_time_a = parse_dt_safe(a)
     dt_b, has_time_b = parse_dt_safe(b)
 
+    wide_time_gap = False
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            if abs((dt_a - dt_b).total_seconds()) > 3 * 3600:
+            diff_sec = abs((dt_a - dt_b).total_seconds())
+            if diff_sec > 24 * 3600:
                 return False
+            if diff_sec > 3 * 3600:
+                wide_time_gap = True
         else:
             if abs((dt_a.date() - dt_b.date()).days) > 2:
                 return False
@@ -1289,12 +1304,15 @@ def is_duplicate_incident(a, b):
     )
     overlap = tokens_a & tokens_b
 
+    # 3~24시간 차이 나는 경우(후속·브리핑 기사 등)는 같은 시·도에서 핵심 지명/시설 토큰이 2개 이상 겹칠 때만 병합
+    if wide_time_gap:
+        return bool(sido_a and sido_a == sido_b and len(title_overlap) >= 2)
+
     prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
     prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
     vague_a = not prim_sig_a
     vague_b = not prim_sig_b
 
-    # 시·군·구가 다르게 파싱되었더라도 같은 시·도에서 핵심 지명/시설 토큰이 2개 이상 겹치면 동일 사건 허용
     if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
         if not (sido_a == sido_b and len(title_overlap) >= 2):
             return False
@@ -1331,7 +1349,6 @@ def is_duplicate_incident(a, b):
         return True
 
     return False
-
 
 def primary_score(item):
     score = 0
@@ -1404,6 +1421,14 @@ def choose_better_incident(prev, curr):
         base["ignitionTime"] = other["ignitionTime"]
         base["ignitionDate"] = other.get("ignitionDate")
 
+    # ▼ 여기 6줄이 새로 추가된 부분 (합칠 때 더 이른 실제 발화 시각 유지)
+    if base.get("ignitionTime") and other.get("ignitionTime"):
+        dt_base, _ = parse_dt_safe(base)
+        dt_other, _ = parse_dt_safe(other)
+        if dt_base and dt_other and dt_other < dt_base:
+            base["ignitionTime"] = other["ignitionTime"]
+            base["ignitionDate"] = other.get("ignitionDate")
+
     if (not base.get("timeNote") or "미상" in base.get("timeNote", "")) and other.get("timeNote") and "미상" not in other.get("timeNote", ""):
         base["timeNote"] = other["timeNote"]
 
@@ -1420,7 +1445,6 @@ def choose_better_incident(prev, curr):
     base["relatedNews"] = collect_related_news(base, other)
     sanitize_time_note(base)
     return base
-
 
 def deduplicate_incidents(items):
     unique_list = []
@@ -1449,7 +1473,7 @@ def load_existing_incidents():
 
 
 def merge_incidents(existing_list, new_list):
-    combined = list(existing_list) + list(new_list)
+    combined = filter_72h(list(existing_list)) + list(new_list)
     deduped = deduplicate_incidents(combined)
     return filter_72h(deduped)
 
