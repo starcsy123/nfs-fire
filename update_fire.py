@@ -160,7 +160,7 @@ FACILITY_CATEGORIES = {
     "주거": re.compile(r"(?:아파트|빌라|주택|단독주택|다세대|다가구|원룸|오피스텔|연립|고시원|주상복합|가정집)"),
     "차량": re.compile(r"(?:차량|승용차|화물차|트럭|버스|택시|전기차|SUV|오토바이|이륜차|굴착기|지게차|휴게소\s*주차장)"),
     "축사": re.compile(r"(?:축사|돈사|계사|우사|양계장|돼지|소\s*농장|농장)"),
-    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
+    "상가음식": re.compile(r"(?:상가|식당|음식점|카페|커피|주점|마트|편의점|시장|전통시장|어판장|수산시장|공판장|점포|미용실|노래방|PC방|사우나|목욕탕)"),
     "의료복지": re.compile(r"(?:병원|의원|요양원|요양병원|치과|약국|복지관)"),
     "숙박": re.compile(r"(?:호텔|모텔|펜션|리조트|여관|숙박|민박)"),
     "선박": re.compile(r"(?:선박|어선|요트|화물선|여객선|보트)"),
@@ -861,6 +861,13 @@ def call_gemini_for_chunk(chunk_items, candidates):
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
                 text = re.sub(rf"^{fence}(?:json)?\s*|\s*{fence}$", "", text)
                 parsed = json.loads(text)
+                if isinstance(parsed, dict):
+                    for key in ("incidents", "items", "data", "results"):
+                        if isinstance(parsed.get(key), list):
+                            parsed = parsed[key]
+                            break
+                if not isinstance(parsed, list):
+                    parsed = []
                 return attach_verified_sources(parsed, chunk_items)
             else:
                 print(f"Failed ({resp.status_code}) with {model_name}: {resp.text[:200]}")
@@ -1259,7 +1266,7 @@ def is_duplicate_incident(a, b):
 
     if dt_a and dt_b:
         if has_time_a and has_time_b:
-            if abs((dt_a - dt_b).total_seconds()) > 2 * 3600:
+            if abs((dt_a - dt_b).total_seconds()) > 3 * 3600:
                 return False
         else:
             if abs((dt_a.date() - dt_b.date()).days) > 2:
@@ -1270,16 +1277,8 @@ def is_duplicate_incident(a, b):
     if cats_a and cats_b and cats_a.isdisjoint(cats_b):
         return False
 
-    prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
-    prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
-    vague_a = not prim_sig_a
-    vague_b = not prim_sig_b
-
-    if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
-        return False
-
-    title_tokens_a = extract_content_tokens(a.get("title", ""))
-    title_tokens_b = extract_content_tokens(b.get("title", ""))
+    title_tokens_a = extract_content_tokens(f"{a.get('sigungu', '')} {a.get('title', '')}")
+    title_tokens_b = extract_content_tokens(f"{b.get('sigungu', '')} {b.get('title', '')}")
     title_overlap = title_tokens_a & title_tokens_b
 
     tokens_a = extract_content_tokens(
@@ -1289,6 +1288,16 @@ def is_duplicate_incident(a, b):
         f"{b.get('sigungu', '')} {b.get('title', '')} {b.get('propertyDamageText', '')} {b.get('summary', '')}"
     )
     overlap = tokens_a & tokens_b
+
+    prim_sig_a = extract_primary_sigungu(a.get("sigungu", ""))
+    prim_sig_b = extract_primary_sigungu(b.get("sigungu", ""))
+    vague_a = not prim_sig_a
+    vague_b = not prim_sig_b
+
+    # 시·군·구가 다르게 파싱되었더라도 같은 시·도에서 핵심 지명/시설 토큰이 2개 이상 겹치면 동일 사건 허용
+    if not vague_a and not vague_b and prim_sig_a[:2] != prim_sig_b[:2]:
+        if not (sido_a == sido_b and len(title_overlap) >= 2):
+            return False
 
     dmg_a = int(a.get("propertyDamageManwon", 0))
     dmg_b = int(b.get("propertyDamageManwon", 0))
@@ -1313,6 +1322,8 @@ def is_duplicate_incident(a, b):
         return False
 
     if same_damage and (len(overlap) >= 1 or bool(cats_a & cats_b)):
+        return True
+    if len(title_overlap) >= 2:
         return True
     if len(overlap) >= 2:
         return True
