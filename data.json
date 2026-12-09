@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 08:51",
+  "updatedAt": "2026-12-09 10:00",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -24,23 +24,28 @@
           "url": "https://www.kwnews.co.kr/article/20261208501575",
           "source": "강원일보",
           "title": "원주시 단구동 식당서 화재⋯2명 병원 이송 - 강원일보"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rY0duYkRMOFhfaHBNcG8ydjhtRTM4NlZDTVIyZmlpdktneWtXc2NGV3hpRHR1U0tpWWtJY3lnbFVEaFdkanZSTmQxWnRMWFpFRUZKbA?oc=5",
+          "source": "뉴스1",
+          "title": "원주 단구동 식당서 화재…주인·종업원 2명 병원 이송 - 뉴스1"
         }
       ]
     },
     {
-      "id": "fire_20261208_003",
-      "sourceIdx": 8,
+      "id": "fire_20261208_07",
+      "sourceIdx": 7,
       "title": "화성 주택 화재, 9시간만 완진…소방관 1명 부상",
       "sido": "경기도",
-      "sigungu": "화성시 만세구",
+      "sigungu": "화성시 주곡리",
       "ignitionTime": "2026-12-08T11:20:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "3층짜리 상가주택 건물 소실",
-      "summary": "경기 화성시의 3층짜리 상가주택 건물에서 화재가 발생해 9시간 만에 꺼졌으며, 진화 작업 중 소방관 1명이 부상을 입었습니다.",
+      "propertyDamageText": "3층 상가주택 건물 소실",
+      "summary": "경기 화성시의 3층짜리 상가주택 건물에서 불이 나 9시간 만에 꺼졌으며, 진화 작업 중 소방관 1명이 추락해 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900986",
       "newsSource": "뉴시스",
       "newsTitle": "화성 주택 화재, 9시간만 완진…소방관 1명 부상(종합)",
@@ -59,8 +64,8 @@
       ]
     },
     {
-      "id": "fire_20261207_001",
-      "sourceIdx": 28,
+      "id": "fire_20261208_44",
+      "sourceIdx": 44,
       "title": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어",
       "sido": "경기도",
       "sigungu": "용인시 기흥구 언남동",
@@ -70,8 +75,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층짜리 상가건물 1층 및 전체 전소",
-      "summary": "경기 용인시 기흥구의 2층 상가건물에서 불이 나 7시간 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "2층짜리 상가건물 전소",
+      "summary": "경기 용인시 기흥구 언남동의 2층 상가건물 1층에서 불이 나 건물이 모두 탔으나 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208014400061",
       "newsSource": "연합뉴스",
       "newsTitle": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어 - 연합뉴스",
@@ -147,8 +152,8 @@
       ]
     },
     {
-      "id": "fire_20261207_003",
-      "sourceIdx": 45,
+      "id": "fire_20261208_42",
+      "sourceIdx": 42,
       "title": "단독주택서 담배꽁초 추정 화재…60대 남성 숨져",
       "sido": "서울특별시",
       "sigungu": "서대문구 홍은동",
@@ -158,8 +163,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 안방 내부 소실",
-      "summary": "서울 서대문구 홍은동의 한 단독주택 안방에서 담배꽁초 부주의로 추정되는 불이 나 60대 남성이 숨진 채 발견되었습니다.",
+      "propertyDamageText": "단독주택 안방 소실",
+      "summary": "서울 서대문구 홍은동의 한 단독주택 안방에서 담배꽁초로 추정되는 불이 나 60대 남성이 숨짐.",
       "newsUrl": "https://ichannela.com/news/detail/000000563533.do",
       "newsSource": "채널A",
       "newsTitle": "단독주택서 담배꽁초 추정 화재…60대 남성 숨져 - 채널A",
@@ -290,28 +295,28 @@
       ]
     },
     {
-      "id": "fire_20261208_uljin_01",
-      "sourceIdx": 10,
-      "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생",
+      "id": "fire_20261208_55",
+      "sourceIdx": 55,
+      "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져",
       "sido": "경상북도",
-      "sigungu": "울진군 근남면 진복리",
+      "sigungu": "울진군 근남면",
       "ignitionTime": "2026-12-08T00:04:00+09:00",
       "ignitionDate": "2026-12-08",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 약 80㎡ 및 스쿠버 장비 등 전소",
-      "summary": "경북 울진군 근남면 진복리의 스킨스쿠버 체험시설에서 불이 나 경량철골조 건물 1동과 장비 등이 모두 탔습니다.",
-      "newsUrl": "https://www.imaeil.com/page/view/2026120808331263675",
-      "newsSource": "매일신문",
-      "newsTitle": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문",
+      "propertyDamageText": "경량 철골 구조 실습장 1동 및 장비 소실",
+      "summary": "경북 울진군 근남면의 한 스쿠버 체험 실습장에서 불이 나 실습장 1동과 장비를 태우고 1시간 만에 꺼짐.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/877577",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://dgmbc.com/NewsArticle/877577",
-          "source": "대구MBC",
-          "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hZkxsY1NNYlFMckg0S1dxVVJZTlZiMmF1TUVxS1NZX09jcmJNMlhCQUtIYmpJam44TWx6VzRiZ3hKT0NMeVRiZ1QxSEo0a3pVU1BvbUpCdGNYdjdUcGhsa2dB?oc=5",
+          "source": "매일신문",
+          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSa2ltMHJrR3pNbUxBQmhiQ0IzUFBGcXBCZnNZdTlYSzNjWTZzbXJWd2ttSEN5ZmVMMjdSa0Y3UGhVZjlDVXFIT1g2TzZEa2RtYXFxX3ltZTllNWxT?oc=5",
@@ -485,7 +490,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261208_001",
+      "id": "fire_20261208_04",
       "sourceIdx": 4,
       "title": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진",
       "sido": "전라남도",
@@ -497,7 +502,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "화학 공정 실증 건물 1개 동 및 설비 일부 소실",
-      "summary": "전남 여수시 주삼동의 한 화학연구소 건물에서 무인 가동되던 건조 설비 원인으로 추정되는 화재가 발생해 1시간여 만에 진화되었습니다.",
+      "summary": "전남 여수시 주삼동의 한 화학연구소 건조 설비에서 불이 나 건물 1개 동이 탔으나 인명피해 없이 1시간여 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208188851054",
       "newsSource": "연합뉴스",
       "newsTitle": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진(종합)",
@@ -509,15 +514,15 @@
           "title": "여수 연구기관 실증센터 불…인명피해 없어(종합)"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90UDZFS3dBZ3VpU3dGQ1RZbk5UN0JLSXAzbFZxQk5PS3lSTmZta0s2NmMtRUR5RjJBMV9ZQ0JPaTA0UHhBY3ZrVUNGR3AxdGRSbVBwTG05OGZ3V3FzZGR0YUVjT3gxd9IBakFVX3lxTE5LVENEcEJ2MHBnb0RCQnVLU2pzTEZ0ZmtXUUlKcVlLWEg4dFJWYTZXTGd3SG9RNWZCX2NKVnBhckVYdk94UTk2TnJFQ0J6WWtvaTgxUjBKS3RXR2xYcmZRQXRFT085TWtDdXc?oc=5",
-          "source": "센트럴경제",
-          "title": "여수 식품가공공장 화재…2052㎡ 규모 건물 전소 - 센트럴경제"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPeUlYRXN4S0VWbTlvVUpOcldmZy1TbVc0NDJGSlB5bm1LaWRLSlNJVFFVVHpPc1QtcDR4VGRoejUzVDhPZl9ITjJtVVdPeHc2QWtqdEJ6cnJ4WExENENaMktXdnBxTTdxalByZk5WNA?oc=5",
+          "source": "전남일보|진일보",
+          "title": "여수 화학연구소서 화재…큰 불길 잡고 진화 중 - 전남일보|진일보"
         }
       ]
     },
     {
-      "id": "fire_20261208_002",
-      "sourceIdx": 7,
+      "id": "fire_20261208_06",
+      "sourceIdx": 6,
       "title": "순창 양계장서 불…병아리 3만마리 폐사",
       "sido": "전북특별자치도",
       "sigungu": "순창군 순창읍",
@@ -527,13 +532,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 8700,
-      "propertyDamageText": "양계장 1동 전소 및 병아리 3만 마리 폐사, 재산피해 8,700만 원",
-      "summary": "전북 순창군의 한 양계장에서 불이 나 양계장 1동이 전소되고 병아리 3만 마리가 폐사하여 8,700만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "양계장 1동 전소, 병아리 3만 마리 폐사 및 집기류 소실 (재산피해 8,700여만 원)",
+      "summary": "전북 순창군의 한 양계장에서 불이 나 병아리 3만 마리가 폐사하고 양계장 1동이 전소되어 약 8,700만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261208_0003901020",
       "newsSource": "뉴시스",
       "newsTitle": "순창 양계장서 불…병아리 3만마리 폐사",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWd6Vm1qNEdfQ1NhRUpXZzduVEZlYlVEWnMtR3BJMl9RTFRNRVRWZm1kVG12aFRvMWV4eXlJcTdrc0RTZ1plRkZyZktUOWZZSXhFN0hNQmNpZw?oc=5",
+          "source": "파이낸셜뉴스",
+          "title": "전북 순창 양계장서 화재…병아리 3만 마리 폐사·8700여만 원 피해 - 파이낸셜뉴스"
+        },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883719&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
@@ -664,7 +674,7 @@
       ]
     },
     {
-      "id": "fire_20261209_002",
+      "id": "fire_20261209_02",
       "sourceIdx": 2,
       "title": "새벽 마포구 주택 화재…3명 병원 이송",
       "sido": "서울특별시",
@@ -675,8 +685,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 건물 일부 피해",
-      "summary": "서울 마포구 상수동의 4층 주택 2층에서 불이 나 10대 2명과 80대 1명 등 3명이 부상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "주택 건물 일부 소실",
+      "summary": "서울 마포구 상수동의 4층 주택 건물 2층에서 불이 나 10대 2명과 80대 1명 등 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261209015200004",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 마포구 주택 화재…3명 병원 이송",
@@ -715,7 +725,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_001",
+      "id": "fire_20261209_00",
       "sourceIdx": 0,
       "title": "동해 묵호항 어판장서 불…점포 20곳 소실·해경 1명 연기 흡입",
       "sido": "강원특별자치도",
@@ -726,8 +736,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20여 곳 소실 및 절반가량 피해",
-      "summary": "강원 동해시 묵호항 어판장에서 불이 나 점포 20여 곳이 소실되고 진화를 돕던 해경 대원 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "propertyDamageText": "어판장 점포 20여 곳 소실 (절반 소실)",
+      "summary": "강원도 동해시 묵호항 어판장에서 새벽 화재가 발생해 점포 20여 곳이 타고 진화 작업 중 해경 1명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261209007551062",
       "newsSource": "연합뉴스",
       "newsTitle": "동해 묵호항 어판장서 불…점포 20곳 소실·해경 1명 연기 흡입(종합)",
@@ -741,29 +751,35 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoazV0MWNNbEhFblFicXhzNVBlMndZcl83TEJ2RjhRV2xXYU1zTEJ6NXZLeXcyTnRia0ljNVQtM25ySW1WZVhwcWF0QWJQSGlUOVd4MkZGNERmMXI0Z01lZWRyQkxpUlk?oc=5",
           "source": "강원도민일보",
-          "title": "동해시 묵호 어판장서 화재 발생…절반 가량 불에 타 - 강원도민일보"
+          "title": "동해시 묵호 어판장서 화재 발생…20곳가량 소실 추정 - 강원도민일보"
         }
       ]
     },
     {
-      "id": "fire-20261209-gangwon-market",
-      "sourceIdx": 123,
-      "title": "강원 바닷가 수산시장 '새벽 화재'…상가 약 20곳 전소",
+      "id": "fire_20261209_02",
+      "sourceIdx": 179,
+      "title": "강원 삼척 묵호항 어판장서 화재…점포 약 20곳 전소·해경 1명 병원 이송",
       "sido": "강원특별자치도",
-      "sigungu": "동해안 바닷가 일대",
-      "ignitionTime": null,
+      "sigungu": "삼척시 묵호항",
+      "ignitionTime": "2026-12-09T02:30:00+09:00",
       "ignitionDate": "2026-12-09",
-      "timeNote": "새벽 시간대",
+      "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 약 20곳 전소",
-      "summary": "강원 지역 바닷가 수산시장에서 새벽 화재가 발생해 상가 약 20곳이 전소되는 큰 재산피해가 발생했다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VS0dyaURXcHB5ZW92TWhEX1RJSmhxdFROSkJHbnJnNUhlTjhaNW5HNnloWVVXZGhqcklseVhIczBKS0JVdGd2OHNaVndfYXQtN29LbjFfV2lPZjE4MHMwTUZvMVJlVTg?oc=5",
-      "newsSource": "청년일보",
-      "newsTitle": "강원 바닷가 수산시장 '새벽 화재'…상가 약 20곳 전소 - 청년일보",
-      "timeVerified": false,
-      "relatedNews": []
+      "propertyDamageText": "점포 약 20곳 전소",
+      "summary": "삼척시 묵호항 어판장에서 새벽 시간대 화재가 발생해 상가 약 20곳이 전소되고 해경 1명이 병원으로 이송되었습니다.",
+      "newsUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbjJhRGVOSUpHelJqTWJ6bVhrZXA0OHgxaExNSVRDd3VxWG8tbjlHRkJfdU0zQ3VibnVUandJYzl1b3pMWFZDbDN6VkFyaml1M2hJRWRoazF3V0g0TGV1cUJfMWM1ZkF5aTlrZUdCUXJwaXVPZDlabmllbzlHY2VyWWZ5eFItY1FaQmJza0tfbkpZX0tiMi1iSXJoNW16QVdraEh4bVg1cFl1UlZqUE1aUVQ4UDgyYmZqMXoydHBMckJSX2hnX19zbE41Yk5MRjdmYXMyWDkzMHI0WGxQRUE5cWZOSDlKSHl2eHpybXZfRGxfZmhyUll5Z2x3SDVOYkVEQV82d0FnNHEwQm55WVhhR0VySlo1ems?oc=5",
+      "newsSource": "데일리안",
+      "newsTitle": "강원 삼척 묵호항 어판장서 화재…점포 약 20곳 전소·해경 1명 병원 이송 - 데일리안",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VS0dyaURXcHB5ZW92TWhEX1RJSmhxdFROSkJHbnJnNUhlTjhaNW5HNnloWVVXZGhqcklseVhIczBKS0JVdGd2OHNaVndfYXQtN29LbjFfV2lPZjE4MHMwTUZvMVJlVTg?oc=5",
+          "source": "청년일보",
+          "title": "강원 바닷가 수산시장 '새벽 화재'…상가 약 20곳 전소 - 청년일보"
+        }
+      ]
     },
     {
       "id": "fire-20261209-cheonan",
