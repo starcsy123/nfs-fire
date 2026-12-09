@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 11:58",
+  "updatedAt": "2026-12-09 13:27",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -674,9 +674,9 @@
       ]
     },
     {
-      "id": "fire_20261209_02",
-      "sourceIdx": 2,
-      "title": "새벽 마포구 주택 화재…3명 병원 이송",
+      "id": "fire_20261209_mapo",
+      "sourceIdx": 10,
+      "title": "서울 마포구 주택 화재",
       "sido": "서울특별시",
       "sigungu": "마포구 상수동",
       "ignitionTime": "2026-12-09T05:29:00+09:00",
@@ -685,22 +685,22 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 건물 일부 소실",
-      "summary": "서울 마포구 상수동의 4층 주택 건물 2층에서 불이 나 10대 2명과 80대 1명 등 3명이 연기를 흡입해 병원으로 이송됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261209015200004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "새벽 마포구 주택 화재…3명 병원 이송",
+      "propertyDamageText": "건물 2층 일부 소실 및 인명피해 발생",
+      "summary": "마포구 상수동의 4층 주택 2층에서 불이 나 10대 2명과 80대 1명이 연기를 흡입해 병원으로 이송됨.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261209/135166339/2",
+      "newsSource": "동아일보",
+      "newsTitle": "서울 마포구 건물서 화재…3명 병원 이송 - 동아일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261209/135166339/2",
-          "source": "동아일보",
-          "title": "서울 마포구 건물서 화재…3명 병원 이송"
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872020_36918.html",
+          "source": "MBC 뉴스",
+          "title": "서울 마포구 주택 화재‥3명 병원 이송 - MBC 뉴스"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kVDg2TVpUWFZ1dy1RTk1FVWZfMGd6TUQ2QVVxU0FhZW1FclN4RFVNdG5TVk5tRjR6OXZINEYyLVU5clluN2ctSlFfcXlINmoyaEVwNmRtV1lkZnBJWHdHcVBBdUNWdHRHdWc?oc=5",
-          "source": "SBS 뉴스",
-          "title": "새벽 마포구 주택 화재…3명 병원 이송 - SBS 뉴스"
+          "url": "https://www.yna.co.kr/view/AKR20261209015200004",
+          "source": "연합뉴스",
+          "title": "새벽 마포구 주택 화재…3명 병원 이송 - 연합뉴스"
         }
       ]
     },
@@ -822,22 +822,22 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-09-donghae",
-      "sourceIdx": 2,
-      "title": "강풍에 번지는 불길 속 어선 15척 긴급 대피…동해해경, 신속 대응",
+      "id": "fire_20261209_mukho",
+      "sourceIdx": 7,
+      "title": "동해 묵호항 어판장 화재",
       "sido": "강원특별자치도",
       "sigungu": "동해시 묵호진동",
       "ignitionTime": "2026-12-09T02:33:00+09:00",
       "ignitionDate": "2026-12-09",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 1,
+      "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20~30여 곳 소실 추정",
-      "summary": "강원 동해시 묵호항 어판장에서 불이 나 점포 수십 곳이 소실되었으며, 해경의 신속한 대피 조치로 어민 인명 및 선박 피해는 막았으나 진화 중 해경 1명이 부상을 입었습니다.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261209/135166542/1",
-      "newsSource": "동아일보",
-      "newsTitle": "강풍에 번지는 불길 속 어선 15척 긴급 대피…동해해경, 신속 대응",
+      "propertyDamageText": "어판장 점포 20여 곳 소실",
+      "summary": "동해시 묵호항 어판장에서 화재가 발생해 점포 20여 곳이 불타고 해경 1명이 부상을 입었으나 선박들은 긴급 대피해 해상 피해를 막음.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261209500101",
+      "newsSource": "강원일보",
+      "newsTitle": "동해해경, 묵호항 화재 신속 대응…어선 15척 대피시켜 대형 참사 막아 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -846,9 +846,9 @@
           "title": "동해 묵호항 어판장서 불 점포 20곳 소실 추정···1시간 20여 분 만에 완진"
         },
         {
-          "url": "https://www.kwnews.co.kr/article/20261209500036",
-          "source": "강원일보",
-          "title": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EVXg0R1lDUVJFUnJvdzlVUjNlMzlPN0Z0NE9UUDRWUWY3MkJkVDBfSVNreDZOS2hQSTIxR3dRNkVWRVdsQnR4ejNQZHpfcFFoUmZaQjhfemFjcXJZbFB0ZWllYjZDWlhZ?oc=5",
+          "source": "강원신문",
+          "title": "동해해경, 묵호항 화재 속 어선 15척 긴급 대피…해상 대형 참사 막았다 - 강원신문"
         }
       ]
     },
