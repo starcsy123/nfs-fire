@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 03:13",
+  "updatedAt": "2026-12-10 05:07",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "id": "fire_20261208_uljin_scuba",
-      "sourceIdx": 57,
+      "id": "20261208_uljin_scuba",
+      "sourceIdx": 61,
       "title": "울진군 스쿠버 체험실습장 화재",
       "sido": "경상북도",
       "sigungu": "울진군 근남면",
@@ -220,17 +220,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 약 80㎡ 및 스쿠버 장비 등 전소",
-      "summary": "경북 울진군 근남면의 스킨스쿠버 체험시설에서 불이 나 경량철골조 건물 1동과 장비류가 전소되었으나 인명피해는 없었습니다.",
-      "newsUrl": "https://www.imaeil.com/page/view/2026120808331263675",
-      "newsSource": "매일신문",
-      "newsTitle": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문",
+      "propertyDamageText": "실습장 1동(79㎡) 및 장비 소실",
+      "summary": "경북 울진군 근남면의 스쿠버 체험 실습장에서 불이 나 건물 1동과 장비 등을 태우고 1시간여 만에 진화되었다.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/877577",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://dgmbc.com/NewsArticle/877577",
-          "source": "대구MBC",
-          "title": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC"
+          "url": "https://www.imaeil.com/page/view/2026120808331263675",
+          "source": "매일신문",
+          "title": "경북 울진군 근남면 스킨스쿠버 체험장 화재 발생 - 매일신문"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSa2ltMHJrR3pNbUxBQmhiQ0IzUFBGcXBCZnNZdTlYSzNjWTZzbXJWd2ttSEN5ZmVMMjdSa0Y3UGhVZjlDVXFIT1g2TzZEa2RtYXFxX3ltZTllNWxT?oc=5",
@@ -608,8 +608,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_guro_factory",
-      "sourceIdx": 0,
+      "id": "guro-factory-fire-20261209",
+      "sourceIdx": 10,
       "title": "구로구 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
@@ -619,17 +619,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 절반가량 소실 및 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동 공장 인근에서 불이 나 건물 5개 동이 일부 소실되고 50여 명이 대피했으며 1명이 연기를 흡입해 현장 처치를 받았습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
+      "propertyDamageText": "공장 건물 2개 동 절반 및 3개 동 일부 소실",
+      "summary": "서울 구로구 구로동 공장에서 불이 나 1시간여 만에 진화되었으며, 대피 과정에서 1명이 연기를 흡입해 구급 처치를 받았습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261209_0003902705",
+      "newsSource": "뉴시스",
+      "newsTitle": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261209_0003902705",
-          "source": "뉴시스",
-          "title": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261209173951004",
+          "source": "연합뉴스",
+          "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885812&plink=RSSLINK&cooper=RSSREADER",
