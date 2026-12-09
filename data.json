@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 05:07",
+  "updatedAt": "2026-12-10 06:59",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -64,9 +64,9 @@
       ]
     },
     {
-      "id": "fire_20261207_yongin_building",
-      "sourceIdx": 36,
-      "title": "용인시 기흥구 상가건물 화재",
+      "id": "yongin-commercial-fire-20261207",
+      "sourceIdx": 47,
+      "title": "용인시 상가건물 화재",
       "sido": "경기도",
       "sigungu": "용인시 기흥구 언남동",
       "ignitionTime": "2026-12-07T20:58:00+09:00",
@@ -75,8 +75,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층짜리 상가건물(연면적 699㎡) 전소",
-      "summary": "경기 용인시 기흥구 언남동의 2층짜리 상가건물에서 불이 나 건물이 모두 타고 7시간 만에 완진됐다.",
+      "propertyDamageText": "상가건물 전소",
+      "summary": "경기도 용인시 기흥구의 2층 상가건물에서 불이 나 7시간 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261208014400061",
       "newsSource": "연합뉴스",
       "newsTitle": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어 - 연합뉴스",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "id": "20261208_uljin_scuba",
-      "sourceIdx": 61,
+      "id": "ulsan-scuba-center-fire-20261208",
+      "sourceIdx": 57,
       "title": "울진군 스쿠버 체험실습장 화재",
       "sido": "경상북도",
       "sigungu": "울진군 근남면",
@@ -220,8 +220,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "실습장 1동(79㎡) 및 장비 소실",
-      "summary": "경북 울진군 근남면의 스쿠버 체험 실습장에서 불이 나 건물 1동과 장비 등을 태우고 1시간여 만에 진화되었다.",
+      "propertyDamageText": "실습장 1동 및 장비 소실",
+      "summary": "경북 울진군 근남면의 스쿠버 체험 실습장에서 불이 나 1시간여 만에 꺼졌으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/877577",
       "newsSource": "대구MBC",
       "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
@@ -557,8 +557,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_donghae_market",
-      "sourceIdx": 13,
+      "id": "donghae-mukhohang-market-fire-20261209",
+      "sourceIdx": 15,
       "title": "동해시 묵호항 어판장 화재",
       "sido": "강원특별자치도",
       "sigungu": "동해시 묵호진동",
@@ -569,21 +569,21 @@
       "injuries": 2,
       "propertyDamageManwon": 0,
       "propertyDamageText": "어판장 내 점포 20곳 소실",
-      "summary": "동해시 묵호진동 묵호항 어판장에서 불이 나 점포 20곳이 소실되고 해양경찰관 2명이 연기를 흡입했으며 어선 222척에 긴급 대피 문자가 발송되었습니다.",
+      "summary": "강원도 동해시 묵호항 활어회센터 어판장에서 새벽 시간대 화재가 발생해 점포 20곳이 소실되고 해경 2명이 연기를 흡입했습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261209501313",
       "newsSource": "강원일보",
       "newsTitle": "동해 묵호항 어판장 화재로 점포 20곳 소실⋯해경 어선 222척 대피 문자 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.donga.com/news/Society/article/all/20261210/135173005/2",
+          "source": "동아일보",
+          "title": "묵호항 어판장 새벽에 불, 점포 20곳 피해"
+        },
+        {
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VS0dyaURXcHB5ZW92TWhEX1RJSmhxdFROSkJHbnJnNUhlTjhaNW5HNnloWVVXZGhqcklseVhIczBKS0JVdGd2OHNaVndfYXQtN29LbjFfV2lPZjE4MHMwTUZvMVJlVTg?oc=5",
           "source": "청년일보",
           "title": "강원 바닷가 수산시장 '새벽 화재'…상가 약 20곳 전소 - 청년일보"
-        },
-        {
-          "url": "https://www.kwnews.co.kr/article/20261209500036",
-          "source": "강원일보",
-          "title": "동해 묵호항 어판장 화재에 점포 20곳 불타 - 강원일보"
         }
       ]
     },
@@ -609,8 +609,8 @@
     },
     {
       "id": "guro-factory-fire-20261209",
-      "sourceIdx": 10,
-      "title": "구로구 공장 화재",
+      "sourceIdx": 0,
+      "title": "구로구 캔두원 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
       "ignitionTime": "2026-12-09T17:53:00+09:00",
@@ -619,17 +619,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 절반 및 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동 공장에서 불이 나 1시간여 만에 진화되었으며, 대피 과정에서 1명이 연기를 흡입해 구급 처치를 받았습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261209_0003902705",
-      "newsSource": "뉴시스",
-      "newsTitle": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)",
+      "propertyDamageText": "공장 건물 2개 동 절반 소실 및 3개 동 일부 소실",
+      "summary": "서울 구로구 구로동 캔두원 공장에서 불이 나 1시간여 만에 진화되었으며, 50여 명이 대피하고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261209173951004",
-          "source": "연합뉴스",
-          "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)"
+          "url": "https://www.newsis.com/view/NISX20261209_0003902705",
+          "source": "뉴시스",
+          "title": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885812&plink=RSSLINK&cooper=RSSREADER",
