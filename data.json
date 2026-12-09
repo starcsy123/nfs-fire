@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 06:59",
+  "updatedAt": "2026-12-10 08:10",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -460,9 +460,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261209_mapo",
-      "sourceIdx": 35,
-      "title": "서울 마포구 주택 화재‥3명 병원 이송",
+      "id": "fire_20261209_04",
+      "sourceIdx": 32,
+      "title": "마포구 상수동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "마포구 상수동",
       "ignitionTime": "2026-12-09T05:29:00+09:00",
@@ -472,7 +472,7 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 건물 일부 소실",
-      "summary": "서울 마포구 상수동 4층 주택 건물 2층에서 불이 나 10대 2명과 80대 1명 등 3명이 연기를 마셔 병원으로 이송됨.",
+      "summary": "마포구 상수동의 4층 주택 2층에서 불이 나 10대 2명과 80대 1명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/6872020_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 마포구 주택 화재‥3명 병원 이송 - MBC 뉴스",
@@ -608,9 +608,9 @@
       "relatedNews": []
     },
     {
-      "id": "guro-factory-fire-20261209",
-      "sourceIdx": 0,
-      "title": "구로구 캔두원 공장 화재",
+      "id": "fire_20261209_01",
+      "sourceIdx": 2,
+      "title": "구로구 구로동 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
       "ignitionTime": "2026-12-09T17:53:00+09:00",
@@ -619,8 +619,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 절반 소실 및 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동 캔두원 공장에서 불이 나 1시간여 만에 진화되었으며, 50여 명이 대피하고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
+      "propertyDamageText": "공장 건물 2개 동 절반 및 3개 동 일부 소실",
+      "summary": "구로구 구로동의 한 공장에서 불이 나 50여 명이 대피하고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261209173951004",
       "newsSource": "연합뉴스",
       "newsTitle": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합)",
@@ -696,6 +696,77 @@
       "newsSource": "뉴스탑전남",
       "newsTitle": "여수 오천산단 도계공장 화재…인명피해 없어 - 뉴스탑전남",
       "timeVerified": false,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261210_01",
+      "sourceIdx": 0,
+      "title": "정읍시 옹동면 돈사 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "정읍시 옹동면",
+      "ignitionTime": "2026-12-10T03:12:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "돈사 분만사 소실 및 돼지 800마리 폐사",
+      "summary": "정읍시 옹동면의 한 돈사에서 불이 나 분만사가 타고 돼지 800마리가량이 폐사했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210024600055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "정읍 돈사에서 불…돼지 800마리 폐사",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261210_02",
+      "sourceIdx": 1,
+      "title": "평택시 독곡동 아파트 화재",
+      "sido": "경기도",
+      "sigungu": "평택시 독곡동",
+      "ignitionTime": "2026-12-10T02:37:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 7,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "아파트 9층 일부 소실 및 주민 7명 부상",
+      "summary": "평택시 독곡동의 한 아파트 9층에서 불이 나 주민 7명이 연기를 흡입하는 등 경상을 입고 병원으로 옮겨졌습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210022300061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "평택 독곡동 아파트 9층서 새벽 불…주민 7명 연기 흡입",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261210_0003902872",
+          "source": "뉴시스",
+          "title": "평택 아파트 새벽 화재, 78명 대피 소동…7명 연기 흡입"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261210/135173912/1",
+          "source": "동아일보",
+          "title": "평택 독곡동 아파트 9층서 새벽 화재…주민 대피 소동"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261209_02",
+      "sourceIdx": 7,
+      "title": "부여군 세도면 찜질방 화재",
+      "sido": "충청남도",
+      "sigungu": "부여군 세도면",
+      "ignitionTime": "2026-12-09T08:45:00+09:00",
+      "ignitionDate": "2026-12-09",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 14900,
+      "propertyDamageText": "찜질방 내부 396㎡ 중 119㎡ 소실, 소방서 추산 1억 4900만 원",
+      "summary": "부여군 세도면의 한 찜질방에서 불이 나서 내부가 일부 타 소방서 추산 1억 4900만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261210_0003902861",
+      "newsSource": "뉴시스",
+      "newsTitle": "부여 찜질방서 불…재산피해 1.5억 추산",
+      "timeVerified": true,
       "relatedNews": []
     }
   ]
