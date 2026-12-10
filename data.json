@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 22:30",
+  "updatedAt": "2026-12-11 02:22",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -121,32 +121,6 @@
       ]
     },
     {
-      "id": "fire-20261207-128",
-      "sourceIdx": 128,
-      "title": "익산시 신동 주택가 주차 전기차 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "익산시 신동",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상세 피해 내역 집계 중",
-      "summary": "익산시 신동 주택가에 주차된 전기차에서 화재가 발생해 소방 당국이 진화 작업을 벌였다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VR1FDWldYaFNhRnotZEZMNHNxbnNGSk9GRXlmdUFtWDUya05WVzl1cDU0cG4wSXpCMFNGTVJpMGViSHcwTzQ0aHJWeVdJbHZiM1pON080c2Y2ZlBjNzNzNmNITGQ3NXlRX2NrVHZQcllMUQ?oc=5",
-      "newsSource": "익산열린신문",
-      "newsTitle": "익산시 신동 주택가 주차 전기차 화재 - 익산열린신문",
-      "timeVerified": false,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SWJ1WlEzRi15VHhuR1A1N2Z4SW56WFZHTV9McWVrVlcyU3BJSFlxTFlrcmZjYnJ1VS14aFYtZXdSa1NWaTZ4MDNsWDVQMWtMenJQVjdzMlRuMGc?oc=5",
-          "source": "KBS 뉴스",
-          "title": "익산서 주차된 전기차 화재…“배터리 열폭주 추정” - KBS 뉴스"
-        }
-      ]
-    },
-    {
       "id": "fire_2026_12_08_045",
       "sourceIdx": 45,
       "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
@@ -207,26 +181,6 @@
           "title": "순창 계사서 불…병아리 3만 마리 폐사"
         }
       ]
-    },
-    {
-      "id": "fire_20261207_seongju",
-      "sourceIdx": 106,
-      "title": "성주군 선남면 플라스틱 공장 화재… 6천870여만원 피해",
-      "sido": "경상북도",
-      "sigungu": "성주군 선남면",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 6870,
-      "propertyDamageText": "6천870여만원 재산 피해",
-      "summary": "경상북도 성주군 선남면의 한 플라스틱 공장에서 화재가 발생하여 약 6,870여만 원의 재산 피해가 발생했다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Sc0h5N0ZwN3ZrMG9qOFQ2Y2RKM2V1QU1MREp5a0pUN1I5MFhqRDRuOS04Z0dQZ2FVR3FVY214eDVHbmhfM0pIWXFDU2pDcnFxd3Bhbm9EWQ?oc=5",
-      "newsSource": "성주신문",
-      "newsTitle": "성주군 선남면 플라스틱 공장 화재… 6천870여만원 피해 - 성주신문",
-      "timeVerified": false,
-      "relatedNews": []
     },
     {
       "id": "fire_20261208_seosan",
@@ -464,26 +418,6 @@
       "newsUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01STU1eGh3Y05KLWNYNkNJVVhaZXVlSEhLbFRMMTNCcjJwYnBESVEwXzAtb1Bva3hFUWFBM1RUbXBSX3R3U3JMZ0NjVWluRkY0ZFduQ2RQT0FKQ1dqUzg4UTR4ZHYzdDFZaHhtQ0otRHVRalo1UVFWYg?oc=5",
       "newsSource": "서울Pn",
       "newsTitle": "경북 경주 공장서 화재…폐기물 더미 100톤 불에 타 - 서울Pn",
-      "timeVerified": false,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-170",
-      "sourceIdx": 170,
-      "title": "여수시 도계공장 화재",
-      "sido": "전라남도",
-      "sigungu": "여수시 오천산단",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-07",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 내부 시설 소실",
-      "summary": "전남 여수시 오천산업단지 내 도계공장에서 화재가 발생하였으며 인명피해 없이 진화되었다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vbzVDVFhMcEZZSWtmX1lrZjNhRTUwSG1KbkVUX0ZPYmtxVUJvS2Q3RVFLMjJ0OVVpMUFiQXZGRXBSakNTdGJ5czEtOW5nVHo0SHgxXzVNTWxJX3Z2YVRkYVBOdkM1dw?oc=5",
-      "newsSource": "뉴스탑전남",
-      "newsTitle": "여수 오천산단 도계공장 화재…인명피해 없어 - 뉴스탑전남",
       "timeVerified": false,
       "relatedNews": []
     },
@@ -792,26 +726,6 @@
       ]
     },
     {
-      "id": "fire_20261208_001",
-      "sourceIdx": 60,
-      "title": "울진군 스쿠버 체험실습장 화재",
-      "sido": "경상북도",
-      "sigungu": "울진군 근남면",
-      "ignitionTime": "2026-12-08T00:04:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "실습장 1동 및 장비 소실",
-      "summary": "경북 울진군 근남면 스쿠버 체험 실습장에서 불이 나 1시간여 만에 꺼졌으며 인명피해는 없었습니다.",
-      "newsUrl": "https://dgmbc.com/NewsArticle/877577",
-      "newsSource": "대구MBC",
-      "newsTitle": "경북 울진서 스쿠버 체험실습장 화재···1시간여 만에 꺼져 - 대구MBC",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire-20261210-07",
       "sourceIdx": 30,
       "title": "김포시 고촌읍 차량 충돌 화재",
@@ -828,6 +742,26 @@
       "newsUrl": "https://www.kyeonggi.com/article/20261210580565",
       "newsSource": "경기일보",
       "newsTitle": "김포 고촌읍서 SUV·화물차 충돌 후 화재…1명 부상 - 경기일보",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-09-2030-miryang",
+      "sourceIdx": 36,
+      "title": "밀양시 삼랑진읍 다세대주택 화재",
+      "sido": "경상남도",
+      "sigungu": "밀양시 삼랑진읍",
+      "ignitionTime": "2026-12-09T20:30:00+09:00",
+      "ignitionDate": "2026-12-09",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 6000,
+      "propertyDamageText": "소방추산 6천만 원 상당 재산 피해",
+      "summary": "경남 밀양시 삼랑진읍의 한 다세대주택 2층에서 불이 나 거주자인 30대 여성이 연기를 흡입해 병원으로 이송되었습니다.",
+      "newsUrl": "https://news.knn.co.kr/news/article/195628",
+      "newsSource": "news.knn.co.kr",
+      "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
       "timeVerified": true,
       "relatedNews": []
     }
