@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 02:22",
+  "updatedAt": "2026-12-11 04:07",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -746,9 +746,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-09-2030-miryang",
-      "sourceIdx": 36,
-      "title": "밀양시 삼랑진읍 다세대주택 화재",
+      "id": "2026-12-09-gyeongnam-miryang-house-fire",
+      "sourceIdx": 34,
+      "title": "밀양시 다세대주택 화재",
       "sido": "경상남도",
       "sigungu": "밀양시 삼랑진읍",
       "ignitionTime": "2026-12-09T20:30:00+09:00",
@@ -758,7 +758,7 @@
       "injuries": 1,
       "propertyDamageManwon": 6000,
       "propertyDamageText": "소방추산 6천만 원 상당 재산 피해",
-      "summary": "경남 밀양시 삼랑진읍의 한 다세대주택 2층에서 불이 나 거주자인 30대 여성이 연기를 흡입해 병원으로 이송되었습니다.",
+      "summary": "경남 밀양시 삼랑진읍의 한 다세대주택 2층에서 불이 나 30대 거주자가 연기를 흡입하고 재산 피해가 발생함.",
       "newsUrl": "https://news.knn.co.kr/news/article/195628",
       "newsSource": "news.knn.co.kr",
       "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
