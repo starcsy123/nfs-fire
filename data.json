@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 04:07",
+  "updatedAt": "2026-12-11 06:02",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -60,32 +60,6 @@
           "url": "https://www.news1.kr/local/gyeonggi/6380370",
           "source": "뉴스1",
           "title": "화성 만세구 3층 건물 화재 9시간 만에 완진(종합) - 뉴스1"
-        }
-      ]
-    },
-    {
-      "id": "fire-2026-12-08-icheon",
-      "sourceIdx": 25,
-      "title": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소",
-      "sido": "경기도",
-      "sigungu": "이천시 갈산동",
-      "ignitionTime": "2026-12-08T05:55:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "지상 1층 철골조 건물 1개 동 전소 및 내부 기계류 소실",
-      "summary": "경기도 이천시 갈산동의 한 사료제조 공장에서 불이 나 건물 1개 동과 내부 기계류가 전소되었으나 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261208580022",
-      "newsSource": "경기일보",
-      "newsTitle": "이천 갈산동 사료제조 공장서 화재… 건물 1개 동 전소 - 경기일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0WjM5V3JPYk9SbTRGWnhDU1JBVzR3SVhwLUQweURZWEIzMUFNRGJyZDRBWDRYbjByaEVZWU9wOTFESmhZbzc0dER1bkRHTnAxSGprRzZ1NlJBN1plUF9fWVVBSjc0QXV3Q3Q2RElvZ20?oc=5",
-          "source": "인천일보",
-          "title": "이천 사료제조 공장서 불…인명피해 없어 - 인천일보"
         }
       ]
     },
@@ -746,8 +720,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-09-gyeongnam-miryang-house-fire",
-      "sourceIdx": 34,
+      "id": "2026-12-09-miryang-housing-fire",
+      "sourceIdx": 43,
       "title": "밀양시 다세대주택 화재",
       "sido": "경상남도",
       "sigungu": "밀양시 삼랑진읍",
@@ -757,8 +731,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6000,
-      "propertyDamageText": "소방추산 6천만 원 상당 재산 피해",
-      "summary": "경남 밀양시 삼랑진읍의 한 다세대주택 2층에서 불이 나 30대 거주자가 연기를 흡입하고 재산 피해가 발생함.",
+      "propertyDamageText": "주택 내부 등 소실, 소방추산 6천만 원 재산피해",
+      "summary": "다세대주택 2층에서 불이 나 거주자 1명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://news.knn.co.kr/news/article/195628",
       "newsSource": "news.knn.co.kr",
       "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
