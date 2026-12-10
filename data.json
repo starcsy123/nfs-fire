@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 06:02",
+  "updatedAt": "2026-12-11 08:04",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -566,9 +566,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-10-gyeongnam-haman-daesan",
-      "sourceIdx": 41,
-      "title": "함안군 대산면 알루미늄 제조공장 화재",
+      "id": "fire-2026-12-10-haman",
+      "sourceIdx": 0,
+      "title": "함안군 알루미늄 제조 공장 화재",
       "sido": "경상남도",
       "sigungu": "함안군 대산면",
       "ignitionTime": "2026-12-10T01:16:00+09:00",
@@ -576,18 +576,23 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 일부 및 집기류 소실",
-      "summary": "함안군 대산면 알루미늄 제조공장에서 불이 나 금속화재 특성상 진화에 난항을 겪음",
-      "newsUrl": "https://idsn.co.kr/news/view/1065577710676651",
-      "newsSource": "매일안전신문",
-      "newsTitle": "함안 알루미늄 제조공장서 화재…금속화재 특성상 진화 난항 - 매일안전신문",
+      "propertyDamageManwon": 16600,
+      "propertyDamageText": "소방서 추산 1억 6,600만 원",
+      "summary": "경남 함안군 대산면의 알루미늄 제조 공장에서 불이 나 25시간 만에 완진되었으며 인명피해는 없었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210041651052",
+      "newsSource": "연합뉴스",
+      "newsTitle": "함안 알루미늄 제조 공장서 불…25시간 만에 완진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903125",
+          "url": "https://www.newsis.com/view/NISX20261211_0003904625",
           "source": "뉴시스",
-          "title": "함안 알루미늄 제조공장 불, 사상없어…완진 시간 걸릴듯"
+          "title": "함안 알루미늄공장 화재 25시간만에 완진…인명피해 없어(종합)"
+        },
+        {
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872600_36918.html",
+          "source": "MBC 뉴스",
+          "title": "경남 함안 알루미늄 제조 공장 불‥25시간 만에 완진 - MBC 뉴스"
         }
       ]
     },
@@ -638,9 +643,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261210-seoul-ydp-01",
-      "sourceIdx": 20,
-      "title": "서울 영등포구 국회 정문 앞 승용차 화재",
+      "id": "fire-2026-12-10-yeongdeungpo",
+      "sourceIdx": 17,
+      "title": "영등포구 국회 정문 앞 차량 화재",
       "sido": "서울특별시",
       "sigungu": "영등포구 여의도동",
       "ignitionTime": "2026-12-10T12:52:00+09:00",
@@ -649,22 +654,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 1대 전소",
-      "summary": "국회의사당 1문 앞에서 승용차가 폭발하며 불이 나 운전자 1명이 전신 화상을 입고 병원으로 이송되었다.",
+      "propertyDamageText": "차량 전소",
+      "summary": "서울 영등포구 여의도동 국회 정문 앞을 지나던 승용차에서 화재가 발생해 운전자가 중상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261210111651004",
       "newsSource": "연합뉴스",
       "newsTitle": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합) - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903724",
-          "source": "뉴시스",
-          "title": "국회 앞 차량 폭발 화재로 운전자 병원 이송…내부엔 집회물품(종합)"
+          "url": "https://www.khan.co.kr/article/202612102114005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "50대 남성, 국회 앞서 차 몰고 분신 시도"
         },
         {
-          "url": "https://www.khan.co.kr/article/202612101356001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "국회 진입하며 분신 시도···불탄 차량선 태극기, 서한문, 집회용품 발견"
+          "url": "https://www.hankyung.com/article/2026121017497",
+          "source": "한국경제",
+          "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\" - 한국경제"
         }
       ]
     },
@@ -738,6 +743,32 @@
       "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-10-sangju",
+      "sourceIdx": 18,
+      "title": "상주시 농막 화재",
+      "sido": "경상북도",
+      "sigungu": "상주시 공성면",
+      "ignitionTime": "2026-12-11T08:02:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "농막 1동 전소 및 가재도구 소실",
+      "summary": "경북 상주시 공성면의 한 농막에서 불이 나 경량철골조 농막 1동이 전소되었으나 인명피해는 없었습니다.",
+      "newsUrl": "https://www.newspim.com/news/view/20261211000051",
+      "newsSource": "뉴스핌",
+      "newsTitle": "상주 이화리 농막서 화재...인명피해 없어 - 뉴스핌",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://dgmbc.com/NewsArticle/878331",
+          "source": "대구MBC",
+          "title": "상주 농막서 화재···인명피해 없어 - 대구MBC"
+        }
+      ]
     }
   ]
 }
