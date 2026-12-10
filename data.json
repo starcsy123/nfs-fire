@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 10:17",
+  "updatedAt": "2026-12-10 12:33",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -255,32 +255,6 @@
       ]
     },
     {
-      "id": "fire-2026-12-08-007",
-      "sourceIdx": 31,
-      "title": "대구 달성군 창고 화재… 인명피해 없어",
-      "sido": "대구광역시",
-      "sigungu": "달성군 하빈면",
-      "ignitionTime": "2026-12-07T10:50:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 건물 소실",
-      "summary": "대구 달성군 하빈면의 한 창고에서 불이 나 5시간여 만에 완전히 진화되었으며 인명피해는 발생하지 않았다.",
-      "newsUrl": "http://www.fpn119.co.kr/260519",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "대구 달성군 창고 화재… 인명피해 없어 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qeHY1X2UxVy1kM0ZSbFBhZllhS19Pc253c1o5ZWxzbHl6cm1UUGMwZ01HX3NHeU9fY0JMUnI2b0xHNkhD?oc=5",
-          "source": "FPN-소방방재신문",
-          "title": "대구 달성군 창고 화재… 인명피해 없어 - FPN-소방방재신문"
-        }
-      ]
-    },
-    {
       "id": "fire_20261208_06",
       "sourceIdx": 6,
       "title": "순창 양계장서 불…병아리 3만마리 폐사",
@@ -520,9 +494,9 @@
       "relatedNews": []
     },
     {
-      "id": "seoul_guro_factory_fire_20261209",
-      "sourceIdx": 12,
-      "title": "서울특별시 공장 화재",
+      "id": "fire_2026_12_10_009",
+      "sourceIdx": 24,
+      "title": "구로구 구로동 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
       "ignitionTime": "2026-12-09T17:53:00+09:00",
@@ -531,22 +505,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 절반 소실, 3개 동 일부 소실",
-      "summary": "구로구 구로동 공장에서 불이 나 1시간여 만에 꺼졌으며 50여 명이 대피하고 1명이 연기를 흡입함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261209_0003902705",
-      "newsSource": "뉴시스",
-      "newsTitle": "서울 구로구 공장 화재로 50여명 대피…1시간여 만에 완진(종합)",
+      "propertyDamageText": "공장 건물 2개 동 절반 소실 및 3개 동 일부 피해",
+      "summary": "서울 구로구 구로동의 한 공장에서 불이 나 1시간여 만에 완전히 진화되었으며, 50여 명이 대피하고 1명이 연기를 흡입해 구급 처치를 받음.",
+      "newsUrl": "https://www.mt.co.kr/society/2026/12/09/2026120920065483244",
+      "newsSource": "머니투데이",
+      "newsTitle": "구로구 공장 화재 1시간 만에 완진…50여명 대피 - 머니투데이",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885812&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "구로구 공장 화재로 50여 명 대피…1시간여만에 완진"
-        },
         {
           "url": "https://imnews.imbc.com/news/2026/society/article/6872208_36918.html",
           "source": "MBC 뉴스",
           "title": "서울 구로동 공장 화재‥50여 명 대피·건물 5개 동 소실 - MBC 뉴스"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261209173900004",
+          "source": "연합뉴스",
+          "title": "구로구 공장 화재로 50여명 대피…인명피해 없어 - 연합뉴스"
         }
       ]
     },
@@ -611,8 +585,8 @@
       "relatedNews": []
     },
     {
-      "id": "jeongeup_pig_farm_fire_20261210",
-      "sourceIdx": 4,
+      "id": "fire_2026_12_10_005",
+      "sourceIdx": 6,
       "title": "정읍시 돈사 화재",
       "sido": "전북특별자치도",
       "sigungu": "정읍시 옹동면",
@@ -622,17 +596,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 16500,
-      "propertyDamageText": "1억6500여만원 소방서 추산, 분만사 반소",
-      "summary": "정읍시 옹동면 돈사에서 불이 나 분만사가 타고 돼지 800여 마리가 폐사함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210024600055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "정읍 돈사에서 불…돼지 800마리 폐사",
+      "propertyDamageText": "돈사 절반 소실 및 돼지 800여 마리 폐사, 1억 6500여만 원 재산피해",
+      "summary": "전북 정읍시 옹동면의 한 돈사에서 불이 나 돈사 절반이 타고 돼지 800여 마리가 폐사하여 소방서 추산 1억 6500여만 원의 재산피해가 발생함.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903062",
+      "newsSource": "뉴시스",
+      "newsTitle": "새벽 정읍 돈사서 화재…1억6500여만원 피해",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903062",
-          "source": "뉴시스",
-          "title": "새벽 정읍 돈사서 화재…1억6500여만원 피해"
+          "url": "https://www.yna.co.kr/view/AKR20261210024600055",
+          "source": "연합뉴스",
+          "title": "정읍 돈사에서 불…돼지 800마리 폐사"
         }
       ]
     },
@@ -688,9 +662,9 @@
       "relatedNews": []
     },
     {
-      "id": "jeju_pig_farm_fire_20261210",
-      "sourceIdx": 2,
-      "title": "제주시 양돈장 화재",
+      "id": "fire_2026_12_10_003",
+      "sourceIdx": 3,
+      "title": "제주시 한림읍 양돈장 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
       "ignitionTime": "2026-12-10T00:33:00+09:00",
@@ -699,17 +673,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 4개 동 전소, 돼지 750여 마리 폐사",
-      "summary": "제주시 한림읍의 한 양돈장에서 불이 나 4개 동이 타고 돼지 750여 마리가 폐사함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210048400056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 양돈장 화재…돼지 750여마리 폐사",
+      "propertyDamageText": "양돈장 4개 동 전소, 돼지 750여 마리 폐사",
+      "summary": "제주시 한림읍의 한 양돈장에서 불이 나 축사 4개 동이 전소되고 돼지 750여 마리가 폐사하였으며 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903499",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 양돈장 화재, 4개동 전소…돼지 750마리 폐사(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261210_0003902935",
-          "source": "뉴시스",
-          "title": "제주 양돈장 화재, 4개동 전소…인명피해 없어"
+          "url": "https://www.khan.co.kr/article/202612101144001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "제주 한림 양돈장서 불···돼지 750여마리 폐사"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261210048400056",
+          "source": "연합뉴스",
+          "title": "제주 양돈장 화재…돼지 750여마리 폐사"
         }
       ]
     },
@@ -745,39 +724,39 @@
       ]
     },
     {
-      "id": "seoul_subway_gwangnaru_fire_20261210",
-      "sourceIdx": 6,
-      "title": "서울시 광나루역 선로 화재",
+      "id": "fire_2026_12_10_002",
+      "sourceIdx": 4,
+      "title": "광진구 광나루역 선로 연기 발생",
       "sido": "서울특별시",
-      "sigungu": "광진구",
+      "sigungu": "광진구 광나루역",
       "ignitionTime": "2026-12-10T08:03:00+09:00",
       "ignitionDate": "2026-12-10",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 열차 운행 한때 중단",
-      "summary": "지하철 5호선 광나루역 하행선 선로에서 연기가 발생해 열차 운행이 일시 중단되었다가 재개됨.",
+      "propertyDamageText": "선로 내 연기 발생으로 열차 운행 한때 중단",
+      "summary": "서울 지하철 5호선 광나루역 인근 선로에서 연기가 발생해 열차 운행이 약 1시간 동안 중단되었다가 재개되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903105",
       "newsSource": "뉴시스",
       "newsTitle": "5호선 광나루역 선로 연기 진압 완료…전 구간 열차 정상 운행(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.yna.co.kr/view/AKR20261210042352004",
+          "source": "연합뉴스",
+          "title": "출근길 5호선 광나루역 화재로 운행 1시간 중단…지각 속출(종합2보)"
+        },
+        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886162&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "[속보] 5호선 지하철 광나루역 양방향 운행 재개…연기 진화"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261210/135174083/1",
-          "source": "동아일보",
-          "title": "5호선 광나루역 선로 화재…군자~강동역 운행 중단됐다 재개"
         }
       ]
     },
     {
-      "id": "haman_aluminum_factory_fire_20261210",
-      "sourceIdx": 7,
+      "id": "fire_2026_12_10_004",
+      "sourceIdx": 5,
       "title": "함안군 알루미늄 제조공장 화재",
       "sido": "경상남도",
       "sigungu": "함안군 대산면",
@@ -787,8 +766,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "금속 화재 진화 중",
-      "summary": "함안군의 한 알루미늄 제조공장에서 불이 나 마른 모래 등을 이용해 진화 작업이 진행됨.",
+      "propertyDamageText": "공장 건물 화재 발생",
+      "summary": "경남 함안군 대산면의 한 알루미늄 제조공장에서 금속 화재가 발생하여 모래 등을 이용해 진화 작업이 진행되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903125",
       "newsSource": "뉴시스",
       "newsTitle": "함안 알루미늄 제조공장 불, 사상없어…완진 시간 걸릴듯",
@@ -796,9 +775,9 @@
       "relatedNews": []
     },
     {
-      "id": "gwangju_bukgu_store_fire_20261210",
-      "sourceIdx": 9,
-      "title": "광주광역시 상가 화재",
+      "id": "fire_2026_12_10_006",
+      "sourceIdx": 7,
+      "title": "북구 용봉동 상가 화재",
       "sido": "광주광역시",
       "sigungu": "북구 용봉동",
       "ignitionTime": "2026-12-10T08:26:00+09:00",
@@ -807,8 +786,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 내부 소실 및 그을림",
-      "summary": "북구 용봉동 상가에서 불이 나 14분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "상가 내부 대부분 소실 또는 그을림",
+      "summary": "광주 북구 용봉동의 한 상가에서 불이 나 14분 만에 꺼졌으며, 인명피해는 없으나 상가 내부가 대부분 타거나 그을림.",
       "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903061",
       "newsSource": "뉴시스",
       "newsTitle": "전남광주 북구 도심 상가서 불…인명 피해 없어",
