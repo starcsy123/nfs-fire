@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 20:34",
+  "updatedAt": "2026-12-10 22:30",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -60,37 +60,6 @@
           "url": "https://www.news1.kr/local/gyeonggi/6380370",
           "source": "뉴스1",
           "title": "화성 만세구 3층 건물 화재 9시간 만에 완진(종합) - 뉴스1"
-        }
-      ]
-    },
-    {
-      "id": "yongin-commercial-fire-20261207",
-      "sourceIdx": 47,
-      "title": "용인시 상가건물 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 기흥구 언남동",
-      "ignitionTime": "2026-12-07T20:58:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상가건물 전소",
-      "summary": "경기도 용인시 기흥구의 2층 상가건물에서 불이 나 7시간 만에 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261208014400061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "용인 상가건물 화재, 7시간 만에 진화…인명피해 없어 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kyeonggi.com/article/20261208580014",
-          "source": "경기일보",
-          "title": "용인 철물점 화재 7시간여 만에 완진…1개동 전소 - 경기일보"
-        },
-        {
-          "url": "https://www.news1.kr/local/gyeonggi/6379063",
-          "source": "뉴스1",
-          "title": "한밤 용인서 상가건물 화재…7시간 만에 완진 - 뉴스1"
         }
       ]
     },
@@ -658,8 +627,8 @@
       ]
     },
     {
-      "id": "fire-20261210-04",
-      "sourceIdx": 13,
+      "id": "2026-12-10-seoul-gwangjin-subway-fire",
+      "sourceIdx": 17,
       "title": "광진구 광나루역 지하철 선로 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 광나루역",
@@ -670,16 +639,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "선로 일부 그을림 및 열차 운행 차질",
-      "summary": "서울 지하철 5호선 광나루역 선로에서 연기와 화재가 발생해 군자역~강동역 구간 양방향 열차 운행이 한때 중단됨.",
-      "newsUrl": "https://www.khan.co.kr/article/202612100844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-      "newsSource": "경향신문",
-      "newsTitle": "[속보]서울 지하철 5호선 광나루역 선로 화재···양방향 열차운행 중단",
+      "summary": "서울 지하철 5호선 광나루역 하선 선로 안에서 연기와 함께 불이 나 군자역~강동역 구간 열차 운행이 한때 중단됨.",
+      "newsUrl": "https://www.joongang.co.kr/article/25486275",
+      "newsSource": "중앙일보",
+      "newsTitle": "서울 지하철 5호선 광나루역 화재로 한때 열차 운행 정지 - 중앙일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.joongang.co.kr/article/25486275",
-          "source": "중앙일보",
-          "title": "서울 지하철 5호선 광나루역 화재로 한때 열차 운행 정지 - 중앙일보"
+          "url": "https://www.khan.co.kr/article/202612100844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "[속보]서울 지하철 5호선 광나루역 선로 화재···양방향 열차운행 중단"
         },
         {
           "url": "https://www.newsis.com/view/NISX20261210_0003903105",
