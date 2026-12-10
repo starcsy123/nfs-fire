@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 18:55",
+  "updatedAt": "2026-12-10 20:34",
   "incidents": [
     {
       "id": "fire_20261208_004",
@@ -178,52 +178,6 @@
       ]
     },
     {
-      "id": "fire-20261207-128",
-      "sourceIdx": 128,
-      "title": "경기 오산시 휴게소 주차장 차량 화재… 1대 전소, 인명피해 없어",
-      "sido": "경기도",
-      "sigungu": "오산시",
-      "ignitionTime": "2026-12-07T19:24:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 1대 전소",
-      "summary": "경기 오산시 휴게소 주차장에 주차되어 있던 차량에 불이 나 차량 1대가 전소됐다.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE02blc0S04wWGpzUWRybkZFUlNGa3k5LTVpSE11SkJiQWpvUkVlT2xKS0pvZEZDWmpydVR1NkJxRXdEbmU0blE?oc=5",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "경기 오산시 휴게소 주차장 차량 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261207_guro_car",
-      "sourceIdx": 48,
-      "title": "구로구 아파트 지하주차장 차량 화재",
-      "sido": "서울특별시",
-      "sigungu": "구로구 오류동",
-      "ignitionTime": "2026-12-07T19:26:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 1000,
-      "propertyDamageText": "차량 1대 소실 (소방서 추산 약 1,000만 원)",
-      "summary": "서울 구로구 오류동의 한 아파트 지하주차장에서 차량 화재가 발생해 차량 1대가 타고 주민 125명이 대피하는 소동이 벌어졌습니다.",
-      "newsUrl": "http://www.fpn119.co.kr/260564",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRVHNvVU12U3pXbkNOWV9ES2hHbjdSZmlXQ3h4a2NkeGFnY2JtSFFSa3BEcWM1TEVYMjlPTU5xQnFuZmJy?oc=5",
-          "source": "FPN-소방방재신문",
-          "title": "서울 구로구 아파트 지하주차장 차량 화재… 125명 대피, 5명 구조 - FPN-소방방재신문"
-        }
-      ]
-    },
-    {
       "id": "fire_2026_12_08_045",
       "sourceIdx": 45,
       "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
@@ -303,26 +257,6 @@
       "newsSource": "성주신문",
       "newsTitle": "성주군 선남면 플라스틱 공장 화재… 6천870여만원 피해 - 성주신문",
       "timeVerified": false,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-20261206-icheon-02",
-      "sourceIdx": 42,
-      "title": "이천 아파트 화재",
-      "sido": "경기도",
-      "sigungu": "이천시 증포동",
-      "ignitionTime": "2026-12-07T19:27:00+09:00",
-      "ignitionDate": "2026-12-07",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "발화 세대 내부 및 가재도구 대부분 소실",
-      "summary": "경기 이천시 증포동의 한 아파트 세대 내부에서 불이 나 발화 세대와 집기류가 대부분 소실됐다.",
-      "newsUrl": "http://www.fpn119.co.kr/260563",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "경기 이천시 아파트 화재… 인명피해 없어 - FPN-소방방재신문",
-      "timeVerified": true,
       "relatedNews": []
     },
     {
@@ -494,8 +428,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261210_007",
-      "sourceIdx": 30,
+      "id": "fire-20261210-06",
+      "sourceIdx": 23,
       "title": "구로구 구로동 공장 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 구로동",
@@ -505,22 +439,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 반파 및 3개 동 일부 소실",
-      "summary": "서울 구로구 구로동의 한 공장에서 불이 나 건물 5개 동이 소실되고 1명이 연기를 흡입해 구급 처치를 받았습니다.",
-      "newsUrl": "https://www.mt.co.kr/society/2026/12/09/2026120920065483244",
-      "newsSource": "머니투데이",
-      "newsTitle": "구로구 공장 화재 1시간 만에 완진…50여명 대피 - 머니투데이",
+      "propertyDamageText": "공장 건물 5개 동 소실",
+      "summary": "서울 구로구 구로기계공구상가 인근 공장에서 화재가 발생해 건물 5개 동이 소실되고 50여 명이 대피함.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/6872208_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "서울 구로동 공장 화재‥50여 명 대피·건물 5개 동 소실 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/6872208_36918.html",
-          "source": "MBC 뉴스",
-          "title": "서울 구로동 공장 화재‥50여 명 대피·건물 5개 동 소실 - MBC 뉴스"
+          "url": "https://www.yna.co.kr/view/AKR20261209173900004",
+          "source": "연합뉴스",
+          "title": "구로구 공장 화재로 50여명 대피…인명피해 없어 - 연합뉴스"
         },
         {
-          "url": "https://www.yna.co.kr/amp/view/AKR20261209173951004",
-          "source": "연합뉴스",
-          "title": "구로구 공장 화재로 50여명 대피…1시간여만에 완진(종합) - 연합뉴스"
+          "url": "https://www.mt.co.kr/society/2026/12/09/2026120920065483244",
+          "source": "머니투데이",
+          "title": "구로구 공장 화재 1시간 만에 완진…50여명 대피 - 머니투데이"
         }
       ]
     },
@@ -724,19 +658,19 @@
       ]
     },
     {
-      "id": "fire_20261210_005",
+      "id": "fire-20261210-04",
       "sourceIdx": 13,
-      "title": "광진구 광나루역 선로 화재",
+      "title": "광진구 광나루역 지하철 선로 화재",
       "sido": "서울특별시",
-      "sigungu": "광진구",
+      "sigungu": "광진구 광나루역",
       "ignitionTime": "2026-12-10T08:03:00+09:00",
       "ignitionDate": "2026-12-10",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "열차 운행 한때 차질",
-      "summary": "서울 지하철 5호선 광나루역 선로에서 연기와 함께 불이 나 양방향 열차 운행이 한때 중단되었습니다.",
+      "propertyDamageText": "선로 일부 그을림 및 열차 운행 차질",
+      "summary": "서울 지하철 5호선 광나루역 선로에서 연기와 화재가 발생해 군자역~강동역 구간 양방향 열차 운행이 한때 중단됨.",
       "newsUrl": "https://www.khan.co.kr/article/202612100844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "[속보]서울 지하철 5호선 광나루역 선로 화재···양방향 열차운행 중단",
@@ -909,8 +843,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261210_008",
-      "sourceIdx": 36,
+      "id": "fire-20261210-07",
+      "sourceIdx": 30,
       "title": "김포시 고촌읍 차량 충돌 화재",
       "sido": "경기도",
       "sigungu": "김포시 고촌읍",
@@ -920,8 +854,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "소형 SUV 일부 소실",
-      "summary": "김포시 고촌읍에서 소형 SUV와 1t 화물차가 충돌한 뒤 차량에 불이 붙어 1명이 부상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "소형 SUV 차량 일부 소실",
+      "summary": "경기도 김포시 고촌읍에서 SUV와 화물차가 충돌한 뒤 차량에서 불이 나 1명이 다침.",
       "newsUrl": "https://www.kyeonggi.com/article/20261210580565",
       "newsSource": "경기일보",
       "newsTitle": "김포 고촌읍서 SUV·화물차 충돌 후 화재…1명 부상 - 경기일보",
