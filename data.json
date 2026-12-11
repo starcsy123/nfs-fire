@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 18:41",
+  "updatedAt": "2026-12-11 20:25",
   "incidents": [
     {
       "id": "fire_20261208_seosan",
@@ -681,8 +681,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_022",
-      "sourceIdx": 22,
+      "id": "fire_20261211_066",
+      "sourceIdx": 66,
       "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
@@ -691,30 +691,30 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "철골 샌드위치패널 2층 건물 1동 전소 및 공장 설비 소실",
-      "summary": "동국제강 포항공장 쿨링타워에서 불이 나 1시간여 만에 완전히 진화되었으며 인명피해는 발생하지 않음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905229",
-      "newsSource": "뉴시스",
-      "newsTitle": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴시스",
+      "propertyDamageManwon": 2550000,
+      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 한 달간 255억 원 생산 차질 예상",
+      "summary": "포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 불이 나 약 51분 만에 초진되고 1시간여 만에 진화되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.sedaily.com/article/20125775",
+      "newsSource": "서울경제",
+      "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.imaeil.com/page/view/2026121110524072597",
-          "source": "매일신문",
-          "title": "동국제강 포항공장서 화재…소방당국 진화 중 - 매일신문"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVnk1RE5vVkJYRTdWNU5Rd1l3ZXo0UGRuTGQ1VGttYTlPcERubjVXbnYtTUx6T3AtU21URVNXZFN4YnhQZHVVMnlYWjBZSGk4d3N2Mmc4c3lUTVpyUzc4Ug?oc=5",
+          "source": "뉴스토마토",
+          "title": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴스토마토"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaHhEbld2aTNIbTBjREFEQ0hRZWJyU1YyR2NwczQ3TlFzcVV4MUZfRU1Yazg3bDdjTkZ6Z2F2a3I3bXZwMnd0VG5xRnk5WkJ6VFJycTgtRnJST3ZhWlR0X2Z0M3RWaU9ucy1UX3czaG1GOHNI0gF0QVVfeXFMTVJoeERuV3ZpM0htMGNEQURDSFFlYnJTVjJHY3BzNDdOUXNxVXgxRl9FTVhrODdsN2NORnpnYXZrcjdtdnAyd3RUbnFGeTlaQnpUUnJxOC1GclJPdmFaVHRfZnQzdFZpT25zLVRfdzNobUY4c0g?oc=5",
-          "source": "IT조선",
-          "title": "동국제강 포항공장서 화재… 1시간여 만에 완진 - IT조선"
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6383760",
+          "source": "뉴스1",
+          "title": "포항철강공단 제강공장 화재 51분 만에 초진…대응 1단계 유지(종합) - 뉴스1"
         }
       ]
     },
     {
-      "id": "fire_20261211_024",
-      "sourceIdx": 24,
-      "title": "동두천시 사무실 화재",
+      "id": "fire_2026_03",
+      "sourceIdx": 23,
+      "title": "동두천시 상패동 건물 사무실 화재",
       "sido": "경기도",
       "sigungu": "동두천시 상패동",
       "ignitionTime": "2026-12-10T14:30:00+09:00",
@@ -723,8 +723,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "사무실 내부 및 집기류 소실",
-      "summary": "건물 사무실 벽면에서 흰 연기와 함께 불이 시작되어 30분 만에 꺼졌으며 인명피해는 없음.",
+      "propertyDamageText": "건물 내부 및 집기류 소실",
+      "summary": "동두천시의 한 건물 사무실에서 불이 나 30분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905222",
       "newsSource": "뉴시스",
       "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화 - 뉴시스",
