@@ -1,68 +1,6 @@
 {
-  "updatedAt": "2026-12-11 16:32",
+  "updatedAt": "2026-12-11 18:41",
   "incidents": [
-    {
-      "id": "fire-2026-12-08-seodaemun",
-      "sourceIdx": 33,
-      "title": "단독주택서 담배꽁초 추정 화재…60대 남성 숨져",
-      "sido": "서울특별시",
-      "sigungu": "서대문구 홍은동",
-      "ignitionTime": "2026-12-08T18:38:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "방 내부 소실",
-      "summary": "서울 서대문구 홍은동의 단독주택 안방에서 담배꽁초 부주의로 추정되는 불이 나 60대 남성이 숨졌습니다.",
-      "newsUrl": "https://ichannela.com/news/detail/000000563533.do",
-      "newsSource": "채널A",
-      "newsTitle": "단독주택서 담배꽁초 추정 화재…60대 남성 숨져 - 채널A",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWMwVmRKT0s3aGtDaHE5S1FET1paTW4wU2toVmRMdElwZ3dSSk5RQ0ZSVjk2eWVYOUU0ajY3MFdYZTU2cWlSV0NqaEZtRWozc3h0aVBGelItWm9GQWJGaXFObER0emYwT2ZneGFhVXFSY1ZZU1EzcERDRVlVNHYxYU9mcUF1UQ?oc=5",
-          "source": "news.sbs.co.kr",
-          "title": "서울 서대문구 단독주택 화재로 60대 남성 숨져 - news.sbs.co.kr"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTFFOd21xazRTcGp4SE1wbVYxNlpQV3FrWWk5RmNNSEZVWU9qYXB6bmhScHJuSVF3dU1tY2VvRUU1QXc4WUdFRXpDUHlTSHQxV2JoamxVbmxwSnNzeUhFa3ROcUlnV195ZDZ4SnRB?oc=5",
-          "source": "OBS경인TV",
-          "title": "서울 홍은동 단독주택 화재…60대 남성 1명 숨져 - OBS경인TV"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261208_06",
-      "sourceIdx": 6,
-      "title": "순창 양계장서 불…병아리 3만마리 폐사",
-      "sido": "전북특별자치도",
-      "sigungu": "순창군 순창읍",
-      "ignitionTime": "2026-12-08T17:15:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 8700,
-      "propertyDamageText": "양계장 1동 전소, 병아리 3만 마리 폐사 및 집기류 소실 (재산피해 8,700여만 원)",
-      "summary": "전북 순창군의 한 양계장에서 불이 나 병아리 3만 마리가 폐사하고 양계장 1동이 전소되어 약 8,700만 원의 재산피해가 발생함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261208_0003901020",
-      "newsSource": "뉴시스",
-      "newsTitle": "순창 양계장서 불…병아리 3만마리 폐사",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWd6Vm1qNEdfQ1NhRUpXZzduVEZlYlVEWnMtR3BJMl9RTFRNRVRWZm1kVG12aFRvMWV4eXlJcTdrc0RTZ1plRkZyZktUOWZZSXhFN0hNQmNpZw?oc=5",
-          "source": "파이낸셜뉴스",
-          "title": "전북 순창 양계장서 화재…병아리 3만 마리 폐사·8700여만 원 피해 - 파이낸셜뉴스"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883719&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "순창 계사서 불…병아리 3만 마리 폐사"
-        }
-      ]
-    },
     {
       "id": "fire_20261208_seosan",
       "sourceIdx": 133,
@@ -743,8 +681,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261211-pohang-dongguk",
-      "sourceIdx": 5,
+      "id": "fire_20261211_022",
+      "sourceIdx": 22,
       "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
@@ -754,29 +692,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 건물 1동 및 공장 설비 소실",
-      "summary": "경북 포항시 남구 대송면 동국제강 포항공장에서 불이 나 건물 1동과 공장 설비를 태우고 1시간여 만에 진화됐다.",
+      "propertyDamageText": "철골 샌드위치패널 2층 건물 1동 전소 및 공장 설비 소실",
+      "summary": "동국제강 포항공장 쿨링타워에서 불이 나 1시간여 만에 완전히 진화되었으며 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905229",
       "newsSource": "뉴시스",
-      "newsTitle": "동국제강 포항공장서 화재…1시간여 만에 진화",
+      "newsTitle": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴시스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261211069952053",
-          "source": "연합뉴스",
-          "title": "동국제강 포항공장에 불…1시간여 만에 완진(종합2보) - 연합뉴스"
+          "url": "https://www.imaeil.com/page/view/2026121110524072597",
+          "source": "매일신문",
+          "title": "동국제강 포항공장서 화재…소방당국 진화 중 - 매일신문"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SUHVWdDN6aUp2cUFqQVlOU3NfVWZmSW1EQm50S252ZWI4UmdtMHZMYnJpZnNOUVZQcUhGR3k0Z2J2ZUR3U0NCNGszNkpmdVd0SnkwVTVLRkpuWjhRSlp5OTd2N2lfeUNINWg4?oc=5",
-          "source": "영남일보",
-          "title": "포항 대송면 공장 화재 오전 10시 50분 초진…소방 대응 1단계 발령 - 영남일보"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaHhEbld2aTNIbTBjREFEQ0hRZWJyU1YyR2NwczQ3TlFzcVV4MUZfRU1Yazg3bDdjTkZ6Z2F2a3I3bXZwMnd0VG5xRnk5WkJ6VFJycTgtRnJST3ZhWlR0X2Z0M3RWaU9ucy1UX3czaG1GOHNI0gF0QVVfeXFMTVJoeERuV3ZpM0htMGNEQURDSFFlYnJTVjJHY3BzNDdOUXNxVXgxRl9FTVhrODdsN2NORnpnYXZrcjdtdnAyd3RUbnFGeTlaQnpUUnJxOC1GclJPdmFaVHRfZnQzdFZpT25zLVRfdzNobUY4c0g?oc=5",
+          "source": "IT조선",
+          "title": "동국제강 포항공장서 화재… 1시간여 만에 완진 - IT조선"
         }
       ]
     },
     {
-      "id": "fire-20261210-dongducheon-office",
-      "sourceIdx": 6,
-      "title": "동두천시 상패동 건물 사무실 화재",
+      "id": "fire_20261211_024",
+      "sourceIdx": 24,
+      "title": "동두천시 사무실 화재",
       "sido": "경기도",
       "sigungu": "동두천시 상패동",
       "ignitionTime": "2026-12-10T14:30:00+09:00",
@@ -785,11 +723,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "사무실 내부 및 컴퓨터, 냉장고 등 집기류 소실",
-      "summary": "경기 동두천시 상패동의 한 건물 사무실에서 불이 나 내부 집기류 등을 태우고 30분 만에 꺼졌다.",
+      "propertyDamageText": "사무실 내부 및 집기류 소실",
+      "summary": "건물 사무실 벽면에서 흰 연기와 함께 불이 시작되어 30분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905222",
       "newsSource": "뉴시스",
-      "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화",
+      "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화 - 뉴시스",
       "timeVerified": true,
       "relatedNews": []
     }
