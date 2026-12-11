@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-11 22:16",
+  "updatedAt": "2026-12-12 00:26",
   "incidents": [
-    {
-      "id": "fire_20261208_seosan",
-      "sourceIdx": 133,
-      "title": "서산 대산읍 음식점 화재, 식기세척기 등 일부 소실, 인명피해 없어",
-      "sido": "충청남도",
-      "sigungu": "서산시 대산읍",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-08",
-      "timeNote": "오후/저녁 시간대",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 300,
-      "propertyDamageText": "식기세척기 등 일부 소실",
-      "summary": "충남 서산시 대산읍의 한 음식점에서 화재가 발생해 식기세척기 등이 소실되었으나 인명피해는 없음.",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OWmFkSmZtZ3J6eEVzTFkzSFV0UXRrUVZUT0RRcUNuQmVJSHVrSWpibU1XZXRqQXFYUUpieWNwajJ6aEZHWk5zUmNNMlhPQ2x6RE9zSlNTaDJwUGtsQ0NFelBDSHE?oc=5",
-      "newsSource": "중도일보",
-      "newsTitle": "서산 대산읍 음식점 화재, 식기세척기 등 일부 소실, 인명피해 없어 - 중도일보",
-      "timeVerified": false,
-      "relatedNews": []
-    },
     {
       "id": "seoul_mapo_house_fire_20261209",
       "sourceIdx": 48,
@@ -53,26 +33,6 @@
       ]
     },
     {
-      "id": "fire-2026-12-08-01",
-      "sourceIdx": 120,
-      "title": "화곡동 빌라 화재로 40대 부상…어린이·학생 등 3명 구조",
-      "sido": "서울특별시",
-      "sigungu": "강서구 화곡동",
-      "ignitionTime": null,
-      "ignitionDate": "2026-12-08",
-      "timeNote": "오전 시간대",
-      "deaths": 0,
-      "injuries": 4,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 화재로 40대 부상 및 주민 구조",
-      "summary": "서울 강서구 화곡동 한 빌라에서 화재가 발생해 40대 1명이 부상을 입고 어린이와 학생 등 3명이 구조되었습니다.",
-      "newsUrl": "https://news.jtbc.co.kr/article/NB12331852",
-      "newsSource": "JTBC",
-      "newsTitle": "화곡동 빌라 화재로 40대 부상…어린이·학생 등 3명 구조 - JTBC",
-      "timeVerified": false,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261209_천안차량",
       "sourceIdx": 122,
       "title": "충남 천안서 차량 화재...인명피해 없어",
@@ -95,57 +55,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01NnF4aGlCeHE2V1RPdUhTUzJuLUR0Tk85dmFMN0REMEhjZXhtcXZYQjA0dmpkVnB0VUZ5d3gzYmMwYm9xSTdBU21fTTBWRzc1M1ZDUG5qZGtxVDhJb2lUMllLX1FuNlFmcFI1OE1kSzhPeE3SAXdBVV95cUxPRS14S0dTVURvcUZmT0NuN0hxQnBFYmhTUW9FVEdXTkFRQWpnODVOTXVrM2toNjUycEVJMDB5a3pmaWxMaVNiRlNSNW4yU0lrU3k5dTAzSFd0cFNudHdmdUM4NUNWWmpmaWhmQmVsMFF4MTBrQ2d2SQ?oc=5",
           "source": "뉴스프리존",
           "title": "천안서 달리던 승용차 화재...인명피해 없어 - 뉴스프리존"
-        }
-      ]
-    },
-    {
-      "id": "fire-2026-12-09-songpa-ic",
-      "sourceIdx": 37,
-      "title": "[속보] 수도권제1순환고속도로 송파IC 인근 차량 화재 발생",
-      "sido": "서울특별시",
-      "sigungu": "송파구 송파IC 인근",
-      "ignitionTime": "2026-12-09T00:00:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 화재 및 일부 통행 제한",
-      "summary": "수도권제1순환고속도로 판교 방향 송파IC 인근에서 차량 화재가 발생해 수습 작업과 함께 일부 통행이 제한되었습니다.",
-      "newsUrl": "https://www.etoday.co.kr/news/view/2658607",
-      "newsSource": "이투데이",
-      "newsTitle": "[속보] 수도권제1순환고속도로 송파IC 인근 차량 화재 발생 - 이투데이",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-20261209-gangwon-donghae-01",
-      "sourceIdx": 36,
-      "title": "동해시 묵호항 어판장 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "동해시 묵호진동",
-      "ignitionTime": "2026-12-09T00:00:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "어판장 점포 20여 곳 소실",
-      "summary": "동해시 묵호항 어판장에서 불이 나 점포 20여 곳이 불에 탔으며 진화 조치를 돕던 해양경찰관 1명이 연기를 흡입해 치료를 받았다.",
-      "newsUrl": "https://www.kwnews.co.kr/article/20261209501313",
-      "newsSource": "강원일보",
-      "newsTitle": "동해 묵호항 어판장 화재로 점포 20곳 소실⋯해경 어선 222척 대피 문자 - 강원일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887074&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "[에디터픽] \"대피하세요\" 새벽에 '띠링'…연말 앞두고 덮친 재앙"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261210/135173005/2",
-          "source": "동아일보",
-          "title": "묵호항 어판장 새벽에 불, 점포 20곳 피해"
         }
       ]
     },
@@ -550,8 +459,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-09-miryang-housing-fire",
-      "sourceIdx": 43,
+      "id": "fire_20261209_2030_miryang",
+      "sourceIdx": 34,
       "title": "밀양시 다세대주택 화재",
       "sido": "경상남도",
       "sigungu": "밀양시 삼랑진읍",
@@ -561,8 +470,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6000,
-      "propertyDamageText": "주택 내부 등 소실, 소방추산 6천만 원 재산피해",
-      "summary": "다세대주택 2층에서 불이 나 거주자 1명이 연기를 흡입해 병원으로 이송됨.",
+      "propertyDamageText": "소방추산 6천만 원",
+      "summary": "5층 다세대주택 2층에서 불이 나 30대 여성이 연기를 흡입해 병원으로 이송되고 재산피해가 발생함.",
       "newsUrl": "https://news.knn.co.kr/news/article/195628",
       "newsSource": "news.knn.co.kr",
       "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
@@ -708,6 +617,46 @@
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905222",
       "newsSource": "뉴시스",
       "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화 - 뉴시스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261211_1350_yeonggwang",
+      "sourceIdx": 3,
+      "title": "영광군 장어 양식장 감전 화재",
+      "sido": "전라남도",
+      "sigungu": "영광군",
+      "ignitionTime": "2026-12-11T13:50:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 미상",
+      "summary": "장어 양식장 배전반 전기 작업 중 70대 작업자가 감전 및 2도 화상을 입음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905757",
+      "newsSource": "뉴시스",
+      "newsTitle": "영광 장어 양식장서 70대 감전…손등·손바닥 등 2도 화상",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261211_1324_muan",
+      "sourceIdx": 4,
+      "title": "무안군 외곽도로 화물차 충돌 화재",
+      "sido": "전라남도",
+      "sigungu": "무안군 무안읍",
+      "ignitionTime": "2026-12-11T13:24:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "화물차 일부 소실 및 적재물 낙하",
+      "summary": "철제 빔을 싣고 달리던 15톤 화물차가 중앙분리대를 들이받은 뒤 화재가 발생해 1명이 경상을 입고 양방향 도로가 통제됨.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261211/135184567/1",
+      "newsSource": "동아일보",
+      "newsTitle": "무안서 15톤 화물차 중앙분리대 충돌 후 화재…양방향 통제",
       "timeVerified": true,
       "relatedNews": []
     }
