@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-12 04:04",
+  "updatedAt": "2026-12-12 05:58",
   "incidents": [
-    {
-      "id": "seoul_mapo_house_fire_20261209",
-      "sourceIdx": 48,
-      "title": "서울시 마포구 주택 화재",
-      "sido": "서울특별시",
-      "sigungu": "마포구 상수동",
-      "ignitionTime": "2026-12-09T05:29:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 3,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주민 3명 병원 이송",
-      "summary": "마포구 상수동 4층 주택 2층에서 불이 나 10대 2명과 80대 1명이 연기를 마셔 병원으로 이송됨.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/6872020_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "서울 마포구 주택 화재‥3명 병원 이송 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261209015200004",
-          "source": "연합뉴스",
-          "title": "새벽 마포구 주택 화재…3명 병원 이송 - 연합뉴스"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Y090UmZESmNINXdDZXNjZ1QwV0Y0NWR0NjU1Sl9tRlFpN1c5Y2c1TkNvZl8zVUc0bzluWVNlajJmVVg5NFlLcTdrZ2JBWmZ5aU11YWR6N215UWctRkNiLVVSdFJ3d19WN2JFeTZWY2s?oc=5",
-          "source": "SK브로드밴드 회사소개",
-          "title": "마포구 상수동 주택 화재 '3명 병원 이송' - SK브로드밴드 회사소개"
-        }
-      ]
-    },
     {
       "id": "fire_20261209_천안차량",
       "sourceIdx": 122,
@@ -377,9 +346,9 @@
       ]
     },
     {
-      "id": "fire_20261210_national_assembly",
-      "sourceIdx": 40,
-      "title": "서울 영등포구 국회의사당 정문 앞 차량 화재",
+      "id": "fire_20261210_1250_yeouido_assembly",
+      "sourceIdx": 37,
+      "title": "영등포구 국회 정문 앞 차량 화재",
       "sido": "서울특별시",
       "sigungu": "영등포구 여의도동",
       "ignitionTime": "2026-12-10T12:50:00+09:00",
@@ -389,10 +358,10 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 전소",
-      "summary": "서울 여의도 국회의사당 정문 인근에서 분신 추정 차량 폭발 화재가 발생하여 50대 남성 운전자가 전신 화상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210111651004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합) - 연합뉴스",
+      "summary": "서울 여의도 국회 정문을 지나던 승용차에서 폭발음과 함께 불이 나 운전자가 부상을 입고 병원으로 이송됨.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261210133852Hq5",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\" - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -401,9 +370,9 @@
           "title": "50대 남성, 국회 앞서 차 몰고 분신 시도"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210133852Hq5",
-          "source": "연합뉴스TV",
-          "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\" - 연합뉴스TV"
+          "url": "https://www.yna.co.kr/view/AKR20261210111651004",
+          "source": "연합뉴스",
+          "title": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합) - 연합뉴스"
         }
       ]
     },
@@ -570,33 +539,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_001",
-      "sourceIdx": 70,
+      "id": "fire_20261211_포항동국제강",
+      "sourceIdx": 67,
       "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
-      "sigungu": "포항시 남구 대송면",
+      "sigungu": "포항시 남구",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
       "ignitionDate": "2026-12-11",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 건물 1동 및 공장 설비 소실, 약 255억 원 생산 차질",
-      "summary": "동국제강 포항공장 수처리시설에서 화재가 발생하여 1시간여 만에 진화되었으며, 인명피해는 없으나 공장 가동이 중단됨.",
+      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 255억 원 생산 차질 발생",
+      "summary": "포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 화재가 발생해 1시간여 만에 진화되었으며 인명피해는 없었으나 공장 가동이 중단됨.",
       "newsUrl": "https://www.sedaily.com/article/20125775",
       "newsSource": "서울경제",
       "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRjhYRzFIcUlKWHVacHBxYjE0dlRmYndpMGxlSVY0SEJPMXhIaThGUU1sU3dTdDhVZUJXYk00R3oyazdMOGRhajVnU05GaFJrMWJ2N0pVVWh0UVJ1bUF1MkE0Qnhsdw?oc=5",
-          "source": "비건뉴스",
-          "title": "포항 동국제강 공장 화재 완진…인명피해 없어 - 비건뉴스"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11cTJNTzVHMzNyY0pPYnNwNzNRU3NIZmk4SERMX3JMNW9KZUlsYWdaQ3QtYWN0aEVQcF9taU8xTGY5d2xqUnoyUlJUUHJ4aXBDZGRtVlk2bC1SN1FUcWp5U3RFSXY3WU9qNEU4dw?oc=5",
           "source": "메디컬투데이",
           "title": "동국제강 포항 공장 화재 발생 1시간여 만에 진화…인명 피해 없어 - 메디컬투데이"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVnk1RE5vVkJYRTdWNU5Rd1l3ZXo0UGRuTGQ1VGttYTlPcERubjVXbnYtTUx6T3AtU21URVNXZFN4YnhQZHVVMnlYWjBZSGk4d3N2Mmc4c3lUTVpyUzc4Ug?oc=5",
+          "source": "뉴스토마토",
+          "title": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴스토마토"
         }
       ]
     },
@@ -657,6 +626,26 @@
       "newsUrl": "https://www.donga.com/news/Society/article/all/20261211/135184567/1",
       "newsSource": "동아일보",
       "newsTitle": "무안서 15톤 화물차 중앙분리대 충돌 후 화재…양방향 통제",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261212_0010_mokdong",
+      "sourceIdx": 4,
+      "title": "양천구 목동 아파트 화재",
+      "sido": "서울특별시",
+      "sigungu": "양천구 목동",
+      "ignitionTime": "2026-12-12T00:10:00+09:00",
+      "ignitionDate": "2026-12-12",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "9층 세대 일부 소실",
+      "summary": "서울 양천구 목동 15층 아파트 9층에서 불이 나 주민 30여 명이 대피하였으며 1시간 만에 진화됨.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER",
+      "newsSource": "SBS",
+      "newsTitle": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
       "timeVerified": true,
       "relatedNews": []
     }
