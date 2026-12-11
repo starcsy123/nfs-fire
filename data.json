@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 05:58",
+  "updatedAt": "2026-12-12 07:03",
   "incidents": [
     {
       "id": "fire_20261209_천안차량",
@@ -539,28 +539,28 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_포항동국제강",
-      "sourceIdx": 67,
+      "id": "fire_20261211_pohang",
+      "sourceIdx": 70,
       "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
-      "sigungu": "포항시 남구",
+      "sigungu": "포항시 남구 대송면",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
       "ignitionDate": "2026-12-11",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 255억 원 생산 차질 발생",
-      "summary": "포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 화재가 발생해 1시간여 만에 진화되었으며 인명피해는 없었으나 공장 가동이 중단됨.",
+      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 한 달간 255억 원 생산 차질 발생",
+      "summary": "동국제강 포항공장 CS공장 수처리시설에서 화재가 발생하여 1시간여 만에 진화되었으며 인명피해는 없으나 공장 가동이 중단됨.",
       "newsUrl": "https://www.sedaily.com/article/20125775",
       "newsSource": "서울경제",
       "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11cTJNTzVHMzNyY0pPYnNwNzNRU3NIZmk4SERMX3JMNW9KZUlsYWdaQ3QtYWN0aEVQcF9taU8xTGY5d2xqUnoyUlJUUHJ4aXBDZGRtVlk2bC1SN1FUcWp5U3RFSXY3WU9qNEU4dw?oc=5",
-          "source": "메디컬투데이",
-          "title": "동국제강 포항 공장 화재 발생 1시간여 만에 진화…인명 피해 없어 - 메디컬투데이"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaHhEbld2aTNIbTBjREFEQ0hRZWJyU1YyR2NwczQ3TlFzcVV4MUZfRU1Yazg3bDdjTkZ6Z2F2a3I3bXZwMnd0VG5xRnk5WkJ6VFJycTgtRnJST3ZhWlR0X2Z0M3RWaU9ucy1UX3czaG1GOHNI0gF0QVVfeXFMTVJoeERuV3ZpM0htMGNEQURDSFFlYnJTVjJHY3BzNDdOUXNxVXgxRl9FTVhrODdsN2NORnpnYXZrcjdtdnAyd3RUbnFGeTlaQnpUUnJxOC1GclJPdmFaVHRfZnQzdFZpT25zLVRfdzNobUY4c0g?oc=5",
+          "source": "IT조선",
+          "title": "동국제강 포항공장서 화재… 1시간여 만에 완진 - IT조선"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVnk1RE5vVkJYRTdWNU5Rd1l3ZXo0UGRuTGQ1VGttYTlPcERubjVXbnYtTUx6T3AtU21URVNXZFN4YnhQZHVVMnlYWjBZSGk4d3N2Mmc4c3lUTVpyUzc4Ug?oc=5",
@@ -630,9 +630,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261212_0010_mokdong",
-      "sourceIdx": 4,
-      "title": "양천구 목동 아파트 화재",
+      "id": "fire-2026-12-12-seoul-yangcheon",
+      "sourceIdx": 5,
+      "title": "서울시 양천구 목동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "양천구 목동",
       "ignitionTime": "2026-12-12T00:10:00+09:00",
@@ -642,10 +642,30 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "9층 세대 일부 소실",
-      "summary": "서울 양천구 목동 15층 아파트 9층에서 불이 나 주민 30여 명이 대피하였으며 1시간 만에 진화됨.",
+      "summary": "서울시 양천구 목동의 한 15층짜리 아파트 9층에서 불이 나 세대 일부를 태우고 1시간 만에 꺼졌으며, 인명피해 없이 주민 30여 명이 대피했습니다.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-11-incheon-gyeyang",
+      "sourceIdx": 0,
+      "title": "인천시 계양구 농산물 보관 창고 화재",
+      "sido": "인천광역시",
+      "sigungu": "계양구",
+      "ignitionTime": "2026-12-11T14:25:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 미상 (창고 내 종이상자 소실)",
+      "summary": "인천시 계양구의 한 농산물 보관 창고에서 화목난로 사용 중 불티가 종이상자에 옮겨붙어 화재가 발생해 20대 남성 1명이 2도 화상을 입었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261212010500065",
+      "newsSource": "연합뉴스",
+      "newsTitle": "인천 농산물 창고서 화목난로 사용하다 화재…20대 중상",
       "timeVerified": true,
       "relatedNews": []
     }
