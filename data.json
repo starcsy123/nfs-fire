@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 20:25",
+  "updatedAt": "2026-12-11 22:16",
   "incidents": [
     {
       "id": "fire_20261208_seosan",
@@ -466,26 +466,6 @@
           "title": "전남광주시 북구 용봉동 상가서 화재…14분 만에 진화 - 더팩트"
         }
       ]
-    },
-    {
-      "id": "fire-20261208-yeosu-lab",
-      "sourceIdx": 28,
-      "title": "여수시 주삼동 화학연구소 화재",
-      "sido": "전라남도",
-      "sigungu": "여수시 주삼동",
-      "ignitionTime": "2026-12-08T20:52:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "화학 공정 실증 건물 1개 동 전소",
-      "summary": "전남 여수시 주삼동의 한 화학연구소에서 무인 가동 중이던 건조 설비에서 불이 시작되어 건물 1개 동이 소실됐다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261208188851054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "여수 화학연구소 화재, 인명피해 없이 1시간 만에 완진(종합) - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire-20261210-seoul-national-assembly-car",
