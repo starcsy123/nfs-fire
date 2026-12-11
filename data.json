@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 12:29",
+  "updatedAt": "2026-12-11 14:28",
   "incidents": [
     {
       "id": "fire-2026-12-08-seodaemun",
@@ -703,9 +703,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_02",
-      "sourceIdx": 10,
-      "title": "기장군 동해고속도로 승용차 화재",
+      "id": "fire_20261210_02",
+      "sourceIdx": 7,
+      "title": "부산 기장군 동해고속도로 승용차 화재",
       "sido": "부산광역시",
       "sigungu": "기장군",
       "ignitionTime": "2026-12-10T21:26:00+09:00",
@@ -714,8 +714,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 2500,
-      "propertyDamageText": "소방 추산 2500만 원",
-      "summary": "동해고속도로를 달리던 승용차가 멈춰 선 화물차를 추돌한 뒤 불이 나 운전자가 부상을 입고 병원 치료를 받음.",
+      "propertyDamageText": "승용차 전소 및 화물차 일부 소실 (소방 추산 2,500만 원)",
+      "summary": "고속도로를 달리던 승용차가 멈춰 있던 화물차를 추돌한 뒤 화재가 발생해 운전자 1명이 부상을 입고 병원 치료를 받음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904758",
       "newsSource": "뉴시스",
       "newsTitle": "고속도로 달리던 승용차, 사고로 멈춘 화물차 추돌 후 불",
@@ -723,9 +723,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261210_0746_pohang",
+      "id": "fire_20261210_04",
       "sourceIdx": 8,
-      "title": "포항시 흥해읍 단독주택 화재",
+      "title": "포항시 북구 흥해읍 단독주택 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 흥해읍",
       "ignitionTime": "2026-12-10T13:19:00+09:00",
@@ -734,8 +734,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3700,
-      "propertyDamageText": "주택 1동 70㎡ 및 자재 도구 소실 (소방서 추산 3,700여만 원)",
-      "summary": "경북 포항시 흥해읍 단독주택 보일러실에서 불이 시작되어 주택 1동을 태우고 진화됨.",
+      "propertyDamageText": "주택 1동 및 자재 도구 소실 (소방서 추산 3,700여만 원)",
+      "summary": "단독주택 보일러실에서 시작된 것으로 추정되는 불이 주택 등을 태우고 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904716",
       "newsSource": "뉴시스",
       "newsTitle": "상주 농막·포항 단독주택서 불…\"인명피해 없어\"",
@@ -745,7 +745,7 @@
     {
       "id": "fire_20261211_01",
       "sourceIdx": 1,
-      "title": "포항시 동국제강 포항공장 화재",
+      "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
@@ -754,8 +754,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 건물 1동 및 공장설비 소실",
-      "summary": "동국제강 포항공장 수처리 설비(쿨링타워)에서 불이 나 1시간여 만에 완진되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "철골 샌드위치패널 2층 건물 1동 전소 및 공장설비 소실",
+      "summary": "동국제강 포항공장 수처리 설비(쿨링타워)에서 불이 나 1시간여 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261211069952053",
       "newsSource": "연합뉴스",
       "newsTitle": "동국제강 포항공장에 불…1시간여 만에 완진(종합2보)",
@@ -772,6 +772,26 @@
           "title": "[종합] 포항 동국제강공장 냉각탑 화재 1시간여 만에 완진…인명피해 없어 - 뉴스핌"
         }
       ]
+    },
+    {
+      "id": "fire_20261210_01",
+      "sourceIdx": 6,
+      "title": "동두천시 상패동 건물 사무실 화재",
+      "sido": "경기도",
+      "sigungu": "동두천시 상패동",
+      "ignitionTime": "2026-12-10T14:30:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "건물 내부 및 집기류 소실",
+      "summary": "건물 사무실 벽면에서 발생한 불이 30여 분 만에 진화되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905222",
+      "newsSource": "뉴시스",
+      "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
