@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-11 08:04",
+  "updatedAt": "2026-12-11 10:09",
   "incidents": [
-    {
-      "id": "fire_20261208_004",
-      "sourceIdx": 11,
-      "title": "원주 음식점 주방서 불…60대 여성 2명 부상",
-      "sido": "강원특별자치도",
-      "sigungu": "원주시 단구동",
-      "ignitionTime": "2026-12-08T10:05:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 800,
-      "propertyDamageText": "음식점 주방 및 집기 소실, 재산피해 800만 원",
-      "summary": "강원 원주시 단구동의 한 음식점 주방에서 조리 중 불이 나 60대 여성 2명이 화상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261208_0003900879",
-      "newsSource": "뉴시스",
-      "newsTitle": "원주 음식점 주방서 불…60대 여성 2명 부상",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kwnews.co.kr/article/20261208501575",
-          "source": "강원일보",
-          "title": "원주시 단구동 식당서 화재⋯2명 병원 이송 - 강원일보"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rY0duYkRMOFhfaHBNcG8ydjhtRTM4NlZDTVIyZmlpdktneWtXc2NGV3hpRHR1U0tpWWtJY3lnbFVEaFdkanZSTmQxWnRMWFpFRUZKbA?oc=5",
-          "source": "뉴스1",
-          "title": "원주 단구동 식당서 화재…주인·종업원 2명 병원 이송 - 뉴스1"
-        }
-      ]
-    },
     {
       "id": "fire_20261208_hwaseong_building",
       "sourceIdx": 41,
@@ -91,37 +60,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTFFOd21xazRTcGp4SE1wbVYxNlpQV3FrWWk5RmNNSEZVWU9qYXB6bmhScHJuSVF3dU1tY2VvRUU1QXc4WUdFRXpDUHlTSHQxV2JoamxVbmxwSnNzeUhFa3ROcUlnV195ZDZ4SnRB?oc=5",
           "source": "OBS경인TV",
           "title": "서울 홍은동 단독주택 화재…60대 남성 1명 숨져 - OBS경인TV"
-        }
-      ]
-    },
-    {
-      "id": "fire_2026_12_08_045",
-      "sourceIdx": 45,
-      "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망",
-      "sido": "충청북도",
-      "sigungu": "음성군 음성읍",
-      "ignitionTime": "2026-12-08T08:47:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 건물 1개 동 전소",
-      "summary": "음성군 사무실 신축 공사현장에서 화재가 발생해 작업자 1명이 사망하고 단층 건물 1개 동이 전소됨.",
-      "newsUrl": "https://idsn.co.kr/news/view/1065581415091364",
-      "newsSource": "매일안전신문",
-      "newsTitle": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망 - 매일안전신문",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NQlpFTGNpTUVXcUU2OEI3MWM1R2NRbm84ZmdURm9kVFQxSzRjcUFMNzI1SXliekcxR2VOenB5dVVsRVRSV09EOWZ3a05pQ2lyWm9Rejl6RXladVB1UkQzTFZzVkU1X0hG?oc=5",
-          "source": "충청타임즈",
-          "title": "[속보] 음성 용산산단 인근 신축 중 조립식 주택 화재…소방 진화 중 - 충청타임즈"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYjRBVEpadjhISWQtSlhnNEpaWi1ibGEtT0FZVGl5cl91T09nY2R1M2hFLVd3Z1AwU1YxSnc1dXotVEk5VVVnWXRYVm5hSWVOUGhfRVlOOELSAWhBVV95cUxPR1JBOHIwVVhQbFdHOWVEbTNPU0dTTDRxYU9sVFdrRFpNQ3VpcVhmSUU1NW45anVBR0pJSEo2bUlNeHEyRWd2TzJNRFRWdV9OMWhJWEpWb2tkNDlPQ2JPRGljTXp2ZFVuOA?oc=5",
-          "source": "매일안전신문",
-          "title": "충북 음성 사무실 신축 공사현장서 화재…작업자 1명 사망 - 매일안전신문"
         }
       ]
     },
@@ -566,9 +504,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-10-haman",
+      "id": "fire_20261210_0116_haman",
       "sourceIdx": 0,
-      "title": "함안군 알루미늄 제조 공장 화재",
+      "title": "함안군 대산면 알루미늄 제조공장 화재",
       "sido": "경상남도",
       "sigungu": "함안군 대산면",
       "ignitionTime": "2026-12-10T01:16:00+09:00",
@@ -577,8 +515,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 16600,
-      "propertyDamageText": "소방서 추산 1억 6,600만 원",
-      "summary": "경남 함안군 대산면의 알루미늄 제조 공장에서 불이 나 25시간 만에 완진되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "공장 건물 2개 동 일부 및 집기류 소실 (소방서 추산 1억6,600만 원)",
+      "summary": "경남 함안군의 한 알루미늄 제조공장에서 금수성 물질인 알루미늄 슬러지 반응으로 추정되는 화재가 발생해 25시간 만에 완진됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261210041651052",
       "newsSource": "연합뉴스",
       "newsTitle": "함안 알루미늄 제조 공장서 불…25시간 만에 완진(종합)",
@@ -590,9 +528,9 @@
           "title": "함안 알루미늄공장 화재 25시간만에 완진…인명피해 없어(종합)"
         },
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/6872600_36918.html",
-          "source": "MBC 뉴스",
-          "title": "경남 함안 알루미늄 제조 공장 불‥25시간 만에 완진 - MBC 뉴스"
+          "url": "https://www.dailian.co.kr/news/view/1726103/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%95%88-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-%EC%A0%9C%EC%A1%B0-%EA%B3%B5%EC%9E%A5-%ED%99%94%EC%9E%AC-2026",
+          "source": "데일리안",
+          "title": "경남 함안 알루미늄 제조 공장 화재, 약 25시간 만에 진화 - 데일리안"
         }
       ]
     },
@@ -750,8 +688,8 @@
       "title": "상주시 농막 화재",
       "sido": "경상북도",
       "sigungu": "상주시 공성면",
-      "ignitionTime": "2026-12-11T08:02:00+09:00",
-      "ignitionDate": "2026-12-11",
+      "ignitionTime": "2026-12-10T13:19:00+09:00",
+      "ignitionDate": "2026-12-10",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
@@ -767,8 +705,73 @@
           "url": "https://dgmbc.com/NewsArticle/878331",
           "source": "대구MBC",
           "title": "상주 농막서 화재···인명피해 없어 - 대구MBC"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261211_0003904716",
+          "source": "뉴시스",
+          "title": "상주 농막·포항 단독주택서 불…\"인명피해 없어\""
         }
       ]
+    },
+    {
+      "id": "fire_20261210_1100_seocho",
+      "sourceIdx": 1,
+      "title": "서초구 방배동 치과 화재",
+      "sido": "서울특별시",
+      "sigungu": "서초구 방배동",
+      "ignitionTime": "2026-12-10T21:39:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "상가 건물 일부 소실",
+      "summary": "서울 서초구 방배동 5층 상가 건물 치과에서 화재가 발생해 1명이 경상을 입고 21명이 대피함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210201100004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "화재 난 방배동 치과 원장 \"메탄올로 실험\" 진술…경찰 조사중",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261210_2126_gijang",
+      "sourceIdx": 7,
+      "title": "기장군 동해고속도로 승용차 화재",
+      "sido": "부산광역시",
+      "sigungu": "기장군",
+      "ignitionTime": "2026-12-10T21:26:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 2500,
+      "propertyDamageText": "승용차 전소 및 화물차 일부 소실 (소방 추산 2,500만 원)",
+      "summary": "부산 기장군 동해고속도로에서 사고로 멈춰 서 있던 화물차를 승용차가 추돌한 뒤 화재가 발생해 운전자가 부상을 입고 병원 치료를 받음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904758",
+      "newsSource": "뉴시스",
+      "newsTitle": "고속도로 달리던 승용차, 사고로 멈춘 화물차 추돌 후 불",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261210_0746_pohang",
+      "sourceIdx": 8,
+      "title": "포항시 흥해읍 단독주택 화재",
+      "sido": "경상북도",
+      "sigungu": "포항시 북구 흥해읍",
+      "ignitionTime": "2026-12-10T13:19:00+09:00",
+      "ignitionDate": "2026-12-10",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 3700,
+      "propertyDamageText": "주택 1동 70㎡ 및 자재 도구 소실 (소방서 추산 3,700여만 원)",
+      "summary": "경북 포항시 흥해읍 단독주택 보일러실에서 불이 시작되어 주택 1동을 태우고 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904716",
+      "newsSource": "뉴시스",
+      "newsTitle": "상주 농막·포항 단독주택서 불…\"인명피해 없어\"",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
