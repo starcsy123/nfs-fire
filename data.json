@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-11 10:09",
+  "updatedAt": "2026-12-11 12:29",
   "incidents": [
-    {
-      "id": "fire_20261208_hwaseong_building",
-      "sourceIdx": 41,
-      "title": "화성시 상가주택 화재",
-      "sido": "경기도",
-      "sigungu": "화성시 주곡리",
-      "ignitionTime": "2026-12-08T11:20:00+09:00",
-      "ignitionDate": "2026-12-08",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상가주택 건물 소실",
-      "summary": "경기 화성시 주곡리의 3층 상가주택에서 불이 나 주민 4명이 대피하였고 진화 작업을 벌이던 소방대원 1명이 추락하여 부상을 입었습니다.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/6871826_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "경기 화성서 상가주택 화재로 소방대원 1명 부상 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261208_0003900986",
-          "source": "뉴시스",
-          "title": "화성 주택 화재, 9시간만 완진…소방관 1명 부상(종합)"
-        },
-        {
-          "url": "https://www.news1.kr/local/gyeonggi/6380370",
-          "source": "뉴스1",
-          "title": "화성 만세구 3층 건물 화재 9시간 만에 완진(종합) - 뉴스1"
-        }
-      ]
-    },
     {
       "id": "fire-2026-12-08-seodaemun",
       "sourceIdx": 33,
@@ -504,9 +473,9 @@
       ]
     },
     {
-      "id": "fire_20261210_0116_haman",
-      "sourceIdx": 0,
-      "title": "함안군 대산면 알루미늄 제조공장 화재",
+      "id": "fire_20261211_04",
+      "sourceIdx": 12,
+      "title": "함안군 알루미늄공장 화재",
       "sido": "경상남도",
       "sigungu": "함안군 대산면",
       "ignitionTime": "2026-12-10T01:16:00+09:00",
@@ -515,17 +484,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 16600,
-      "propertyDamageText": "공장 건물 2개 동 일부 및 집기류 소실 (소방서 추산 1억6,600만 원)",
-      "summary": "경남 함안군의 한 알루미늄 제조공장에서 금수성 물질인 알루미늄 슬러지 반응으로 추정되는 화재가 발생해 25시간 만에 완진됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210041651052",
-      "newsSource": "연합뉴스",
-      "newsTitle": "함안 알루미늄 제조 공장서 불…25시간 만에 완진(종합)",
+      "propertyDamageText": "소방서 추산 1억 6600만 원",
+      "summary": "알루미늄 제조공장에서 발생한 화재가 금수성 물질(알루미늄 슬러지) 반응 등으로 진화에 난항을 겪으며 25시간 만에 완진됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904625",
+      "newsSource": "뉴시스",
+      "newsTitle": "함안 알루미늄공장 화재 25시간만에 완진…인명피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261211_0003904625",
-          "source": "뉴시스",
-          "title": "함안 알루미늄공장 화재 25시간만에 완진…인명피해 없어(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261210041651052",
+          "source": "연합뉴스",
+          "title": "함안 알루미늄 제조 공장서 불…25시간 만에 완진(종합)"
         },
         {
           "url": "https://www.dailian.co.kr/news/view/1726103/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%95%88-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-%EC%A0%9C%EC%A1%B0-%EA%B3%B5%EC%9E%A5-%ED%99%94%EC%9E%AC-2026",
@@ -734,8 +703,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261210_2126_gijang",
-      "sourceIdx": 7,
+      "id": "fire_20261211_02",
+      "sourceIdx": 10,
       "title": "기장군 동해고속도로 승용차 화재",
       "sido": "부산광역시",
       "sigungu": "기장군",
@@ -745,8 +714,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 2500,
-      "propertyDamageText": "승용차 전소 및 화물차 일부 소실 (소방 추산 2,500만 원)",
-      "summary": "부산 기장군 동해고속도로에서 사고로 멈춰 서 있던 화물차를 승용차가 추돌한 뒤 화재가 발생해 운전자가 부상을 입고 병원 치료를 받음.",
+      "propertyDamageText": "소방 추산 2500만 원",
+      "summary": "동해고속도로를 달리던 승용차가 멈춰 선 화물차를 추돌한 뒤 불이 나 운전자가 부상을 입고 병원 치료를 받음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904758",
       "newsSource": "뉴시스",
       "newsTitle": "고속도로 달리던 승용차, 사고로 멈춘 화물차 추돌 후 불",
@@ -772,6 +741,37 @@
       "newsTitle": "상주 농막·포항 단독주택서 불…\"인명피해 없어\"",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire_20261211_01",
+      "sourceIdx": 1,
+      "title": "포항시 동국제강 포항공장 화재",
+      "sido": "경상북도",
+      "sigungu": "포항시 남구 대송면",
+      "ignitionTime": "2026-12-11T09:59:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "2층 건물 1동 및 공장설비 소실",
+      "summary": "동국제강 포항공장 수처리 설비(쿨링타워)에서 불이 나 1시간여 만에 완진되었으며 인명피해는 발생하지 않음.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261211069952053",
+      "newsSource": "연합뉴스",
+      "newsTitle": "동국제강 포항공장에 불…1시간여 만에 완진(종합2보)",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261211_0003905229",
+          "source": "뉴시스",
+          "title": "동국제강 포항공장서 화재…1시간여 만에 진화"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261211000562",
+          "source": "뉴스핌",
+          "title": "[종합] 포항 동국제강공장 냉각탑 화재 1시간여 만에 완진…인명피해 없어 - 뉴스핌"
+        }
+      ]
     }
   ]
 }
