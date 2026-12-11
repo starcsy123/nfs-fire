@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 00:26",
+  "updatedAt": "2026-12-12 02:15",
   "incidents": [
     {
       "id": "seoul_mapo_house_fire_20261209",
@@ -377,22 +377,22 @@
       ]
     },
     {
-      "id": "fire-20261210-seoul-national-assembly-car",
-      "sourceIdx": 48,
-      "title": "영등포구 여의도동 국회의사당 정문 앞 승용차 화재",
+      "id": "fire_20261210_1250_assembly",
+      "sourceIdx": 39,
+      "title": "영등포구 국회 정문 앞 차량 화재",
       "sido": "서울특별시",
-      "sigungu": "영등포구 여의도동",
-      "ignitionTime": "2026-12-10T12:52:00+09:00",
+      "sigungu": "영등포구",
+      "ignitionTime": "2026-12-10T12:50:00+09:00",
       "ignitionDate": "2026-12-10",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 전소",
-      "summary": "서울 여의도 국회의사당 정문 앞에서 분신 시도로 추정되는 승용차 화재가 발생해 50대 운전자 1명이 심정지 상태로 이송됐다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210111651004",
+      "propertyDamageText": "차량 1대 소실",
+      "summary": "서울 여의도 국회의사당 정문을 지나던 승용차에서 불이 나 50대 운전자가 중상을 입고 병원으로 이송됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210111600004",
       "newsSource": "연합뉴스",
-      "newsTitle": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합) - 연합뉴스",
+      "newsTitle": "국회 정문 앞 차량 화재…내부서 태극기·스피커 나와 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -570,8 +570,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_066",
-      "sourceIdx": 66,
+      "id": "fire_20261211_pohang",
+      "sourceIdx": 69,
       "title": "포항시 남구 동국제강 포항공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
@@ -581,39 +581,39 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 한 달간 255억 원 생산 차질 예상",
-      "summary": "포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 불이 나 약 51분 만에 초진되고 1시간여 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 한 달간 255억 원 생산 차질 발생",
+      "summary": "동국제강 포항공장 CS공장 수처리시설에서 화재가 발생해 1시간여 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.sedaily.com/article/20125775",
       "newsSource": "서울경제",
       "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVnk1RE5vVkJYRTdWNU5Rd1l3ZXo0UGRuTGQ1VGttYTlPcERubjVXbnYtTUx6T3AtU21URVNXZFN4YnhQZHVVMnlYWjBZSGk4d3N2Mmc4c3lUTVpyUzc4Ug?oc=5",
-          "source": "뉴스토마토",
-          "title": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴스토마토"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRjhYRzFIcUlKWHVacHBxYjE0dlRmYndpMGxlSVY0SEJPMXhIaThGUU1sU3dTdDhVZUJXYk00R3oyazdMOGRhajVnU05GaFJrMWJ2N0pVVWh0UVJ1bUF1MkE0Qnhsdw?oc=5",
+          "source": "비건뉴스",
+          "title": "포항 동국제강 공장 화재 완진…인명피해 없어 - 비건뉴스"
         },
         {
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6383760",
-          "source": "뉴스1",
-          "title": "포항철강공단 제강공장 화재 51분 만에 초진…대응 1단계 유지(종합) - 뉴스1"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ELXBob0dvMU9DNU1sV2ZFLUZFWGtvbUdVLWtwUURyaXJyUjJVaHRlTnVKVjZBUHBEVTVLVTAzelFPZ3VyNGRVUDlVU1dLeURTaDRmSFRmSkg1Ymo5bzJhQzdCTzVqR2NxS2U4RXhKbW5ST1J2WU5LMNIBeEFVX3lxTE5ELXBob0dvMU9DNU1sV2ZFLUZFWGtvbUdVLWtwUURyaXJyUjJVaHRlTnVKVjZBUHBEVTVLVTAzelFPZ3VyNGRVUDlVU1dLeURTaDRmSFRmSkg1Ymo5bzJhQzdCTzVqR2NxS2U4RXhKbW5ST1J2WU5LMA?oc=5",
+          "source": "뉴시스",
+          "title": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴시스"
         }
       ]
     },
     {
-      "id": "fire_2026_03",
-      "sourceIdx": 23,
-      "title": "동두천시 상패동 건물 사무실 화재",
+      "id": "fire_20261210_1430_dongducheon",
+      "sourceIdx": 22,
+      "title": "동두천시 상패동 사무실 화재",
       "sido": "경기도",
-      "sigungu": "동두천시 상패동",
+      "sigungu": "동두천시",
       "ignitionTime": "2026-12-10T14:30:00+09:00",
       "ignitionDate": "2026-12-10",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 내부 및 집기류 소실",
-      "summary": "동두천시의 한 건물 사무실에서 불이 나 30분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "사무실 내부 및 집기류 소실",
+      "summary": "경기도 동두천시 상패동의 한 건물 사무실 벽면에서 불이 나 30분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905222",
       "newsSource": "뉴시스",
       "newsTitle": "동두천 사무실서 '화재', 인명피해 없어…30분 만에 진화 - 뉴시스",
@@ -632,8 +632,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 미상",
-      "summary": "장어 양식장 배전반 전기 작업 중 70대 작업자가 감전 및 2도 화상을 입음.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "전남 영광군의 한 장어 양식장에서 배전반 전기 작업 중 감전 및 화재 사고가 발생해 70대 남성이 2도 화상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905757",
       "newsSource": "뉴시스",
       "newsTitle": "영광 장어 양식장서 70대 감전…손등·손바닥 등 2도 화상",
