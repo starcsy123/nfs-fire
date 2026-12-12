@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 22:10",
+  "updatedAt": "2026-12-12 23:56",
   "incidents": [
     {
       "id": "fire_20261209_천안차량",
@@ -590,11 +590,11 @@
       ]
     },
     {
-      "id": "evt-20261211-003",
+      "id": "fire_20261212_07",
       "sourceIdx": 11,
-      "title": "경주시 주택 화재",
+      "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
-      "sigungu": "경주시 현곡면",
+      "sigungu": "경주시 현곡면 라원리",
       "ignitionTime": "2026-12-11T11:35:00+09:00",
       "ignitionDate": "2026-12-11",
       "timeNote": "",
@@ -602,28 +602,28 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
-      "summary": "경북 경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소하고 가재도구가 탔으나 인명피해는 없었다.",
+      "summary": "경북 경주시 현곡면의 한 주택에서 불이 나 2시간여 만에 진화되었으며 목조 주택 1동이 전소되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261212000026",
-          "source": "뉴스핌",
-          "title": "경주 현곡면 주택 화재…인명피해 없이 1동 전소 - 뉴스핌"
-        },
-        {
           "url": "https://dgmbc.com/NewsArticle/878526",
           "source": "대구MBC",
           "title": "예천 중학교 과학실·경주 목조 주택 화재 - 대구MBC"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261212000026",
+          "source": "뉴스핌",
+          "title": "경주 현곡면 주택 화재…인명피해 없이 1동 전소 - 뉴스핌"
         }
       ]
     },
     {
-      "id": "fire-2026-12-12-busan-ship",
-      "sourceIdx": 8,
-      "title": "부산시 사하구 감천항 폐선박 화재",
+      "id": "fire_20261212_06",
+      "sourceIdx": 9,
+      "title": "사하구 감천항 폐선박 해체작업 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -632,8 +632,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 선미 일부 소실",
-      "summary": "부산시 사하구 감천항 부두에서 해체 작업 중이던 500t급 폐선박에서 불티로 인한 화재가 발생해 1시간여 만에 진화됨.",
+      "propertyDamageText": "선박 뱃꼬리(선미) 일부 소실",
+      "summary": "부산 사하구 감천항 인근 부두에서 해체 작업 중이던 500t급 폐선박에서 불티로 인한 화재가 발생했으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
@@ -643,13 +643,18 @@
           "url": "https://www.nocutnews.co.kr/news/6620765",
           "source": "노컷뉴스",
           "title": "부산서 해체 중이던 폐선박 화재…큰 피해 없어"
+        },
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212181306FMC",
+          "source": "연합뉴스TV",
+          "title": "달리던 SUV·폐선박 화재…고속도로 추돌사고 잇따라 - 연합뉴스TV"
         }
       ]
     },
     {
-      "id": "evt-20261211-002",
+      "id": "fire_20261212_05",
       "sourceIdx": 7,
-      "title": "대구 중구 자재상가 화재",
+      "title": "중구 태평로 자재상가 폭발 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -658,31 +663,31 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 점포 일부 소실",
-      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 옮겨졌으며, 34분 만에 완진됐다.",
+      "propertyDamageText": "건물 1층 및 자재상가 일부 피해",
+      "summary": "대구 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1층에 있던 관계자 1명이 중상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
       "newsSource": "뉴시스",
       "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.pressian.com/pages/articles/2026121214044471702",
-          "source": "프레시안",
-          "title": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안"
-        },
-        {
           "url": "https://www.segyebiz.com/newsView/20261212504024",
           "source": "세계비즈",
           "title": "대구 자재상가서 폭발 동반 화재…34분 만에 진화·1명 중상 - 세계비즈"
+        },
+        {
+          "url": "https://www.pressian.com/pages/articles/2026121214044471702",
+          "source": "프레시안",
+          "title": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안"
         }
       ]
     },
     {
-      "id": "evt-20261212-001",
-      "sourceIdx": 0,
-      "title": "제주시 SUV 차량 화재",
+      "id": "fire_20261212_01",
+      "sourceIdx": 12,
+      "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 조천읍",
+      "sigungu": "제주시 조천읍 번영로",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
       "ignitionDate": "2026-12-12",
       "timeNote": "",
@@ -690,16 +695,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 주행 중이던 SUV 차량에서 원인을 알 수 없는 불이 나 차량이 모두 탔으나, 운전자는 갓길에 세우고 대피해 인명피해는 없었다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 신속히 대피해 인명피해는 없었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
-          "source": "뉴시스",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
+          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
+          "source": "연합뉴스",
+          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
@@ -709,19 +714,19 @@
       ]
     },
     {
-      "id": "evt-20261212-003",
+      "id": "fire_20261212_04",
       "sourceIdx": 6,
-      "title": "당진시 쓰레기 매립장 화재",
+      "title": "당진시 송산면 매립장 화재",
       "sido": "충청남도",
-      "sigungu": "당진시 송산면",
+      "sigungu": "당진시 송산면 동곡리",
       "ignitionTime": "2026-12-12T20:20:00+09:00",
       "ignitionDate": "2026-12-12",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무 덮개 330㎡ 소실",
-      "summary": "충남 당진시 송산면 동곡리의 한 매립장에서 불이 나 고무 덮개 일부를 태운 뒤 소방 당국에 의해 약 1시간 만에 초기 진화됐다.",
+      "propertyDamageText": "쓰레기 고무 덮개 일부 소실",
+      "summary": "당진시 송산면의 한 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
