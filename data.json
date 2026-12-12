@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 06:58",
+  "updatedAt": "2026-12-13 07:59",
   "incidents": [
     {
       "id": "2026-12-10-seoul-gwangjin-subway-fire",
@@ -59,9 +59,9 @@
       ]
     },
     {
-      "id": "fire-20261210-seoul-yeongdeungpo",
-      "sourceIdx": 50,
-      "title": "영등포구 국회 정문 앞 승용차 화재",
+      "id": "fire_20261210_1250_seoul",
+      "sourceIdx": 49,
+      "title": "영등포구 국회 정문 앞 차량 화재",
       "sido": "서울특별시",
       "sigungu": "영등포구 여의도동",
       "ignitionTime": "2026-12-10T12:50:00+09:00",
@@ -70,17 +70,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 1대 소실",
-      "summary": "서울 영등포구 국회 정문 앞을 지나던 승용차에서 분신 시도로 추정되는 폭발 화재가 발생해 50대 운전자가 심정지 상태로 병원에 이송되었다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210111651004",
+      "propertyDamageText": "승용차 차량 1대 소실",
+      "summary": "서울 여의도 국회 정문 앞을 지나던 승용차에서 불이 나 운전자가 중상(심정지 상태)으로 병원에 이송됨",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261210111600004",
       "newsSource": "연합뉴스",
-      "newsTitle": "국회 정문서 차량 화재…분신추정 50대 운전자 심정지(종합) - 연합뉴스",
+      "newsTitle": "국회 정문 앞 차량 화재…내부서 태극기·스피커 나와 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261210133852Hq5",
-          "source": "연합뉴스TV",
-          "title": "[속보] 국회 정문서 차량 화재…\"폭발음과 함께 불타\" - 연합뉴스TV"
+          "url": "https://www.hani.co.kr/arti/society/society_general/1291387.html",
+          "source": "한겨레",
+          "title": "국회 정문 앞 분신 추정 차량 화재…트렁크엔 태극기 - 한겨레"
         },
         {
           "url": "https://www.munhwa.com/article/11637773",
@@ -343,9 +343,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_incheon",
-      "sourceIdx": 2,
-      "title": "인천시 계양구 농산물 보관 창고 화재",
+      "id": "fire_20261211_1425_incheon",
+      "sourceIdx": 7,
+      "title": "인천 계양구 농산물 창고 화재",
       "sido": "인천광역시",
       "sigungu": "계양구 효성동",
       "ignitionTime": "2026-12-11T14:25:00+09:00",
@@ -354,8 +354,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 내부 자재 및 박스·팔레트 일부 소실",
-      "summary": "인천시 계양구 효성동의 농산물 보관 창고에서 화목난로 취급 부주의로 불이 나 20대 남성 1명이 2도 화상을 입고 병원 치료를 받음.",
+      "propertyDamageText": "창고 자재 및 박스 일부 소실",
+      "summary": "인천 계양구 농산물 보관 창고에서 화목난로 사용 중 불이 나 20대 남성 1명이 중상을 입음",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261212010500065",
       "newsSource": "연합뉴스",
       "newsTitle": "인천 농산물 창고서 화목난로 사용하다 화재…20대 중상",
@@ -405,8 +405,8 @@
       ]
     },
     {
-      "id": "fire_20261211_gyeongju_house",
-      "sourceIdx": 11,
+      "id": "fire_20261211_1135_gyeongju",
+      "sourceIdx": 14,
       "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
       "sigungu": "경주시 현곡면",
@@ -417,7 +417,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
-      "summary": "경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으나 인명피해는 없었습니다.",
+      "summary": "경북 경주시 현곡면 주택에서 불이 나서 목조 주택 1동이 전소되었으며 인명피해는 없음",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
@@ -436,9 +436,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-11-busan-ship",
-      "sourceIdx": 9,
-      "title": "부산시 사하구 폐선박 화재",
+      "id": "fire_20261211_1946_busan",
+      "sourceIdx": 12,
+      "title": "부산 사하구 선박 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -447,8 +447,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 선미 일부 소실",
-      "summary": "부산 사하구 감천항 인근 부두에 접안 중이던 해체 작업용 폐선박에서 불티로 인한 화재가 발생해 선미 일부를 태우고 진화되었습니다.",
+      "propertyDamageText": "선박 뱃꼬리 부분 일부 소실",
+      "summary": "부산 사하구 감천항 인근 부두에서 해체 작업 중이던 선박에서 불이 나 1시간여 만에 완진되었으며 인명피해는 없음",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
@@ -498,9 +498,9 @@
       ]
     },
     {
-      "id": "fire_20261212_jeju_suv",
-      "sourceIdx": 12,
-      "title": "제주시 조천읍 번영로 SUV 차량 화재",
+      "id": "fire_20261212_1038_jeju",
+      "sourceIdx": 2,
+      "title": "제주시 조천읍 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -509,17 +509,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피하여 인명피해는 없었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
-      "newsSource": "뉴시스",
-      "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
+      "propertyDamageText": "차량 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 전소되었으나 운전자가 대피해 인명피해는 없음",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
+      "newsSource": "연합뉴스",
+      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
-          "source": "연합뉴스",
-          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
+          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
+          "source": "뉴시스",
+          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
@@ -529,9 +529,9 @@
       ]
     },
     {
-      "id": "fire_20261212_dangjin_landfill",
-      "sourceIdx": 6,
-      "title": "당진시 송산면 매립장 화재",
+      "id": "fire_20261212_2020_dangjin",
+      "sourceIdx": 9,
+      "title": "당진시 매립장 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송산면",
       "ignitionTime": "2026-12-12T20:20:00+09:00",
@@ -540,13 +540,39 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무 덮개 일부 소실",
-      "summary": "당진시 송산면의 한 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "고무 덮개(330㎡) 일부 소실",
+      "summary": "충남 당진 송산면 매립장에서 불이 나서 1시간 만에 초기 진화되었으며 인명피해는 없음",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire_20261213_0430_gwangju",
+      "sourceIdx": 0,
+      "title": "광주 북구 고시원 화재",
+      "sido": "광주광역시",
+      "sigungu": "북구 중흥동",
+      "ignitionTime": "2026-12-13T04:30:00+09:00",
+      "ignitionDate": "2026-12-13",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 미상 (인명피해 없음)",
+      "summary": "광주 북구 중흥동의 한 고시원 3층 호실에서 불이 나 거주자 15명이 대피했으나 인명피해는 없었음",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261213006800054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "새벽 광주 고시원서 화재…15명 대피",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261213_0003906563",
+          "source": "뉴시스",
+          "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어"
+        }
+      ]
     }
   ]
 }
