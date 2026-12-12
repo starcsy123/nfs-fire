@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 14:12",
+  "updatedAt": "2026-12-12 16:15",
   "incidents": [
     {
       "id": "fire_20261209_천안차량",
@@ -590,9 +590,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261212_0010_seoul",
-      "sourceIdx": 12,
-      "title": "양천구 목동 아파트 화재",
+      "id": "fire-20261212-yangcheon-apartment",
+      "sourceIdx": 14,
+      "title": "서울시 양천구 목동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "양천구 목동",
       "ignitionTime": "2026-12-12T00:10:00+09:00",
@@ -601,8 +601,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 세대 일부 소실",
-      "summary": "서울 양천구 목동의 한 아파트 9층에서 불이 나 주민 30여 명이 대피하는 소동이 벌어졌으나 인명피해는 없었습니다.",
+      "propertyDamageText": "9층 세대 일부 소실",
+      "summary": "서울시 양천구 목동의 한 아파트 9층에서 불이 나 세대 일부가 탔고, 주민 30여 명이 대피하는 소동이 벌어졌으나 인명피해는 없었습니다.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
@@ -636,9 +636,9 @@
       ]
     },
     {
-      "id": "fire_20261212_0019_yecheon",
-      "sourceIdx": 9,
-      "title": "예천군 중학교 과학실 화재",
+      "id": "fire-20261212-yecheon-school",
+      "sourceIdx": 1,
+      "title": "예천군 감천면 중학교 과학실 화재",
       "sido": "경상북도",
       "sigungu": "예천군 감천면",
       "ignitionTime": "2026-12-12T00:19:00+09:00",
@@ -648,16 +648,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "과학실 일부 및 내부 집기 소실",
-      "summary": "예천군 감천면의 한 중학교 1층 과학실에서 불이 나 34분 만에 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906228",
-      "newsSource": "뉴시스",
-      "newsTitle": "한밤중 예천 한 중학교서 화재…인명피해 없어",
+      "summary": "예천군의 한 중학교 1층 과학실에서 불이 나 30여 분 만에 꺼졌으며 학생 등이 없어 인명피해는 발생하지 않았습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261212020700053",
+      "newsSource": "연합뉴스",
+      "newsTitle": "경북 예천 중학교 과학실서 화재…30여분 만에 진화",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261212020700053",
-          "source": "연합뉴스",
-          "title": "경북 예천 중학교 과학실서 화재…30여분 만에 진화"
+          "url": "https://www.newsis.com/view/NISX20261212_0003906228",
+          "source": "뉴시스",
+          "title": "한밤중 예천 한 중학교서 화재…인명피해 없어"
         },
         {
           "url": "https://imnews.imbc.com/news/2026/society/article/10000054_36918.html",
@@ -667,8 +667,8 @@
       ]
     },
     {
-      "id": "fire_20261211_1135_gyeongju",
-      "sourceIdx": 10,
+      "id": "fire-20261211-gyeongju-house",
+      "sourceIdx": 11,
       "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
       "sigungu": "경주시 현곡면",
@@ -744,9 +744,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_2008_daegu",
-      "sourceIdx": 6,
-      "title": "중구 자재상가 폭발 화재",
+      "id": "fire-20261211-daegu-material",
+      "sourceIdx": 7,
+      "title": "대구시 중구 자재상가 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -755,13 +755,18 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 건물 일부 소실",
-      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1층 관계자 1명이 중상을 입었습니다.",
+      "propertyDamageText": "점포 및 건물 일부 피해",
+      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 건물 1층 관계자 1명이 중상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
       "newsSource": "뉴시스",
       "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.pressian.com/pages/articles/2026121214044471702",
+          "source": "프레시안",
+          "title": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안"
+        },
         {
           "url": "https://www.segyebiz.com/newsView/20261212504024",
           "source": "세계비즈",
@@ -770,9 +775,9 @@
       ]
     },
     {
-      "id": "fire_20261212_1038_jeju",
-      "sourceIdx": 5,
-      "title": "제주시 SUV 차량 화재",
+      "id": "fire-20261212-jeju-suv",
+      "sourceIdx": 6,
+      "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -782,12 +787,23 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자는 신속히 대피했습니다.",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 신속히 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
       "newsSource": "뉴시스",
       "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
+          "source": "연합뉴스",
+          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "제주서 달리던 SUV 불…운전자 대피해 인명피해 없어"
+        }
+      ]
     }
   ]
 }
