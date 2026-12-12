@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 05:53",
+  "updatedAt": "2026-12-13 06:58",
   "incidents": [
     {
       "id": "2026-12-10-seoul-gwangjin-subway-fire",
@@ -232,9 +232,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_01",
-      "sourceIdx": 69,
-      "title": "포항시 남구 동국제강 포항공장 화재",
+      "id": "fire_20261211_pohang_factory",
+      "sourceIdx": 38,
+      "title": "포항시 남구 동국제강 CS공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
@@ -243,22 +243,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 1개월간 255억 원 규모 생산 차질",
-      "summary": "동국제강 포항제강소 CS공장 수처리시설에서 화재가 발생해 약 1시간 만에 진화되었으며 인명피해는 없었으나 공장 가동이 중단되었습니다.",
-      "newsUrl": "https://www.sedaily.com/article/20125775",
-      "newsSource": "서울경제",
-      "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
+      "propertyDamageText": "2층 규모 공장 건물 1동 및 설비 소실",
+      "summary": "포항시 남구 동국제강 CS공장 수처리시설에서 불이 나 건물과 설비가 소실되었으며, 이로 인해 공장 생산이 일시 중단되었습니다.",
+      "newsUrl": "https://dealsite.co.kr/articles/174562",
+      "newsSource": "딜사이트",
+      "newsTitle": "동국제강, 포항제강소 CS공장 화재에 생산 중단 - 딜사이트",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11cTJNTzVHMzNyY0pPYnNwNzNRU3NIZmk4SERMX3JMNW9KZUlsYWdaQ3QtYWN0aEVQcF9taU8xTGY5d2xqUnoyUlJUUHJ4aXBDZGRtVlk2bC1SN1FUcWp5U3RFSXY3WU9qNEU4dw?oc=5",
-          "source": "메디컬투데이",
-          "title": "동국제강 포항 공장 화재 발생 1시간여 만에 진화…인명 피해 없어 - 메디컬투데이"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pbVQ0cHo2QUE1ZzVLYndHWlVTYWlaRnhqOFFPTFdUTUNfbHVxUFNyM3BsUEFOQ09XVl9yajlBNXBsOFFYeHoxV1JielNpOG41WXhkX2ZydVpYbkdxOWppcEFyVFBTbjg?oc=5",
+          "source": "영남경제",
+          "title": "포항 대송면 송동리 동국제강서 화재 발생 - 영남경제"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaHhEbld2aTNIbTBjREFEQ0hRZWJyU1YyR2NwczQ3TlFzcVV4MUZfRU1Yazg3bDdjTkZ6Z2F2a3I3bXZwMnd0VG5xRnk5WkJ6VFJycTgtRnJST3ZhWlR0X2Z0M3RWaU9ucy1UX3czaG1GOHNI0gF0QVVfeXFMTVJoeERuV3ZpM0htMGNEQURDSFFlYnJTVjJHY3BzNDdOUXNxVXgxRl9FTVhrODdsN2NORnpnYXZrcjdtdnAyd3RUbnFGeTlaQnpUUnJxOC1GclJPdmFaVHRfZnQzdFZpT25zLVRfdzNobUY4c0g?oc=5",
-          "source": "IT조선",
-          "title": "동국제강 포항공장서 화재… 1시간여 만에 완진 - IT조선"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZlVqQW1JOXFFWHRhMTkxVGFPenkzLVR3NDRlenBSNWRQLTBzbmw0TEJ0RWxaXzZBU3AwMkJ0RmsxekI5YlRtMjJ1YkFFaXo3US1aUWFPNTA?oc=5",
+          "source": "경북신문",
+          "title": "동국제강 포항공장서 화재⋯포항시, 재난안전문자 발송 - 경북신문"
         }
       ]
     },
@@ -405,7 +405,7 @@
       ]
     },
     {
-      "id": "fire_20261211_gyeongju",
+      "id": "fire_20261211_gyeongju_house",
       "sourceIdx": 11,
       "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
@@ -417,21 +417,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
-      "summary": "경북 경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으며 인명피해는 발생하지 않음.",
+      "summary": "경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261212000026",
-          "source": "뉴스핌",
-          "title": "경주 현곡면 주택 화재…인명피해 없이 1동 전소 - 뉴스핌"
-        },
-        {
           "url": "https://dgmbc.com/NewsArticle/878526",
           "source": "대구MBC",
           "title": "예천 중학교 과학실·경주 목조 주택 화재 - 대구MBC"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261212000026",
+          "source": "뉴스핌",
+          "title": "경주 현곡면 주택 화재…인명피해 없이 1동 전소 - 뉴스핌"
         }
       ]
     },
@@ -467,9 +467,9 @@
       ]
     },
     {
-      "id": "fire_20261211_daegu",
+      "id": "fire_20261211_daegu_store",
       "sourceIdx": 7,
-      "title": "대구시 중구 태평로 자재상가 폭발 화재",
+      "title": "대구시 중구 자재상가 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -478,8 +478,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 소실 및 폭발 피해",
-      "summary": "대구시 중구 태평로의 자재상가에서 폭발과 함께 불이 나 건물 1층에 있던 관계자 1명이 중상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "건물 일부 피해",
+      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
       "newsSource": "뉴시스",
       "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
@@ -498,8 +498,8 @@
       ]
     },
     {
-      "id": "fire_20261212_jeju",
-      "sourceIdx": 0,
+      "id": "fire_20261212_jeju_suv",
+      "sourceIdx": 12,
       "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
@@ -510,16 +510,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피하여 인명피해는 없었음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피하여 인명피해는 없었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
-          "source": "뉴시스",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
+          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
+          "source": "연합뉴스",
+          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
@@ -529,7 +529,7 @@
       ]
     },
     {
-      "id": "fire_20261212_dangjin",
+      "id": "fire_20261212_dangjin_landfill",
       "sourceIdx": 6,
       "title": "당진시 송산면 매립장 화재",
       "sido": "충청남도",
@@ -540,8 +540,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무 덮개 일부 소실 (330㎡)",
-      "summary": "충남 당진시 송산면 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해 없이 고무 덮개가 일부 탐.",
+      "propertyDamageText": "고무 덮개 일부 소실",
+      "summary": "당진시 송산면의 한 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
