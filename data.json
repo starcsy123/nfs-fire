@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 10:16",
+  "updatedAt": "2026-12-12 12:18",
   "incidents": [
     {
       "id": "fire_20261209_천안차량",
@@ -408,8 +408,8 @@
       "relatedNews": []
     },
     {
-      "id": "miryang_house_20261209",
-      "sourceIdx": 45,
+      "id": "fire_20261209_2030_miryang",
+      "sourceIdx": 47,
       "title": "밀양시 삼랑진읍 다세대주택 화재",
       "sido": "경상남도",
       "sigungu": "밀양시 삼랑진읍",
@@ -420,7 +420,7 @@
       "injuries": 1,
       "propertyDamageManwon": 6000,
       "propertyDamageText": "주택 내부 소실 (소방서 추산 6천만 원)",
-      "summary": "경남 밀양시 삼랑진읍의 한 다세대주택에서 불이 나 1명이 연기를 흡입하고 소방추산 6천만 원의 재산피해가 발생했다.",
+      "summary": "경남 밀양시 삼랑진읍 다세대주택에서 불이 나 30대 여성이 연기를 흡입해 병원으로 이송되고 6천만 원의 재산피해가 발생함.",
       "newsUrl": "https://news.knn.co.kr/news/article/195628",
       "newsSource": "news.knn.co.kr",
       "newsTitle": "밀양 다세대주택 화재…1명 연기 흡입 - news.knn.co.kr",
@@ -519,9 +519,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261211_001",
-      "sourceIdx": 74,
-      "title": "포항시 동국제강 공장 화재",
+      "id": "fire_20261211_dongkuk",
+      "sourceIdx": 72,
+      "title": "포항시 남구 대송면 동국제강 포항공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
@@ -530,22 +530,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 255억 원 생산 차질 발생",
-      "summary": "경북 포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 불이 나 2층 건물 1동과 설비를 태우고 약 1시간 만에 진화됐다.",
+      "propertyDamageText": "2층 규모 건물 1동 및 공장 설비 소실, 약 255억 원 생산 차질",
+      "summary": "포항시 남구 대송면 동국제강 포항공장 CS공장 수처리시설에서 화재가 발생해 1시간여 만에 진화되었으며 인명피해는 없으나 공장 가동이 중단되었습니다.",
       "newsUrl": "https://www.sedaily.com/article/20125775",
       "newsSource": "서울경제",
       "newsTitle": "동국제강, 포항공장 화재에 가동 중단…“한달간 255억원 생산차질” - 서울경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBubGlBM05BVEV5dThiRXloLWE3dXdRenV0SUd0Y3UwQjZtRzM5NXhmMXhvalVSUWNYUDhJTUhMUHQ5c1AtS0Q1aUxMb08yMU5BVXhkX0t1OEhLdkFEMy1vMmM4WHY4QUZUSGp6cEhPZw?oc=5",
-          "source": "경북일보",
-          "title": "포항 동국제강 공장 화재…2층 건물 1동 전소 - 경북일보"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SaHhEbld2aTNIbTBjREFEQ0hRZWJyU1YyR2NwczQ3TlFzcVV4MUZfRU1Yazg3bDdjTkZ6Z2F2a3I3bXZwMnd0VG5xRnk5WkJ6VFJycTgtRnJST3ZhWlR0X2Z0M3RWaU9ucy1UX3czaG1GOHNI0gF0QVVfeXFMTVJoeERuV3ZpM0htMGNEQURDSFFlYnJTVjJHY3BzNDdOUXNxVXgxRl9FTVhrODdsN2NORnpnYXZrcjdtdnAyd3RUbnFGeTlaQnpUUnJxOC1GclJPdmFaVHRfZnQzdFZpT25zLVRfdzNobUY4c0g?oc=5",
+          "source": "IT조선",
+          "title": "동국제강 포항공장서 화재… 1시간여 만에 완진 - IT조선"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SUHVWdDN6aUp2cUFqQVlOU3NfVWZmSW1EQm50S252ZWI4UmdtMHZMYnJpZnNOUVZQcUhGR3k0Z2J2ZUR3U0NCNGszNkpmdVd0SnkwVTVLRkpuWjhRSlp5OTd2N2lfeUNINWg4?oc=5",
-          "source": "영남일보",
-          "title": "포항 대송면 공장 화재 오전 10시 50분 초진…소방 대응 1단계 발령 - 영남일보"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVnk1RE5vVkJYRTdWNU5Rd1l3ZXo0UGRuTGQ1VGttYTlPcERubjVXbnYtTUx6T3AtU21URVNXZFN4YnhQZHVVMnlYWjBZSGk4d3N2Mmc4c3lUTVpyUzc4Ug?oc=5",
+          "source": "뉴스토마토",
+          "title": "동국제강 포항공장서 화재…1시간여 만에 진화 - 뉴스토마토"
         }
       ]
     },
@@ -610,7 +610,7 @@
       "relatedNews": []
     },
     {
-      "id": "yangcheon_apartment_20261212",
+      "id": "fire_20261212_0010_seoul",
       "sourceIdx": 11,
       "title": "양천구 목동 아파트 화재",
       "sido": "서울특별시",
@@ -621,8 +621,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "9층 세대 일부 소실",
-      "summary": "서울 양천구 목동의 15층짜리 아파트 9층에서 불이 나 1시간 만에 진화되었으며, 주민 30여 명이 대피했다.",
+      "propertyDamageText": "아파트 9층 세대 일부 소실",
+      "summary": "서울 양천구 목동의 15층 아파트 9층에서 불이 나 주민 30여 명이 대피했으나 인명피해는 발생하지 않음.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
@@ -630,27 +630,33 @@
       "relatedNews": []
     },
     {
-      "id": "incheon_warehouse_20261211",
+      "id": "fire_20261211_1425_incheon",
       "sourceIdx": 1,
       "title": "계양구 농산물 보관 창고 화재",
       "sido": "인천광역시",
-      "sigungu": "계양구",
+      "sigungu": "계양구 효성동",
       "ignitionTime": "2026-12-11T14:25:00+09:00",
       "ignitionDate": "2026-12-11",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "인천 계양구의 한 농산물 보관 창고에서 화목난로 사용 중 불이 나 20대 남성 1명이 중상을 입었다.",
+      "propertyDamageText": "창고 내부 박스 및 팔레트 일부 소실",
+      "summary": "인천 계양구의 한 농산물 창고에서 화목난로 사용 중 불이 나 20대 남성 1명이 2도 화상을 입고 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261212010500065",
       "newsSource": "연합뉴스",
       "newsTitle": "인천 농산물 창고서 화목난로 사용하다 화재…20대 중상",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261212_0003906299",
+          "source": "뉴시스",
+          "title": "인천 농산물 창고서 화목난로 사용 중 불…20대 중상"
+        }
+      ]
     },
     {
-      "id": "yecheon_middle_school_20261212",
+      "id": "fire_20261212_0019_yecheon",
       "sourceIdx": 0,
       "title": "예천군 중학교 과학실 화재",
       "sido": "경상북도",
@@ -662,7 +668,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "과학실 일부 및 내부 집기 소실",
-      "summary": "예천군의 한 중학교 1층 과학실에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없었다.",
+      "summary": "예천군의 한 중학교 과학실에서 불이 나 30여 분 만에 진화되었으며 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261212020700053",
       "newsSource": "연합뉴스",
       "newsTitle": "경북 예천 중학교 과학실서 화재…30여분 만에 진화",
@@ -674,14 +680,14 @@
           "title": "한밤중 예천 한 중학교서 화재…인명피해 없어"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212091956UiR",
-          "source": "연합뉴스TV",
-          "title": "경북 예천 중학교 과학실서 한밤중 화재…30여분 만에 진화 - 연합뉴스TV"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000054_36918.html",
+          "source": "MBC 뉴스",
+          "title": "경북 예천 중학교 과학실서 화재‥인명피해 없어 - MBC 뉴스"
         }
       ]
     },
     {
-      "id": "gyeongju_house_20261211",
+      "id": "fire_20261211_1135_gyeongju",
       "sourceIdx": 9,
       "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
@@ -693,12 +699,17 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
-      "summary": "경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으며 인명피해는 발생하지 않았다.",
+      "summary": "경북 경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://dgmbc.com/NewsArticle/878526",
+          "source": "대구MBC",
+          "title": "예천 중학교 과학실·경주 목조 주택 화재 - 대구MBC"
+        },
         {
           "url": "https://www.newspim.com/news/view/20261212000026",
           "source": "뉴스핌",
@@ -707,8 +718,8 @@
       ]
     },
     {
-      "id": "mapo_house_20261209",
-      "sourceIdx": 46,
+      "id": "fire_20261209_1730_seoul",
+      "sourceIdx": 48,
       "title": "마포구 상수동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "마포구 상수동",
@@ -718,8 +729,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 2층 발화 세대 내부 및 가재도구 소실",
-      "summary": "서울 마포구 상수동의 한 다세대주택에서 불이 나 3명이 연기를 흡입해 병원으로 이송되었다.",
+      "propertyDamageText": "2층 주택 내부 및 가재도구 소실",
+      "summary": "서울 마포구 상수동의 4층 건물 주택에서 불이 나 10대와 80대 주민 등 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.fpn119.co.kr/260687",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "서울 마포구 주택 화재… 3명 연기 흡입으로 병원 이송 - FPN-소방방재신문",
@@ -733,9 +744,9 @@
       ]
     },
     {
-      "id": "busan_ship_20261211",
-      "sourceIdx": 6,
-      "title": "사하구 부두 선박 화재",
+      "id": "fire_20261211_1946_busan",
+      "sourceIdx": 7,
+      "title": "사하구 부두 선박 해체작업 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -745,10 +756,30 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "선박 뱃꼬리 부분 일부 소실",
-      "summary": "부산 사하구 감천항 인근 부두에 접안 중이던 해체 작업 선박에서 불이 나 1시간여 만에 꺼졌으며 인명피해는 없었다.",
+      "summary": "부산 사하구 감천항 인근 부두에 접안 중이던 해체 작업 선박에서 불티로 인한 화재가 발생했으나 인명피해 없이 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261211_2008_daegu",
+      "sourceIdx": 5,
+      "title": "중구 자재상가 폭발 화재",
+      "sido": "대구광역시",
+      "sigungu": "중구 태평로",
+      "ignitionTime": "2026-12-11T20:08:00+09:00",
+      "ignitionDate": "2026-12-11",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "상가 건물 일부 소실",
+      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 옮겨짐.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
+      "newsSource": "뉴시스",
+      "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
       "timeVerified": true,
       "relatedNews": []
     }
