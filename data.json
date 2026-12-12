@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 18:14",
+  "updatedAt": "2026-12-12 19:54",
   "incidents": [
     {
       "id": "fire_20261209_천안차량",
@@ -152,37 +152,6 @@
           "url": "https://www.yna.co.kr/view/AKR20261210048400056",
           "source": "연합뉴스",
           "title": "제주 양돈장 화재…돼지 750여마리 폐사"
-        }
-      ]
-    },
-    {
-      "id": "bucheon_church_fire_20261209",
-      "sourceIdx": 3,
-      "title": "부천시 교회 화재",
-      "sido": "경기도",
-      "sigungu": "부천시 오정구",
-      "ignitionTime": "2026-12-09T18:45:00+09:00",
-      "ignitionDate": "2026-12-09",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "지하 2층 주방 및 집기류 소실",
-      "summary": "부천시 오정구 교회 지하 주방에서 불이 나 2명이 연기를 흡입해 병원 치료를 받음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210037700065",
-      "newsSource": "연합뉴스",
-      "newsTitle": "경기 부천 교회서 화재…2명 연기흡입",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903076",
-          "source": "뉴시스",
-          "title": "부천 오정구 교회 지하 2층서 불…2명 연기 흡입"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261210/135174148/1",
-          "source": "동아일보",
-          "title": "부천 오정동 교회 지하 주방에서 불…2명 연기 흡입"
         }
       ]
     },
@@ -653,7 +622,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
-      "summary": "경주시 현곡면 한 주택에서 불이 나 목조 주택 1동이 전소되고 2시간여 만에 진화됨.",
+      "summary": "경북 경주시 현곡면의 한 주택에서 불이 나 2시간여 만에 꺼졌으며 목조 주택 1동이 전소되었으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
@@ -674,7 +643,7 @@
     {
       "id": "fire_20261212_05",
       "sourceIdx": 8,
-      "title": "부산 사하구 감천항 폐선박 화재",
+      "title": "부산시 사하구 감천항 폐선박 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -684,7 +653,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "선박 선미 일부 소실",
-      "summary": "부산 사하구 감천항 인근 부두에서 해체 작업 중이던 500t급 폐선박에서 불이 나 선미 일부를 태우고 진화됨.",
+      "summary": "부산 사하구 감천항 부두에서 해체 작업 중이던 500t급 폐선박에서 산소절단 불티로 추정되는 화재가 발생해 1시간여 만에 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
@@ -700,7 +669,7 @@
     {
       "id": "fire_20261212_04",
       "sourceIdx": 6,
-      "title": "대구 중구 태평로 자재상가 화재",
+      "title": "대구시 중구 자재상가 폭발 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -709,20 +678,20 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 1층 및 자재 일부 소실",
-      "summary": "대구시 중구 태평로 한 자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "건물 1층 및 상가 일부 피해",
+      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 건물 1층에 있던 관계자 1명이 중상을 입고 병원 이송됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
       "newsSource": "뉴시스",
       "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tZ182eUhyUHpyZXFqcWM0VFpVbC1RT3ZKRmVWVHJKV21mRi1EZFhvUWhwR29kcGstMmZCZGRCZVBTa09mOGtCWHdvRWd6Qi1jZ1RPQktiTHFjT0xxNndVOGoya2VEaFNBWU9J?oc=5",
+          "url": "https://www.pressian.com/pages/articles/2026121214044471702",
           "source": "프레시안",
           "title": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95WF9DcV83QjY1bUpfRW40RDl2aFRINUZPUmtvdDM0LWREVzBORWd0cXJhN0NJY3ljczVFSGR0MHYyNGx1OW9EbW80aHdYSUt0LWt6bmNMQXZ4SkpN?oc=5",
+          "url": "https://www.segyebiz.com/newsView/20261212504024",
           "source": "세계비즈",
           "title": "대구 자재상가서 폭발 동반 화재…34분 만에 진화·1명 중상 - 세계비즈"
         }
@@ -730,7 +699,7 @@
     },
     {
       "id": "fire_20261212_01",
-      "sourceIdx": 0,
+      "sourceIdx": 11,
       "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
@@ -740,17 +709,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피하여 인명피해는 없음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
+      "propertyDamageText": "차량 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 신속히 대피해 인명피해는 없었음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
-          "source": "뉴시스",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
+          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
+          "source": "연합뉴스",
+          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
