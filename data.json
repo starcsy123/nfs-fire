@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 00:55",
+  "updatedAt": "2026-12-13 01:58",
   "incidents": [
     {
       "id": "fire_2026_12_10_005",
@@ -86,37 +86,6 @@
           "url": "https://www.newsis.com/view/NISX20261210_0003903105",
           "source": "뉴시스",
           "title": "5호선 광나루역 선로 연기 진압 완료…전 구간 열차 정상 운행(종합)"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261210_haman",
-      "sourceIdx": 22,
-      "title": "함안군 대산면 알루미늄 제조공장 화재",
-      "sido": "경상남도",
-      "sigungu": "함안군 대산면",
-      "ignitionTime": "2026-12-10T01:16:00+09:00",
-      "ignitionDate": "2026-12-10",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 16600,
-      "propertyDamageText": "공장 건물 2개 동 일부 및 집기류 소실 (소방 추산 1억 6,600만 원)",
-      "summary": "경남 함안군 대산면의 알루미늄 제조공장에서 불이 나 슬러지 금수성 반응으로 25시간 만에 완진되었으며 1억 6,600만 원의 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003904625",
-      "newsSource": "뉴시스",
-      "newsTitle": "함안 알루미늄공장 화재 25시간만에 완진…인명피해 없어(종합) - 뉴시스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.dailian.co.kr/news/view/1726103/%EA%B2%BD%EB%82%A8-%ED%95%A8%EC%95%88-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-%EC%A0%9C%EC%A1%B0-%EA%B3%B5%EC%9E%A5-%ED%99%94%EC%9E%AC-2026",
-          "source": "데일리안",
-          "title": "경남 함안 알루미늄 제조 공장 화재, 약 25시간 만에 진화 - 데일리안"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261210041651052",
-          "source": "연합뉴스",
-          "title": "함안 알루미늄 제조 공장서 불…25시간 만에 완진(종합)"
         }
       ]
     },
@@ -493,7 +462,7 @@
       ]
     },
     {
-      "id": "fire-2026-12-11-gyeongju-house",
+      "id": "fire_20261211_04",
       "sourceIdx": 11,
       "title": "경주시 현곡면 주택 화재",
       "sido": "경상북도",
@@ -504,8 +473,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "목조 주택 1동 전소",
-      "summary": "주택에서 불이 나 목조 주택 1동이 전소되었으며 인명피해는 없음",
+      "propertyDamageText": "목조 주택 1동 전소 및 가재도구 소실",
+      "summary": "경주시 현곡면의 한 주택에서 불이 나 목조 주택 1동이 전소되었으나 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906226",
       "newsSource": "뉴시스",
       "newsTitle": "경주 한 주택서 화재, 목조 주택 1동 전소",
@@ -524,9 +493,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-11-busan-ship",
+      "id": "fire_20261211_03",
       "sourceIdx": 9,
-      "title": "부산시 사하구 폐선박 화재",
+      "title": "부산시 사하구 감천항 폐선박 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -536,7 +505,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "선박 뱃꼬리 부분 일부 소실",
-      "summary": "해체 작업 중이던 폐선박에서 불티로 인한 화재가 발생해 1시간여 만에 진화됨",
+      "summary": "부산 사하구 감천항 부두에 접안 중이던 해체 작업 중인 폐선박에서 불티로 인한 화재가 발생해 1시간여 만에 완진되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
@@ -555,9 +524,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-11-daegu-store",
+      "id": "fire_20261211_02",
       "sourceIdx": 7,
-      "title": "대구 중구 자재상가 화재",
+      "title": "대구시 중구 자재상가 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -566,8 +535,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "점포 건물 일부 소실",
-      "summary": "자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 이송됨",
+      "propertyDamageText": "건물 1층 및 상가 내부 피해",
+      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 건물 1층에 있던 관계자 1명이 중상을 입고 병원으로 이송됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
       "newsSource": "뉴시스",
       "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
@@ -586,28 +555,28 @@
       ]
     },
     {
-      "id": "fire-2026-12-12-jeju-suv",
-      "sourceIdx": 0,
-      "title": "제주시 조천읍 SUV 차량 화재",
+      "id": "fire_20261212_01",
+      "sourceIdx": 12,
+      "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 조천읍",
+      "sigungu": "제주시 조천읍 번영로",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
       "ignitionDate": "2026-12-12",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 모두 탔으나 운전자가 신속히 대피해 인명피해는 없었음",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
+      "propertyDamageText": "차량 1대 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 신속히 대피하여 인명피해는 없었음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906350",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
-          "source": "뉴시스",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
+          "url": "https://www.yna.co.kr/view/AKR20261212033300056",
+          "source": "연합뉴스",
+          "title": "제주 번영로 운행 차량서 화재…인명 피해 없어"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
@@ -617,11 +586,11 @@
       ]
     },
     {
-      "id": "fire-2026-12-12-dangjin-landfill",
+      "id": "fire_20261212_03",
       "sourceIdx": 6,
-      "title": "당진시 매립장 화재",
+      "title": "당진시 송산면 매립장 화재",
       "sido": "충청남도",
-      "sigungu": "당진시 송산면",
+      "sigungu": "당진시 송산면 동곡리",
       "ignitionTime": "2026-12-12T20:20:00+09:00",
       "ignitionDate": "2026-12-12",
       "timeNote": "",
@@ -629,7 +598,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "고무 덮개 일부 소실",
-      "summary": "매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 없음",
+      "summary": "당진시 송산면 매립장에서 화재가 발생해 소방당국이 투입되어 1시간 만에 초기 진화하였으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
