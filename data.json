@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 06:54",
+  "updatedAt": "2026-12-14 07:56",
   "incidents": [
     {
       "id": "fire_20261211_1000_pohang",
@@ -186,9 +186,9 @@
       ]
     },
     {
-      "id": "fire_20261211_1945_busan",
-      "sourceIdx": 41,
-      "title": "부산광역시 사하구 감천항 폐선박 화재",
+      "id": "fire_20261212_06",
+      "sourceIdx": 37,
+      "title": "부산시 사하구 폐선박 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -197,8 +197,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "폐선박 선미 일부 소실 (폐기 대상 선박)",
-      "summary": "부산 사하구 감천항 서방파제 인근에서 해체 작업 중이던 500t급 폐선박에서 산소절단 부주의로 불이 나 1시간 만에 진화됨.",
+      "propertyDamageText": "선박 선미 일부 소실",
+      "summary": "부산광역시 사하구 감천항 서방파제 인근에서 해체 중이던 500톤급 폐선박에서 산소절단 작업 중 불티로 인한 화재가 발생함.",
       "newsUrl": "https://www.nocutnews.co.kr/news/6620765",
       "newsSource": "노컷뉴스",
       "newsTitle": "부산서 해체 중이던 폐선박 화재…큰 피해 없어 - 노컷뉴스",
@@ -248,9 +248,9 @@
       ]
     },
     {
-      "id": "fire_20261212_1038_jeju",
-      "sourceIdx": 39,
-      "title": "제주특별자치도 제주시 SUV 차량 화재",
+      "id": "fire_20261212_05",
+      "sourceIdx": 34,
+      "title": "제주시 조천읍 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -259,8 +259,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 대피해 인명피해는 없음.",
+      "propertyDamageText": "차량 1대 전소",
+      "summary": "제주특별자치도 제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소됨.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261212033300056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어 - 연합뉴스",
@@ -392,9 +392,9 @@
       ]
     },
     {
-      "id": "fire_20261213_0858_guro",
+      "id": "fire_20261213_03",
       "sourceIdx": 2,
-      "title": "서울특별시 구로구 빌라 화재",
+      "title": "구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -403,17 +403,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 1개 세대 전소",
-      "summary": "구로구 빌라 2층에서 화재가 발생해 세대가 전소되고 50대 남성 거주자가 중상을 입음.",
+      "propertyDamageText": "세대 전소",
+      "summary": "서울특별시 구로구의 한 빌라에서 불이 나 50대 남성 거주자가 중상을 입고 해당 세대가 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027400004",
       "newsSource": "연합뉴스",
       "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000175_36918.html",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000218_37004.html",
           "source": "MBC 뉴스",
-          "title": "서울 구로구 빌라서 불‥1명 화상·4명 대피 - MBC 뉴스"
+          "title": "빌라 화재로 주민 대피‥음주차량이 중앙분리대 들이받아 - MBC 뉴스"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAycUctRzJrc2lvZEZKQmM3YU1qeFFfTnF6OGhzMmc5TTlWaGxlUHE2dGhkUDRKaHZkUkZ6UzFQVWFvb3ZVY2ktdFNSeGd4b1A3Y1c3UVlPUkl6aDNuSnpFMFgtN1I?oc=5",
@@ -454,24 +454,30 @@
       ]
     },
     {
-      "id": "fire_20261213_nonsan_warehouse",
-      "sourceIdx": 35,
-      "title": "논산시 등화동 중고가전 매장 창고 화재",
+      "id": "fire_20261214_02",
+      "sourceIdx": 8,
+      "title": "논산시 가전창고 화재",
       "sido": "충청남도",
-      "sigungu": "논산시 등화동",
+      "sigungu": "논산시",
       "ignitionTime": "2026-12-13T09:59:00+09:00",
       "ignitionDate": "2026-12-13",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "외부 창고 소실",
-      "summary": "충남 논산시 등화동 중고가전 매장 외부 창고에서 불이 나 1시간 40여 분 만에 완전히 진화됨.",
-      "newsUrl": "https://news.tf.co.kr/read/national/2400416.htm",
-      "newsSource": "더팩트",
-      "newsTitle": "논산시 등화동 중고가전 매장 창고서 화재…인명 피해 없어 - 더팩트",
+      "propertyDamageManwon": 7900,
+      "propertyDamageText": "소방서 추산 7,900여만 원",
+      "summary": "충청남도 논산시의 한 가전창고에서 불이 나 샌드위치 패널 1동이 전소되고 가전제품이 타 7,900여만 원의 재산피해가 발생함.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261214_0003907060",
+      "newsSource": "뉴시스",
+      "newsTitle": "논산 가전창고서 화재…7900여만원 재산피해",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.tf.co.kr/read/national/2400416.htm",
+          "source": "더팩트",
+          "title": "논산시 등화동 중고가전 매장 창고서 화재…인명 피해 없어 - 더팩트"
+        }
+      ]
     },
     {
       "id": "fire-20261213-001",
@@ -491,6 +497,26 @@
       "newsSource": "KBS 뉴스",
       "newsTitle": "오늘 새벽 서울 강서구 노인정 화재…30분 만에 완진 - KBS 뉴스",
       "timeVerified": false,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261214_01",
+      "sourceIdx": 7,
+      "title": "김천시 조마면 주택 화재",
+      "sido": "경상북도",
+      "sigungu": "김천시 조마면",
+      "ignitionTime": "2026-12-13T17:15:00+09:00",
+      "ignitionDate": "2026-12-13",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 250,
+      "propertyDamageText": "소방서 추산 250여만 원",
+      "summary": "경상북도 김천시 조마면 대방리 주택에서 아궁이 취급 부주의로 추정되는 불이 나 주택 1동이 전소됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261214_0003907083",
+      "newsSource": "뉴시스",
+      "newsTitle": "김천 조마면 주택 화재로 전소, 인명 피해 없어",
+      "timeVerified": true,
       "relatedNews": []
     }
   ]
