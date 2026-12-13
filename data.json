@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13 08:59",
+  "updatedAt": "2026-12-13 10:40",
   "incidents": [
     {
       "id": "fire_20261210_1250_seoul",
-      "sourceIdx": 49,
+      "sourceIdx": 40,
       "title": "영등포구 국회 정문 앞 차량 화재",
       "sido": "서울특별시",
       "sigungu": "영등포구 여의도동",
@@ -13,8 +13,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 차량 1대 소실",
-      "summary": "서울 여의도 국회 정문 앞을 지나던 승용차에서 불이 나 운전자가 중상(심정지 상태)으로 병원에 이송됨",
+      "propertyDamageText": "승용차 1대 소실",
+      "summary": "서울 여의도 국회 정문을 지나던 승용차에서 불이 나 운전자가 부상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261210111600004",
       "newsSource": "연합뉴스",
       "newsTitle": "국회 정문 앞 차량 화재…내부서 태극기·스피커 나와 - 연합뉴스",
@@ -29,37 +29,6 @@
           "url": "https://www.munhwa.com/article/11637773",
           "source": "문화일보",
           "title": "[속보]국회 정문 앞 차량 화재…분신 추정 - 문화일보"
-        }
-      ]
-    },
-    {
-      "id": "fire-2026-12-10-seoul-gwanak-sillim",
-      "sourceIdx": 4,
-      "title": "관악구 신림역 환기실 화재",
-      "sido": "서울특별시",
-      "sigungu": "관악구 신림동",
-      "ignitionTime": "2026-12-10T10:32:00+09:00",
-      "ignitionDate": "2026-12-10",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "경미",
-      "summary": "서울 지하철 2호선 신림역 내부 환기실에서 불이 나 40여 분 만에 완전히 진화됨",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261210100800004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "서울 지하철 2호선 신림역서 화재…역내 일부 보행 통제",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903572",
-          "source": "뉴시스",
-          "title": "서울 지하철 2호선 신림역서 화재…인명피해 없어"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886723&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "서울 지하철 2호선 신림역 환기실서 화재…역내 일부 보행 통제"
         }
       ]
     },
@@ -411,8 +380,8 @@
     },
     {
       "id": "fire_20261211_2008_daegu",
-      "sourceIdx": 9,
-      "title": "대구 중구 태평로 자재상가 폭발 화재",
+      "sourceIdx": 37,
+      "title": "대구 중구 자재상가 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -421,29 +390,29 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 피해",
-      "summary": "대구시 중구 태평로의 한 자재상가에서 폭발과 함께 불이 나 1명이 중상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906307",
-      "newsSource": "뉴시스",
-      "newsTitle": "대구 태평로 자재상가서 폭발 화재…1명 중상",
+      "propertyDamageText": "점포 일부 소실",
+      "summary": "대구 중구 태평로의 자재상가 점포에서 불이 나 1명이 중상을 입고 소방당국에 의해 진화되었습니다.",
+      "newsUrl": "https://www.pressian.com/pages/articles/2026121214044471702",
+      "newsSource": "프레시안",
+      "newsTitle": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261212_0003906307",
+          "source": "뉴시스",
+          "title": "대구 태평로 자재상가서 폭발 화재…1명 중상"
+        },
         {
           "url": "https://www.segyebiz.com/newsView/20261212504024",
           "source": "세계비즈",
           "title": "대구 자재상가서 폭발 동반 화재…34분 만에 진화·1명 중상 - 세계비즈"
-        },
-        {
-          "url": "https://www.pressian.com/pages/articles/2026121214044471702",
-          "source": "프레시안",
-          "title": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안"
         }
       ]
     },
     {
       "id": "fire_20261212_1038_jeju",
-      "sourceIdx": 2,
-      "title": "제주시 조천읍 번영로 SUV 차량 화재",
+      "sourceIdx": 3,
+      "title": "제주시 조천읍 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -452,28 +421,28 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 신속히 대피해 인명피해는 없었습니다.",
+      "propertyDamageText": "차량 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906350",
-          "source": "뉴시스",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
-        },
-        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "제주서 달리던 SUV 불…운전자 대피해 인명피해 없어"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261212/135188188/1",
+          "source": "동아일보",
+          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
         }
       ]
     },
     {
       "id": "fire_20261212_2020_dangjin",
-      "sourceIdx": 8,
+      "sourceIdx": 5,
       "title": "당진시 송산면 매립장 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송산면",
@@ -483,8 +452,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무 덮개(330㎡) 소실",
-      "summary": "충남 당진시 송산면의 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "고무 덮개 소실",
+      "summary": "충남 당진시 송산면 매립장에서 불이 나 1시간 만에 초기 진화되었으며 고무 덮개가 타고 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
