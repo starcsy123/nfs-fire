@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 00:56",
+  "updatedAt": "2026-12-14 01:58",
   "incidents": [
     {
       "id": "fire_20261211_pohang_factory",
@@ -352,6 +352,11 @@
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890569&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "서울 구로구 빌라 화재…50대 남성 중상"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNTVqazIzSmRzcG54YnJtNVdNV3I3TEhuVkpfVS1DTjdkaXNNMFpXR1QtQ2Z6UVA4cVpKOGxJcENwcWI4aFVqeW9BT0VodHZtTmNJbDRXc192dXc?oc=5",
+          "source": "KBS 뉴스",
+          "title": "오늘 새벽 서울 강서구 노인정 화재…30분 만에 완진 - KBS 뉴스"
         }
       ]
     },
@@ -387,9 +392,9 @@
       ]
     },
     {
-      "id": "fire_20261213_guro_villa",
-      "sourceIdx": 2,
-      "title": "구로구 빌라 화재",
+      "id": "2026-12-13-03",
+      "sourceIdx": 15,
+      "title": "서울특별시 구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -398,11 +403,11 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "발화 세대 전소",
-      "summary": "서울 구로구의 한 빌라 2층에서 불이 나 50대 남성 거주자가 2도 화상을 입고 병원으로 이송되었으며 해당 세대가 전소됨.",
+      "propertyDamageText": "세대 전소",
+      "summary": "빌라 2층에서 화재가 발생하여 거주자 1명이 중상을 입고 세대가 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027400004",
       "newsSource": "연합뉴스",
-      "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상",
+      "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
