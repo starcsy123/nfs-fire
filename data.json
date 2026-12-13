@@ -1,63 +1,6 @@
 {
-  "updatedAt": "2026-12-13 07:59",
+  "updatedAt": "2026-12-13 08:59",
   "incidents": [
-    {
-      "id": "2026-12-10-seoul-gwangjin-subway-fire",
-      "sourceIdx": 17,
-      "title": "광진구 광나루역 지하철 선로 화재",
-      "sido": "서울특별시",
-      "sigungu": "광진구 광나루역",
-      "ignitionTime": "2026-12-10T08:03:00+09:00",
-      "ignitionDate": "2026-12-10",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "선로 일부 그을림 및 열차 운행 차질",
-      "summary": "서울 지하철 5호선 광나루역 하선 선로 안에서 연기와 함께 불이 나 군자역~강동역 구간 열차 운행이 한때 중단됨.",
-      "newsUrl": "https://www.joongang.co.kr/article/25486275",
-      "newsSource": "중앙일보",
-      "newsTitle": "서울 지하철 5호선 광나루역 화재로 한때 열차 운행 정지 - 중앙일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.khan.co.kr/article/202612100844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "[속보]서울 지하철 5호선 광나루역 선로 화재···양방향 열차운행 중단"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261210_0003903105",
-          "source": "뉴시스",
-          "title": "5호선 광나루역 선로 연기 진압 완료…전 구간 열차 정상 운행(종합)"
-        }
-      ]
-    },
-    {
-      "id": "fire_2026_12_10_006",
-      "sourceIdx": 7,
-      "title": "북구 용봉동 상가 화재",
-      "sido": "광주광역시",
-      "sigungu": "북구 용봉동",
-      "ignitionTime": "2026-12-10T08:26:00+09:00",
-      "ignitionDate": "2026-12-10",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 내부 대부분 소실 또는 그을림",
-      "summary": "광주 북구 용봉동의 한 상가에서 불이 나 14분 만에 꺼졌으며, 인명피해는 없으나 상가 내부가 대부분 타거나 그을림.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261210_0003903061",
-      "newsSource": "뉴시스",
-      "newsTitle": "전남광주 북구 도심 상가서 불…인명 피해 없어",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.tf.co.kr/read/national/2399260.htm",
-          "source": "더팩트",
-          "title": "전남광주시 북구 용봉동 상가서 화재…14분 만에 진화 - 더팩트"
-        }
-      ]
-    },
     {
       "id": "fire_20261210_1250_seoul",
       "sourceIdx": 49,
@@ -467,9 +410,9 @@
       ]
     },
     {
-      "id": "fire_20261211_daegu_store",
-      "sourceIdx": 7,
-      "title": "대구시 중구 자재상가 화재",
+      "id": "fire_20261211_2008_daegu",
+      "sourceIdx": 9,
+      "title": "대구 중구 태평로 자재상가 폭발 화재",
       "sido": "대구광역시",
       "sigungu": "중구 태평로",
       "ignitionTime": "2026-12-11T20:08:00+09:00",
@@ -500,7 +443,7 @@
     {
       "id": "fire_20261212_1038_jeju",
       "sourceIdx": 2,
-      "title": "제주시 조천읍 차량 화재",
+      "title": "제주시 조천읍 번영로 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -509,8 +452,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 전소되었으나 운전자가 대피해 인명피해는 없음",
+      "propertyDamageText": "차량 1대 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 신속히 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
@@ -530,8 +473,8 @@
     },
     {
       "id": "fire_20261212_2020_dangjin",
-      "sourceIdx": 9,
-      "title": "당진시 매립장 화재",
+      "sourceIdx": 8,
+      "title": "당진시 송산면 매립장 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송산면",
       "ignitionTime": "2026-12-12T20:20:00+09:00",
@@ -540,8 +483,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무 덮개(330㎡) 일부 소실",
-      "summary": "충남 당진 송산면 매립장에서 불이 나서 1시간 만에 초기 진화되었으며 인명피해는 없음",
+      "propertyDamageText": "고무 덮개(330㎡) 소실",
+      "summary": "충남 당진시 송산면의 매립장에서 불이 나 1시간 만에 초기 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
       "newsSource": "뉴시스",
       "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
@@ -551,7 +494,7 @@
     {
       "id": "fire_20261213_0430_gwangju",
       "sourceIdx": 0,
-      "title": "광주 북구 고시원 화재",
+      "title": "광주 북구 중흥동 고시원 화재",
       "sido": "광주광역시",
       "sigungu": "북구 중흥동",
       "ignitionTime": "2026-12-13T04:30:00+09:00",
@@ -560,8 +503,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 미상 (인명피해 없음)",
-      "summary": "광주 북구 중흥동의 한 고시원 3층 호실에서 불이 나 거주자 15명이 대피했으나 인명피해는 없었음",
+      "propertyDamageText": "인명피해 없음, 거주자 15명 대피",
+      "summary": "광주 북구 중흥동의 한 4층짜리 고시원 3층 호실에서 불이 나 20여 분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213006800054",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 광주 고시원서 화재…15명 대피",
@@ -571,6 +514,11 @@
           "url": "https://www.newsis.com/view/NISX20261213_0003906563",
           "source": "뉴시스",
           "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261213/135188890/1",
+          "source": "동아일보",
+          "title": "광주 북구 고시원서 불…15명 대피, 인명피해 없어"
         }
       ]
     }
