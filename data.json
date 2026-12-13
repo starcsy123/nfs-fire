@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 01:58",
+  "updatedAt": "2026-12-14 03:01",
   "incidents": [
     {
       "id": "fire_20261211_pohang_factory",
@@ -299,9 +299,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261213_gwangju_gosiwon",
-      "sourceIdx": 5,
-      "title": "북구 고시원 화재",
+      "id": "fire_20261213_gwangju",
+      "sourceIdx": 4,
+      "title": "광주 북구 고시원 화재",
       "sido": "광주광역시",
       "sigungu": "북구 중흥동",
       "ignitionTime": "2026-12-13T04:30:00+09:00",
@@ -310,8 +310,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "3층 한 호실 일부 소실",
-      "summary": "광주 북구 중흥동의 한 고시원 3층 호실에서 불이 나 거주자 15명이 대피하였으며 인명피해는 없음.",
+      "propertyDamageText": "고시원 1개 호실 일부 소실",
+      "summary": "광주 북구 중흥동의 한 고시원 3층 호실에서 불이 나 거주자 등 15명이 대피하였고 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213006800054",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 광주 고시원서 화재…15명 대피",
@@ -330,7 +330,7 @@
       ]
     },
     {
-      "id": "fire_20261213_gangseo_apt",
+      "id": "fire_20261213_gangseo",
       "sourceIdx": 0,
       "title": "강서구 방화동 아파트 화재",
       "sido": "서울특별시",
@@ -341,27 +341,27 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "안방 화장실 일부 소실 및 거주자 화상",
-      "summary": "서울 강서구 방화동 아파트 안방 화장실에서 불이 나 40대 거주자가 2도 등의 화상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "안방 화장실 그을음 및 스프링클러 작동",
+      "summary": "서울 강서구 방화동의 한 아파트에서 불이 나 40대 거주자가 2도 화상 등 부상을 입고 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213028200004",
       "newsSource": "연합뉴스",
       "newsTitle": "서울 강서구 아파트서 화재…40대 거주자 경상",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAycUctRzJrc2lvZEZKQmM3YU1qeFFfTnF6OGhzMmc5TTlWaGxlUHE2dGhkUDRKaHZkUkZ6UzFQVWFvb3ZVY2ktdFNSeGd4b1A3Y1c3UVlPUkl6aDNuSnpFMFgtN1I?oc=5",
+          "source": "뉴스1",
+          "title": "주말 아침 서울 구로·강서구서 잇따라 화재…2명 화상으로 병원 이송 - 뉴스1"
+        },
+        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890569&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "서울 구로구 빌라 화재…50대 남성 중상"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wNTVqazIzSmRzcG54YnJtNVdNV3I3TEhuVkpfVS1DTjdkaXNNMFpXR1QtQ2Z6UVA4cVpKOGxJcENwcWI4aFVqeW9BT0VodHZtTmNJbDRXc192dXc?oc=5",
-          "source": "KBS 뉴스",
-          "title": "오늘 새벽 서울 강서구 노인정 화재…30분 만에 완진 - KBS 뉴스"
         }
       ]
     },
     {
-      "id": "fire_20261213_yongin_factory",
+      "id": "fire_20261213_yongin",
       "sourceIdx": 1,
       "title": "용인시 기흥구 자동차 정비공장 화재",
       "sido": "경기도",
@@ -372,8 +372,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "지상 2층 철골조 건물 1동 일부 피해",
-      "summary": "경기 용인시 기흥구 청덕동 자동차 정비공장에서 불이 나 40여 분 만에 완진됨.",
+      "propertyDamageText": "지상 2층 철골조 건물 일부 소실",
+      "summary": "경기 용인시 기흥구 청덕동 자동차 정비공장에서 불이 나 40여 분 만에 완전히 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027900061",
       "newsSource": "연합뉴스",
       "newsTitle": "용인 기흥구 자동차 정비공장서 불…40여분 만에 완진",
@@ -392,9 +392,9 @@
       ]
     },
     {
-      "id": "2026-12-13-03",
-      "sourceIdx": 15,
-      "title": "서울특별시 구로구 빌라 화재",
+      "id": "fire_20261213_guro",
+      "sourceIdx": 2,
+      "title": "구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -403,28 +403,28 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "세대 전소",
-      "summary": "빌라 2층에서 화재가 발생하여 거주자 1명이 중상을 입고 세대가 전소됨.",
+      "propertyDamageText": "빌라 2층 1개 세대 전소",
+      "summary": "서울 구로구의 한 빌라 2층에서 불이 나 50대 거주자가 중상을 입고 병원으로 이송되었으며 해당 세대가 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027400004",
       "newsSource": "연합뉴스",
-      "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상 - 연합뉴스",
+      "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAycUctRzJrc2lvZEZKQmM3YU1qeFFfTnF6OGhzMmc5TTlWaGxlUHE2dGhkUDRKaHZkUkZ6UzFQVWFvb3ZVY2ktdFNSeGd4b1A3Y1c3UVlPUkl6aDNuSnpFMFgtN1I?oc=5",
+          "source": "뉴스1",
+          "title": "주말 아침 서울 구로·강서구서 잇따라 화재…2명 화상으로 병원 이송 - 뉴스1"
+        },
         {
           "url": "https://imnews.imbc.com/news/2026/society/article/10000175_36918.html",
           "source": "MBC 뉴스",
           "title": "서울 구로구 빌라서 불‥1명 화상·4명 대피 - MBC 뉴스"
-        },
-        {
-          "url": "https://biz.heraldcorp.com/article/10967801",
-          "source": "헤럴드경제",
-          "title": "서울 구로구 빌라서 화재…50대 남성 중상 - 헤럴드경제"
         }
       ]
     },
     {
-      "id": "fire_20261213_incheon_factory",
-      "sourceIdx": 7,
+      "id": "fire_20261213_incheon",
+      "sourceIdx": 6,
       "title": "인천 서구 섀시공장 화재",
       "sido": "인천광역시",
       "sigungu": "서구 왕길동",
@@ -434,17 +434,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "작업장 일부 소실 및 다량의 연기 발생",
-      "summary": "인천 검단구(서구) 왕길동의 섀시공장 작업장에서 불이 나 약 2시간 만에 완전히 진화됨.",
+      "propertyDamageText": "작업장 및 공장 일부 소실",
+      "summary": "인천 서구 왕길동의 한 섀시공장 작업장에서 화재가 발생해 약 2시간 만에 완전히 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261213_0003906801",
       "newsSource": "뉴시스",
       "newsTitle": "인천 왕길동 섀시공장 화재…2시간 만에 완진",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.fnnews.com/news/202612131354064192",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BeTZXcVhvVGlJNF9Xc1Q3aUIyRjRRdXVUSEJrRjRmcjFTS0dONDBXNzZXdzRyUUpUYjdkSGNzTHNOVFQ5NUF4N05lbnNySHIyOGdvenhEclZVUQ?oc=5",
           "source": "파이낸셜뉴스",
           "title": "인천 왕길동 섀시공장 화재…2시간 만에 완진 - 파이낸셜뉴스"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpWlVleEdYNUFRRmFLRW5NR2hvbWJGOTVsampaSlBzQmNsVk5YSzhWRUtLcGlKeUlXN09hZEFZQ3VaLU5lWEU5aGJ1YmQ?oc=5",
+          "source": "시사 앤 뉴스",
+          "title": "인천 검단구 왕길동 새시공장 화재, 1시간 56분 만에 완전 진화 - 시사 앤 뉴스"
         }
       ]
     },
