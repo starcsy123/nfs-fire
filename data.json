@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14 05:14",
+  "updatedAt": "2026-12-14 06:54",
   "incidents": [
     {
-      "id": "fire_20261211_pohang_factory",
-      "sourceIdx": 38,
-      "title": "포항시 남구 동국제강 CS공장 화재",
+      "id": "fire_20261211_1000_pohang",
+      "sourceIdx": 30,
+      "title": "경상북도 포항시 남구 동국제강 CS공장 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 대송면",
       "ignitionTime": "2026-12-11T09:59:00+09:00",
@@ -13,22 +13,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2550000,
-      "propertyDamageText": "2층 규모 공장 건물 1동 및 설비 소실",
-      "summary": "포항시 남구 동국제강 CS공장 수처리시설에서 불이 나 건물과 설비가 소실되었으며, 이로 인해 공장 생산이 일시 중단되었습니다.",
+      "propertyDamageText": "2층 규모 공장 건물 1동 및 수처리시설 설비 소실, 한 달간 생산 중단에 따른 막대한 영업 손실 발생",
+      "summary": "포항제강소 CS공장 수처리시설에서 보수 작업 중 불이 나 건물과 설비가 소실되고 한 달간 가동이 중단됨.",
       "newsUrl": "https://dealsite.co.kr/articles/174562",
       "newsSource": "딜사이트",
       "newsTitle": "동국제강, 포항제강소 CS공장 화재에 생산 중단 - 딜사이트",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.kbmaeil.com/article/20261213500057",
+          "source": "경북매일",
+          "title": "동국제강 포항 CS공장 ‘안전개선명령’ 무색한 화재...한 달 멈춤에 255억 차질 - 경북매일"
+        },
+        {
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pbVQ0cHo2QUE1ZzVLYndHWlVTYWlaRnhqOFFPTFdUTUNfbHVxUFNyM3BsUEFOQ09XVl9yajlBNXBsOFFYeHoxV1JielNpOG41WXhkX2ZydVpYbkdxOWppcEFyVFBTbjg?oc=5",
           "source": "영남경제",
           "title": "포항 대송면 송동리 동국제강서 화재 발생 - 영남경제"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZlVqQW1JOXFFWHRhMTkxVGFPenkzLVR3NDRlenBSNWRQLTBzbmw0TEJ0RWxaXzZBU3AwMkJ0RmsxekI5YlRtMjJ1YkFFaXo3US1aUWFPNTA?oc=5",
-          "source": "경북신문",
-          "title": "동국제강 포항공장서 화재⋯포항시, 재난안전문자 발송 - 경북신문"
         }
       ]
     },
@@ -186,9 +186,9 @@
       ]
     },
     {
-      "id": "fire_20261211_1946_busan",
-      "sourceIdx": 12,
-      "title": "부산 사하구 선박 화재",
+      "id": "fire_20261211_1945_busan",
+      "sourceIdx": 41,
+      "title": "부산광역시 사하구 감천항 폐선박 화재",
       "sido": "부산광역시",
       "sigungu": "사하구 감천항",
       "ignitionTime": "2026-12-11T19:46:00+09:00",
@@ -197,17 +197,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 뱃꼬리 부분 일부 소실",
-      "summary": "부산 사하구 감천항 인근 부두에서 해체 작업 중이던 선박에서 불이 나 1시간여 만에 완진되었으며 인명피해는 없음",
-      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906259",
-      "newsSource": "뉴시스",
-      "newsTitle": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어",
+      "propertyDamageText": "폐선박 선미 일부 소실 (폐기 대상 선박)",
+      "summary": "부산 사하구 감천항 서방파제 인근에서 해체 작업 중이던 500t급 폐선박에서 산소절단 부주의로 불이 나 1시간 만에 진화됨.",
+      "newsUrl": "https://www.nocutnews.co.kr/news/6620765",
+      "newsSource": "노컷뉴스",
+      "newsTitle": "부산서 해체 중이던 폐선박 화재…큰 피해 없어 - 노컷뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.nocutnews.co.kr/news/6620765",
-          "source": "노컷뉴스",
-          "title": "부산서 해체 중이던 폐선박 화재…큰 피해 없어 - 노컷뉴스"
+          "url": "https://www.newsis.com/view/NISX20261212_0003906259",
+          "source": "뉴시스",
+          "title": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212181306FMC",
@@ -249,8 +249,8 @@
     },
     {
       "id": "fire_20261212_1038_jeju",
-      "sourceIdx": 7,
-      "title": "제주시 조천읍 번영로 차량 화재",
+      "sourceIdx": 39,
+      "title": "제주특별자치도 제주시 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -259,11 +259,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 대피해 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212033300056",
+      "propertyDamageText": "SUV 차량 1대 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 대피해 인명피해는 없음.",
+      "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261212033300056",
       "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어",
+      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -392,9 +392,9 @@
       ]
     },
     {
-      "id": "fire_20261213_003",
+      "id": "fire_20261213_0858_guro",
       "sourceIdx": 2,
-      "title": "구로구 빌라 화재",
+      "title": "서울특별시 구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -403,17 +403,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "발화 세대 전소",
-      "summary": "지하 1층·지상 2층 빌라에서 불이 나 세대 전소 및 50대 남성 1명 중상.",
+      "propertyDamageText": "빌라 1개 세대 전소",
+      "summary": "구로구 빌라 2층에서 화재가 발생해 세대가 전소되고 50대 남성 거주자가 중상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027400004",
       "newsSource": "연합뉴스",
       "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000218_37004.html",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000175_36918.html",
           "source": "MBC 뉴스",
-          "title": "빌라 화재로 주민 대피‥음주차량이 중앙분리대 들이받아 - MBC 뉴스"
+          "title": "서울 구로구 빌라서 불‥1명 화상·4명 대피 - MBC 뉴스"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAycUctRzJrc2lvZEZKQmM3YU1qeFFfTnF6OGhzMmc5TTlWaGxlUHE2dGhkUDRKaHZkUkZ6UzFQVWFvb3ZVY2ktdFNSeGd4b1A3Y1c3UVlPUkl6aDNuSnpFMFgtN1I?oc=5",
