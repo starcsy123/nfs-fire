@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 18:37",
+  "updatedAt": "2026-12-13 20:09",
   "incidents": [
     {
       "id": "fire_20261210_1100_seocho",
@@ -427,9 +427,9 @@
       ]
     },
     {
-      "id": "2026-12-13-guro-villa",
+      "id": "fire-2026-12-13-guro",
       "sourceIdx": 2,
-      "title": "서울특별시 구로구 빌라 화재",
+      "title": "구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -438,8 +438,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "세대 전소",
-      "summary": "빌라 2층에서 화재가 발생해 거주자 1명이 중상을 입고 세대가 전소됨.",
+      "propertyDamageText": "화재 발생 세대 전소",
+      "summary": "서울 구로구 빌라 2층 세대에서 불이 나 거주자인 50대 남성이 중상을 입고 1개 세대가 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213027400004",
       "newsSource": "연합뉴스",
       "newsTitle": "서울 구로구 빌라서 화재…거주자 1명 중상",
@@ -451,9 +451,9 @@
           "title": "서울 구로구 빌라 화재…50대 남성 중상"
         },
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000175_36918.html",
-          "source": "MBC 뉴스",
-          "title": "서울 구로구 빌라서 불‥1명 화상·4명 대피 - MBC 뉴스"
+          "url": "https://biz.heraldcorp.com/article/10967801",
+          "source": "헤럴드경제",
+          "title": "서울 구로구 빌라서 화재…50대 남성 중상 - 헤럴드경제"
         }
       ]
     },
@@ -484,9 +484,9 @@
       ]
     },
     {
-      "id": "2026-12-13-nonsan-warehouse",
-      "sourceIdx": 33,
-      "title": "충청남도 논산시 중고가전 매장 창고 화재",
+      "id": "fire-2026-12-13-nonsan",
+      "sourceIdx": 37,
+      "title": "논산시 중고가전 매장 창고 화재",
       "sido": "충청남도",
       "sigungu": "논산시 등화동",
       "ignitionTime": "2026-12-13T09:59:00+09:00",
@@ -495,8 +495,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "중고가전 매장 외부 창고에서 화재가 발생해 2시간여 만에 진화됨.",
+      "propertyDamageText": "피해 규모 미상",
+      "summary": "충남 논산시 등화동 중고가전 매장 외부 창고에서 불이 나 약 2시간 만에 진화됨.",
       "newsUrl": "https://news.tf.co.kr/read/national/2400416.htm",
       "newsSource": "더팩트",
       "newsTitle": "논산시 등화동 중고가전 매장 창고서 화재…인명 피해 없어 - 더팩트",
