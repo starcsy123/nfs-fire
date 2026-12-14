@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 21:30",
+  "updatedAt": "2026-12-14 23:48",
   "incidents": [
     {
       "id": "fire-20261212-yangcheon-apartment",
@@ -407,9 +407,9 @@
       ]
     },
     {
-      "id": "fire_20261214_ulsan_01",
+      "id": "idx_1",
       "sourceIdx": 1,
-      "title": "울주군 고려아연 온산제련소 공장 화재",
+      "title": "울산 울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -418,8 +418,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 화재가 발생해 47분 만에 진화되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "고려아연 온산제련소 1공장 전기실에서 화재가 발생하여 47분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
@@ -438,8 +438,8 @@
       ]
     },
     {
-      "id": "fire_20261214_incheon_01",
-      "sourceIdx": 6,
+      "id": "idx_7",
+      "sourceIdx": 7,
       "title": "인천 영종구 대한항공 엔진정비센터 공사현장 화재",
       "sido": "인천광역시",
       "sigungu": "영종구",
@@ -449,8 +449,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "인천 영종구 대한항공 엔진정비센터 옥상 방수 공사현장에서 불이 나 20여 분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "대한항공 엔진정비센터 공사현장 옥상 방수 공사 중 화재 발생.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892453&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "대한항공 엔진정비센터 공사현장 화재…\"인명피해 없어\"",
@@ -464,9 +464,9 @@
       ]
     },
     {
-      "id": "fire_20261214_seosan_01",
-      "sourceIdx": 3,
-      "title": "서산시 양대동 버스 화재",
+      "id": "idx_4",
+      "sourceIdx": 4,
+      "title": "서산시 양대동 주행 중 버스 화재",
       "sido": "충청남도",
       "sigungu": "서산시 양대동",
       "ignitionTime": "2026-12-14T18:30:00+09:00",
@@ -475,8 +475,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "버스 전소",
-      "summary": "충남 서산시 양대동 도로를 달리던 45인승 버스에 불이 나 차량이 전소되었으나 운전기사가 대피하여 인명피해는 없음.",
+      "propertyDamageText": "차량 전소",
+      "summary": "주행 중이던 45인승 버스에서 화재가 발생하여 차량이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261214_0003908629",
       "newsSource": "뉴시스",
       "newsTitle": "서산서 주행 중 버스 화재…운전기사 탈출, 인명피해 없어",
