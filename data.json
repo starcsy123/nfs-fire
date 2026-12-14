@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 19:23",
+  "updatedAt": "2026-12-14 21:30",
   "incidents": [
     {
       "id": "fire-20261212-yangcheon-apartment",
@@ -49,68 +49,6 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmX3FIOFhWeTVlOG1lZVZERE5OSUVzMzJGQlJ4MldRdTlTanBNclFleUpSX19Kel9tTjNSWFFBT2d1X2tjdVdwWlk5Z08wNWh3ZGpCekE3bUN3NVcyZkc5SHp5MUdYNks4?oc=5",
           "source": "예천연합뉴스",
           "title": "예천 감천중학교 과학실 화재…인명피해 없이 진화, 재산피해 1,700만 원 - 예천연합뉴스"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261214_012",
-      "sourceIdx": 33,
-      "title": "부산시 사하구 폐선박 화재",
-      "sido": "부산광역시",
-      "sigungu": "사하구 감천항",
-      "ignitionTime": "2026-12-11T19:46:00+09:00",
-      "ignitionDate": "2026-12-11",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 선미 일부 소실",
-      "summary": "부산 사하구 감천항 서방파제 인근에서 해체 중이던 500t급 폐선박에서 불이 나 1시간여 만에 진화됨.",
-      "newsUrl": "https://www.nocutnews.co.kr/news/6620765",
-      "newsSource": "노컷뉴스",
-      "newsTitle": "부산서 해체 중이던 폐선박 화재…큰 피해 없어 - 노컷뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906259",
-          "source": "뉴시스",
-          "title": "부산 사하구서 선박 해체작업 중 불…인명 피해 없어"
-        },
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212181306FMC",
-          "source": "연합뉴스TV",
-          "title": "달리던 SUV·폐선박 화재…고속도로 추돌사고 잇따라 - 연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261211_daegu_taepyeong",
-      "sourceIdx": 40,
-      "title": "대구 중구 자재상가 화재",
-      "sido": "대구광역시",
-      "sigungu": "중구 태평로",
-      "ignitionTime": "2026-12-11T20:08:00+09:00",
-      "ignitionDate": "2026-12-11",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "점포 일부 소실 및 1명 중상",
-      "summary": "대구 중구 태평로의 자재상가 점포에서 불이 나 1명이 중상을 입고 병원으로 이송됨.",
-      "newsUrl": "https://www.pressian.com/pages/articles/2026121214044471702",
-      "newsSource": "프레시안",
-      "newsTitle": "대구 중구 태평로 자재상가 화재...중상 1명 발생, 차량 30대·인력 85명 투입 - 프레시안",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906307",
-          "source": "뉴시스",
-          "title": "대구 태평로 자재상가서 폭발 화재…1명 중상"
-        },
-        {
-          "url": "https://www.segyebiz.com/newsView/20261212504024",
-          "source": "세계비즈",
-          "title": "대구 자재상가서 폭발 동반 화재…34분 만에 진화·1명 중상 - 세계비즈"
         }
       ]
     },
@@ -469,9 +407,9 @@
       ]
     },
     {
-      "id": "fire_20261214_001",
+      "id": "fire_20261214_ulsan_01",
       "sourceIdx": 1,
-      "title": "울주군 고려아연 온산제련소 화재",
+      "title": "울주군 고려아연 온산제련소 공장 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -480,28 +418,28 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "울산 울주군 온산읍 고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 진화되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 화재가 발생해 47분 만에 진화되었으며 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261214148100057",
-          "source": "연합뉴스",
-          "title": "울산 고려아연 온산제련소 전기실서 불…진화 중"
-        },
-        {
           "url": "https://www.newsis.com/view/NISX20261214_0003908454",
           "source": "뉴시스",
           "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261214148100057",
+          "source": "연합뉴스",
+          "title": "울산 고려아연 온산제련소 전기실서 불…진화 중"
         }
       ]
     },
     {
-      "id": "fire_20261214_002",
-      "sourceIdx": 7,
+      "id": "fire_20261214_incheon_01",
+      "sourceIdx": 6,
       "title": "인천 영종구 대한항공 엔진정비센터 공사현장 화재",
       "sido": "인천광역시",
       "sigungu": "영종구",
@@ -511,13 +449,50 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "인천 영종구 대한항공 엔진정비센터 옥상 방수 공사현장에서 불이 나 약 20분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "인천 영종구 대한항공 엔진정비센터 옥상 방수 공사현장에서 불이 나 20여 분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892453&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "대한항공 엔진정비센터 공사현장 화재…\"인명피해 없어\"",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tS01lRWEwbzZwdS1LajhvbTNyTW9uRGh1MTdNODAzQ2hHZGQ5SERfZTZzYVNTS2p2enoxRS1vQ1NQRjNBelBudlhOS3ZvLXNoOHRqNUFqV0dUODE5RzlUQWxUTTIxZDZUZ0xyNHE1Q3k?oc=5",
+          "source": "인천투데이",
+          "title": "인천 영종구 대한항공 엔진정비센터 공사현장 화재··· 23분만 완진 - 인천투데이"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261214_seosan_01",
+      "sourceIdx": 3,
+      "title": "서산시 양대동 버스 화재",
+      "sido": "충청남도",
+      "sigungu": "서산시 양대동",
+      "ignitionTime": "2026-12-14T18:30:00+09:00",
+      "ignitionDate": "2026-12-14",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "버스 전소",
+      "summary": "충남 서산시 양대동 도로를 달리던 45인승 버스에 불이 나 차량이 전소되었으나 운전기사가 대피하여 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261214_0003908629",
+      "newsSource": "뉴시스",
+      "newsTitle": "서산서 주행 중 버스 화재…운전기사 탈출, 인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261214/135199743/2",
+          "source": "동아일보",
+          "title": "서산서 달리던 45인승 버스 전소…인명피해는 없어"
+        },
+        {
+          "url": "https://news.ikbc.co.kr/article/view/kbc202612140073",
+          "source": "KBC광주방송",
+          "title": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송"
+        }
+      ]
     }
   ]
 }
