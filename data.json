@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 01:29",
+  "updatedAt": "2026-12-15 03:11",
   "incidents": [
     {
       "id": "fire_20261212_jeju",
@@ -356,7 +356,7 @@
       ]
     },
     {
-      "id": "2026-12-14-ulsan-koryeo-zinc",
+      "id": "ulsan_on산제련소_fire_20261214",
       "sourceIdx": 1,
       "title": "울산 울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
@@ -367,22 +367,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "고려아연 온산제련소 1공장 전기실에서 화재가 발생하여 47분 만에 진화됨.",
+      "propertyDamageText": "인명피해 없음, 재산피해 조사 중",
+      "summary": "고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 완진되었으며 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.khan.co.kr/article/202612141711001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "울산 고려아연 온산제련소에서 화재···초진 완료, 인명피해 없어"
+        },
+        {
           "url": "https://www.newsis.com/view/NISX20261214_0003908454",
           "source": "뉴시스",
           "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261214148100057",
-          "source": "연합뉴스",
-          "title": "울산 고려아연 온산제련소 전기실서 불…진화 중"
         }
       ]
     },
@@ -442,6 +442,26 @@
           "title": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송"
         }
       ]
+    },
+    {
+      "id": "yongin_truck_fire_20261214",
+      "sourceIdx": 9,
+      "title": "용인시 처인구 화물차 화재",
+      "sido": "경기도",
+      "sigungu": "용인시 처인구",
+      "ignitionTime": "2026-12-14T22:00:00+09:00",
+      "ignitionDate": "2026-12-14",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "도로를 달리던 2.5톤 화물차 앞쪽 엔진에서 불이 나 10여 분 만에 꺼졌으며 인명피해는 없음.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10000534_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "경기 용인서 2.5톤 화물차 화재‥다친 사람 없어 - MBC 뉴스",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
