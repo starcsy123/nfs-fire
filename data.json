@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 03:11",
+  "updatedAt": "2026-12-15 05:11",
   "incidents": [
     {
       "id": "fire_20261212_jeju",
@@ -356,9 +356,9 @@
       ]
     },
     {
-      "id": "ulsan_on산제련소_fire_20261214",
+      "id": "fire_20261214_01",
       "sourceIdx": 1,
-      "title": "울산 울주군 고려아연 온산제련소 화재",
+      "title": "울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -367,8 +367,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 재산피해 조사 중",
-      "summary": "고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 완진되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 화재가 발생해 47분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
@@ -444,7 +444,7 @@
       ]
     },
     {
-      "id": "yongin_truck_fire_20261214",
+      "id": "fire_20261215_01",
       "sourceIdx": 9,
       "title": "용인시 처인구 화물차 화재",
       "sido": "경기도",
@@ -455,8 +455,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "도로를 달리던 2.5톤 화물차 앞쪽 엔진에서 불이 나 10여 분 만에 꺼졌으며 인명피해는 없음.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "경기도 용인시 처인구의 한 도로를 달리던 2.5톤 화물차에서 불이 나서 약 10분 만에 진화되었으며 인명피해는 없습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10000534_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 용인서 2.5톤 화물차 화재‥다친 사람 없어 - MBC 뉴스",
