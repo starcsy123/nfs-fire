@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-14 12:28",
+  "updatedAt": "2026-12-14 14:38",
   "incidents": [
-    {
-      "id": "fire_20261211_1350_yeonggwang",
-      "sourceIdx": 3,
-      "title": "영광군 장어 양식장 감전 화재",
-      "sido": "전라남도",
-      "sigungu": "영광군",
-      "ignitionTime": "2026-12-11T13:50:00+09:00",
-      "ignitionDate": "2026-12-11",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "전남 영광군의 한 장어 양식장에서 배전반 전기 작업 중 감전 및 화재 사고가 발생해 70대 남성이 2도 화상을 입음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261211_0003905757",
-      "newsSource": "뉴시스",
-      "newsTitle": "영광 장어 양식장서 70대 감전…손등·손바닥 등 2도 화상",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261211_1324_muan",
-      "sourceIdx": 4,
-      "title": "무안군 외곽도로 화물차 충돌 화재",
-      "sido": "전라남도",
-      "sigungu": "무안군 무안읍",
-      "ignitionTime": "2026-12-11T13:24:00+09:00",
-      "ignitionDate": "2026-12-11",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 일부 소실 및 적재물 낙하",
-      "summary": "철제 빔을 싣고 달리던 15톤 화물차가 중앙분리대를 들이받은 뒤 화재가 발생해 1명이 경상을 입고 양방향 도로가 통제됨.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261211/135184567/1",
-      "newsSource": "동아일보",
-      "newsTitle": "무안서 15톤 화물차 중앙분리대 충돌 후 화재…양방향 통제",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire-20261212-yangcheon-apartment",
       "sourceIdx": 14,
@@ -60,37 +20,6 @@
       "newsTitle": "서울 양천구 목동 아파트서 불…주민 30여 명 대피",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "fire_20261211_1425_incheon",
-      "sourceIdx": 7,
-      "title": "인천 계양구 농산물 창고 화재",
-      "sido": "인천광역시",
-      "sigungu": "계양구 효성동",
-      "ignitionTime": "2026-12-11T14:25:00+09:00",
-      "ignitionDate": "2026-12-11",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 자재 및 박스 일부 소실",
-      "summary": "인천 계양구 농산물 보관 창고에서 화목난로 사용 중 불이 나 20대 남성 1명이 중상을 입음",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261212010500065",
-      "newsSource": "연합뉴스",
-      "newsTitle": "인천 농산물 창고서 화목난로 사용하다 화재…20대 중상",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261212_0003906299",
-          "source": "뉴시스",
-          "title": "인천 농산물 창고서 화목난로 사용 중 불…20대 중상"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261212000066",
-          "source": "뉴스핌",
-          "title": "인천 계양 농산물 보관 창고 화재…20대 남성 중상 - 뉴스핌"
-        }
-      ]
     },
     {
       "id": "fire_20261212_02",
@@ -186,9 +115,9 @@
       ]
     },
     {
-      "id": "fire_20261212_jeju_01",
-      "sourceIdx": 25,
-      "title": "제주시 번영로 운행 차량 화재",
+      "id": "fire_20261212_jeju",
+      "sourceIdx": 26,
+      "title": "제주시 번영로 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-12T10:38:00+09:00",
@@ -197,8 +126,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "운행 중이던 SUV 차량에서 원인을 알 수 없는 불이 나 차량이 모두 탔으나 운전자가 대피해 인명피해는 없음.",
+      "propertyDamageText": "차량 전소",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261212033300056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어 - 연합뉴스",
@@ -392,8 +321,8 @@
       ]
     },
     {
-      "id": "fire_20261213_nonsan_01",
-      "sourceIdx": 3,
+      "id": "fire_20261214_nonsan",
+      "sourceIdx": 5,
       "title": "논산시 가전창고 화재",
       "sido": "충청남도",
       "sigungu": "논산시",
@@ -403,8 +332,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 7900,
-      "propertyDamageText": "샌드위치패널 1동 115㎡ 전소 및 가전제품 소실 (소방서 추산 7900여만 원)",
-      "summary": "가전창고에서 화재가 발생해 샌드위치패널 건물 1동이 전소되고 에어컨, 냉장고 등이 타 7900여만 원의 재산피해가 발생함.",
+      "propertyDamageText": "샌드위치패널 1동 전소 및 가전제품 소실 (약 7900만 원)",
+      "summary": "충남 논산시의 한 가전창고에서 불이 나 샌드위치패널 창고 1동이 전소되고 에어컨 등 가전제품이 타 7900여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261214_0003907060",
       "newsSource": "뉴시스",
       "newsTitle": "논산 가전창고서 화재…7900여만원 재산피해",
@@ -488,7 +417,7 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
+      "propertyDamageManwon": 1,
       "propertyDamageText": "인명피해 없음",
       "summary": "인천시 서구 가정동 6층짜리 상가 1층 복도에서 방화로 추정되는 불이 나 8분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214028900065",
@@ -500,6 +429,11 @@
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891472&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "인천 상가 복도서 화재…\"방화 가능성\""
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261214_0003907777",
+          "source": "뉴시스",
+          "title": "\"담배꽁초 버리는 사람 목격\"…인천 가정동 상가 복도서 불"
         }
       ]
     },
@@ -526,6 +460,11 @@
           "url": "https://www.newsis.com/view/NISX20261214_0003907727",
           "source": "뉴시스",
           "title": "의왕 대안학교 교실에서 불…교사·학생 7명 연기 흡입"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891919&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "의왕 대안학교 4층 교실서 불…한때 300여 명 대피"
         }
       ]
     }
