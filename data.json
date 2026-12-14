@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 14:38",
+  "updatedAt": "2026-12-14 16:58",
   "incidents": [
     {
       "id": "fire-20261212-yangcheon-apartment",
@@ -417,7 +417,7 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 1,
+      "propertyDamageManwon": 2,
       "propertyDamageText": "인명피해 없음",
       "summary": "인천시 서구 가정동 6층짜리 상가 1층 복도에서 방화로 추정되는 불이 나 8분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214028900065",
