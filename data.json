@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 06:53",
+  "updatedAt": "2026-12-15 08:09",
   "incidents": [
     {
       "id": "fire_20261212_jeju",
@@ -356,8 +356,8 @@
       ]
     },
     {
-      "id": "fire_20261214_ulsan",
-      "sourceIdx": 3,
+      "id": "fire_20261214_002",
+      "sourceIdx": 4,
       "title": "울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
@@ -367,8 +367,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 완진되었으며 인명피해는 없음.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "고려아연 온산제련소 1공장 전기실에서 화재가 발생해 47분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
@@ -444,9 +444,9 @@
       ]
     },
     {
-      "id": "fire_20261214_yongin_truck",
-      "sourceIdx": 11,
-      "title": "용인시 처인구 화물차 화재",
+      "id": "fire_20261215_002",
+      "sourceIdx": 14,
+      "title": "용인시 화물차 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구",
       "ignitionTime": "2026-12-14T22:00:00+09:00",
@@ -455,8 +455,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 미상",
-      "summary": "도로를 달리던 2.5톤 화물차에서 불이 나 10분 만에 꺼졌으며 운전자가 대피해 인명피해 없음.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "도로를 주행하던 2.5톤 화물차 엔진룸에서 화재가 발생했으나 운전자가 대피하여 인명피해는 없음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10000534_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 용인서 2.5톤 화물차 화재‥다친 사람 없어 - MBC 뉴스",
@@ -464,8 +464,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261214_sokcho",
-      "sourceIdx": 0,
+      "id": "fire_20261214_001",
+      "sourceIdx": 1,
       "title": "속초시 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
@@ -475,13 +475,50 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "배전반과 벽체 10㎡ 소실, 1,600여만 원 재산 피해",
-      "summary": "숙박시설 5층 옥상 배전반에서 불이 나 30여 분 만에 꺼졌으며 36명이 대피하고 1명이 부상당함.",
+      "propertyDamageText": "배전반 및 벽체 10㎡ 소실, 1,600만 원 상당",
+      "summary": "속초시의 한 숙박시설 옥상 배전반에서 화재가 발생해 투숙객 등 36명이 대피하고 1명이 부상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261215_0003908787",
+          "source": "뉴시스",
+          "title": "속초 숙박시설서 불…투숙객 등 36명 대피"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892995&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "속초 숙박시설 옥상서 화재…대피 과정서 70대 1명 부상"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261215_001",
+      "sourceIdx": 0,
+      "title": "보령시 양계장 화재",
+      "sido": "충청남도",
+      "sigungu": "보령시",
+      "ignitionTime": "2026-12-15T03:49:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "양계장 5개 동 소실, 병아리 9만 마리 폐사",
+      "summary": "보령시의 한 양계장에서 불이 나 1시간 37분 만에 진화되었으며, 인명피해는 없으나 병아리 9만 마리가 폐사함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261215020900063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "보령 양계장서 화재…병아리 9만마리 폐사",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261215/135200728/1",
+          "source": "동아일보",
+          "title": "보령 계사서 불…병아리 9만 마리 폐사"
+        }
+      ]
     }
   ]
 }
