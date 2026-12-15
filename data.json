@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-16 04:07",
+  "updatedAt": "2026-12-16 05:58",
   "incidents": [
-    {
-      "id": "fire-20261213-010",
-      "sourceIdx": 27,
-      "title": "광주시 북구 고시원 화재",
-      "sido": "광주광역시",
-      "sigungu": "북구 중흥동",
-      "ignitionTime": "2026-12-13T04:30:00+09:00",
-      "ignitionDate": "2026-12-13",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "고시원 건물 3층 한 호실 소실",
-      "summary": "광주 북구 중흥동의 4층짜리 고시원 3층 호실에서 불이 나 거주자 15명이 대피하고 20분 만에 진화됐다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261213006800054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "새벽 광주 고시원서 화재…15명 대피 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.ikbc.co.kr/article/view/kbc202612130036",
-          "source": "KBC광주방송",
-          "title": "새벽 고시원 화재…15명 긴급 대피 - KBC광주방송"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261213_0003906563",
-          "source": "뉴시스",
-          "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어"
-        }
-      ]
-    },
     {
       "id": "fire_20261214_010",
       "sourceIdx": 29,
@@ -413,9 +382,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-008",
-      "sourceIdx": 25,
-      "title": "속초시 숙박시설 옥상 화재",
+      "id": "fire_20261214_sokcho",
+      "sourceIdx": 28,
+      "title": "속초시 중앙동 숙박시설 옥상 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
       "ignitionTime": "2026-12-14T23:33:00+09:00",
@@ -424,8 +393,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "1600여만원",
-      "summary": "속초시 중앙동의 숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 화재가 발생해 1명이 부상을 입고 36명이 대피함.",
+      "propertyDamageText": "약 1,600만 원",
+      "summary": "강원 속초시 중앙동 숙박시설 옥상 배전반에서 전기적 요인 추정 화재가 발생해 36명이 대피하는 과정에서 1명이 부상을 입었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
@@ -437,9 +406,9 @@
           "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
         },
         {
-          "url": "https://www.mbceg.co.kr/post/142964",
-          "source": "MBC 강원영동",
-          "title": "속초 숙박시설 화재... 투숙객 등 30여 명 대피 > 뉴스데스크 - MBC 강원영동"
+          "url": "https://www.fpn119.co.kr/260889",
+          "source": "FPN-소방방재신문",
+          "title": "강원 속초시 숙박시설 옥상 화재… 1명 부상 - FPN-소방방재신문"
         }
       ]
     },
@@ -521,9 +490,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-008",
-      "sourceIdx": 33,
-      "title": "부산 사상구 커피공장 화재",
+      "id": "fire_20261214_busan_coffee",
+      "sourceIdx": 44,
+      "title": "부산 사상구 감전동 커피공장 화재",
       "sido": "부산광역시",
       "sigungu": "사상구 감전동",
       "ignitionTime": "2026-12-14T15:32:00+09:00",
@@ -532,8 +501,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 302,
-      "propertyDamageText": "302만 1천원",
-      "summary": "커피 원두 로스팅 공장 배기통 내부 커피 찌꺼기에서 화재가 발생하여 9명이 대피함.",
+      "propertyDamageText": "소방 추산 약 302만 원",
+      "summary": "부산 사상구 감전동 커피 원두 가공공장에서 불티가 배기통으로 넘어 들어가며 불이 나 직원 9명이 대피하고 약 302만 원의 재산 피해가 났다.",
       "newsUrl": "https://www.munhwa.com/article/11638843",
       "newsSource": "문화일보",
       "newsTitle": "커피 원두 볶다가 불티가 배기통으로…부산 커피공장 화재, 9명 대피…“찌꺼기가 말썽?” - 문화일보",
@@ -649,9 +618,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-009",
-      "sourceIdx": 31,
-      "title": "계룡시 상가주택 화재",
+      "id": "fire_20261214_gyeryong",
+      "sourceIdx": 36,
+      "title": "계룡시 엄사면 상가주택 화재",
       "sido": "충청남도",
       "sigungu": "계룡시 엄사면",
       "ignitionTime": "2026-12-15T09:27:00+09:00",
@@ -660,8 +629,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6100,
-      "propertyDamageText": "6100만원",
-      "summary": "계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대와 집기류가 소실됨.",
+      "propertyDamageText": "소방 추산 약 6,100만 원",
+      "summary": "충남 계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대 내부가 소실되고 6,100만 원 상당의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newspim.com/news/view/20261215000231",
       "newsSource": "뉴스핌",
       "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
@@ -669,9 +638,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-001",
-      "sourceIdx": 2,
-      "title": "나주시 도로 경차 화재",
+      "id": "fire_20261215_naju",
+      "sourceIdx": 4,
+      "title": "나주시 도로 차량 화재",
       "sido": "전라남도",
       "sigungu": "나주시",
       "ignitionTime": "2026-12-15T09:30:00+09:00",
@@ -680,8 +649,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 700,
-      "propertyDamageText": "700여만원",
-      "summary": "나주시의 한 도로에서 주행 중이던 경차가 전봇대를 들이받고 엔진룸에서 화재가 발생하여 운전자가 부상을 입음.",
+      "propertyDamageText": "약 700만 원",
+      "summary": "전남 나주시의 한 도로에서 경차가 전봇대를 충돌한 직후 엔진룸에서 불이 나 50대 운전자가 경상을 입고 700만 원 상당의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910305",
       "newsSource": "뉴시스",
       "newsTitle": "나주서 전봇대 들이받은 경차서 불…50대 운전자 부상",
@@ -689,9 +658,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-002",
-      "sourceIdx": 4,
-      "title": "횡성군 연구시설 화재",
+      "id": "fire_20261215_hoengseong",
+      "sourceIdx": 6,
+      "title": "횡성군 횡성읍 연구시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "횡성군 횡성읍",
       "ignitionTime": "2026-12-15T11:31:00+09:00",
@@ -700,8 +669,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4500,
-      "propertyDamageText": "4500여만원",
-      "summary": "횡성군 횡성읍의 한 연구시설에서 화재가 발생해 열노출 방폭챔버와 배터리팩 등이 소실됨.",
+      "propertyDamageText": "소방 추산 약 4,500만 원",
+      "summary": "강원 횡성군 횡성읍 묵계리의 한 연구시설 방폭챔버 내부 및 배터리팩에서 전기적 요인 추정 화재가 발생해 4,500만 원 상당의 재산 피해가 났다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
       "newsSource": "뉴시스",
       "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
@@ -709,7 +678,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-16:49-anseong-house",
+      "id": "fire_20261215_anseong_house",
       "sourceIdx": 37,
       "title": "안성시 원곡면 단독주택 화재",
       "sido": "경기도",
@@ -720,13 +689,39 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 반소",
-      "summary": "안성시 원곡면의 단독주택에서 화목보일러 발화로 추정되는 불이 나 주택이 반소되었으나 인명피해는 발생하지 않음.",
+      "propertyDamageText": "주택 165㎡ 반소",
+      "summary": "경기 안성시 원곡면의 단독주택 화목보일러에서 불이 나 주택 165㎡가 반소되고 35분 만에 완진됐다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580540",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 주택서 불…화목보일러서 발화 추정 - 경기일보",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire_20261216_seodaemun",
+      "sourceIdx": 35,
+      "title": "서대문구 남가좌동 주택 화재",
+      "sido": "서울특별시",
+      "sigungu": "서대문구 남가좌동",
+      "ignitionTime": "2026-12-16T03:29:00+09:00",
+      "ignitionDate": "2026-12-16",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "서울 서대문구 남가좌동 주택에서 새벽에 화재가 발생해 정부 관계 기관이 가용 인력을 동원한 인명 구조 및 진압 활동을 지시했다.",
+      "newsUrl": "https://www.fnnews.com/news/202612160529141578",
+      "newsSource": "파이낸셜뉴스",
+      "newsTitle": "한준호 행안장관, 서울 서대문구 주택 화재에 \"인명구조 총력\" 긴급 지시 - 파이낸셜뉴스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261216_0003910517",
+          "source": "뉴시스",
+          "title": "한 총리, 서울 서대문구 주택 화재에 \"인명구조 최선…주민대피 만전\" 지시"
+        }
+      ]
     }
   ]
 }
