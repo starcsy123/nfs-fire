@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 05:58",
+  "updatedAt": "2026-12-16 07:10",
   "incidents": [
     {
       "id": "fire_20261214_010",
@@ -382,9 +382,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261214_sokcho",
-      "sourceIdx": 28,
-      "title": "속초시 중앙동 숙박시설 옥상 화재",
+      "id": "fire_20261214_2333_gangwon_sokcho",
+      "sourceIdx": 38,
+      "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
       "ignitionTime": "2026-12-14T23:33:00+09:00",
@@ -393,22 +393,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "약 1,600만 원",
-      "summary": "강원 속초시 중앙동 숙박시설 옥상 배전반에서 전기적 요인 추정 화재가 발생해 36명이 대피하는 과정에서 1명이 부상을 입었다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
-      "newsSource": "연합뉴스",
-      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
+      "propertyDamageText": "1600여만 원 상당 재산 피해",
+      "summary": "강원 속초시 중앙동 한 숙박시설 옥상 배전반에서 불이 나 투숙객 등 36명이 대피하고 1명이 부상을 입었으며 1600여만 원의 재산 피해가 발생했습니다.",
+      "newsUrl": "https://www.munhwa.com/article/11638739",
+      "newsSource": "문화일보",
+      "newsTitle": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.munhwa.com/article/11638739",
-          "source": "문화일보",
-          "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
+          "url": "https://www.mbceg.co.kr/post/142964",
+          "source": "MBC 강원영동",
+          "title": "속초 숙박시설 화재... 투숙객 등 30여 명 대피 > 뉴스데스크 - MBC 강원영동"
         },
         {
-          "url": "https://www.fpn119.co.kr/260889",
-          "source": "FPN-소방방재신문",
-          "title": "강원 속초시 숙박시설 옥상 화재… 1명 부상 - FPN-소방방재신문"
+          "url": "https://www.yna.co.kr/view/AKR20261215012200062",
+          "source": "연합뉴스",
+          "title": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스"
         }
       ]
     },
@@ -516,9 +516,9 @@
       ]
     },
     {
-      "id": "fire_20261215_008",
-      "sourceIdx": 8,
-      "title": "안성시 제조공장 화재",
+      "id": "fire_20261215_1039_gyeonggi_anseong",
+      "sourceIdx": 52,
+      "title": "안성시 원곡면 물품제조공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:39:00+09:00",
@@ -527,22 +527,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 및 실리콘 기계 소실 (대응 1단계 발령)",
-      "summary": "경기 안성시 원곡면의 물품 제조 공장에서 불이 나 대응 1단계가 발령되었으며, 소방 당국에 의해 약 4시간 만에 완진되었습니다.",
+      "propertyDamageText": "연면적 1,975㎡ 2층 철골조 공장 건물 피해",
+      "summary": "경기도 안성시 원곡면의 물품 제조 공장에서 실리콘 기계 과열 등으로 추정되는 불이 나 작업자 4명이 자력 대피하였으며 한때 대응 1단계가 발령되었습니다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://imnews.imbc.com/news/2026/society/article/10000680_36918.html",
+          "source": "MBC 뉴스",
+          "title": "경기도 안성시 공장 화재로 한때 소방 대응 1단계‥\"다친 사람 없어\" - MBC 뉴스"
+        },
+        {
           "url": "https://www.etoday.co.kr/news/view/2661072",
           "source": "이투데이",
           "title": "안성 원곡면 공장 화재 발생…2시간여 만에 초진 - 이투데이"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261215_0003909534",
-          "source": "뉴시스",
-          "title": "안성 공장 화재, 2시간 만에 초진…인명 피해 없어(종합) - 뉴시스"
         }
       ]
     },
@@ -638,9 +638,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261215_naju",
-      "sourceIdx": 4,
-      "title": "나주시 도로 차량 화재",
+      "id": "fire_20261215_0930_jeonnam_naju",
+      "sourceIdx": 9,
+      "title": "나주시 도로 경차 화재",
       "sido": "전라남도",
       "sigungu": "나주시",
       "ignitionTime": "2026-12-15T09:30:00+09:00",
@@ -649,8 +649,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 700,
-      "propertyDamageText": "약 700만 원",
-      "summary": "전남 나주시의 한 도로에서 경차가 전봇대를 충돌한 직후 엔진룸에서 불이 나 50대 운전자가 경상을 입고 700만 원 상당의 재산 피해가 발생했다.",
+      "propertyDamageText": "소방서 추산 700여만 원 재산 피해",
+      "summary": "전남 나주시의 한 도로에서 50대 운전자가 몰던 경차가 전봇대를 들이받은 충격으로 엔진룸에서 불이 나 운전자가 경상을 입고 700여만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910305",
       "newsSource": "뉴시스",
       "newsTitle": "나주서 전봇대 들이받은 경차서 불…50대 운전자 부상",
@@ -658,8 +658,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261215_hoengseong",
-      "sourceIdx": 6,
+      "id": "fire_20261215_1131_gangwon_hoengseong",
+      "sourceIdx": 11,
       "title": "횡성군 횡성읍 연구시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "횡성군 횡성읍",
@@ -669,8 +669,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4500,
-      "propertyDamageText": "소방 추산 약 4,500만 원",
-      "summary": "강원 횡성군 횡성읍 묵계리의 한 연구시설 방폭챔버 내부 및 배터리팩에서 전기적 요인 추정 화재가 발생해 4,500만 원 상당의 재산 피해가 났다.",
+      "propertyDamageText": "소방서 추산 4500여 만원 재산 피해",
+      "summary": "강원 횡성군 횡성읍 한 연구시설에서 전기적 요인으로 추정되는 화재가 발생해 배터리팩 등이 타 4500여 만원의 재산 피해가 발생했으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
       "newsSource": "뉴시스",
       "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
@@ -698,30 +698,55 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_seodaemun",
-      "sourceIdx": 35,
-      "title": "서대문구 남가좌동 주택 화재",
+      "id": "fire_20261216_0330_seoul_seodaemun",
+      "sourceIdx": 3,
+      "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
-      "ignitionTime": "2026-12-16T03:29:00+09:00",
+      "ignitionTime": "2026-12-16T03:00:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "서울 서대문구 남가좌동 주택에서 새벽에 화재가 발생해 정부 관계 기관이 가용 인력을 동원한 인명 구조 및 진압 활동을 지시했다.",
-      "newsUrl": "https://www.fnnews.com/news/202612160529141578",
-      "newsSource": "파이낸셜뉴스",
-      "newsTitle": "한준호 행안장관, 서울 서대문구 주택 화재에 \"인명구조 총력\" 긴급 지시 - 파이낸셜뉴스",
+      "propertyDamageText": "2층 세대 전소 및 그을음 등 발생",
+      "summary": "서울 서대문구 남가좌동 4층 빌라 2층에서 불이 나 20대 여성 2명이 심정지 상태로 이송되는 등 6명이 부상을 입고 9명이 구조되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261216011000004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "서울 서대문 빌라서 화재…20대 여성 2명 심정지·9명 구조",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261216_0003910517",
+          "url": "https://www.newsis.com/view/NISX20261216_0003910546",
           "source": "뉴시스",
-          "title": "한 총리, 서울 서대문구 주택 화재에 \"인명구조 최선…주민대피 만전\" 지시"
+          "title": "한준호, 서대문구 주택 화재에 \"인명구조·화재진압 총력\""
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlNEemY0akY5QlJ2dkNuMXdtUlZoVFpNMVp0QUNfSWdpZm9SZG05X1poVkRUaGJ1QlFSa3lzSHJhZFVyVy1xOE5tY2NSWWx2RV9xeVBmTUNOWXpTVGtEYjFxbTJrM1c5MkF1UzhuOVdiQ1U5c3RrZHdNTkhGa051NlVtMW5XNk50WE5fX1JwS3Q0Nms?oc=5",
+          "source": "국제신문",
+          "title": "[속보]16일 새벽 3시 서울 서대문구 빌라2층서 화재, 20대 女 2명 심정지로 이송 - 국제신문"
         }
       ]
+    },
+    {
+      "id": "fire_20261215_2138_jeonbuk_muju",
+      "sourceIdx": 1,
+      "title": "무주군 무주읍 아파트 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "무주군 무주읍",
+      "ignitionTime": "2026-12-15T21:38:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 800,
+      "propertyDamageText": "소방서 추산 800여만 원 재산 피해",
+      "summary": "전북 무주군 무주읍의 10층짜리 아파트 9층에서 불이 나 41명이 대피하였으며, 인명피해는 없었으나 집안 내부와 가재도구가 타 800여만 원의 재산 피해가 발생했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
