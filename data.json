@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 14:31",
+  "updatedAt": "2026-12-15 16:37",
   "incidents": [
     {
       "id": "fire_20261212_006",
@@ -541,9 +541,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261215_004",
-      "sourceIdx": 6,
-      "title": "부산 사상구 커피공장 화재",
+      "id": "fire_2026_12_15_008",
+      "sourceIdx": 31,
+      "title": "부산광역시 사상구 커피공장 화재",
       "sido": "부산광역시",
       "sigungu": "사상구 감전동",
       "ignitionTime": "2026-12-14T15:32:00+09:00",
@@ -552,17 +552,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 302,
-      "propertyDamageText": "302만 1,000원 상당",
-      "summary": "부산 사상구의 한 커피 원두 로스팅 공장에서 로스팅 중 발생한 불티가 배기통 내부의 커피 찌꺼기에 옮겨붙어 불이 났으나 직원 9명이 대피해 인명피해는 없었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909009",
-      "newsSource": "뉴시스",
-      "newsTitle": "부산 사상구 커피 원두 공장서 불…9명 대피",
+      "propertyDamageText": "공장 외벽 샌드위치 패널 및 배기통 일부 소실, 302만 1천 원 피해",
+      "summary": "커피 원두 로스팅 공정 중 발생한 불티가 배기통 내부 찌꺼기에 옮겨붙어 불이 났으나 1시간 43분 만에 진화됨",
+      "newsUrl": "https://www.munhwa.com/article/11638843",
+      "newsSource": "문화일보",
+      "newsTitle": "커피 원두 볶다가 불티가 배기통으로…부산 커피공장 화재, 9명 대피…“찌꺼기가 말썽?” - 문화일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.munhwa.com/article/11638843",
-          "source": "문화일보",
-          "title": "커피 원두 볶다가 불티가 배기통으로…부산 커피공장 화재, 9명 대피…“찌꺼기가 말썽?” - 문화일보"
+          "url": "https://www.newsis.com/view/NISX20261215_0003909009",
+          "source": "뉴시스",
+          "title": "부산 사상구 커피 원두 공장서 불…9명 대피"
         }
       ]
     },
@@ -608,14 +608,25 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
-      "propertyDamageManwon": 0,
+      "propertyDamageManwon": 9800,
       "propertyDamageText": "공장 건물 일부 소실",
       "summary": "김제시 순동의 싱크대 상판 생산 공장에서 불이 나 1시간 20여 분 만에 진화되었으며, 대피하던 30대 직원 1명이 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909288",
       "newsSource": "뉴시스",
       "newsTitle": "김제 싱크대상판 생산공장서 불, 30대 부상",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261215133000055",
+          "source": "연합뉴스",
+          "title": "김제 인조대리석 제조공장서 불…직원 1명 다쳐"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261215_0003909828",
+          "source": "뉴시스",
+          "title": "김제 인조대리석 공장서 불…직원 1명 부상·9800만원 피해(종합)"
+        }
+      ]
     },
     {
       "id": "fire-2026-12-15-wonju",
@@ -638,9 +649,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-gumi",
-      "sourceIdx": 31,
-      "title": "구미시 오태동 가건축물 화재",
+      "id": "fire_2026_12_15_010",
+      "sourceIdx": 39,
+      "title": "경상북도 구미시 가건축물 사무실 화재",
       "sido": "경상북도",
       "sigungu": "구미시 오태동",
       "ignitionTime": "2026-12-15T07:55:00+09:00",
@@ -649,8 +660,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "경량 철골조 건물 1동 중 일부 소실",
-      "summary": "구미시 오태동의 사무실 용도 가건축물에서 전기적 요인으로 추정되는 불이 나 자체 진화하던 60대 남성이 화상을 입음.",
+      "propertyDamageText": "경량 철골조 건물 1동 중 3평 소실",
+      "summary": "사무실 용도의 가건축물에서 전기적 요인으로 불이 나 23분 만에 꺼졌으며 자체 진화하던 60대 남성 1명 화상",
       "newsUrl": "https://www.newspim.com/news/view/20261215000031",
       "newsSource": "뉴스핌",
       "newsTitle": "구미 오태동 사무실 용도 가건축물서 화재…60대 남성 화상 - 뉴스핌",
@@ -658,19 +669,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-gyeryong",
-      "sourceIdx": 36,
-      "title": "계룡시 엄사리 상가주택 화재",
+      "id": "fire_2026_12_15_009",
+      "sourceIdx": 32,
+      "title": "충청남도 계룡시 상가주택 화재",
       "sido": "충청남도",
-      "sigungu": "계룡시 엄사면",
+      "sigungu": "계룡시 엄사면 엄사리",
       "ignitionTime": "2026-12-15T09:27:00+09:00",
       "ignitionDate": "2026-12-15",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6100,
-      "propertyDamageText": "상가주택 세대 및 집기류 소실 (6,100만 원)",
-      "summary": "계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 불이 나 6,100만 원 상당의 재산피해가 발생함.",
+      "propertyDamageText": "발화 세대 및 집기류 소실, 6천100만 원 피해",
+      "summary": "3층짜리 상가주택에서 전기적 요인으로 추정되는 불이 나 27분 만에 진화됨",
       "newsUrl": "https://www.newspim.com/news/view/20261215000231",
       "newsSource": "뉴스핌",
       "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
