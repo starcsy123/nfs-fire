@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 02:14",
+  "updatedAt": "2026-12-16 04:07",
   "incidents": [
     {
       "id": "fire-20261213-010",
@@ -413,9 +413,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-007",
-      "sourceIdx": 28,
-      "title": "속초시 중앙동 숙박시설 화재",
+      "id": "2026-12-15-008",
+      "sourceIdx": 25,
+      "title": "속초시 숙박시설 옥상 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
       "ignitionTime": "2026-12-14T23:33:00+09:00",
@@ -425,16 +425,16 @@
       "injuries": 1,
       "propertyDamageManwon": 1600,
       "propertyDamageText": "1600여만원",
-      "summary": "숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 화재가 발생하여 36명이 대피하고 1명이 부상을 입음.",
-      "newsUrl": "https://www.munhwa.com/article/11638739",
-      "newsSource": "문화일보",
-      "newsTitle": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보",
+      "summary": "속초시 중앙동의 숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 화재가 발생해 1명이 부상을 입고 36명이 대피함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
+      "newsSource": "연합뉴스",
+      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261215012200062",
-          "source": "연합뉴스",
-          "title": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스"
+          "url": "https://www.munhwa.com/article/11638739",
+          "source": "문화일보",
+          "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
         },
         {
           "url": "https://www.mbceg.co.kr/post/142964",
@@ -649,9 +649,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-14-14:14-gyeryong",
-      "sourceIdx": 34,
-      "title": "계룡시 엄사면 상가주택 화재",
+      "id": "2026-12-15-009",
+      "sourceIdx": 31,
+      "title": "계룡시 상가주택 화재",
       "sido": "충청남도",
       "sigungu": "계룡시 엄사면",
       "ignitionTime": "2026-12-15T09:27:00+09:00",
@@ -660,8 +660,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6100,
-      "propertyDamageText": "6100만 원",
-      "summary": "계룡시 엄사면의 3층짜리 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대 및 집기류가 소실되어 소방서 추산 6100만 원의 재산피해가 발생함.",
+      "propertyDamageText": "6100만원",
+      "summary": "계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대와 집기류가 소실됨.",
       "newsUrl": "https://www.newspim.com/news/view/20261215000231",
       "newsSource": "뉴스핌",
       "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
@@ -669,7 +669,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-09:30-naoju",
+      "id": "2026-12-15-001",
       "sourceIdx": 2,
       "title": "나주시 도로 경차 화재",
       "sido": "전라남도",
@@ -681,7 +681,7 @@
       "injuries": 1,
       "propertyDamageManwon": 700,
       "propertyDamageText": "700여만원",
-      "summary": "나주시의 한 도로에서 경차가 전봇대를 들이받은 뒤 엔진룸에서 불이 나 50대 운전자가 부상을 입고 700여만원의 재산피해가 발생함.",
+      "summary": "나주시의 한 도로에서 주행 중이던 경차가 전봇대를 들이받고 엔진룸에서 화재가 발생하여 운전자가 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910305",
       "newsSource": "뉴시스",
       "newsTitle": "나주서 전봇대 들이받은 경차서 불…50대 운전자 부상",
@@ -689,9 +689,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-11:31-gangwon-hoengseong",
+      "id": "2026-12-15-002",
       "sourceIdx": 4,
-      "title": "횡성군 횡성읍 연구시설 화재",
+      "title": "횡성군 연구시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "횡성군 횡성읍",
       "ignitionTime": "2026-12-15T11:31:00+09:00",
@@ -700,8 +700,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4500,
-      "propertyDamageText": "4500여 만원",
-      "summary": "횡성군 횡성읍의 한 연구시설에서 화재가 발생해 열노출 방폭챔버 및 배터리팩이 불에 타 4500여 만원의 재산피해가 발생했으나 인명피해는 없음.",
+      "propertyDamageText": "4500여만원",
+      "summary": "횡성군 횡성읍의 한 연구시설에서 화재가 발생해 열노출 방폭챔버와 배터리팩 등이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
       "newsSource": "뉴시스",
       "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
