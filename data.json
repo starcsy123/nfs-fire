@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 00:29",
+  "updatedAt": "2026-12-16 02:14",
   "incidents": [
     {
       "id": "fire-20261213-010",
@@ -649,8 +649,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-009",
-      "sourceIdx": 35,
+      "id": "fire-2026-12-14-14:14-gyeryong",
+      "sourceIdx": 34,
       "title": "계룡시 엄사면 상가주택 화재",
       "sido": "충청남도",
       "sigungu": "계룡시 엄사면",
@@ -660,8 +660,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6100,
-      "propertyDamageText": "6100만원",
-      "summary": "상가주택에서 전기적 요인으로 추정되는 화재가 발생하여 재산피해가 발생함.",
+      "propertyDamageText": "6100만 원",
+      "summary": "계룡시 엄사면의 3층짜리 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대 및 집기류가 소실되어 소방서 추산 6100만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newspim.com/news/view/20261215000231",
       "newsSource": "뉴스핌",
       "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
@@ -669,9 +669,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-001",
-      "sourceIdx": 3,
-      "title": "나주시 경차 전봇대 충돌 후 화재",
+      "id": "fire-2026-12-15-09:30-naoju",
+      "sourceIdx": 2,
+      "title": "나주시 도로 경차 화재",
       "sido": "전라남도",
       "sigungu": "나주시",
       "ignitionTime": "2026-12-15T09:30:00+09:00",
@@ -681,7 +681,7 @@
       "injuries": 1,
       "propertyDamageManwon": 700,
       "propertyDamageText": "700여만원",
-      "summary": "나주시 도로에서 경차가 전봇대를 들이받은 후 엔진룸에서 화재가 발생하여 운전자가 부상을 입음.",
+      "summary": "나주시의 한 도로에서 경차가 전봇대를 들이받은 뒤 엔진룸에서 불이 나 50대 운전자가 부상을 입고 700여만원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910305",
       "newsSource": "뉴시스",
       "newsTitle": "나주서 전봇대 들이받은 경차서 불…50대 운전자 부상",
@@ -689,9 +689,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-003",
-      "sourceIdx": 5,
-      "title": "횡성군 연구시설 화재",
+      "id": "fire-2026-12-15-11:31-gangwon-hoengseong",
+      "sourceIdx": 4,
+      "title": "횡성군 횡성읍 연구시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "횡성군 횡성읍",
       "ignitionTime": "2026-12-15T11:31:00+09:00",
@@ -700,8 +700,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4500,
-      "propertyDamageText": "4500여만원",
-      "summary": "연구시설 내 방폭챔버 및 배터리팩에서 화재가 발생하여 재산피해가 발생함.",
+      "propertyDamageText": "4500여 만원",
+      "summary": "횡성군 횡성읍의 한 연구시설에서 화재가 발생해 열노출 방폭챔버 및 배터리팩이 불에 타 4500여 만원의 재산피해가 발생했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
       "newsSource": "뉴시스",
       "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
@@ -709,7 +709,7 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-15-006",
+      "id": "fire-2026-12-15-16:49-anseong-house",
       "sourceIdx": 37,
       "title": "안성시 원곡면 단독주택 화재",
       "sido": "경기도",
@@ -720,8 +720,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "단독주택에서 화목보일러 발화로 추정되는 화재가 발생하여 주택이 반소됨.",
+      "propertyDamageText": "주택 반소",
+      "summary": "안성시 원곡면의 단독주택에서 화목보일러 발화로 추정되는 불이 나 주택이 반소되었으나 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580540",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 주택서 불…화목보일러서 발화 추정 - 경기일보",
