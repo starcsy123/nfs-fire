@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 12:29",
+  "updatedAt": "2026-12-15 14:31",
   "incidents": [
     {
       "id": "fire_20261212_006",
@@ -325,9 +325,9 @@
       ]
     },
     {
-      "id": "fire_20261215_007",
-      "sourceIdx": 21,
-      "title": "울산 울주군 제련소 화재",
+      "id": "fire-2026-12-15-ulsan",
+      "sourceIdx": 29,
+      "title": "울산시 울주군 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -336,8 +336,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 불이 나 인명피해 없이 47분 만에 진화되었습니다.",
+      "propertyDamageText": "전기실 일부 소실",
+      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 '펑' 소리와 함께 불이 나 47분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합) - 연합뉴스",
@@ -382,9 +382,9 @@
       ]
     },
     {
-      "id": "fire-20261214-009",
-      "sourceIdx": 23,
-      "title": "서산시 버스 화재",
+      "id": "fire-2026-12-15-seosan",
+      "sourceIdx": 30,
+      "title": "서산시 양대동 도로 주행 중 버스 화재",
       "sido": "충청남도",
       "sigungu": "서산시 양대동",
       "ignitionTime": "2026-12-14T18:30:00+09:00",
@@ -393,8 +393,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "버스 뒤쪽 및 엔진룸 소실",
-      "summary": "충남 서산시 양대동 도로를 달리던 버스 뒤쪽에서 불이 났으나 운전기사가 신속히 대피하여 인명피해는 없었다.",
+      "propertyDamageText": "버스 차량 일부 소실",
+      "summary": "충남 서산시 양대동 도로를 달리던 버스에서 불이 나 운전기사가 대피해 인명피해 없이 28분 만에 진화됨.",
       "newsUrl": "https://www.ikbc.co.kr/article/view/kbc202612140073",
       "newsSource": "KBC광주방송",
       "newsTitle": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송",
@@ -433,9 +433,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261214-002",
-      "sourceIdx": 1,
-      "title": "속초시 숙박시설 화재",
+      "id": "fire-2026-12-15-sokcho",
+      "sourceIdx": 26,
+      "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
       "ignitionTime": "2026-12-14T23:33:00+09:00",
@@ -444,22 +444,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실 등 1,600여만 원 피해",
-      "summary": "강원 속초시 중앙동의 한 숙박시설 5층 옥상 배전반에서 전기적 요인의 불이 나 36명이 대피하고 1명이 머리에 상처를 입었다.",
+      "propertyDamageText": "배전반 및 벽체 10㎡ 소실 (1,600만 원 상당)",
+      "summary": "속초시 중앙동의 한 숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 불이 나 투숙객 등 36명이 대피하고 1명이 부상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
-      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상",
+      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261215_0003908787",
-          "source": "뉴시스",
-          "title": "속초 숙박시설서 불…투숙객 등 36명 대피"
+          "url": "https://www.mbceg.co.kr/post/142965",
+          "source": "MBC 강원영동",
+          "title": "눈·비 오는 날 산불진화 인력, 도심 화재 예방에 투입 > 뉴스데스크 - MBC 강원영동"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892995&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "속초 숙박시설 옥상서 화재…대피 과정서 70대 1명 부상"
+          "url": "https://www.munhwa.com/article/11638739",
+          "source": "문화일보",
+          "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
         }
       ]
     },
@@ -501,7 +501,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "조립식 판넬 건물 화재 (피해 규모 조사 중)",
+      "propertyDamageText": "조립식 패널 구조 1층 건물 일부 소실",
       "summary": "경기 평택시 가재동의 1층짜리 자동차공업사 조립식 판넬 건물에서 불이 나 소방당국이 진화 작업을 벌였다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909168",
       "newsSource": "뉴시스",
@@ -567,9 +567,9 @@
       ]
     },
     {
-      "id": "fire_20261215_001",
-      "sourceIdx": 2,
-      "title": "안성시 원곡면 공장 화재",
+      "id": "fire-2026-12-15-ansung",
+      "sourceIdx": 5,
+      "title": "안성시 원곡면 물품 제조공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:39:00+09:00",
@@ -578,17 +578,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "안성시 원곡면의 한 식물성유지 제조 공장 실리콘 기계에서 불이 나 소방서가 대응 1단계를 발령하고 진화 작업을 벌였습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909430",
+      "propertyDamageText": "지상 2층 철골조 공장 1개 동 일부 소실",
+      "summary": "안성시 원곡면의 한 물품 제조공장에서 실리콘 기계 과열 등으로 추정되는 불이 나 2시간여 만에 큰 불길이 잡혔으며, 작업자 4명이 자력 대피해 인명피해는 없었음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909534",
       "newsSource": "뉴시스",
-      "newsTitle": "안성 식물성유지 제조공장서 화재…\"대응 1단계\" 진화중",
+      "newsTitle": "안성 공장 화재, 2시간 만에 초진…인명 피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893615&plink=RSSLINK&cooper=RSSREADER",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893800&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
-          "title": "안성 원곡면 공장서 화재…소방 대응 1단계 발령"
+          "title": "[영상] 안성 원곡면 공장 화재, 2시간여 만에 큰 불길 잡혀"
         },
         {
           "url": "https://www.kyeonggi.com/article/20261215580116",
@@ -598,10 +598,10 @@
       ]
     },
     {
-      "id": "fire_20261215_002",
-      "sourceIdx": 3,
-      "title": "김제시 순동 싱크대공장 화재",
-      "sido": "전북특별자치도",
+      "id": "fire-2026-12-15-gimje",
+      "sourceIdx": 7,
+      "title": "김제시 순동 싱크대 공장 화재",
+      "sido": "전라북도",
       "sigungu": "김제시 순동",
       "ignitionTime": "2026-12-15T07:57:00+09:00",
       "ignitionDate": "2026-12-15",
@@ -609,11 +609,71 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "김제시 순동의 싱크대 상판 생산 공장에서 불이 나 1시간 20분 만에 진화되었으며, 대피하던 30대 1명이 경상을 입었습니다.",
+      "propertyDamageText": "공장 건물 일부 소실",
+      "summary": "김제시 순동의 싱크대 상판 생산 공장에서 불이 나 1시간 20여 분 만에 진화되었으며, 대피하던 30대 직원 1명이 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909288",
       "newsSource": "뉴시스",
       "newsTitle": "김제 싱크대상판 생산공장서 불, 30대 부상",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-15-wonju",
+      "sourceIdx": 17,
+      "title": "원주시 태장동 아파트 지하 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "원주시 태장동",
+      "ignitionTime": "2026-12-15T10:24:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "아파트 지하 시설 일부 그을림",
+      "summary": "원주시 태장동의 한 아파트 지하 1층에서 불이 나 주민 5명이 대피했으나 인명피해는 발생하지 않고 20여 분 만에 진화됨.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261215500595",
+      "newsSource": "강원일보",
+      "newsTitle": "원주 태장동 모 아파트 지하서 화재…20여분 만에 진화 - 강원일보",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-15-gumi",
+      "sourceIdx": 31,
+      "title": "구미시 오태동 가건축물 화재",
+      "sido": "경상북도",
+      "sigungu": "구미시 오태동",
+      "ignitionTime": "2026-12-15T07:55:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "경량 철골조 건물 1동 중 일부 소실",
+      "summary": "구미시 오태동의 사무실 용도 가건축물에서 전기적 요인으로 추정되는 불이 나 자체 진화하던 60대 남성이 화상을 입음.",
+      "newsUrl": "https://www.newspim.com/news/view/20261215000031",
+      "newsSource": "뉴스핌",
+      "newsTitle": "구미 오태동 사무실 용도 가건축물서 화재…60대 남성 화상 - 뉴스핌",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-15-gyeryong",
+      "sourceIdx": 36,
+      "title": "계룡시 엄사리 상가주택 화재",
+      "sido": "충청남도",
+      "sigungu": "계룡시 엄사면",
+      "ignitionTime": "2026-12-15T09:27:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 6100,
+      "propertyDamageText": "상가주택 세대 및 집기류 소실 (6,100만 원)",
+      "summary": "계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 불이 나 6,100만 원 상당의 재산피해가 발생함.",
+      "newsUrl": "https://www.newspim.com/news/view/20261215000231",
+      "newsSource": "뉴스핌",
+      "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
       "timeVerified": true,
       "relatedNews": []
     }
