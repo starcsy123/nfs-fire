@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-15 10:14",
+  "updatedAt": "2026-12-15 12:29",
   "incidents": [
-    {
-      "id": "fire_20261212_jeju",
-      "sourceIdx": 26,
-      "title": "제주시 번영로 차량 화재",
-      "sido": "제주특별자치도",
-      "sigungu": "제주시 조천읍",
-      "ignitionTime": "2026-12-12T10:38:00+09:00",
-      "ignitionDate": "2026-12-12",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피해 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261212033300056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 번영로 운행 차량서 화재…인명 피해 없어 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889895&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "제주서 달리던 SUV 불…운전자 대피해 인명피해 없어"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261212/135188188/1",
-          "source": "동아일보",
-          "title": "제주 조천읍 번영로서 SUV 화재 전소…운전자 대피"
-        }
-      ]
-    },
     {
       "id": "fire_20261212_006",
       "sourceIdx": 10,
@@ -356,9 +325,9 @@
       ]
     },
     {
-      "id": "fire-20261214-006",
-      "sourceIdx": 26,
-      "title": "울산시 울주군 고려아연 온산제련소 화재",
+      "id": "fire_20261215_007",
+      "sourceIdx": 21,
+      "title": "울산 울주군 제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -367,22 +336,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 전기실 일부 소실 (피해 규모 조사 중)",
-      "summary": "울산 울주군 온산읍 고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 완진됐으며 인명피해는 없었다.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 불이 나 인명피해 없이 47분 만에 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합) - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.khan.co.kr/article/202612141711001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "url": "https://www.khan.co.kr/article/202612141711001",
           "source": "경향신문",
-          "title": "울산 고려아연 온산제련소에서 화재···초진 완료, 인명피해 없어"
+          "title": "울산 고려아연 온산제련소에서 화재···초진 완료, 인명피해 없어 - 경향신문"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214172035J9V",
-          "source": "연합뉴스TV",
-          "title": "울산 고려아연 공장서 불…1시간만에 진화 - 연합뉴스TV"
+          "url": "https://www.newsis.com/view/NISX20261214_0003908454",
+          "source": "뉴시스",
+          "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어 - 뉴시스"
         }
       ]
     },
@@ -538,7 +507,18 @@
       "newsSource": "뉴시스",
       "newsTitle": "평택 자동차공업소 화재, 인명피해 없어",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.kyeonggi.com/article/20261215580057",
+          "source": "경기일보",
+          "title": "평택 가재동 자동차공업사서 화재…소방당국 진화 중 - 경기일보"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261215_0003909273",
+          "source": "뉴시스",
+          "title": "평택 자동차공업소 화재, 1시간 만 초진…인명피해 없어(종합)"
+        }
+      ]
     },
     {
       "id": "fire-20261214-004",
@@ -561,22 +541,79 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261214-005",
+      "id": "fire_20261215_004",
       "sourceIdx": 6,
-      "title": "부산시 사상구 커피 원두 공장 화재",
+      "title": "부산 사상구 커피공장 화재",
       "sido": "부산광역시",
-      "sigungu": "사상구",
+      "sigungu": "사상구 감전동",
       "ignitionTime": "2026-12-14T15:32:00+09:00",
       "ignitionDate": "2026-12-14",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 300,
-      "propertyDamageText": "공장 외벽 및 배기 통로 일부 소실 (약 300만 원)",
-      "summary": "부산 사상구의 커피 원두 로스팅 공장 1층에서 불이 나 작업자 9명이 대피했으며 약 300만 원의 재산피해가 발생했다.",
+      "propertyDamageManwon": 302,
+      "propertyDamageText": "302만 1,000원 상당",
+      "summary": "부산 사상구의 한 커피 원두 로스팅 공장에서 로스팅 중 발생한 불티가 배기통 내부의 커피 찌꺼기에 옮겨붙어 불이 났으나 직원 9명이 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909009",
       "newsSource": "뉴시스",
       "newsTitle": "부산 사상구 커피 원두 공장서 불…9명 대피",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.munhwa.com/article/11638843",
+          "source": "문화일보",
+          "title": "커피 원두 볶다가 불티가 배기통으로…부산 커피공장 화재, 9명 대피…“찌꺼기가 말썽?” - 문화일보"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261215_001",
+      "sourceIdx": 2,
+      "title": "안성시 원곡면 공장 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 원곡면",
+      "ignitionTime": "2026-12-15T10:39:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "안성시 원곡면의 한 식물성유지 제조 공장 실리콘 기계에서 불이 나 소방서가 대응 1단계를 발령하고 진화 작업을 벌였습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909430",
+      "newsSource": "뉴시스",
+      "newsTitle": "안성 식물성유지 제조공장서 화재…\"대응 1단계\" 진화중",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893615&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "안성 원곡면 공장서 화재…소방 대응 1단계 발령"
+        },
+        {
+          "url": "https://www.kyeonggi.com/article/20261215580116",
+          "source": "경기일보",
+          "title": "[속보] 안성 원곡면 공장서 화재… 소방당국 대응 1단계 발령 - 경기일보"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261215_002",
+      "sourceIdx": 3,
+      "title": "김제시 순동 싱크대공장 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "김제시 순동",
+      "ignitionTime": "2026-12-15T07:57:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "김제시 순동의 싱크대 상판 생산 공장에서 불이 나 1시간 20분 만에 진화되었으며, 대피하던 30대 1명이 경상을 입었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909288",
+      "newsSource": "뉴시스",
+      "newsTitle": "김제 싱크대상판 생산공장서 불, 30대 부상",
       "timeVerified": true,
       "relatedNews": []
     }
