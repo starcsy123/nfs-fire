@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15 08:09",
+  "updatedAt": "2026-12-15 10:14",
   "incidents": [
     {
       "id": "fire_20261212_jeju",
@@ -53,9 +53,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261213_gwangju_01",
-      "sourceIdx": 12,
-      "title": "광주 북구 고시원 화재",
+      "id": "fire-20261213-010",
+      "sourceIdx": 27,
+      "title": "광주시 북구 고시원 화재",
       "sido": "광주광역시",
       "sigungu": "북구 중흥동",
       "ignitionTime": "2026-12-13T04:30:00+09:00",
@@ -64,8 +64,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 소실",
-      "summary": "4층짜리 고시원 3층 호실에서 불이 나 거주자 등 15명이 긴급 대피함.",
+      "propertyDamageText": "고시원 건물 3층 한 호실 소실",
+      "summary": "광주 북구 중흥동의 4층짜리 고시원 3층 호실에서 불이 나 거주자 15명이 대피하고 20분 만에 진화됐다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261213006800054",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 광주 고시원서 화재…15명 대피 - 연합뉴스",
@@ -146,9 +146,9 @@
       ]
     },
     {
-      "id": "fire_20261213_seoul_01",
-      "sourceIdx": 10,
-      "title": "서울 구로구 빌라 화재",
+      "id": "fire-20261213-012",
+      "sourceIdx": 44,
+      "title": "서울시 구로구 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "구로구",
       "ignitionTime": "2026-12-13T08:58:00+09:00",
@@ -157,8 +157,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 소실",
-      "summary": "지하 1층, 지상 2층 빌라에서 불이 나 50대 남성 1명이 다치고 주민들이 대피함.",
+      "propertyDamageText": "빌라 세대 내부 소실",
+      "summary": "서울 구로구의 한 빌라에서 불이 나 50대 남성 1명이 다치고 주민들이 대피했다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000218_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "빌라 화재로 주민 대피‥음주차량이 중앙분리대 들이받아 - MBC 뉴스",
@@ -356,9 +356,9 @@
       ]
     },
     {
-      "id": "fire_20261214_002",
-      "sourceIdx": 4,
-      "title": "울주군 고려아연 온산제련소 화재",
+      "id": "fire-20261214-006",
+      "sourceIdx": 26,
+      "title": "울산시 울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
       "ignitionTime": "2026-12-14T16:26:00+09:00",
@@ -367,11 +367,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "고려아연 온산제련소 1공장 전기실에서 화재가 발생해 47분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "공장 전기실 일부 소실 (피해 규모 조사 중)",
+      "summary": "울산 울주군 온산읍 고려아연 온산제련소 1공장 전기실에서 불이 나 47분 만에 완진됐으며 인명피해는 없었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
-      "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합)",
+      "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합) - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -380,9 +380,9 @@
           "title": "울산 고려아연 온산제련소에서 화재···초진 완료, 인명피해 없어"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261214_0003908454",
-          "source": "뉴시스",
-          "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214172035J9V",
+          "source": "연합뉴스TV",
+          "title": "울산 고려아연 공장서 불…1시간만에 진화 - 연합뉴스TV"
         }
       ]
     },
@@ -413,9 +413,9 @@
       ]
     },
     {
-      "id": "2026-12-14-seosan-bus",
-      "sourceIdx": 4,
-      "title": "서산시 양대동 주행 중 버스 화재",
+      "id": "fire-20261214-009",
+      "sourceIdx": 23,
+      "title": "서산시 버스 화재",
       "sido": "충청남도",
       "sigungu": "서산시 양대동",
       "ignitionTime": "2026-12-14T18:30:00+09:00",
@@ -424,29 +424,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "주행 중이던 버스에서 화재가 발생하여 차량이 전소되었으나 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261214_0003908629",
-      "newsSource": "뉴시스",
-      "newsTitle": "서산서 주행 중 버스 화재…운전기사 탈출, 인명피해 없어",
+      "propertyDamageText": "버스 뒤쪽 및 엔진룸 소실",
+      "summary": "충남 서산시 양대동 도로를 달리던 버스 뒤쪽에서 불이 났으나 운전기사가 신속히 대피하여 인명피해는 없었다.",
+      "newsUrl": "https://www.ikbc.co.kr/article/view/kbc202612140073",
+      "newsSource": "KBC광주방송",
+      "newsTitle": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261214_0003908629",
+          "source": "뉴시스",
+          "title": "서산서 주행 중 버스 화재…운전기사 탈출, 인명피해 없어 - 뉴시스"
+        },
         {
           "url": "https://www.donga.com/news/Society/article/all/20261214/135199743/2",
           "source": "동아일보",
           "title": "서산서 달리던 45인승 버스 전소…인명피해는 없어"
-        },
-        {
-          "url": "https://news.ikbc.co.kr/article/view/kbc202612140073",
-          "source": "KBC광주방송",
-          "title": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송"
         }
       ]
     },
     {
-      "id": "fire_20261215_002",
-      "sourceIdx": 14,
-      "title": "용인시 화물차 화재",
+      "id": "fire-20261214-008",
+      "sourceIdx": 16,
+      "title": "용인시 처인구 화물차 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구",
       "ignitionTime": "2026-12-14T22:00:00+09:00",
@@ -455,8 +455,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "도로를 주행하던 2.5톤 화물차 엔진룸에서 화재가 발생했으나 운전자가 대피하여 인명피해는 없음.",
+      "propertyDamageText": "2.5톤 화물차 엔진룸 소실",
+      "summary": "경기 용인시 처인구의 한 도로에서 2.5톤 화물차 엔진 부분에 불이 났으나 운전자가 자력으로 대피해 인명피해는 발생하지 않았다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10000534_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 용인서 2.5톤 화물차 화재‥다친 사람 없어 - MBC 뉴스",
@@ -464,7 +464,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261214_001",
+      "id": "fire-20261214-002",
       "sourceIdx": 1,
       "title": "속초시 숙박시설 화재",
       "sido": "강원특별자치도",
@@ -475,8 +475,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "배전반 및 벽체 10㎡ 소실, 1,600만 원 상당",
-      "summary": "속초시의 한 숙박시설 옥상 배전반에서 화재가 발생해 투숙객 등 36명이 대피하고 1명이 부상을 입음.",
+      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실 등 1,600여만 원 피해",
+      "summary": "강원 속초시 중앙동의 한 숙박시설 5층 옥상 배전반에서 전기적 요인의 불이 나 36명이 대피하고 1명이 머리에 상처를 입었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상",
@@ -495,19 +495,19 @@
       ]
     },
     {
-      "id": "fire_20261215_001",
+      "id": "fire-20261215-001",
       "sourceIdx": 0,
       "title": "보령시 양계장 화재",
       "sido": "충청남도",
-      "sigungu": "보령시",
+      "sigungu": "보령시 남포면",
       "ignitionTime": "2026-12-15T03:49:00+09:00",
       "ignitionDate": "2026-12-15",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "양계장 5개 동 소실, 병아리 9만 마리 폐사",
-      "summary": "보령시의 한 양계장에서 불이 나 1시간 37분 만에 진화되었으며, 인명피해는 없으나 병아리 9만 마리가 폐사함.",
+      "propertyDamageText": "양계장 5개 동 소실 및 병아리 약 9만 마리 폐사",
+      "summary": "충남 보령시 남포면의 한 양계장에서 불이 나 건물 5개 동이 타고 병아리 9만여 마리가 폐사했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215020900063",
       "newsSource": "연합뉴스",
       "newsTitle": "보령 양계장서 화재…병아리 9만마리 폐사",
@@ -519,6 +519,66 @@
           "title": "보령 계사서 불…병아리 9만 마리 폐사"
         }
       ]
+    },
+    {
+      "id": "fire-20261215-003",
+      "sourceIdx": 4,
+      "title": "평택시 자동차공업사 화재",
+      "sido": "경기도",
+      "sigungu": "평택시 가재동",
+      "ignitionTime": "2026-12-15T09:27:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "조립식 판넬 건물 화재 (피해 규모 조사 중)",
+      "summary": "경기 평택시 가재동의 1층짜리 자동차공업사 조립식 판넬 건물에서 불이 나 소방당국이 진화 작업을 벌였다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909168",
+      "newsSource": "뉴시스",
+      "newsTitle": "평택 자동차공업소 화재, 인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261214-004",
+      "sourceIdx": 5,
+      "title": "김포시 식당 대게 찜기 폭발 사고",
+      "sido": "경기도",
+      "sigungu": "김포시 풍무동",
+      "ignitionTime": "2026-12-14T14:33:00+09:00",
+      "ignitionDate": "2026-12-14",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "식당 관계자 2도 화상 피해",
+      "summary": "경기 김포시 풍무동의 한 식당에서 대게 찜기가 폭발해 60대 관계자가 다리와 복부 등에 2도 화상을 입고 병원으로 옮겨졌다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909074",
+      "newsSource": "뉴시스",
+      "newsTitle": "김포 식당서 대게 찜기 폭발…60대 2도 화상",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261214-005",
+      "sourceIdx": 6,
+      "title": "부산시 사상구 커피 원두 공장 화재",
+      "sido": "부산광역시",
+      "sigungu": "사상구",
+      "ignitionTime": "2026-12-14T15:32:00+09:00",
+      "ignitionDate": "2026-12-14",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 300,
+      "propertyDamageText": "공장 외벽 및 배기 통로 일부 소실 (약 300만 원)",
+      "summary": "부산 사상구의 커피 원두 로스팅 공장 1층에서 불이 나 작업자 9명이 대피했으며 약 300만 원의 재산피해가 발생했다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909009",
+      "newsSource": "뉴시스",
+      "newsTitle": "부산 사상구 커피 원두 공장서 불…9명 대피",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
