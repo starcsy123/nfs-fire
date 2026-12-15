@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-15 18:51",
+  "updatedAt": "2026-12-15 20:29",
   "incidents": [
-    {
-      "id": "fire_20261212_006",
-      "sourceIdx": 10,
-      "title": "당진시 매립장 화재",
-      "sido": "충청남도",
-      "sigungu": "당진시 송산면",
-      "ignitionTime": "2026-12-12T20:20:00+09:00",
-      "ignitionDate": "2026-12-12",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "330㎡ 크기 고무 덮개 소실",
-      "summary": "충남 당진시 송산면 매립장에서 화재가 발생해 1시간여 만에 초기 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261212_0003906515",
-      "newsSource": "뉴시스",
-      "newsTitle": "당진 송산면 매립장서 불…1시간 만에 초진 '잔불 정리 중'",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire-20261213-010",
       "sourceIdx": 27,
@@ -433,8 +413,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-15-sokcho",
-      "sourceIdx": 26,
+      "id": "2026-12-15-006",
+      "sourceIdx": 28,
       "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
@@ -444,17 +424,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "배전반 및 벽체 10㎡ 소실 (1,600만 원 상당)",
-      "summary": "속초시 중앙동의 한 숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 불이 나 투숙객 등 36명이 대피하고 1명이 부상을 입음.",
+      "propertyDamageText": "1600만원",
+      "summary": "속초시 중앙동의 한 숙박시설 옥상 배전반에서 화재가 발생해 1명이 부상을 입고 36명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.mbceg.co.kr/post/142965",
-          "source": "MBC 강원영동",
-          "title": "눈·비 오는 날 산불진화 인력, 도심 화재 예방에 투입 > 뉴스데스크 - MBC 강원영동"
+          "url": "https://www.fpn119.co.kr/260889",
+          "source": "FPN-소방방재신문",
+          "title": "강원 속초시 숙박시설 옥상 화재… 1명 부상 - FPN-소방방재신문"
         },
         {
           "url": "https://www.munhwa.com/article/11638739",
@@ -669,9 +649,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261214_037",
-      "sourceIdx": 37,
-      "title": "계룡시 상가주택 화재",
+      "id": "2026-12-15-010",
+      "sourceIdx": 39,
+      "title": "계룡시 엄사면 상가주택 화재",
       "sido": "충청남도",
       "sigungu": "계룡시 엄사면",
       "ignitionTime": "2026-12-15T09:27:00+09:00",
@@ -680,8 +660,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 6100,
-      "propertyDamageText": "상가주택 세대 내부 및 집기류 소실, 6,100만 원 재산피해",
-      "summary": "충남 계룡시 엄사면의 3층짜리 상가주택에서 전기적 요인으로 추정되는 불이 나 세대와 집기류가 소실되어 6,100만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "6100만원",
+      "summary": "계룡시 엄사면의 한 상가주택에서 화재가 발생해 6100만원의 재산피해가 발생함.",
       "newsUrl": "https://www.newspim.com/news/view/20261215000231",
       "newsSource": "뉴스핌",
       "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
@@ -709,9 +689,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261215_003",
-      "sourceIdx": 3,
-      "title": "횡성군 연구시설 화재",
+      "id": "2026-12-15-004",
+      "sourceIdx": 6,
+      "title": "횡성군 횡성읍 연구시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "횡성군 횡성읍",
       "ignitionTime": "2026-12-15T11:31:00+09:00",
@@ -720,11 +700,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4500,
-      "propertyDamageText": "방폭챔버 내부 및 배터리팩 1개 소실, 4,500만 원 재산피해",
-      "summary": "강원 횡성군 횡성읍의 한 연구시설 내 열노출 방폭챔버에서 전기적 요인으로 추정되는 불이 나 4,500여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "4500만원",
+      "summary": "횡성군 횡성읍의 한 연구시설에서 화재가 발생해 배터리팩 등이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
       "newsSource": "뉴시스",
       "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "2026-12-15-011",
+      "sourceIdx": 40,
+      "title": "안성시 원곡면 단독주택 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 원곡면",
+      "ignitionTime": "2026-12-15T16:49:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 미상",
+      "summary": "안성시 원곡면의 한 단독주택에서 화재가 발생해 주택이 반소됨.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261215580540",
+      "newsSource": "경기일보",
+      "newsTitle": "안성 원곡면 주택서 불…화목보일러서 발화 추정 - 경기일보",
       "timeVerified": true,
       "relatedNews": []
     }
