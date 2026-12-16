@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 03:30",
+  "updatedAt": "2026-12-17 04:30",
   "incidents": [
     {
       "id": "fire_20261214_uijeongbu_01",
@@ -648,9 +648,9 @@
       ]
     },
     {
-      "id": "evt-20261216-02",
+      "id": "fire_20261216_jangseong",
       "sourceIdx": 3,
-      "title": "장성군 북하면 곶감건조장 화재",
+      "title": "전라남도 장성군 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -659,8 +659,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 전소",
-      "summary": "장성군 북하면의 곶감 건조장에서 화목보일러로 인해 불이 나 건조장과 곶감 1만여 개가 모두 탔다.",
+      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 소실",
+      "summary": "화목보일러 과열 등으로 추정되는 화재가 발생해 곶감건조장과 건조 중이던 곶감 1만여 개가 불에 탐.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
@@ -672,7 +672,7 @@
           "title": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216211307WpE",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11YzNqcmRPMWc2cnBsWi1PbjVrYnR5V095UmNtcGRJbWVFaWtKUGtzTTRDX0lSSHlWNk9CWGVaQUJyUFdRbWNXNWhKSTZVb0JKaGw3N0VHbUM4UGxBS01MNXZNdmNZa0E?oc=5",
           "source": "연합뉴스TV",
           "title": "전남 곶감 건조장서 화재…곶감 1만 개 불타 - 연합뉴스TV"
         }
@@ -699,9 +699,9 @@
       "relatedNews": []
     },
     {
-      "id": "evt-20261216-03",
+      "id": "fire_20261216_cheonan",
       "sourceIdx": 5,
-      "title": "천안시 서북구 비닐 재생공장 화재",
+      "title": "충청남도 천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 직산읍",
       "ignitionTime": "2026-12-16T19:17:00+09:00",
@@ -710,13 +710,19 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 내부 설비 일부 소실 (소방 추산 300만 원)",
-      "summary": "천안시 서북구 직산읍의 비닐 재생공장에서 전기적 요인으로 추정되는 불이 나 건물과 내부 설비 등이 탔다.",
+      "propertyDamageText": "소방서 추산 300만 원 재산 피해",
+      "summary": "비닐 재생 공장에서 전기적 요인으로 추정되는 불이 나 1시간 10분 만에 진화됨.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOcGEwRDJWOXo2SlhDelNzZ1hkU3AyaUZKOVRkTDNYZWpSaU0zQWpET3B0NHM4dlUyNVgtVzh0Rjg0c01OMGIybDFtaEJpa29Pa0piZjZFM2Vwa3BlU1lkd0RraTZtTnRILXc?oc=5",
+          "source": "OBC 뉴스",
+          "title": "천안 비닐 재생공장 화재…70분 만에 진화 - OBC 뉴스"
+        }
+      ]
     }
   ]
 }
