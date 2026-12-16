@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 04:30",
+  "updatedAt": "2026-12-17 05:29",
   "incidents": [
     {
       "id": "fire_20261214_uijeongbu_01",
@@ -275,9 +275,9 @@
       ]
     },
     {
-      "id": "evt-20261215-02",
-      "sourceIdx": 26,
-      "title": "안성시 원곡면 물품 제조공장 화재",
+      "id": "2026-12-15-anseong-factory",
+      "sourceIdx": 45,
+      "title": "안성시 물품 제조공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:30:00+09:00",
@@ -286,8 +286,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 내부 및 실리콘 기계 연소",
-      "summary": "안성시 원곡면의 물품 제조공장 내부 기계에서 불이 나 소방 대응 1단계가 발령되었으며 4명이 자력 대피했다.",
+      "propertyDamageText": "연면적 1,975㎡ 규모 건물 화재",
+      "summary": "물품 제조공장 실리콘 기계에서 화재가 발생해 대응 1단계가 발령되었으나 인명피해 없이 진화됨.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
@@ -648,9 +648,9 @@
       ]
     },
     {
-      "id": "fire_20261216_jangseong",
-      "sourceIdx": 3,
-      "title": "전라남도 장성군 곶감건조장 화재",
+      "id": "2026-12-16-jangseong-persimmon",
+      "sourceIdx": 5,
+      "title": "장성군 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -659,8 +659,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 소실",
-      "summary": "화목보일러 과열 등으로 추정되는 화재가 발생해 곶감건조장과 건조 중이던 곶감 1만여 개가 불에 탐.",
+      "propertyDamageText": "곶감건조장 1동, 건조 설비, 곶감 1만여 개 소실",
+      "summary": "곶감건조장에서 화목보일러 과열로 추정되는 화재가 발생해 1시간여 만에 진화됨. 인명피해는 없으나 곶감 1만여 개가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
@@ -672,7 +672,7 @@
           "title": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11YzNqcmRPMWc2cnBsWi1PbjVrYnR5V095UmNtcGRJbWVFaWtKUGtzTTRDX0lSSHlWNk9CWGVaQUJyUFdRbWNXNWhKSTZVb0JKaGw3N0VHbUM4UGxBS01MNXZNdmNZa0E?oc=5",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216211307WpE",
           "source": "연합뉴스TV",
           "title": "전남 곶감 건조장서 화재…곶감 1만 개 불타 - 연합뉴스TV"
         }
@@ -699,9 +699,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_cheonan",
-      "sourceIdx": 5,
-      "title": "충청남도 천안시 비닐 재생 공장 화재",
+      "id": "2026-12-16-cheonan-factory",
+      "sourceIdx": 7,
+      "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 직산읍",
       "ignitionTime": "2026-12-16T19:17:00+09:00",
@@ -710,13 +710,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "소방서 추산 300만 원 재산 피해",
-      "summary": "비닐 재생 공장에서 전기적 요인으로 추정되는 불이 나 1시간 10분 만에 진화됨.",
+      "propertyDamageText": "건물 및 내부 설비 소실",
+      "summary": "비닐 재생 공장에서 전기적 요인으로 추정되는 화재가 발생해 1시간 10분 만에 진화됨. 인명피해는 없으며 300만 원의 재산 피해 발생.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
+          "source": "MBC 뉴스",
+          "title": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOcGEwRDJWOXo2SlhDelNzZ1hkU3AyaUZKOVRkTDNYZWpSaU0zQWpET3B0NHM4dlUyNVgtVzh0Rjg0c01OMGIybDFtaEJpa29Pa0piZjZFM2Vwa3BlU1lkd0RraTZtTnRILXc?oc=5",
           "source": "OBC 뉴스",
