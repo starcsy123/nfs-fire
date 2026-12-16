@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 07:25",
+  "updatedAt": "2026-12-17 08:24",
   "incidents": [
     {
       "id": "fire_20261214_uijeongbu_01",
@@ -556,8 +556,8 @@
       ]
     },
     {
-      "id": "fire-20261216-02",
-      "sourceIdx": 6,
+      "id": "fire-2026-12-16-부여군-단독주택",
+      "sourceIdx": 48,
       "title": "부여군 규암면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 규암면",
@@ -567,13 +567,18 @@
       "deaths": 1,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 대부분 소실",
-      "summary": "충남 부여군 규암면의 한 단독주택에서 불이 나 80대 여성이 숨지고 50대 아들이 부상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003911408",
-      "newsSource": "뉴시스",
-      "newsTitle": "부여 단독주택 화재, 80대女 사망…50대 아들 화상(종합)",
+      "propertyDamageText": "주택 1동 전소",
+      "summary": "부여군 규암면의 단독주택에서 불이 나 80대 어머니가 숨지고 50대 아들이 부상을 입음.",
+      "newsUrl": "https://www.munhwa.com/article/11639247",
+      "newsSource": "문화일보",
+      "newsTitle": "충남 부여 단독주택 화재…80대 母 사망·50대 아들 부상 - 문화일보",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261216_0003911408",
+          "source": "뉴시스",
+          "title": "부여 단독주택 화재, 80대女 사망…50대 아들 화상(종합)"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261216_0003910586",
           "source": "뉴시스",
@@ -648,8 +653,8 @@
       ]
     },
     {
-      "id": "fire_20261216_002",
-      "sourceIdx": 5,
+      "id": "fire-2026-12-16-장성군-곶감건조장",
+      "sourceIdx": 4,
       "title": "장성군 북하면 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
@@ -659,22 +664,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 소실",
-      "summary": "장성군 북하면의 한 곶감건조장에서 화목보일러 과열로 추정되는 불이 나 곶감 1만여 개가 탔다.",
+      "propertyDamageText": "곶감건조장 및 곶감 1만 개 소실",
+      "summary": "장성군 북하면의 곶감건조장에서 화목보일러 과열로 추정되는 불이 나 곶감 1만 개가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896568&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타"
-        },
-        {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216211307WpE",
           "source": "연합뉴스TV",
           "title": "전남 곶감 건조장서 화재…곶감 1만 개 불타 - 연합뉴스TV"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896568&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타"
         }
       ]
     },
@@ -699,9 +704,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_003",
+      "id": "fire-2026-12-16-천안시-비닐재생공장",
       "sourceIdx": 7,
-      "title": "천안시 서북구 비닐 재생 공장 화재",
+      "title": "천안시 서북구 비닐 재생공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 직산읍",
       "ignitionTime": "2026-12-16T19:17:00+09:00",
@@ -710,8 +715,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "소방서 추산 300만 원 재산 피해",
-      "summary": "천안시 서북구 직산읍의 비닐 재생 공장에서 전기적 요인으로 추정되는 불이 나 1시간 10분 만에 꺼졌다.",
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "천안시 서북구 직산읍의 비닐 재생공장에서 전기적 요인으로 추정되는 화재가 발생해 1시간 10분 만에 진화됨.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져",
@@ -723,14 +728,14 @@
           "title": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOcGEwRDJWOXo2SlhDelNzZ1hkU3AyaUZKOVRkTDNYZWpSaU0zQWpET3B0NHM4dlUyNVgtVzh0Rjg0c01OMGIybDFtaEJpa29Pa0piZjZFM2Vwa3BlU1lkd0RraTZtTnRILXc?oc=5",
-          "source": "OBC 뉴스",
-          "title": "천안 비닐 재생공장 화재…70분 만에 진화 - OBC 뉴스"
+          "url": "https://news.tf.co.kr/read/national/2402089.htm",
+          "source": "더팩트",
+          "title": "천안시 직산읍 비닐 재생공장서 화재…외국인 노동자 10명 대피 - 더팩트"
         }
       ]
     },
     {
-      "id": "fire_20261217_001",
+      "id": "fire-2026-12-17-광양시-주택",
       "sourceIdx": 0,
       "title": "광양시 광양읍 주택 화재",
       "sido": "전라남도",
@@ -741,8 +746,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실 및 그을음",
-      "summary": "광양시 광양읍의 한 주택에서 전기장판 요인으로 추정되는 화재가 발생해 20대 여성 1명이 숨졌다.",
+      "propertyDamageText": "주택 일부 소실",
+      "summary": "광양시 광양읍의 한 주택에서 전기장판 요인으로 추정되는 불이 나 20대 거주자 1명이 숨졌음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261217011200054",
       "newsSource": "연합뉴스",
       "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정",
@@ -752,6 +757,11 @@
           "url": "https://www.newsis.com/view/NISX20261217_0003912309",
           "source": "뉴시스",
           "title": "새벽시간 광양 주택서 불…20대 거주자 숨진 채 발견"
+        },
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217074112wHJ",
+          "source": "연합뉴스TV",
+          "title": "광양서 주택 화재로 20대 숨져…전기장판 발화 추정 - 연합뉴스TV"
         }
       ]
     }
