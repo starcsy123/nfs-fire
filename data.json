@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 20:36",
+  "updatedAt": "2026-12-16 21:40",
   "incidents": [
     {
       "id": "fire-20261213-001",
@@ -84,8 +84,8 @@
       ]
     },
     {
-      "id": "fire-20261214-002",
-      "sourceIdx": 33,
+      "id": "fire_20261214_ulsan_factory",
+      "sourceIdx": 35,
       "title": "울주군 고려아연 온산제련소 화재",
       "sido": "울산광역시",
       "sigungu": "울주군 온산읍",
@@ -95,8 +95,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 전기실 소실",
-      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 폭발음과 함께 불이 나 직원들이 대피하였으며 47분 만에 완진되었다.",
+      "propertyDamageText": "공장 1공장 전기실 일부 소화",
+      "summary": "14일 오후 울산 울주군 고려아연 온산제련소 1공장 전기실에서 폭발음과 함께 불이 나 직원들이 대피하였으며 47분 만에 완전히 꺼졌다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
       "newsSource": "연합뉴스",
       "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합) - 연합뉴스",
@@ -192,9 +192,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261214-001",
-      "sourceIdx": 31,
-      "title": "속초시 숙박시설 화재",
+      "id": "fire_20261214_sokcho",
+      "sourceIdx": 33,
+      "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
       "ignitionTime": "2026-12-14T23:33:00+09:00",
@@ -203,8 +203,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실 (소방 추산 1,600여만 원)",
-      "summary": "강원 속초시 중앙동의 숙박시설 5층 옥상 배전반에서 전기적 요인의 불이 나 투숙객 등 36명이 대피하던 중 1명이 부상을 입었다.",
+      "propertyDamageText": "배전반 및 벽체 10㎡ 소실 (1,600만 원 상당)",
+      "summary": "14일 밤 강원 속초시 중앙동 숙박시설 옥상 배전반에서 전기적 요인으로 불이 나 36명이 대피하던 중 1명이 다치고 1,600여만 원의 재산피해가 났다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
@@ -326,9 +326,9 @@
       ]
     },
     {
-      "id": "fire-20261215-003",
-      "sourceIdx": 41,
-      "title": "안성시 제조공장 화재",
+      "id": "fire_20261215_anseong",
+      "sourceIdx": 42,
+      "title": "안성시 원곡면 제조공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:30:00+09:00",
@@ -337,8 +337,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 내부 소실",
-      "summary": "경기 안성시 원곡면의 물품 제조공장에서 불이 나 대응 1단계가 발령되었으며 현장에 있던 4명이 대피하고 4시간여 만에 진화되었다.",
+      "propertyDamageText": "공장 내부 및 제조기계 소화 (대응 1단계 발령)",
+      "summary": "15일 오전 경기 안성시 원곡면의 물품 제조공장에서 불이 나 대응 1단계가 발령되었으며 약 4시간 만에 완진되었다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
@@ -550,10 +550,10 @@
       ]
     },
     {
-      "id": "fire-20261215-002",
-      "sourceIdx": 30,
-      "title": "무주군 아파트 화재",
-      "sido": "전북특별자치도",
+      "id": "fire_20261215_muju",
+      "sourceIdx": 32,
+      "title": "무주군 무주읍 아파트 화재",
+      "sido": "전라북도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
       "ignitionDate": "2026-12-15",
@@ -561,8 +561,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "아파트 내부 및 가재도구 소실 (소방 추산 800여만 원)",
-      "summary": "전북 무주군 무주읍의 10층 아파트 9층에서 불이 나 주민 41명이 대피하였으며 약 800만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "아파트 9층 내부 및 가재도구 소실 (800만 원 상당)",
+      "summary": "15일 밤 전북 무주군 무주읍의 10층짜리 아파트 9층에서 불이 나 41명이 대피하고 800여만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
@@ -693,9 +693,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261216-002",
-      "sourceIdx": 5,
-      "title": "장성군 곶감 건조장 화재",
+      "id": "fire_20261216_jangseong",
+      "sourceIdx": 3,
+      "title": "장성군 북하면 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -704,11 +704,42 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 1동 및 건조 설비, 곶감 1만여 개 전소",
-      "summary": "전남 장성군 북하면의 곶감 건조장에서 화목보일러 과열 추정 화재가 발생해 창고 1동과 곶감 1만여 개 등이 전소되었다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896568&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타",
+      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 전소",
+      "summary": "16일 저녁 전남 장성군 북하면의 곶감건조장에서 화목보일러 불씨로 추정되는 불이 나 건조장과 곶감 1만여 개가 모두 탔다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
+      "newsSource": "뉴시스",
+      "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896568&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "곰팡이 막으려 켜둔 보일러서 불…곶감 1만 개 불타"
+        },
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216211307WpE",
+          "source": "연합뉴스TV",
+          "title": "전남 곶감 건조장서 화재…곶감 1만 개 불타 - 연합뉴스TV"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261216_ulsan_car",
+      "sourceIdx": 51,
+      "title": "울산시 남구 도로 승용차 화재",
+      "sido": "울산광역시",
+      "sigungu": "남구",
+      "ignitionTime": "2026-12-16T18:10:00+09:00",
+      "ignitionDate": "2026-12-16",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "승용차 1대 일부 소화",
+      "summary": "16일 오후 울산 남구 공업탑로터리 인근 도로를 주행 중이던 승용차에서 불이 나 출동한 소방대에 의해 12분 만에 진화되었다.",
+      "newsUrl": "https://www.usmbc.co.kr/NewsArticle/879335",
+      "newsSource": "울산MBC",
+      "newsTitle": "퇴근길 도로에서 차량 화재‥일부 교통 혼잡 - 울산MBC",
       "timeVerified": true,
       "relatedNews": []
     }
