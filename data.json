@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 11:37",
+  "updatedAt": "2026-12-16 12:33",
   "incidents": [
     {
       "id": "fire-20261213-001",
@@ -366,33 +366,33 @@
       ]
     },
     {
-      "id": "fire_20261215_anseong",
-      "sourceIdx": 47,
-      "title": "안성시 원곡면 물품 제조공장 화재",
+      "id": "fire-2026-12-15-anseong",
+      "sourceIdx": 53,
+      "title": "안성시 원곡면 공장 화재",
       "sido": "경기도",
-      "sigungu": "안성시 원곡면 지문리",
+      "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:30:00+09:00",
       "ignitionDate": "2026-12-15",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 내부 연소 확대, 대응 1단계 발령",
-      "summary": "경기 안성시 원곡면 지문리의 물품 제조공장에서 불이 나 소방 대응 1단계가 발령되었고 작업자 4명이 대피한 끝에 4시간여 만에 진화됐다.",
+      "propertyDamageText": "연면적 1,975㎡ 규모 공장 건물 일부 피해",
+      "summary": "안성시 원곡면의 한 물품 제조 공장에서 불이 나 한때 대응 1단계를 발령하고 4시간여 만에 진화되었다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.ytn.co.kr/_ln/0115_202612151844275731",
-          "source": "YTN",
-          "title": "공장 화재로 4명 대피...강남 한복판 차량 5대 사고 - YTN"
-        },
-        {
           "url": "https://imnews.imbc.com/news/2026/society/article/10000680_36918.html",
           "source": "MBC 뉴스",
           "title": "경기도 안성시 공장 화재로 한때 소방 대응 1단계‥\"다친 사람 없어\" - MBC 뉴스"
+        },
+        {
+          "url": "https://www.ytn.co.kr/_ln/0115_202612151844275731",
+          "source": "YTN",
+          "title": "공장 화재로 4명 대피...강남 한복판 차량 5대 사고 - YTN"
         }
       ]
     },
@@ -548,8 +548,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_seodaemun",
-      "sourceIdx": 3,
+      "id": "fire-2026-12-16-seodaemun",
+      "sourceIdx": 1,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -559,17 +559,17 @@
       "deaths": 0,
       "injuries": 7,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서울 서대문구 남가좌동 4층 빌라 2층에서 흡연 부주의로 추정되는 불이 나 20대 남녀 7명이 중경상을 입었으며 2층 세대가 전소됐다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910959",
-      "newsSource": "뉴시스",
-      "newsTitle": "서대문구 빌라 화재로 7명 부상…\"담배 피우다 불\" 추정(종합2보)",
+      "propertyDamageText": "2층 한 세대 전소 및 건물 약 300㎡ 그을림",
+      "summary": "서대문구 남가좌동의 4층 빌라 2층에서 발생한 화재로 7명이 중경상을 입고 병원으로 이송되었다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261216011052004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "'7명 중경상' 서대문구 빌라 화재…담뱃불 실화 가능성 거론(종합2보)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261216011051004",
-          "source": "연합뉴스",
-          "title": "서대문구 주택서 화재…심정지 20대 여성 2명 맥박 회복(종합) - 연합뉴스"
+          "url": "https://www.newsis.com/view/NISX20261216_0003910959",
+          "source": "뉴시스",
+          "title": "서대문구 빌라 화재로 7명 부상…\"담배 피우다 불\" 추정(종합2보)"
         },
         {
           "url": "https://www.mk.co.kr/news/politics/12235275",
@@ -605,8 +605,8 @@
       ]
     },
     {
-      "id": "fire_20261216_uiryeong",
-      "sourceIdx": 5,
+      "id": "fire-2026-12-16-uiryeong",
+      "sourceIdx": 8,
       "title": "의령군 부림면 창고 화재",
       "sido": "경상남도",
       "sigungu": "의령군 부림면",
@@ -616,8 +616,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1900,
-      "propertyDamageText": "창고 1동(66㎡) 전소, 소방서 추산 1900여만 원 재산피해",
-      "summary": "경남 의령군 부림면의 한 창고에서 불이 나 66㎡ 규모 창고 1동이 전소되고 소방서 추산 1900여만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "창고 1동 66㎡ 전소, 소방서 추산 1,900여만 원 피해",
+      "summary": "의령군 부림면의 한 창고에서 불이 나 창고 1동이 전소되고 소방서 추산 1,900여만 원의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910767",
       "newsSource": "뉴시스",
       "newsTitle": "의령 창고서 불 1동 전소…인명피해 없어",
@@ -631,19 +631,19 @@
       ]
     },
     {
-      "id": "fire_20261216_buyeo",
-      "sourceIdx": 7,
+      "id": "fire-2026-12-16-buyeo",
+      "sourceIdx": 10,
       "title": "부여군 규암면 단독주택 화재",
       "sido": "충청남도",
-      "sigungu": "부여군 규암면 금암리",
+      "sigungu": "부여군 규암면",
       "ignitionTime": "2026-12-16T06:21:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 1동 전소",
-      "summary": "충남 부여군 규암면 금암리의 한 단독주택에서 화재가 발생해 주택 1동이 모두 타고 80대 여성 1명이 숨진 채 발견됐다.",
+      "propertyDamageText": "주택 1동 전소",
+      "summary": "부여군 규암면의 한 단독주택에서 불이 나 주택 1동이 전소되었으며, 진화 과정에서 80대 여성이 숨진 채 발견되었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910586",
       "newsSource": "뉴시스",
       "newsTitle": "부여 단독주택 화재…80대 여성 숨진 채 발견",
@@ -667,6 +667,26 @@
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910715",
       "newsSource": "뉴시스",
       "newsTitle": "화성 교차로서 한밤 화물차끼리 쾅, 1명 사망·1명 부상",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-15-jecheon",
+      "sourceIdx": 4,
+      "title": "제천시 송학면 사찰 화재",
+      "sido": "충청북도",
+      "sigungu": "제천시 송학면",
+      "ignitionTime": "2026-12-15T19:34:00+09:00",
+      "ignitionDate": "2026-12-15",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 4400,
+      "propertyDamageText": "요사채 74㎡ 및 가재도구 전소, 소방서 추산 4,400여만 원 피해",
+      "summary": "제천시 송학면의 한 사찰 비닐하우스에서 시작된 불이 요사채 등으로 번져 4,400여만 원의 재산 피해를 냈다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003911327",
+      "newsSource": "뉴시스",
+      "newsTitle": "제천 송학면 사찰서 불…4400만원 재산 피해",
       "timeVerified": true,
       "relatedNews": []
     }
