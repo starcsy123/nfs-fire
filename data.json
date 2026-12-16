@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 21:40",
+  "updatedAt": "2026-12-16 22:46",
   "incidents": [
     {
       "id": "fire-20261213-001",
@@ -673,9 +673,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_cheongju",
-      "sourceIdx": 3,
-      "title": "청주시 흥덕구 의약품 공장 폭발사고",
+      "id": "fire-2026-12-16-001",
+      "sourceIdx": 0,
+      "title": "청주시기흥덕구오송읍의약품제조공장폭발사고",
       "sido": "충청북도",
       "sigungu": "청주시 흥덕구 오송읍",
       "ignitionTime": "2026-12-16T11:08:00+09:00",
@@ -684,18 +684,24 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화재로 번지지 않음",
-      "summary": "청주시 흥덕구 오송읍의 한 의약품 제조 공장에서 폭발 사고가 발생해 20대 직원이 2도 화상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003911924",
-      "newsSource": "뉴시스",
-      "newsTitle": "청주 오송 공장서 폭발 사고…20대 직원 2도 화상",
+      "propertyDamageText": "화재로 이어지지 않음",
+      "summary": "청주시 흥덕구 오송읍의 한 의약품 제조공장에서 폭발 사고가 발생해 20대 직원 1명이 얼굴에 2도 화상을 입었으나 화재로 이어지지는 않음.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261216155100064",
+      "newsSource": "연합뉴스",
+      "newsTitle": "청주 오송 의약품 제조공장서 폭발 사고…20대 얼굴 화상",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261216_0003911924",
+          "source": "뉴시스",
+          "title": "청주 오송 공장서 폭발 사고…20대 직원 2도 화상"
+        }
+      ]
     },
     {
-      "id": "fire_20261216_jangseong",
+      "id": "fire-2026-12-16-003",
       "sourceIdx": 3,
-      "title": "장성군 북하면 곶감건조장 화재",
+      "title": "장성군북하면곶감건조장화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -704,8 +710,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "곶감건조장 1동 및 곶감 1만여 개 전소",
-      "summary": "16일 저녁 전남 장성군 북하면의 곶감건조장에서 화목보일러 불씨로 추정되는 불이 나 건조장과 곶감 1만여 개가 모두 탔다.",
+      "propertyDamageText": "곶감건조장 1동 및 곶감 1만개 소실",
+      "summary": "전남 장성군 북하면의 한 곶감건조장에서 화목보일러 과열로 추정되는 불이 나 곶감건조장과 건조 중이던 곶감 1만 개가 모두 탐.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
