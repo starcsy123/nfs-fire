@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16 18:42",
+  "updatedAt": "2026-12-16 19:40",
   "incidents": [
     {
       "id": "fire-20261213-001",
@@ -192,8 +192,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261214_sokcho",
-      "sourceIdx": 37,
+      "id": "fire_20261214_01",
+      "sourceIdx": 31,
       "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
@@ -203,8 +203,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실, 소방서 추산 1600여만 원 재산피해",
-      "summary": "강원 속초시 중앙동의 한 숙박시설 옥상 배전반에서 전기적 요인으로 추정되는 불이 나 투숙객 및 이용객 36명이 대피하고 1명이 다쳤다.",
+      "propertyDamageText": "배전반 및 벽체 10㎡ 소실, 1,600여만원 재산피해",
+      "summary": "강원특별자치도 속초시 중앙동 숙박시설 5층 옥상 배전반에서 불이 나 36명이 대피하고 1명이 부상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
       "newsSource": "연합뉴스",
       "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
@@ -326,8 +326,8 @@
       ]
     },
     {
-      "id": "fire-20261215-02",
-      "sourceIdx": 40,
+      "id": "fire_20261215_03",
+      "sourceIdx": 41,
       "title": "안성시 원곡면 공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
@@ -337,8 +337,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연면적 1,975㎡ 지상 2층 철골조 건물 일부 소실",
-      "summary": "경기도 안성시 원곡면의 물품 제조공장에서 실리콘 기계 과열 등으로 추정되는 화재가 발생해 한때 대응 1단계가 발령되었습니다.",
+      "propertyDamageText": "연면적 1,975㎡ 지상 2층 철골조 건물 피해",
+      "summary": "경기도 안성시 원곡면 물품 제조공장에서 실리콘 기계 과열 등으로 추정되는 화재가 발생하여 한때 대응 1단계가 발령되었으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
@@ -388,9 +388,9 @@
       ]
     },
     {
-      "id": "fire_20261215_003",
-      "sourceIdx": 29,
-      "title": "원주시 태장동 아파트 지하 화재",
+      "id": "fire_20261215_02",
+      "sourceIdx": 32,
+      "title": "원주시 태장동 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "원주시 태장동",
       "ignitionTime": "2026-12-15T10:24:00+09:00",
@@ -399,8 +399,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 지하 1층 일부 소실",
-      "summary": "강원 원주시 태장동의 한 아파트 지하 1층에서 불이 나 소방대에 의해 20여 분 만에 진화되었으며 주민 5명이 대피했다.",
+      "propertyDamageText": "지하 1층 그을림 및 일부 소실",
+      "summary": "강원특별자치도 원주시 태장동 아파트 지하 1층에서 화재가 발생해 주민 5명이 대피하였으나 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261215500595",
       "newsSource": "강원일보",
       "newsTitle": "원주 태장동 모 아파트 지하서 화재…20여분 만에 진화 - 강원일보",
@@ -539,10 +539,10 @@
       ]
     },
     {
-      "id": "fire-20261215-01",
-      "sourceIdx": 34,
+      "id": "fire_20261215_01",
+      "sourceIdx": 30,
       "title": "무주군 무주읍 아파트 화재",
-      "sido": "전라북도",
+      "sido": "전북특별자치도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
       "ignitionDate": "2026-12-15",
@@ -550,13 +550,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "집안 내부 및 가재도구 소실 (소방서 추산 800만 원)",
-      "summary": "전북 무주군 무주읍의 한 아파트 9층에서 불이 나 주민 41명이 대피하고 800여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "집안 내부 및 가재도구 소실, 소방서 추산 800만원",
+      "summary": "전북특별자치도 무주군 무주읍 10층 아파트 9층에서 화재가 발생해 주민 41명이 대피하였으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://ichannela.com/news/detail/000000564724.do",
+          "source": "채널A",
+          "title": "무주 아파트서 화재…주민 41명 대피 - 채널A"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261216_0003910822",
           "source": "뉴시스",
