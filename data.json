@@ -1,125 +1,6 @@
 {
-  "updatedAt": "2026-12-16 09:04",
+  "updatedAt": "2026-12-16 10:55",
   "incidents": [
-    {
-      "id": "fire_20261214_010",
-      "sourceIdx": 29,
-      "title": "강서구 아파트 화재",
-      "sido": "서울특별시",
-      "sigungu": "강서구 방화동",
-      "ignitionTime": "2026-12-13T09:45:00+09:00",
-      "ignitionDate": "2026-12-13",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 발생(거주자 화상)",
-      "summary": "서울 강서구 방화동의 한 아파트 안방 화장실에서 불이 나 40대 거주자가 화상을 입고 병원 이송됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261213028200004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "서울 강서구 아파트서 화재…40대 거주자 경상 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAycUctRzJrc2lvZEZKQmM3YU1qeFFfTnF6OGhzMmc5TTlWaGxlUHE2dGhkUDRKaHZkUkZ6UzFQVWFvb3ZVY2ktdFNSeGd4b1A3Y1c3UVlPUkl6aDNuSnpFMFgtN1I?oc=5",
-          "source": "뉴스1",
-          "title": "주말 아침 서울 구로·강서구서 잇따라 화재…2명 화상으로 병원 이송 - 뉴스1"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890569&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "서울 구로구 빌라 화재…50대 남성 중상"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261213_yongin",
-      "sourceIdx": 1,
-      "title": "용인시 기흥구 자동차 정비공장 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 기흥구 청덕동",
-      "ignitionTime": "2026-12-13T10:52:00+09:00",
-      "ignitionDate": "2026-12-13",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "지상 2층 철골조 건물 일부 소실",
-      "summary": "경기 용인시 기흥구 청덕동 자동차 정비공장에서 불이 나 40여 분 만에 완전히 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261213027900061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "용인 기흥구 자동차 정비공장서 불…40여분 만에 완진",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261213_0003906755",
-          "source": "뉴시스",
-          "title": "용인 자동차 정비공장서 불…40여 분 만에 진화"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890557&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "용인 기흥구 자동차 정비공장서 불…\"인명피해 없어\""
-        }
-      ]
-    },
-    {
-      "id": "fire_20261213_incheon_02",
-      "sourceIdx": 13,
-      "title": "인천 서구 섀시공장 화재",
-      "sido": "인천광역시",
-      "sigungu": "서구 왕길동",
-      "ignitionTime": "2026-12-13T10:39:00+09:00",
-      "ignitionDate": "2026-12-13",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 작업장 일부 소실",
-      "summary": "섀시공장 작업장에서 원인을 알 수 없는 불이 나 약 2시간 만에 완진됨.",
-      "newsUrl": "https://www.fnnews.com/news/202612131354064192",
-      "newsSource": "파이낸셜뉴스",
-      "newsTitle": "인천 왕길동 섀시공장 화재…2시간 만에 완진 - 파이낸셜뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261213_0003906801",
-          "source": "뉴시스",
-          "title": "인천 왕길동 섀시공장 화재…2시간 만에 완진"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpWlVleEdYNUFRRmFLRW5NR2hvbWJGOTVsampaSlBzQmNsVk5YSzhWRUtLcGlKeUlXN09hZEFZQ3VaLU5lWEU5aGJ1YmQ?oc=5",
-          "source": "시사 앤 뉴스",
-          "title": "인천 검단구 왕길동 새시공장 화재, 1시간 56분 만에 완전 진화 - 시사 앤 뉴스"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261214_nonsan",
-      "sourceIdx": 5,
-      "title": "논산시 가전창고 화재",
-      "sido": "충청남도",
-      "sigungu": "논산시",
-      "ignitionTime": "2026-12-13T09:59:00+09:00",
-      "ignitionDate": "2026-12-13",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 7900,
-      "propertyDamageText": "샌드위치패널 1동 전소 및 가전제품 소실 (약 7900만 원)",
-      "summary": "충남 논산시의 한 가전창고에서 불이 나 샌드위치패널 창고 1동이 전소되고 에어컨 등 가전제품이 타 7900여만 원의 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261214_0003907060",
-      "newsSource": "뉴시스",
-      "newsTitle": "논산 가전창고서 화재…7900여만원 재산피해",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.tf.co.kr/read/national/2400416.htm",
-          "source": "더팩트",
-          "title": "논산시 등화동 중고가전 매장 창고서 화재…인명 피해 없어 - 더팩트"
-        }
-      ]
-    },
     {
       "id": "fire-20261213-001",
       "sourceIdx": 80,
@@ -351,8 +232,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-14-sokcho",
-      "sourceIdx": 43,
+      "id": "fire_20261214_001",
+      "sourceIdx": 34,
       "title": "속초시 중앙동 숙박시설 화재",
       "sido": "강원특별자치도",
       "sigungu": "속초시 중앙동",
@@ -362,17 +243,17 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1600,
-      "propertyDamageText": "배전반 및 벽체 10㎡ 소실, 1600여만 원 재산 피해",
-      "summary": "강원 속초시 중앙동의 한 숙박시설 옥상 배전반에서 불이 나 투숙객 등 36명이 대피하고 1명이 부상을 입었습니다.",
-      "newsUrl": "https://www.munhwa.com/article/11638739",
-      "newsSource": "문화일보",
-      "newsTitle": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보",
+      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실, 소방서 추산 1천600여만 원 재산피해",
+      "summary": "강원 속초시 중앙동 숙박시설 옥상 배전반에서 전기적 요인 추정 불이 나 1명이 머리를 다치고 투숙객 등 36명이 대피했다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
+      "newsSource": "연합뉴스",
+      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261215012200062",
-          "source": "연합뉴스",
-          "title": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스"
+          "url": "https://www.munhwa.com/article/11638739",
+          "source": "문화일보",
+          "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
         },
         {
           "url": "https://www.fpn119.co.kr/260889",
@@ -485,9 +366,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-15-anseong",
-      "sourceIdx": 59,
-      "title": "안성시 원곡면 공장 화재",
+      "id": "fire_20261215_002",
+      "sourceIdx": 43,
+      "title": "안성시 원곡면 제조공장 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-15T10:30:00+09:00",
@@ -496,22 +377,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연면적 1,975㎡ 규모 지상 2층 철골조 공장 건물 피해",
-      "summary": "경기 안성시 원곡면의 물품 제조 공장에서 불이 나 4명이 자력 대피하고 한때 대응 1단력이 발령되었습니다.",
+      "propertyDamageText": "2층 소방 연면적 1,975㎡ 공장 건물 및 가연물 소실",
+      "summary": "경기 안성시 원곡면의 물품 제조공장에서 실리콘 기계 발화 추정 불이 나 소방 대응 1단계가 발령되었으며 관계자 4명이 대피했다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261215580116",
       "newsSource": "경기일보",
       "newsTitle": "안성 원곡면 공장서 화재… 한때 대응 1단계 발령 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.ytn.co.kr/_ln/0115_202612151844275731",
-          "source": "YTN",
-          "title": "공장 화재로 4명 대피...강남 한복판 차량 5대 사고 - YTN"
-        },
-        {
           "url": "https://imnews.imbc.com/news/2026/society/article/10000680_36918.html",
           "source": "MBC 뉴스",
           "title": "경기도 안성시 공장 화재로 한때 소방 대응 1단계‥\"다친 사람 없어\" - MBC 뉴스"
+        },
+        {
+          "url": "https://www.ytn.co.kr/_ln/0115_202612151844275731",
+          "source": "YTN",
+          "title": "공장 화재로 4명 대피...강남 한복판 차량 5대 사고 - YTN"
         }
       ]
     },
@@ -547,9 +428,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-15-wonju",
-      "sourceIdx": 38,
-      "title": "원주시 태장동 아파트 화재",
+      "id": "fire_20261215_003",
+      "sourceIdx": 29,
+      "title": "원주시 태장동 아파트 지하 화재",
       "sido": "강원특별자치도",
       "sigungu": "원주시 태장동",
       "ignitionTime": "2026-12-15T10:24:00+09:00",
@@ -558,8 +439,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "지하 1층 그을림 및 피해 발생",
-      "summary": "강원 원주시 태장동의 한 아파트 지하 1층에서 불이 나 주민 5명이 대피했습니다.",
+      "propertyDamageText": "아파트 지하 1층 일부 소실",
+      "summary": "강원 원주시 태장동의 한 아파트 지하 1층에서 불이 나 소방대에 의해 20여 분 만에 진화되었으며 주민 5명이 대피했다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261215500595",
       "newsSource": "강원일보",
       "newsTitle": "원주 태장동 모 아파트 지하서 화재…20여분 만에 진화 - 강원일보",
@@ -667,8 +548,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-16-seodaemun",
-      "sourceIdx": 0,
+      "id": "fire_20261216_001",
+      "sourceIdx": 3,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -678,28 +559,28 @@
       "deaths": 0,
       "injuries": 7,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 한 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서울 서대문구 남가좌동 4층 빌라 2층에서 불이 나 20대 여성 2명이 심정지 상태로 이송되었다가 맥박을 회복하는 등 총 7명의 부상자가 발생했습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261216011051004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "서대문구 주택서 화재…심정지 20대 여성 2명 맥박 회복(종합)",
+      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을음",
+      "summary": "서울 서대문구 남가좌동의 4층 빌라 2층에서 거주자 흡연으로 추정되는 불이 나 7명이 중경상을 입고 2층 세대가 전소되었다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910959",
+      "newsSource": "뉴시스",
+      "newsTitle": "서대문구 빌라 화재로 7명 부상…\"담배 피우다 불\" 추정(종합2보)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261216_0003910571",
-          "source": "뉴시스",
-          "title": "'서대문 빌라 화재' 심정지 2명 맥박 회복…3명 의식장애(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261216011000004",
+          "source": "연합뉴스",
+          "title": "서울 서대문 빌라서 화재…20대 여성 2명 심정지·9명 구조 - 연합뉴스"
         },
         {
-          "url": "https://www.nocutnews.co.kr/news/6622415",
-          "source": "노컷뉴스",
-          "title": "서대문구 빌라 화재로 7명 부상…한준호 장관 첫 긴급 지시"
+          "url": "https://www.mk.co.kr/news/politics/12235275",
+          "source": "매일경제",
+          "title": "한준호, 장관 취임 후 첫 지시…서대문구 화재 진화 총력 주문"
         }
       ]
     },
     {
-      "id": "fire-2026-12-15-muju",
-      "sourceIdx": 3,
+      "id": "fire_20261215_001",
+      "sourceIdx": 26,
       "title": "무주군 무주읍 아파트 화재",
       "sido": "전북특별자치도",
       "sigungu": "무주군 무주읍",
@@ -709,17 +590,23 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "집안 내부 및 가재도구 소실, 소방서 추산 800여만 원 피해",
-      "summary": "전북 무주군 무주읍의 10층 아파트 9층에서 화재가 발생해 41명이 대피하고 800여만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "아파트 내부 일부(30㎡) 및 가재도구 소실, 소방서 추산 800여만 원 재산피해",
+      "summary": "전북 무주군 무주읍의 10층짜리 아파트 9층 세대에서 불이 나 가재도구 등이 타고 주민 41명이 대피했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
-      "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어",
+      "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261216_0003910822",
+          "source": "뉴시스",
+          "title": "무주군 아파트 불 입주민 41명 대피, 가재도구 일부 타"
+        }
+      ]
     },
     {
-      "id": "fire-2026-12-16-uiryeong",
-      "sourceIdx": 8,
+      "id": "fire_20261216_003",
+      "sourceIdx": 5,
       "title": "의령군 부림면 창고 화재",
       "sido": "경상남도",
       "sigungu": "의령군 부림면",
@@ -729,17 +616,23 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1900,
-      "propertyDamageText": "66㎡ 규모 창고 1동 전소, 소방서 추산 1900여만 원 피해",
-      "summary": "경남 의령군 부림면의 한 창고에서 불이 나 66㎡ 규모 창고 1동이 전소되며 1900여만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "창고 1동(66㎡) 전소, 소방서 추산 1천900여만 원 재산피해",
+      "summary": "경남 의령군 부림면의 한 창고에서 불이 나 66㎡ 규모 창고 1동이 전소되고 1천900여만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910767",
       "newsSource": "뉴시스",
       "newsTitle": "의령 창고서 불 1동 전소…인명피해 없어",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newspim.com/news/view/20261216000417",
+          "source": "뉴스핌",
+          "title": "의령 부림면 창고서 화재…인명피해 없어 - 뉴스핌"
+        }
+      ]
     },
     {
-      "id": "fire-2026-12-16-buyeo",
-      "sourceIdx": 10,
+      "id": "fire_20261216_002",
+      "sourceIdx": 7,
       "title": "부여군 규암면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 규암면",
@@ -749,11 +642,31 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 1동 전소",
-      "summary": "충남 부여군 규암면의 단독주택에서 불이 나 주택 1동이 모두 타고 80대 여성 1명이 숨진 채 발견되었습니다.",
+      "propertyDamageText": "주택 1동 전소",
+      "summary": "충남 부여군 규암면 금암리의 단독주택에서 불이 나 주택 1동이 전소되고 80대 여성 1명이 숨진 채 발견되었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910586",
       "newsSource": "뉴시스",
       "newsTitle": "부여 단독주택 화재…80대 여성 숨진 채 발견",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261216_004",
+      "sourceIdx": 6,
+      "title": "화성시 정남면 도로 화물차 화재",
+      "sido": "경기도",
+      "sigungu": "화성시 정남면",
+      "ignitionTime": "2026-12-16T01:06:00+09:00",
+      "ignitionDate": "2026-12-16",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "전기 화물차 소실",
+      "summary": "경기 화성시 정남면 도로 교차로에서 1t 화물차 간 충돌 사고 여파로 전기 화물차에 불이 나 1명이 숨지고 1명이 다쳤다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910715",
+      "newsSource": "뉴시스",
+      "newsTitle": "화성 교차로서 한밤 화물차끼리 쾅, 1명 사망·1명 부상",
       "timeVerified": true,
       "relatedNews": []
     }
