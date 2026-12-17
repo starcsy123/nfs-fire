@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 19:34",
+  "updatedAt": "2026-12-17 20:28",
   "incidents": [
     {
       "id": "fire-20261214-008",
@@ -334,10 +334,10 @@
       ]
     },
     {
-      "id": "fire_20261215_001",
-      "sourceIdx": 33,
-      "title": "무주군 아파트 화재",
-      "sido": "전라북도",
+      "id": "fire-20261215-01",
+      "sourceIdx": 39,
+      "title": "무주군 무주읍 아파트 화재",
+      "sido": "전북특별자치도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
       "ignitionDate": "2026-12-15",
@@ -345,8 +345,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "집안 내부 및 가재도구 소실",
-      "summary": "무주군 무주읍의 한 아파트 9층에서 화재가 발생해 41명이 대피함.",
+      "propertyDamageText": "세대 내부 및 가재도구 소실 등 소방서 추산 800여만 원 피해",
+      "summary": "전북 무주군 무주읍 10층 아파트 9층 세대에서 불이 나 집안 내부와 가재도구가 타고 주민 41명이 대피했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
@@ -621,9 +621,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_eumseong",
+      "id": "fire-20261217-02",
       "sourceIdx": 13,
-      "title": "음성군 아파트 화재",
+      "title": "음성군 대소면 아파트 화재",
       "sido": "충청북도",
       "sigungu": "음성군 대소면",
       "ignitionTime": "2026-12-17T15:50:00+09:00",
@@ -632,8 +632,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
-      "summary": "아파트 11층에서 화재가 발생하여 주민 10여 명이 대피함.",
+      "propertyDamageText": "해당 세대(27㎡) 내부 및 가재도구 전소",
+      "summary": "충북 음성군 대소면의 15층 아파트 11층에서 불이 나 세대 내부와 가재도구가 타고 주민 10여 명이 대피했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
