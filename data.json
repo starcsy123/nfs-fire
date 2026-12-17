@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 16:49",
+  "updatedAt": "2026-12-17 17:41",
   "incidents": [
     {
       "id": "fire-2026-12-15-seosan",
@@ -365,9 +365,9 @@
       ]
     },
     {
-      "id": "2026-12-15-muju-apartment",
-      "sourceIdx": 14,
-      "title": "전라북도 무주군 무주읍 아파트 화재",
+      "id": "fire_20261215_001",
+      "sourceIdx": 33,
+      "title": "무주군 아파트 화재",
       "sido": "전라북도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
@@ -377,7 +377,7 @@
       "injuries": 0,
       "propertyDamageManwon": 800,
       "propertyDamageText": "집안 내부 및 가재도구 소실",
-      "summary": "아파트 9층에서 화재가 발생해 주민 41명이 대피함.",
+      "summary": "무주군 무주읍의 한 아파트 9층에서 화재가 발생해 41명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
@@ -650,6 +650,52 @@
       "newsTitle": "부산 상가·LPG차량서 불…인명피해 없어",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire_20261217_001",
+      "sourceIdx": 6,
+      "title": "음성군 아파트 화재",
+      "sido": "충청북도",
+      "sigungu": "음성군 대소면",
+      "ignitionTime": "2026-12-17T15:50:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "가구(27㎡) 및 가재도구 소실",
+      "summary": "음성군 대소면의 한 아파트 11층에서 화재가 발생해 주민 10여 명이 대피하고 30여 분 만에 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
+      "newsSource": "뉴시스",
+      "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261217_002",
+      "sourceIdx": 8,
+      "title": "구미시 구미시립도서관 옥상 화재",
+      "sido": "경상북도",
+      "sigungu": "구미시 형곡동",
+      "ignitionTime": "2026-12-17T15:17:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "냉각탑 소실",
+      "summary": "구미시립도서관 옥상에서 냉각탑 철거 작업 중 화재가 발생해 30여 분 만에 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913768",
+      "newsSource": "뉴시스",
+      "newsTitle": "구미시립도서관 옥상서 불…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.kbmaeil.com/article/20261217500743",
+          "source": "경북매일",
+          "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
+        }
+      ]
     }
   ]
 }
