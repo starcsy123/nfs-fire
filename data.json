@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 11:37",
+  "updatedAt": "2026-12-17 12:30",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -468,8 +468,8 @@
       ]
     },
     {
-      "id": "fire_20261215_muju_apt",
-      "sourceIdx": 31,
+      "id": "muju_apartment_fire_20261215",
+      "sourceIdx": 14,
       "title": "무주군 무주읍 아파트 화재",
       "sido": "전북특별자치도",
       "sigungu": "무주군 무주읍",
@@ -480,7 +480,7 @@
       "injuries": 0,
       "propertyDamageManwon": 800,
       "propertyDamageText": "집안 내부 및 가재도구 소실 (소방서 추산 800여만 원)",
-      "summary": "전북 무주군 무주읍 10층짜리 아파트 9층에서 불이 나 주민 41명이 대피하고 집 내부와 가재도구가 탔습니다.",
+      "summary": "무주군 무주읍의 한 10층짜리 아파트 9층에서 불이 나 주민 41명이 대피하고 30여 분 만에 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
