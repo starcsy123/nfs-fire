@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-18 03:29",
+  "updatedAt": "2026-12-18 04:35",
   "incidents": [
-    {
-      "id": "fire-20261215-001",
-      "sourceIdx": 0,
-      "title": "보령시 양계장 화재",
-      "sido": "충청남도",
-      "sigungu": "보령시 남포면",
-      "ignitionTime": "2026-12-15T03:49:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "양계장 5개 동 소실 및 병아리 약 9만 마리 폐사",
-      "summary": "충남 보령시 남포면의 한 양계장에서 불이 나 건물 5개 동이 타고 병아리 9만여 마리가 폐사했다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261215020900063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "보령 양계장서 화재…병아리 9만마리 폐사",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261215/135200728/1",
-          "source": "동아일보",
-          "title": "보령 계사서 불…병아리 9만 마리 폐사"
-        }
-      ]
-    },
     {
       "id": "fire-20261215-003",
       "sourceIdx": 4,
@@ -252,9 +226,9 @@
       "relatedNews": []
     },
     {
-      "id": "seodaemun_villa_fire_20261216",
-      "sourceIdx": 0,
-      "title": "서울특별시 서대문구 남가좌동 빌라 화재",
+      "id": "fire_20261216_seodaemun",
+      "sourceIdx": 61,
+      "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
       "ignitionTime": "2026-12-16T03:00:00+09:00",
@@ -264,21 +238,21 @@
       "injuries": 7,
       "propertyDamageManwon": 3000,
       "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서울 서대문구 남가좌동의 한 빌라 2층에서 담뱃불 부주의로 추정되는 화재가 발생해 주민 7명이 중경상을 입었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261217051552004",
+      "summary": "서울특별시 서대문구 남가좌동의 한 빌라 2층에서 20대 주민의 담뱃불 부주의로 추정되는 화재가 발생해 7명이 중경상을 입고 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261216099351004",
       "newsSource": "연합뉴스",
-      "newsTitle": "7명 중경상 서대문구 빌라화재 '담뱃불' 20대 영장 청구(종합2보)",
+      "newsTitle": "'7명 부상' 서대문구 빌라 화재…중실화 혐의 20대 주민 입건(종합) - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612171921520480_005.html",
+          "source": "YTN",
+          "title": "'서대문 빌라 화재' 20대 주민 중실화 혐의 구속영장 청구 - YTN"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261217_0003913965",
           "source": "뉴시스",
           "title": "\"집에서 담배\" 서대문구 빌라 화재…20대 여성 구속영장 청구"
-        },
-        {
-          "url": "https://www.mt.co.kr/politics/2026/12/16/2026121607174593959",
-          "source": "머니투데이",
-          "title": "서울 서대문구 새벽 주택화재…한성숙 총리 \"소방력 총동원\" 긴급지시 - 머니투데이"
         }
       ]
     },
@@ -488,19 +462,19 @@
       "relatedNews": []
     },
     {
-      "id": "cheonan_vinyl_factory_fire_20261216",
-      "sourceIdx": 14,
-      "title": "천안시 서북구 직산읍 비닐 재생공장 화재",
+      "id": "cheonan_factory_fire_20261216",
+      "sourceIdx": 49,
+      "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
-      "sigungu": "천안시 서북구 직산읍",
+      "sigungu": "천안시",
       "ignitionTime": "2026-12-16T19:15:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "소방서 추산 300만 원",
-      "summary": "천안시 서북구 직산읍의 비닐 재생공장 기계실에서 전기적 요인으로 추정되는 불이 나 공장 건물과 내부 설비가 타 소방서 추산 300만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "건물 및 기계 등 소실",
+      "summary": "천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 진화되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -519,8 +493,8 @@
       ]
     },
     {
-      "id": "fire_20261217_광양",
-      "sourceIdx": 60,
+      "id": "fire_20261217_gwangyang",
+      "sourceIdx": 62,
       "title": "광양시 광양읍 주택 화재",
       "sido": "전라남도",
       "sigungu": "광양시 광양읍",
@@ -530,8 +504,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실",
-      "summary": "전남 광양시 광양읍 한 주택에서 불이 나 20대 여성 1명이 숨졌습니다.",
+      "propertyDamageText": "주택 일부 소실 및 인명피해",
+      "summary": "전라남도 광양시 광양읍의 한 주택에서 불이 나 26분 만에 진화되었으나, 거주하던 20대 여성 1명이 숨졌습니다.",
       "newsUrl": "https://www.yna.co.kr/view/MYH20261217010400038",
       "newsSource": "연합뉴스",
       "newsTitle": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스",
@@ -571,8 +545,8 @@
     },
     {
       "id": "eumseong_apartment_fire_20261217",
-      "sourceIdx": 14,
-      "title": "충청북도 음성군 대소면 아파트 화재",
+      "sourceIdx": 15,
+      "title": "음성군 아파트 화재",
       "sido": "충청북도",
       "sigungu": "음성군 대소면",
       "ignitionTime": "2026-12-17T15:50:00+09:00",
@@ -582,7 +556,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
-      "summary": "충북 음성군 대소면의 한 아파트 11층에서 화재가 발생해 주민 10여 명이 대피했으며 인명피해는 없었습니다.",
+      "summary": "음성군 대소면의 15층 아파트 11층에서 화재가 발생해 주민 10여 명이 대피하고 가재도구가 소실되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
@@ -658,10 +632,10 @@
       ]
     },
     {
-      "id": "gochang_poultry_fire_20261217",
-      "sourceIdx": 7,
-      "title": "전북 고창군 대산면 양계장 화재",
-      "sido": "전라북도",
+      "id": "gochang_chicken_farm_fire_20261217",
+      "sourceIdx": 8,
+      "title": "고창군 대산면 양계장 화재",
+      "sido": "전북특별자치도",
       "sigungu": "고창군 대산면",
       "ignitionTime": "2026-12-17T06:36:00+09:00",
       "ignitionDate": "2026-12-17",
@@ -669,8 +643,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "양계장 건물 일부(396㎡) 및 내부 환풍시설 소실",
-      "summary": "전북 고창군 대산면의 공실 양계장 건물에서 불이 나 45분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "양계장 건물 일부(396㎡) 및 환풍시설 소실",
+      "summary": "고창군 대산면의 공실 상태인 양계장에서 불이 나 건물 일부와 시설이 소실되고 1,500만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
