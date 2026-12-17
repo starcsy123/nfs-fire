@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 09:39",
+  "updatedAt": "2026-12-17 10:45",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -622,9 +622,9 @@
       ]
     },
     {
-      "id": "jangseong-dried-persimmon-dryer-fire-20261216",
-      "sourceIdx": 6,
-      "title": "장성군 곶감건조장 화재",
+      "id": "jangseong_persimmon_dryer_fire_20261216",
+      "sourceIdx": 5,
+      "title": "장성군 북하면 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -634,7 +634,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "곶감건조장 및 건조 중이던 곶감 1만개 소실",
-      "summary": "장성군 곶감건조장에서 화목보일러 과열로 추정되는 화재가 발생해 곶감 1만 개 등이 소실되었습니다.",
+      "summary": "장성군의 한 곶감건조장에서 화목보일러 사용 중 불이 나 인명피해는 없었으나 곶감 1만 개와 건조장이 모두 탔습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
@@ -673,33 +673,33 @@
       "relatedNews": []
     },
     {
-      "id": "cheonan-vinyl-factory-fire-20261216",
-      "sourceIdx": 11,
-      "title": "천안시 직산읍 비닐 재생 공장 화재",
+      "id": "cheonan_vinyl_factory_fire_20261216",
+      "sourceIdx": 14,
+      "title": "천안시 서북구 직산읍 비닐 재생공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 직산읍",
-      "ignitionTime": "2026-12-16T19:17:00+09:00",
+      "ignitionTime": "2026-12-16T19:15:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 40㎡ 및 내부 설비 소실 (소방서 추산 300만 원)",
-      "summary": "천안시 비닐 재생 공장에서 전기적 요인으로 추정되는 불이 나 인명피해 없이 1시간 10분 만에 진화되었습니다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져",
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "천안시 서북구 직산읍의 비닐 재생공장 기계실에서 전기적 요인으로 추정되는 불이 나 공장 건물과 내부 설비가 타 소방서 추산 300만 원의 재산 피해가 발생했습니다.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
-          "source": "MBC 뉴스",
-          "title": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스"
-        },
         {
           "url": "https://news.tf.co.kr/read/national/2402089.htm",
           "source": "더팩트",
           "title": "천안시 직산읍 비닐 재생공장서 화재…외국인 노동자 10명 대피 - 더팩트"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져"
         }
       ]
     },
