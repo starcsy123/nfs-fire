@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 04:35",
+  "updatedAt": "2026-12-18 05:29",
   "incidents": [
     {
       "id": "fire-20261215-003",
@@ -226,8 +226,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_seodaemun",
-      "sourceIdx": 61,
+      "id": "seodaemun_villas_fire_20261216",
+      "sourceIdx": 0,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -237,22 +237,22 @@
       "deaths": 0,
       "injuries": 7,
       "propertyDamageManwon": 3000,
-      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서울특별시 서대문구 남가좌동의 한 빌라 2층에서 20대 주민의 담뱃불 부주의로 추정되는 화재가 발생해 7명이 중경상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261216099351004",
+      "propertyDamageText": "2층 한 세대 전소 및 건물 약 300㎡ 그을림",
+      "summary": "서대문구 남가좌동 빌라 2층에서 담뱃불 부주의로 추정되는 화재가 발생해 주민 7명이 중경상을 입음.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261217051552004",
       "newsSource": "연합뉴스",
-      "newsTitle": "'7명 부상' 서대문구 빌라 화재…중실화 혐의 20대 주민 입건(종합) - 연합뉴스",
+      "newsTitle": "7명 중경상 서대문구 빌라화재 '담뱃불' 20대 영장 청구(종합2보)",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612171921520480_005.html",
-          "source": "YTN",
-          "title": "'서대문 빌라 화재' 20대 주민 중실화 혐의 구속영장 청구 - YTN"
-        },
         {
           "url": "https://www.newsis.com/view/NISX20261217_0003913965",
           "source": "뉴시스",
           "title": "\"집에서 담배\" 서대문구 빌라 화재…20대 여성 구속영장 청구"
+        },
+        {
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001313_36918.html",
+          "source": "MBC 뉴스",
+          "title": "경찰, '7명 부상' 서대문구 빌라 화재 20대 구속영장 신청‥\"담배 피우다 불\" - MBC 뉴스"
         }
       ]
     },
@@ -462,8 +462,8 @@
       "relatedNews": []
     },
     {
-      "id": "cheonan_factory_fire_20261216",
-      "sourceIdx": 49,
+      "id": "cheonan_vinyl_factory_fire_20261216",
+      "sourceIdx": 48,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
@@ -474,7 +474,7 @@
       "injuries": 0,
       "propertyDamageManwon": 300,
       "propertyDamageText": "건물 및 기계 등 소실",
-      "summary": "천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 진화되었습니다.",
+      "summary": "천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 화재가 발생해 1시간 만에 꺼짐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -546,7 +546,7 @@
     {
       "id": "eumseong_apartment_fire_20261217",
       "sourceIdx": 15,
-      "title": "음성군 아파트 화재",
+      "title": "음성군 대소면 아파트 화재",
       "sido": "충청북도",
       "sigungu": "음성군 대소면",
       "ignitionTime": "2026-12-17T15:50:00+09:00",
@@ -554,9 +554,9 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
-      "summary": "음성군 대소면의 15층 아파트 11층에서 화재가 발생해 주민 10여 명이 대피하고 가재도구가 소실되었습니다.",
+      "propertyDamageManwon": 500,
+      "propertyDamageText": "가구 일부(27㎡) 및 가재도구 소실",
+      "summary": "음성군 대소면의 15층 아파트 11층에서 화재가 발생해 주민 10여 명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
@@ -633,7 +633,7 @@
     },
     {
       "id": "gochang_chicken_farm_fire_20261217",
-      "sourceIdx": 8,
+      "sourceIdx": 9,
       "title": "고창군 대산면 양계장 화재",
       "sido": "전북특별자치도",
       "sigungu": "고창군 대산면",
@@ -643,8 +643,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "양계장 건물 일부(396㎡) 및 환풍시설 소실",
-      "summary": "고창군 대산면의 공실 상태인 양계장에서 불이 나 건물 일부와 시설이 소실되고 1,500만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "양계장 건물 일부(396㎡) 및 내부 환풍시설 소실",
+      "summary": "공실 상태의 양계장에서 불이 나 45분여 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
