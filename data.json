@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 13:36",
+  "updatedAt": "2026-12-17 14:35",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -29,32 +29,6 @@
           "url": "https://www.newsis.com/view/NISX20261214_0003908454",
           "source": "뉴시스",
           "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어 - 뉴시스"
-        }
-      ]
-    },
-    {
-      "id": "idx_7",
-      "sourceIdx": 7,
-      "title": "인천 영종구 대한항공 엔진정비센터 공사현장 화재",
-      "sido": "인천광역시",
-      "sigungu": "영종구",
-      "ignitionTime": "2026-12-14T13:40:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "대한항공 엔진정비센터 공사현장 옥상 방수 공사 중 화재 발생.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892453&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "대한항공 엔진정비센터 공사현장 화재…\"인명피해 없어\"",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tS01lRWEwbzZwdS1LajhvbTNyTW9uRGh1MTdNODAzQ2hHZGQ5SERfZTZzYVNTS2p2enoxRS1vQ1NQRjNBelBudlhOS3ZvLXNoOHRqNUFqV0dUODE5RzlUQWxUTTIxZDZUZ0xyNHE1Q3k?oc=5",
-          "source": "인천투데이",
-          "title": "인천 영종구 대한항공 엔진정비센터 공사현장 화재··· 23분만 완진 - 인천투데이"
         }
       ]
     },
@@ -196,26 +170,6 @@
           "title": "평택 자동차공업소 화재, 1시간 만 초진…인명피해 없어(종합)"
         }
       ]
-    },
-    {
-      "id": "fire-20261214-004",
-      "sourceIdx": 5,
-      "title": "김포시 식당 대게 찜기 폭발 사고",
-      "sido": "경기도",
-      "sigungu": "김포시 풍무동",
-      "ignitionTime": "2026-12-14T14:33:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "식당 관계자 2도 화상 피해",
-      "summary": "경기 김포시 풍무동의 한 식당에서 대게 찜기가 폭발해 60대 관계자가 다리와 복부 등에 2도 화상을 입고 병원으로 옮겨졌다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909074",
-      "newsSource": "뉴시스",
-      "newsTitle": "김포 식당서 대게 찜기 폭발…60대 2도 화상",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261214_busan_coffee",
@@ -468,10 +422,10 @@
       ]
     },
     {
-      "id": "fire_20261215_001",
-      "sourceIdx": 16,
-      "title": "무주군 아파트 화재",
-      "sido": "전북특별자치도",
+      "id": "2026-12-15-muju-apartment",
+      "sourceIdx": 14,
+      "title": "전라북도 무주군 무주읍 아파트 화재",
+      "sido": "전라북도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
       "ignitionDate": "2026-12-15",
@@ -480,7 +434,7 @@
       "injuries": 0,
       "propertyDamageManwon": 800,
       "propertyDamageText": "집안 내부 및 가재도구 소실",
-      "summary": "전북 무주군 무주읍 10층 아파트 9층에서 불이 나 주민 41명이 대피하고 소방서 추산 800여만 원의 재산 피해가 났다.",
+      "summary": "아파트 9층에서 화재가 발생해 주민 41명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
@@ -704,11 +658,11 @@
       ]
     },
     {
-      "id": "fire_20261217_001",
-      "sourceIdx": 36,
-      "title": "광양시 광양읍 단독주택 화재",
+      "id": "2026-12-17-gwangyang-house",
+      "sourceIdx": 11,
+      "title": "전라남도 광양시 광양읍 주택 화재",
       "sido": "전라남도",
-      "sigungu": "광양시 광양읍 세풍리",
+      "sigungu": "광양시 광양읍",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
@@ -717,20 +671,20 @@
       "propertyDamageManwon": 0,
       "propertyDamageText": "방 1개 소실",
       "summary": "단독주택에서 전기장판 발화로 추정되는 화재가 발생해 20대 여성 1명이 사망함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261217011200054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정 - 연합뉴스",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261217133545twU",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.newspim.com/news/view/20261217000312",
-          "source": "뉴스핌",
-          "title": "전남광주 광양 한 주택서 화재…1명 사망 - 뉴스핌"
-        },
         {
           "url": "https://www.kyeonggi.com/article/20261217580015",
           "source": "경기일보",
           "title": "새벽 전기장판 불 추정…광양 주택 화재로 20대 여성 숨져 - 경기일보"
+        },
+        {
+          "url": "https://www.wikitree.co.kr/articles/1183928",
+          "source": "위키트리",
+          "title": "오늘 새벽 단독주택 화재로 20대 여성 참변…전기장판서 발화 추정 - 위키트리"
         }
       ]
     },
