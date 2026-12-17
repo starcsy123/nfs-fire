@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 18:38",
+  "updatedAt": "2026-12-17 19:34",
   "incidents": [
     {
       "id": "fire-20261214-008",
@@ -570,9 +570,9 @@
       ]
     },
     {
-      "id": "gwangyang_house_fire_20261217",
-      "sourceIdx": 41,
-      "title": "광양시 광양읍 주택 화재",
+      "id": "fire_20261217_gwangyang",
+      "sourceIdx": 55,
+      "title": "광양시 주택 화재",
       "sido": "전라남도",
       "sigungu": "광양시 광양읍",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
@@ -582,16 +582,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 내부 소실",
-      "summary": "전남 광양시 광양읍의 한 주택에서 전기장판 발화로 추정되는 화재가 발생해 20대 여성 1명이 숨졌습니다.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261217133545twU",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스TV",
+      "summary": "주택에서 화재가 발생하여 20대 여성 1명이 사망함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261217011200054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261217011200054",
-          "source": "연합뉴스",
-          "title": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정 - 연합뉴스"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217133545twU",
+          "source": "연합뉴스TV",
+          "title": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스TV"
         },
         {
           "url": "https://www.kyeonggi.com/article/20261217580015",
@@ -621,9 +621,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-03",
-      "sourceIdx": 12,
-      "title": "음성군 대소면 아파트 화재",
+      "id": "fire_20261217_eumseong",
+      "sourceIdx": 13,
+      "title": "음성군 아파트 화재",
       "sido": "충청북도",
       "sigungu": "음성군 대소면",
       "ignitionTime": "2026-12-17T15:50:00+09:00",
@@ -632,8 +632,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "해당 가구 27㎡ 및 가재도구 소실",
-      "summary": "음성군 대소면의 15층짜리 아파트 11층에서 화재가 발생해 가재도구 등을 태우고 30여 분 만에 꺼졌으며 주민 10여 명이 대피했습니다.",
+      "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
+      "summary": "아파트 11층에서 화재가 발생하여 주민 10여 명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
@@ -674,6 +674,37 @@
           "url": "https://www.kbmaeil.com/article/20261217500743",
           "source": "경북매일",
           "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261217_pyeongtaek",
+      "sourceIdx": 7,
+      "title": "평택시 청북읍 위험물 보관 창고 화재",
+      "sido": "경기도",
+      "sigungu": "평택시 청북읍 어연리",
+      "ignitionTime": "2026-12-17T17:30:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "선반 붕괴 및 위험물 유출 우려",
+      "summary": "위험물 보관 창고 내 20m 높이 선반이 붕괴하며 작업자 2명이 고립되고 1명이 부상을 입음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913986",
+      "newsSource": "뉴시스",
+      "newsTitle": "위험물 보관 창고서 선반 붕괴…2명 고립·1명 부상(종합 2보)",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261217_0003913826",
+          "source": "뉴시스",
+          "title": "평택 위험물 보관 창고서 선반 붕괴…2명 고립 추정(종합)"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261217/135219920/1",
+          "source": "동아일보",
+          "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
         }
       ]
     }
