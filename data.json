@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 23:39",
+  "updatedAt": "2026-12-18 00:31",
   "incidents": [
     {
       "id": "fire-20261215-001",
@@ -570,7 +570,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_eumseong",
+      "id": "eumseong_apartment_fire",
       "sourceIdx": 14,
       "title": "음성군 대소면 아파트 화재",
       "sido": "충청북도",
@@ -581,7 +581,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
+      "propertyDamageText": "해당 가구 27㎡ 및 가재도구 소실",
       "summary": "아파트 11층에서 화재가 발생해 주민 10여 명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
@@ -627,38 +627,38 @@
       ]
     },
     {
-      "id": "pyeongtaek-warehouse-accident",
+      "id": "pyeongtaek_warehouse_collapse",
       "sourceIdx": 8,
-      "title": "평택시 청북읍 위험물 보관창고 사고",
+      "title": "평택시 청북읍 위험물 보관창고 선반 붕괴",
       "sido": "경기도",
       "sigungu": "평택시 청북읍 어연리",
       "ignitionTime": "2026-12-17T17:30:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 1,
+      "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "20m 높이 대형 선반 붕괴 및 위험물 일부 유출",
-      "summary": "평택시 청북읍 위험물 보관 창고에서 20m 높이의 대형 선반이 무너져 작업자 2명이 고립되고 1명이 경상을 입어 구조 및 방제 작업이 진행됨.",
+      "propertyDamageText": "대형 선반 붕괴 및 위험물 일부 누출",
+      "summary": "위험물 보관 창고에서 20m 높이 선반이 무너져 작업자 2명이 고립되고 1명이 부상당함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913986",
       "newsSource": "뉴시스",
       "newsTitle": "위험물 보관 창고서 선반 붕괴…2명 고립·1명 부상(종합 2보)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.khan.co.kr/article/202612172050005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "평택 위험물 창고서 20m 선반 붕괴…지게차 운전자 등 노동자 2명 고립"
-        },
-        {
           "url": "https://www.donga.com/news/Society/article/all/20261217/135219920/1",
           "source": "동아일보",
           "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202612172050005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "평택 위험물 창고서 20m 선반 붕괴…지게차 운전자 등 노동자 2명 고립"
         }
       ]
     },
     {
-      "id": "fire_20261217_gochang",
+      "id": "gochang_poultry_farm_fire",
       "sourceIdx": 7,
       "title": "고창군 대산면 양계장 화재",
       "sido": "전라북도",
@@ -669,8 +669,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "건물 일부(396㎡) 및 내부 환풍시설 소실",
-      "summary": "공실 상태인 양계장에서 화재가 발생해 건물 일부와 시설이 소실됨.",
+      "propertyDamageText": "건물 396㎡ 및 내부 환풍시설 소실",
+      "summary": "공실 상태인 양계장에서 화재가 발생해 건물 일부가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
