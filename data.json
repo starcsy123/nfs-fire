@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-17 15:41",
+  "updatedAt": "2026-12-17 16:49",
   "incidents": [
-    {
-      "id": "fire_20261214_ulsan_ulju",
-      "sourceIdx": 36,
-      "title": "울산 울주군 고려아연 온산제련소 화재",
-      "sido": "울산광역시",
-      "sigungu": "울주군 온산읍",
-      "ignitionTime": "2026-12-14T16:26:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 전기실 소실",
-      "summary": "울산 울주군 고려아연 온산제련소 1공장 전기실에서 불이 났으나 직원들이 대피하여 인명피해 없이 47분 만에 완진되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261214148151057",
-      "newsSource": "연합뉴스",
-      "newsTitle": "울산 고려아연 화재 47분 만에 완진…인명피해 없어(종합) - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.khan.co.kr/article/202612141711001",
-          "source": "경향신문",
-          "title": "울산 고려아연 온산제련소에서 화재···초진 완료, 인명피해 없어 - 경향신문"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261214_0003908454",
-          "source": "뉴시스",
-          "title": "울산 온산공단 비철금속 업체 화재…인명피해 없어 - 뉴시스"
-        }
-      ]
-    },
     {
       "id": "fire-2026-12-15-seosan",
       "sourceIdx": 30,
@@ -365,8 +334,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261216-01",
-      "sourceIdx": 1,
+      "id": "seodaemun_villa_fire_20261216",
+      "sourceIdx": 4,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -376,22 +345,22 @@
       "deaths": 0,
       "injuries": 7,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서대문구 남가좌동의 4층 빌라 2층에서 발생한 화재로 20대 남녀 7명이 중경상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261216145900704",
-      "newsSource": "연합뉴스",
-      "newsTitle": "[영상] 20대 주민 담배 피우다 실화?…서대문구 빌라 화재로 7명 부상",
+      "propertyDamageText": "2층 한 세대 전소 및 건물 약 300㎡ 그을림",
+      "summary": "서울 서대문구 남가좌동 4층 빌라 2층에서 담뱃불 부주의로 인한 화재가 발생해 주민 7명이 중경상을 입고 대피했습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913450",
+      "newsSource": "뉴시스",
+      "newsTitle": "경찰, '서대문구 빌라 화재' 20대 구속영장 신청…중과실치상 혐의(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261216_0003911891",
-          "source": "뉴시스",
-          "title": "경찰, '7명 부상' 서대문구 빌라 화재 20대 긴급체포…\"담배 피우다\"(종합2보)"
+          "url": "https://www.yna.co.kr/view/AKR20261217051551004",
+          "source": "연합뉴스",
+          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)"
         },
         {
-          "url": "https://www.fpn119.co.kr/260957",
-          "source": "FPN-소방방재신문",
-          "title": "서울 서대문구 대학가 빌라 화재… 7명 부상, 담뱃불 실화 추정 - FPN-소방방재신문"
+          "url": "https://www.khan.co.kr/article/202612170949001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "담배 피우다 빌라 태운 20대 여성, 중실화혐의 구속영장 신청 예정"
         }
       ]
     },
@@ -632,9 +601,9 @@
       ]
     },
     {
-      "id": "2026-12-17-gwangyang-house",
-      "sourceIdx": 11,
-      "title": "전라남도 광양시 광양읍 주택 화재",
+      "id": "gwangyang_house_fire_20261217",
+      "sourceIdx": 41,
+      "title": "광양시 광양읍 주택 화재",
       "sido": "전라남도",
       "sigungu": "광양시 광양읍",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
@@ -643,22 +612,22 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "방 1개 소실",
-      "summary": "단독주택에서 전기장판 발화로 추정되는 화재가 발생해 20대 여성 1명이 사망함.",
+      "propertyDamageText": "주택 내부 소실",
+      "summary": "전남 광양시 광양읍의 한 주택에서 전기장판 발화로 추정되는 화재가 발생해 20대 여성 1명이 숨졌습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261217133545twU",
       "newsSource": "연합뉴스TV",
       "newsTitle": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.yna.co.kr/view/AKR20261217011200054",
+          "source": "연합뉴스",
+          "title": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정 - 연합뉴스"
+        },
+        {
           "url": "https://www.kyeonggi.com/article/20261217580015",
           "source": "경기일보",
           "title": "새벽 전기장판 불 추정…광양 주택 화재로 20대 여성 숨져 - 경기일보"
-        },
-        {
-          "url": "https://www.wikitree.co.kr/articles/1183928",
-          "source": "위키트리",
-          "title": "오늘 새벽 단독주택 화재로 20대 여성 참변…전기장판서 발화 추정 - 위키트리"
         }
       ]
     },
