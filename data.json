@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 05:29",
+  "updatedAt": "2026-12-18 06:28",
   "incidents": [
     {
       "id": "fire-20261215-003",
@@ -462,8 +462,8 @@
       "relatedNews": []
     },
     {
-      "id": "cheonan_vinyl_factory_fire_20261216",
-      "sourceIdx": 48,
+      "id": "cheonan-factory-fire-20261216",
+      "sourceIdx": 28,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
@@ -473,8 +473,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 기계 등 소실",
-      "summary": "천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 화재가 발생해 1시간 만에 꺼짐.",
+      "propertyDamageText": "건물 및 기계 등 소실 (소방서 추산 300만 원)",
+      "summary": "충남 천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 꺼졌습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -493,9 +493,9 @@
       ]
     },
     {
-      "id": "fire_20261217_gwangyang",
-      "sourceIdx": 62,
-      "title": "광양시 광양읍 주택 화재",
+      "id": "gwangyang-house-fire-20261217",
+      "sourceIdx": 39,
+      "title": "광양시 주택 화재",
       "sido": "전라남도",
       "sigungu": "광양시 광양읍",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
@@ -504,8 +504,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실 및 인명피해",
-      "summary": "전라남도 광양시 광양읍의 한 주택에서 불이 나 26분 만에 진화되었으나, 거주하던 20대 여성 1명이 숨졌습니다.",
+      "propertyDamageText": "주택 내부 소실",
+      "summary": "전남 광양시 광양읍의 한 주택에서 불이 나 26분 만에 꺼졌으나 거주하던 20대 여성 1명이 숨졌습니다.",
       "newsUrl": "https://www.yna.co.kr/view/MYH20261217010400038",
       "newsSource": "연합뉴스",
       "newsTitle": "전남 광양서 주택 화재…20대 여성 숨져 - 연합뉴스",
@@ -632,8 +632,8 @@
       ]
     },
     {
-      "id": "gochang_chicken_farm_fire_20261217",
-      "sourceIdx": 9,
+      "id": "gochang-poultry-fire-20261217",
+      "sourceIdx": 8,
       "title": "고창군 대산면 양계장 화재",
       "sido": "전북특별자치도",
       "sigungu": "고창군 대산면",
@@ -644,7 +644,7 @@
       "injuries": 0,
       "propertyDamageManwon": 1500,
       "propertyDamageText": "양계장 건물 일부(396㎡) 및 내부 환풍시설 소실",
-      "summary": "공실 상태의 양계장에서 불이 나 45분여 만에 진화되었으며 인명피해는 없음.",
+      "summary": "전북 고창군 대산면의 비어 있던 양계장에서 불이 나 45분 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
