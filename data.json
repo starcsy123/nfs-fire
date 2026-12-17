@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 14:35",
+  "updatedAt": "2026-12-17 15:41",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -168,32 +168,6 @@
           "url": "https://www.newsis.com/view/NISX20261215_0003909273",
           "source": "뉴시스",
           "title": "평택 자동차공업소 화재, 1시간 만 초진…인명피해 없어(종합)"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261214_busan_coffee",
-      "sourceIdx": 44,
-      "title": "부산 사상구 감전동 커피공장 화재",
-      "sido": "부산광역시",
-      "sigungu": "사상구 감전동",
-      "ignitionTime": "2026-12-14T15:32:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 302,
-      "propertyDamageText": "소방 추산 약 302만 원",
-      "summary": "부산 사상구 감전동 커피 원두 가공공장에서 불티가 배기통으로 넘어 들어가며 불이 나 직원 9명이 대피하고 약 302만 원의 재산 피해가 났다.",
-      "newsUrl": "https://www.munhwa.com/article/11638843",
-      "newsSource": "문화일보",
-      "newsTitle": "커피 원두 볶다가 불티가 배기통으로…부산 커피공장 화재, 9명 대피…“찌꺼기가 말썽?” - 문화일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261215_0003909009",
-          "source": "뉴시스",
-          "title": "부산 사상구 커피 원두 공장서 불…9명 대피"
         }
       ]
     },
