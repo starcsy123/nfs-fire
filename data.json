@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-17 22:49",
+  "updatedAt": "2026-12-17 23:39",
   "incidents": [
-    {
-      "id": "fire_20261214_sokcho_hotel",
-      "sourceIdx": 33,
-      "title": "속초시 중앙동 숙박시설 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "속초시 중앙동",
-      "ignitionTime": "2026-12-14T23:33:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 1600,
-      "propertyDamageText": "옥상 배전반 및 벽체 10㎡ 소실 (소방서 추산 1,600여만 원)",
-      "summary": "강원 속초시 중앙동 숙박시설 옥상 배전반에서 전기적 요인의 불이 나 이용객 36명이 대피하고 1명이 대피 중 머리 부상을 입었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261215012200062",
-      "newsSource": "연합뉴스",
-      "newsTitle": "속초 숙박시설 화재 30여분 만에 진화…36명 대피·1명 부상 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.munhwa.com/article/11638739",
-          "source": "문화일보",
-          "title": "속초 숙박업소 화재로 30여명 대피, 1명 부상…한밤중 건물 찜질방 등 이용객들 깜짝 - 문화일보"
-        },
-        {
-          "url": "https://www.fpn119.co.kr/260889",
-          "source": "FPN-소방방재신문",
-          "title": "강원 속초시 숙박시설 옥상 화재… 1명 부상 - FPN-소방방재신문"
-        }
-      ]
-    },
     {
       "id": "fire-20261215-001",
       "sourceIdx": 0,
@@ -601,7 +570,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_1550_eumseong",
+      "id": "fire_20261217_eumseong",
       "sourceIdx": 14,
       "title": "음성군 대소면 아파트 화재",
       "sido": "충청북도",
@@ -613,7 +582,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "해당 가구(27㎡) 및 가재도구 소실",
-      "summary": "음성군 대소면의 15층 아파트 11층에서 불이 나 가구 일부를 태우고 30여 분 만에 꺼졌으며 주민 10여 명이 대피했습니다.",
+      "summary": "아파트 11층에서 화재가 발생해 주민 10여 명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
@@ -689,10 +658,10 @@
       ]
     },
     {
-      "id": "fire_20261217_0636_gochang",
+      "id": "fire_20261217_gochang",
       "sourceIdx": 7,
       "title": "고창군 대산면 양계장 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "고창군 대산면",
       "ignitionTime": "2026-12-17T06:36:00+09:00",
       "ignitionDate": "2026-12-17",
@@ -700,8 +669,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "양계장 건물 일부(396㎡) 및 내부 환풍시설 소실",
-      "summary": "고창군 대산면의 공실 상태인 양계장 건물에서 불이 나 45분여 만에 진화되었으며 인명피해는 없습니다.",
+      "propertyDamageText": "건물 일부(396㎡) 및 내부 환풍시설 소실",
+      "summary": "공실 상태인 양계장에서 화재가 발생해 건물 일부와 시설이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
