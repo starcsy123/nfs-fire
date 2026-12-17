@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 10:45",
+  "updatedAt": "2026-12-17 11:37",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -704,11 +704,11 @@
       ]
     },
     {
-      "id": "gwangyang-housing-fire-20261217",
-      "sourceIdx": 0,
+      "id": "fire_20261217_001",
+      "sourceIdx": 36,
       "title": "광양시 광양읍 단독주택 화재",
       "sido": "전라남도",
-      "sigungu": "광양시 광양읍",
+      "sigungu": "광양시 광양읍 세풍리",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
@@ -716,21 +716,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "방 1개 소실",
-      "summary": "광양시 단독주택에서 전기장판 요인으로 추정되는 화재가 발생해 20대 여성 1명이 숨졌습니다.",
+      "summary": "단독주택에서 전기장판 발화로 추정되는 화재가 발생해 20대 여성 1명이 사망함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261217011200054",
       "newsSource": "연합뉴스",
-      "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정",
+      "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261217_0003912419",
-          "source": "뉴시스",
-          "title": "광양 주택화재로 20대女 숨져…전기장판 발화 추정(종합)"
+          "url": "https://www.newspim.com/news/view/20261217000312",
+          "source": "뉴스핌",
+          "title": "전남광주 광양 한 주택서 화재…1명 사망 - 뉴스핌"
         },
         {
-          "url": "https://www.pressian.com/pages/articles/2026121708482429463",
-          "source": "프레시안",
-          "title": "광양서 주택 화재로 20대 여성 숨져…전기 장판 발화 추정 - 프레시안"
+          "url": "https://www.kyeonggi.com/article/20261217580015",
+          "source": "경기일보",
+          "title": "새벽 전기장판 불 추정…광양 주택 화재로 20대 여성 숨져 - 경기일보"
         }
       ]
     },
