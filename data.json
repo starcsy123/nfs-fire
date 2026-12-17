@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-17 08:24",
+  "updatedAt": "2026-12-17 09:39",
   "incidents": [
-    {
-      "id": "fire_20261214_uijeongbu_01",
-      "sourceIdx": 0,
-      "title": "의왕시 대안학교 교실 화재",
-      "sido": "경기도",
-      "sigungu": "의왕시 청계동",
-      "ignitionTime": "2026-12-14T08:45:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 7,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "교실 내 책상 일부 소실",
-      "summary": "대안학교 4층 교실에서 촛불 사용 부주의로 추정되는 불이 나 교사와 학생 등 7명이 연기를 흡입해 치료를 받음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261214085700061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "의왕 대안학교 4층 교실서 불…자체 진화 후 정상 수업",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261214_0003907727",
-          "source": "뉴시스",
-          "title": "의왕 대안학교 교실에서 불…교사·학생 7명 연기 흡입"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891919&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "의왕 대안학교 4층 교실서 불…한때 300여 명 대피"
-        }
-      ]
-    },
     {
       "id": "fire_20261214_ulsan_ulju",
       "sourceIdx": 36,
@@ -653,9 +622,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-16-장성군-곶감건조장",
-      "sourceIdx": 4,
-      "title": "장성군 북하면 곶감건조장 화재",
+      "id": "jangseong-dried-persimmon-dryer-fire-20261216",
+      "sourceIdx": 6,
+      "title": "장성군 곶감건조장 화재",
       "sido": "전라남도",
       "sigungu": "장성군 북하면",
       "ignitionTime": "2026-12-16T18:04:00+09:00",
@@ -664,8 +633,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "곶감건조장 및 곶감 1만 개 소실",
-      "summary": "장성군 북하면의 곶감건조장에서 화목보일러 과열로 추정되는 불이 나 곶감 1만 개가 소실됨.",
+      "propertyDamageText": "곶감건조장 및 건조 중이던 곶감 1만개 소실",
+      "summary": "장성군 곶감건조장에서 화목보일러 과열로 추정되는 화재가 발생해 곶감 1만 개 등이 소실되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003912225",
       "newsSource": "뉴시스",
       "newsTitle": "장성 곶감건조장서 불…곶감 1만개 불타",
@@ -704,9 +673,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-16-천안시-비닐재생공장",
-      "sourceIdx": 7,
-      "title": "천안시 서북구 비닐 재생공장 화재",
+      "id": "cheonan-vinyl-factory-fire-20261216",
+      "sourceIdx": 11,
+      "title": "천안시 직산읍 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 직산읍",
       "ignitionTime": "2026-12-16T19:17:00+09:00",
@@ -715,8 +684,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "소방서 추산 300만 원",
-      "summary": "천안시 서북구 직산읍의 비닐 재생공장에서 전기적 요인으로 추정되는 화재가 발생해 1시간 10분 만에 진화됨.",
+      "propertyDamageText": "건물 40㎡ 및 내부 설비 소실 (소방서 추산 300만 원)",
+      "summary": "천안시 비닐 재생 공장에서 전기적 요인으로 추정되는 불이 나 인명피해 없이 1시간 10분 만에 진화되었습니다.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896683&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "충남 천안 비닐 재생 공장 화재…1시간 10분 만에 꺼져",
@@ -735,9 +704,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-17-광양시-주택",
+      "id": "gwangyang-housing-fire-20261217",
       "sourceIdx": 0,
-      "title": "광양시 광양읍 주택 화재",
+      "title": "광양시 광양읍 단독주택 화재",
       "sido": "전라남도",
       "sigungu": "광양시 광양읍",
       "ignitionTime": "2026-12-17T03:19:00+09:00",
@@ -746,24 +715,44 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실",
-      "summary": "광양시 광양읍의 한 주택에서 전기장판 요인으로 추정되는 불이 나 20대 거주자 1명이 숨졌음.",
+      "propertyDamageText": "방 1개 소실",
+      "summary": "광양시 단독주택에서 전기장판 요인으로 추정되는 화재가 발생해 20대 여성 1명이 숨졌습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261217011200054",
       "newsSource": "연합뉴스",
       "newsTitle": "광양서 주택화재로 20대 여성 숨져…전기장판 발화 추정",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261217_0003912309",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912419",
           "source": "뉴시스",
-          "title": "새벽시간 광양 주택서 불…20대 거주자 숨진 채 발견"
+          "title": "광양 주택화재로 20대女 숨져…전기장판 발화 추정(종합)"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217074112wHJ",
-          "source": "연합뉴스TV",
-          "title": "광양서 주택 화재로 20대 숨져…전기장판 발화 추정 - 연합뉴스TV"
+          "url": "https://www.pressian.com/pages/articles/2026121708482429463",
+          "source": "프레시안",
+          "title": "광양서 주택 화재로 20대 여성 숨져…전기 장판 발화 추정 - 프레시안"
         }
       ]
+    },
+    {
+      "id": "busan-store-lpg-fire-20261216",
+      "sourceIdx": 3,
+      "title": "기장군 상가 및 LPG 차량 화재",
+      "sido": "부산광역시",
+      "sigungu": "기장군",
+      "ignitionTime": "2026-12-16T23:28:00+09:00",
+      "ignitionDate": "2026-12-16",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 700,
+      "propertyDamageText": "상가 점포 벽면 및 LPG 차량 엔진룸 소실 (소방서 추산 700만 원)",
+      "summary": "부산 기장군 상가와 정차 중이던 LPG 차량에서 잇따라 불이 나 인명피해 없이 진화되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003912482",
+      "newsSource": "뉴시스",
+      "newsTitle": "부산 상가·LPG차량서 불…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
