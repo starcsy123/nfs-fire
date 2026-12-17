@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17 12:30",
+  "updatedAt": "2026-12-17 13:36",
   "incidents": [
     {
       "id": "fire_20261214_ulsan_ulju",
@@ -468,9 +468,9 @@
       ]
     },
     {
-      "id": "muju_apartment_fire_20261215",
-      "sourceIdx": 14,
-      "title": "무주군 무주읍 아파트 화재",
+      "id": "fire_20261215_001",
+      "sourceIdx": 16,
+      "title": "무주군 아파트 화재",
       "sido": "전북특별자치도",
       "sigungu": "무주군 무주읍",
       "ignitionTime": "2026-12-15T21:38:00+09:00",
@@ -479,8 +479,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 800,
-      "propertyDamageText": "집안 내부 및 가재도구 소실 (소방서 추산 800여만 원)",
-      "summary": "무주군 무주읍의 한 10층짜리 아파트 9층에서 불이 나 주민 41명이 대피하고 30여 분 만에 진화되었습니다.",
+      "propertyDamageText": "집안 내부 및 가재도구 소실",
+      "summary": "전북 무주군 무주읍 10층 아파트 9층에서 불이 나 주민 41명이 대피하고 소방서 추산 800여만 원의 재산 피해가 났다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
       "newsSource": "연합뉴스",
       "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
@@ -653,19 +653,19 @@
       ]
     },
     {
-      "id": "fire_20261216_007",
-      "sourceIdx": 53,
-      "title": "남구 공업탑로터리 인근 승용차 화재",
+      "id": "fire_20261216_004",
+      "sourceIdx": 38,
+      "title": "울산 남구 승용차 화재",
       "sido": "울산광역시",
-      "sigungu": "남구",
+      "sigungu": "남구 공업탑로터리 인근",
       "ignitionTime": "2026-12-16T18:10:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 부분 소실 및 교통 혼잡",
-      "summary": "울산 남구 공업탑로터리 인근 도로를 주행하던 승용차에서 불이 나서 12분 만에 진화되었다.",
+      "propertyDamageText": "승용차 엔진룸 부분 소실 등 차량 피해",
+      "summary": "울산 남구 공업탑로터리 인근 도로를 주행 중이던 승용차에서 불이 나 소방대에 의해 12분 만에 진화됐다.",
       "newsUrl": "https://www.usmbc.co.kr/NewsArticle/879335",
       "newsSource": "울산MBC",
       "newsTitle": "퇴근길 도로에서 차량 화재‥일부 교통 혼잡 - 울산MBC",
