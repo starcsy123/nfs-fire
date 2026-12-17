@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-17 17:41",
+  "updatedAt": "2026-12-17 18:38",
   "incidents": [
-    {
-      "id": "fire-2026-12-15-seosan",
-      "sourceIdx": 30,
-      "title": "서산시 양대동 도로 주행 중 버스 화재",
-      "sido": "충청남도",
-      "sigungu": "서산시 양대동",
-      "ignitionTime": "2026-12-14T18:30:00+09:00",
-      "ignitionDate": "2026-12-14",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "버스 차량 일부 소실",
-      "summary": "충남 서산시 양대동 도로를 달리던 버스에서 불이 나 운전기사가 대피해 인명피해 없이 28분 만에 진화됨.",
-      "newsUrl": "https://www.ikbc.co.kr/article/view/kbc202612140073",
-      "newsSource": "KBC광주방송",
-      "newsTitle": "달리던 버스서 아찔한 화재...운전기사 긴급 대피 - KBC광주방송",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261214_0003908629",
-          "source": "뉴시스",
-          "title": "서산서 주행 중 버스 화재…운전기사 탈출, 인명피해 없어 - 뉴시스"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261214/135199743/2",
-          "source": "동아일보",
-          "title": "서산서 달리던 45인승 버스 전소…인명피해는 없어"
-        }
-      ]
-    },
     {
       "id": "fire-20261214-008",
       "sourceIdx": 16,
@@ -334,8 +303,8 @@
       "relatedNews": []
     },
     {
-      "id": "seodaemun_villa_fire_20261216",
-      "sourceIdx": 4,
+      "id": "fire-2026-01",
+      "sourceIdx": 7,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -344,18 +313,18 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 7,
-      "propertyDamageManwon": 300,
-      "propertyDamageText": "2층 한 세대 전소 및 건물 약 300㎡ 그을림",
-      "summary": "서울 서대문구 남가좌동 4층 빌라 2층에서 담뱃불 부주의로 인한 화재가 발생해 주민 7명이 중경상을 입고 대피했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913450",
+      "propertyDamageManwon": 3000,
+      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
+      "summary": "서대문구 남가좌동의 한 빌라 2층 자택에서 담뱃불 부주의로 추정되는 화재가 발생해 주민 7명이 중경상을 입었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913965",
       "newsSource": "뉴시스",
-      "newsTitle": "경찰, '서대문구 빌라 화재' 20대 구속영장 신청…중과실치상 혐의(종합)",
+      "newsTitle": "\"집에서 담배\" 서대문구 빌라 화재…20대 여성 구속영장 청구",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261217051551004",
+          "url": "https://www.yna.co.kr/view/AKR20261217051552004",
           "source": "연합뉴스",
-          "title": "경찰, 서대문구 빌라 화재 낸 '담뱃불' 20대 구속영장 신청(종합)"
+          "title": "7명 중경상 서대문구 빌라화재 '담뱃불' 20대 영장 청구(종합2보)"
         },
         {
           "url": "https://www.khan.co.kr/article/202612170949001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -652,9 +621,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_001",
-      "sourceIdx": 6,
-      "title": "음성군 아파트 화재",
+      "id": "fire-2026-03",
+      "sourceIdx": 12,
+      "title": "음성군 대소면 아파트 화재",
       "sido": "충청북도",
       "sigungu": "음성군 대소면",
       "ignitionTime": "2026-12-17T15:50:00+09:00",
@@ -663,18 +632,24 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "가구(27㎡) 및 가재도구 소실",
-      "summary": "음성군 대소면의 한 아파트 11층에서 화재가 발생해 주민 10여 명이 대피하고 30여 분 만에 진화됨.",
+      "propertyDamageText": "해당 가구 27㎡ 및 가재도구 소실",
+      "summary": "음성군 대소면의 15층짜리 아파트 11층에서 화재가 발생해 가재도구 등을 태우고 30여 분 만에 꺼졌으며 주민 10여 명이 대피했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
       "newsSource": "뉴시스",
       "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261217174800064",
+          "source": "연합뉴스",
+          "title": "음성 아파트서 불…10여명 대피 - 연합뉴스"
+        }
+      ]
     },
     {
-      "id": "fire_20261217_002",
-      "sourceIdx": 8,
-      "title": "구미시 구미시립도서관 옥상 화재",
+      "id": "fire_20261217_060",
+      "sourceIdx": 60,
+      "title": "구미시 시립도서관 공사현장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 형곡동",
       "ignitionTime": "2026-12-17T15:17:00+09:00",
@@ -684,12 +659,17 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "냉각탑 소실",
-      "summary": "구미시립도서관 옥상에서 냉각탑 철거 작업 중 화재가 발생해 30여 분 만에 진화됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913768",
-      "newsSource": "뉴시스",
-      "newsTitle": "구미시립도서관 옥상서 불…인명피해 없어",
+      "summary": "구미시 형곡동 시립도서관 옥상 리모델링 공사 현장에서 불이 나 30여 분 만에 진화되었으며 인명피해는 없었습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "구미 시립도서관 공사 중 옥상 화재…인명피해 없어 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261217_0003913768",
+          "source": "뉴시스",
+          "title": "구미시립도서관 옥상서 불…인명피해 없어"
+        },
         {
           "url": "https://www.kbmaeil.com/article/20261217500743",
           "source": "경북매일",
