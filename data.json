@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 07:24",
+  "updatedAt": "2026-12-19 08:21",
   "incidents": [
     {
       "id": "fire-2026-12-16-001",
@@ -587,9 +587,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_03",
-      "sourceIdx": 7,
-      "title": "동대문구 전농동 주택 화재",
+      "id": "fire_20261218_02",
+      "sourceIdx": 10,
+      "title": "동대문구 다가구주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -598,17 +598,17 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
-      "summary": "동대문구 전농동의 다가구주택에서 냉장고 수리 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
-      "newsSource": "연합뉴스",
-      "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
+      "propertyDamageText": "주택 전소 및 인근 단독주택 일부 소훼",
+      "summary": "서울 동대문구 다가구주택에서 냉장고 분해 작업 중 불이 나 2명이 화상을 입고 주택이 전소됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915349",
+      "newsSource": "뉴시스",
+      "newsTitle": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261218_0003915349",
-          "source": "뉴시스",
-          "title": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261218100451004",
+          "source": "연합뉴스",
+          "title": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)"
         },
         {
           "url": "https://www.donga.com/news/Society/article/all/20261218/135227713/2",
@@ -618,9 +618,9 @@
       ]
     },
     {
-      "id": "fire_20261218_평창",
-      "sourceIdx": 25,
-      "title": "평창군 대관령면 호텔 화재",
+      "id": "fire_20261218_05",
+      "sourceIdx": 39,
+      "title": "평창군 호텔 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
       "ignitionTime": "2026-12-18T13:36:00+09:00",
@@ -629,8 +629,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "호텔 객실 일부 소실 및 투숙객 1명 구조",
-      "summary": "평창군 호텔 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 구조됨.",
+      "propertyDamageText": "투숙객 1명 구조",
+      "summary": "강원 평창군 호텔 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화 - 연합뉴스",
@@ -669,9 +669,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_10",
-      "sourceIdx": 53,
-      "title": "강북구 미아동 봉제공장 화재",
+      "id": "fire_20261218_08",
+      "sourceIdx": 52,
+      "title": "강북구 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
       "ignitionTime": "2026-12-18T03:50:00+09:00",
@@ -681,7 +681,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "강북구 미아동의 한 지하 봉제공장에서 불이 나 3명이 스스로 대피하고 40분 만에 꺼졌습니다.",
+      "summary": "서울 강북구 지하 봉제공장에서 불이 나 3명이 대피하고 봉제기계와 원단 일부가 탐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -720,9 +720,9 @@
       ]
     },
     {
-      "id": "fire_20261218_05",
-      "sourceIdx": 14,
-      "title": "음성군 삼성면 공장 화재",
+      "id": "fire_20261218_03",
+      "sourceIdx": 13,
+      "title": "음성군 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -731,8 +731,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 소실, 소방서 추산 5억 7,700만 원",
-      "summary": "충북 음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물과 기계 설비를 태우고 45분 만에 진화되었습니다.",
+      "propertyDamageText": "재산피해 5억 7700만원",
+      "summary": "충북 음성군 아스콘 제조 공장에서 불이 나 건물 1동과 기계 설비가 타 5억여원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
@@ -746,9 +746,9 @@
       ]
     },
     {
-      "id": "fire_20261218_02",
+      "id": "fire_20261218_01",
       "sourceIdx": 2,
-      "title": "남원시 산동면 주택 화재",
+      "title": "남원시 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
@@ -757,8 +757,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1개 동 및 창고 소실, 소방서 추산 6,800만 원",
-      "summary": "전북 남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 소실되고 6,800만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "재산피해 6800만원",
+      "summary": "전북 남원시 주택에서 불이 나 주택 및 창고 등이 소실되고 6800만원 상당의 재산피해 발생.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해",
@@ -777,7 +777,7 @@
       ]
     },
     {
-      "id": "fire_20261218_01",
+      "id": "fire_20261219_01",
       "sourceIdx": 0,
       "title": "대전시 유성구 다가구주택 화재",
       "sido": "대전광역시",
@@ -788,8 +788,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "대전시 유성구 궁동의 다가구주택 3층에서 불이 나 1명이 화상을 입고 주민 22명이 대피했습니다.",
+      "propertyDamageText": "소방서 조사 중",
+      "summary": "대전시 유성구 다가구주택 3층에서 불이 나 1명이 화상을 입고 주민 22명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
@@ -808,11 +808,62 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 6개 동 소실, 피해 규모 조사 중",
+      "propertyDamageText": "돈사 8개 동 소실, 돼지 6700마리 폐사",
       "summary": "용인시 처인구 백암면의 한 양돈농장에서 불이 나 돈사 10개 동 중 6개 동이 탔습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219012600061",
       "newsSource": "연합뉴스",
       "newsTitle": "용인 양돈농장서 화재…돈사 6개동 불타",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003915830",
+          "source": "뉴시스",
+          "title": "용인 양돈농장에서 불…돼지 6700마리 폐사"
+        },
+        {
+          "url": "https://stock.mk.co.kr/news/view/1220460",
+          "source": "매일경제 마켓",
+          "title": "용인 양돈농장서 화재…돈사 6개동 불타 - 매일경제 마켓"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261219_02",
+      "sourceIdx": 0,
+      "title": "충청남도 논산시 농장 화재",
+      "sido": "충청남도",
+      "sigungu": "논산시 채운면",
+      "ignitionTime": "2026-12-18T23:56:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 480,
+      "propertyDamageText": "재산피해 480만원",
+      "summary": "충남 논산시 농장에서 불이 나 염소 10마리가 폐사하고 480만원의 재산피해 발생.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261218_04",
+      "sourceIdx": 16,
+      "title": "강남구 상가 화재",
+      "sido": "서울특별시",
+      "sigungu": "강남구 신사역 인근",
+      "ignitionTime": "2026-12-18T19:30:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "인명피해 없음, 13명 대피",
+      "summary": "서울 강남구 신사역 인근 상가 건물 창고에서 불이 나 30분 만에 진화되고 13명이 대피함.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900233&plink=RSSLINK&cooper=RSSREADER",
+      "newsSource": "SBS",
+      "newsTitle": "서울 강남 신사역 인근 상가서 불…30분 만에 진화",
       "timeVerified": true,
       "relatedNews": []
     }
