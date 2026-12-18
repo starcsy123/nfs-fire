@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 21:36",
+  "updatedAt": "2026-12-18 22:43",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -29,37 +29,6 @@
           "url": "https://imnews.imbc.com/news/2026/society/article/10001313_36918.html",
           "source": "MBC 뉴스",
           "title": "경찰, '7명 부상' 서대문구 빌라 화재 20대 구속영장 신청‥\"담배 피우다 불\" - MBC 뉴스"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-muju-apt",
-      "sourceIdx": 32,
-      "title": "전라북도 무주군 아파트 화재",
-      "sido": "전라북도",
-      "sigungu": "무주군 무주읍",
-      "ignitionTime": "2026-12-15T21:38:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 800,
-      "propertyDamageText": "집안 내부 및 가재도구 소실",
-      "summary": "아파트 9층에서 화재가 발생하여 41명이 대피함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261216012400055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "무주 아파트 화재로 41명 대피…인명피해 없어 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://ichannela.com/news/detail/000000564724.do",
-          "source": "채널A",
-          "title": "무주 아파트서 화재…주민 41명 대피 - 채널A"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261216_0003910822",
-          "source": "뉴시스",
-          "title": "무주군 아파트 불 입주민 41명 대피, 가재도구 일부 타"
         }
       ]
     },
@@ -218,7 +187,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_001",
+      "id": "fire_20261216_cheonan_factory",
       "sourceIdx": 65,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
@@ -229,8 +198,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "소방서 추산 300만 원의 재산 피해",
-      "summary": "천안시의 한 비닐 재생 공장 기계실에서 불이 나 약 1시간 만에 꺼졌으며 인명피해는 없었음.",
+      "propertyDamageText": "건물 및 기계 일부 소실 (소방 추산 300만 원)",
+      "summary": "충남 천안시 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 건물과 기계 등이 타며 300만 원의 재산 피해를 내고 1시간 만에 꺼졌다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -721,9 +690,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261218-002",
-      "sourceIdx": 4,
-      "title": "동대문구 전농동 다가구주택 화재",
+      "id": "fire_20261218_003",
+      "sourceIdx": 5,
+      "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -732,8 +701,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 전소 및 인근 단독주택 일부 소훼",
-      "summary": "동대문구 전농동 다가구주택에서 냉장고 수리 작업 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
+      "summary": "서울 동대문구 전농동 다가구주택에서 냉장고 수리 중 불이 나 2명이 화상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -752,8 +721,8 @@
       ]
     },
     {
-      "id": "fire-20261218-003",
-      "sourceIdx": 8,
+      "id": "fire_20261218_004",
+      "sourceIdx": 9,
       "title": "평창군 대관령면 호텔 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
@@ -763,8 +732,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "객실 일부 소실",
-      "summary": "평창군 대관령면의 한 호텔 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 연기를 흡입했으나 대피했습니다.",
+      "propertyDamageText": "객실 내부 일부 소실",
+      "summary": "강원 평창군 호텔 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 연기를 마셨습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화",
@@ -783,19 +752,19 @@
       ]
     },
     {
-      "id": "fire-20261218-005",
-      "sourceIdx": 12,
+      "id": "fire_20261218_006",
+      "sourceIdx": 13,
       "title": "여수시 거문도 상점 화재",
       "sido": "전라남도",
-      "sigungu": "여수시 거문도",
+      "sigungu": "여수시 삼산면 거문도",
       "ignitionTime": "2026-12-18T12:17:00+09:00",
       "ignitionDate": "2026-12-18",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상점 내부 일부 소실",
-      "summary": "여수시 거문도의 한 상점에서 콘센트 요인으로 추정되는 불을 스스로 끄려던 60대 주인이 2도 화상을 입고 헬기로 이송되었습니다.",
+      "propertyDamageText": "상점 내부 일부",
+      "summary": "전남 여수시 거문도 상점에서 자체 진화 중 불을 끄려던 60대 주인이 2도 화상을 입었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915131",
       "newsSource": "뉴시스",
       "newsTitle": "여수 거문도 상점서 불…60대 주인 화상, 헬기 이송",
@@ -803,7 +772,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261218-013",
+      "id": "fire_20261218_008",
       "sourceIdx": 50,
       "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
@@ -815,7 +784,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "서울 강북구 미아동의 지하 봉제공장에서 불이 나 3명이 대피하고 기계와 원단 일부가 탔으나 다친 사람은 없습니다.",
+      "summary": "서울 강북구 미아동 지하 봉제공장에서 불이 나 40분 만에 진화되었으며 인명피해는 없습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -854,9 +823,9 @@
       ]
     },
     {
-      "id": "fire-20261218-004",
-      "sourceIdx": 9,
-      "title": "음성군 삼성면 도로 보수재 공장 화재",
+      "id": "fire_20261218_005",
+      "sourceIdx": 10,
+      "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -865,11 +834,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 소실 (5억 7700만 원)",
-      "summary": "음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물과 기계 설비를 태우고 45분 만에 진화되었습니다.",
+      "propertyDamageText": "소방서 추산 5억 7,700만 원 상당",
+      "summary": "충북 음성군 도로 보수재 제조 공장에서 불이 나 건물과 기계설비 등을 태우고 45분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261218_001",
+      "sourceIdx": 0,
+      "title": "남원시 산동면 주택 화재",
+      "sido": "전라북도",
+      "sigungu": "남원시 산동면",
+      "ignitionTime": "2026-12-18T15:31:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 6800,
+      "propertyDamageText": "소방서 추산 6,800만 원 상당",
+      "summary": "전북 남원시 산동면 주택에서 불이 나 건물 2개 동이 타고 1명이 연기를 흡입했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "남원서 주택 화재…6천800만원 피해",
       "timeVerified": true,
       "relatedNews": []
     }
