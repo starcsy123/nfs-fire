@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 06:30",
+  "updatedAt": "2026-12-19 07:24",
   "incidents": [
     {
       "id": "fire-2026-12-16-001",
@@ -79,11 +79,11 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE-2026-068",
+      "id": "fire-2026-12-16-cheonan",
       "sourceIdx": 68,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
-      "sigungu": "천안시",
+      "sigungu": "천안시 공장",
       "ignitionTime": "2026-12-16T19:15:00+09:00",
       "ignitionDate": "2026-12-16",
       "timeNote": "",
@@ -91,7 +91,7 @@
       "injuries": 0,
       "propertyDamageManwon": 300,
       "propertyDamageText": "소방서 추산 300만 원",
-      "summary": "천안시의 한 비닐 재생 공장 기계실에서 불이 나 약 1시간 만에 꺼졌으며 인명피해는 없었습니다.",
+      "summary": "천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 꺼졌으며 건물과 기계 등이 타 소방서 추산 300만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -587,8 +587,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_동대문",
-      "sourceIdx": 5,
+      "id": "fire_20261218_03",
+      "sourceIdx": 7,
       "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
@@ -598,8 +598,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 다가구주택 전소 및 인근 단독주택 일부 소훼",
-      "summary": "동대문구 전농동 다가구주택에서 냉장고 수리 작업 중 불이 나 2명이 화상을 입음.",
+      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
+      "summary": "동대문구 전농동의 다가구주택에서 냉장고 수리 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -669,8 +669,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_강북미아",
-      "sourceIdx": 29,
+      "id": "fire_20261218_10",
+      "sourceIdx": 53,
       "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
@@ -681,7 +681,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "강북구 미아동 지하 봉제공장에서 불이 나 3명이 자력 대피하고 40분 만에 진화됨.",
+      "summary": "강북구 미아동의 한 지하 봉제공장에서 불이 나 3명이 스스로 대피하고 40분 만에 꺼졌습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -720,8 +720,8 @@
       ]
     },
     {
-      "id": "fire_20261218_음성",
-      "sourceIdx": 13,
+      "id": "fire_20261218_05",
+      "sourceIdx": 14,
       "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
@@ -731,8 +731,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 소실, 5억 7,700만 원 재산 피해",
-      "summary": "음성군 삼성면 아스콘 혼합제품 제조공장에서 불이 나 건물과 설비를 태우고 진화됨.",
+      "propertyDamageText": "건물 1동 및 기계 설비 소실, 소방서 추산 5억 7,700만 원",
+      "summary": "충북 음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물과 기계 설비를 태우고 45분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
@@ -746,8 +746,8 @@
       ]
     },
     {
-      "id": "fire_20261218_namwon",
-      "sourceIdx": 0,
+      "id": "fire_20261218_02",
+      "sourceIdx": 2,
       "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
@@ -757,8 +757,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "소방서 추산 6,800만 원 상당 재산 피해",
-      "summary": "전북 남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 소실되고 1명이 연기를 흡입함.",
+      "propertyDamageText": "주택 1개 동 및 창고 소실, 소방서 추산 6,800만 원",
+      "summary": "전북 남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 소실되고 6,800만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해",
@@ -775,6 +775,46 @@
           "title": "전북 남원서 주택 화재…50여 분 만에 진화"
         }
       ]
+    },
+    {
+      "id": "fire_20261218_01",
+      "sourceIdx": 0,
+      "title": "대전시 유성구 다가구주택 화재",
+      "sido": "대전광역시",
+      "sigungu": "유성구 궁동",
+      "ignitionTime": "2026-12-18T23:56:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "대전시 유성구 궁동의 다가구주택 3층에서 불이 나 1명이 화상을 입고 주민 22명이 대피했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261219_01",
+      "sourceIdx": 1,
+      "title": "용인시 처인구 양돈농장 화재",
+      "sido": "경기도",
+      "sigungu": "용인시 처인구 백암면",
+      "ignitionTime": "2026-12-19T00:57:00+09:00",
+      "ignitionDate": "2026-12-19",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "돈사 6개 동 소실, 피해 규모 조사 중",
+      "summary": "용인시 처인구 백암면의 한 양돈농장에서 불이 나 돈사 10개 동 중 6개 동이 탔습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219012600061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "용인 양돈농장서 화재…돈사 6개동 불타",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
