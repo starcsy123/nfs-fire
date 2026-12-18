@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-18 10:45",
+  "updatedAt": "2026-12-18 11:36",
   "incidents": [
-    {
-      "id": "fire_20261215_1131_gangwon_hoengseong",
-      "sourceIdx": 11,
-      "title": "횡성군 횡성읍 연구시설 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "횡성군 횡성읍",
-      "ignitionTime": "2026-12-15T11:31:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 4500,
-      "propertyDamageText": "소방서 추산 4500여 만원 재산 피해",
-      "summary": "강원 횡성군 횡성읍 한 연구시설에서 전기적 요인으로 추정되는 화재가 발생해 배터리팩 등이 타 4500여 만원의 재산 피해가 발생했으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910257",
-      "newsSource": "뉴시스",
-      "newsTitle": "횡성 연구시설서 화재…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire_20261215_anseong_house",
       "sourceIdx": 37,
@@ -386,9 +366,9 @@
       ]
     },
     {
-      "id": "fire_20261217_060",
-      "sourceIdx": 60,
-      "title": "구미시 시립도서관 공사현장 화재",
+      "id": "fire_20261218_10",
+      "sourceIdx": 24,
+      "title": "구미시립도서관 옥상 화재",
       "sido": "경상북도",
       "sigungu": "구미시 형곡동",
       "ignitionTime": "2026-12-17T15:17:00+09:00",
@@ -397,53 +377,53 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "냉각탑 소실",
-      "summary": "구미시 형곡동 시립도서관 옥상 리모델링 공사 현장에서 불이 나 30여 분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "옥상 냉각탑 철거 현장 일부 소실",
+      "summary": "리모델링 공사 중이던 구미시립도서관 옥상에서 냉각탑 철거 작업 중 불이 나 30여 분 만에 진화되었습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
       "newsSource": "연합뉴스TV",
       "newsTitle": "구미 시립도서관 공사 중 옥상 화재…인명피해 없어 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261217_0003913768",
-          "source": "뉴시스",
-          "title": "구미시립도서관 옥상서 불…인명피해 없어"
-        },
-        {
           "url": "https://www.kbmaeil.com/article/20261217500743",
           "source": "경북매일",
           "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261217_0003913768",
+          "source": "뉴시스",
+          "title": "구미시립도서관 옥상서 불…인명피해 없어"
         }
       ]
     },
     {
-      "id": "2026-12-17-pyeongtaek-warehouse",
-      "sourceIdx": 8,
-      "title": "평택시 청북읍 위험물 보관창고 선반 붕괴 및 화재 위험",
+      "id": "fire_20261218_02",
+      "sourceIdx": 10,
+      "title": "평택시 청북읍 위험물 보관창고 화재",
       "sido": "경기도",
-      "sigungu": "평택시 청북읍 어연리",
+      "sigungu": "평택시 청북읍",
       "ignitionTime": "2026-12-17T17:30:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
-      "deaths": 0,
+      "deaths": 1,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선반 붕괴 및 위험물 유출 우려",
-      "summary": "위험물 보관 창고 내 20m 높이 선반이 붕괴하며 작업자 2명이 고립되고 1명이 부상함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913986",
+      "propertyDamageText": "철제 선반 붕괴 및 위험물 누출",
+      "summary": "평택시 청북읍의 한 위험물 보관창고에서 지게차 하역 작업 중 선반이 무너져 고립된 작업자 1명이 숨진 채 발견되었고, 화재·폭발 위험으로 수색 및 안전 조치가 진행되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914780",
       "newsSource": "뉴시스",
-      "newsTitle": "위험물 보관 창고서 선반 붕괴…2명 고립·1명 부상(종합 2보)",
+      "newsTitle": "평택 위험물 창고 붕괴, 고립자 1명 사망…1명 수색 중",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261217/135219920/1",
-          "source": "동아일보",
-          "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
-        },
         {
           "url": "https://www.khan.co.kr/article/202612172050005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
           "source": "경향신문",
           "title": "평택 위험물 창고서 20m 선반 붕괴…지게차 운전자 등 노동자 2명 고립"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261217/135219920/1",
+          "source": "동아일보",
+          "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
         }
       ]
     },
@@ -468,9 +448,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_daegu_daemyeong",
-      "sourceIdx": 3,
-      "title": "남구 빌라 화재",
+      "id": "fire_20261218_09",
+      "sourceIdx": 27,
+      "title": "대구 남구 빌라 화재",
       "sido": "대구광역시",
       "sigungu": "남구 대명동",
       "ignitionTime": "2026-12-17T15:08:00+09:00",
@@ -479,11 +459,11 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "안방 및 세대 내부 일부 소실",
-      "summary": "대구 남구의 한 빌라에서 담배꽁초 부주의로 추정되는 화재가 발생해 70대 거주자가 심정지 상태로 이송되었습니다.",
+      "propertyDamageText": "빌라 내부 소실",
+      "summary": "대구 남구 대명동의 한 빌라 1층 안방에서 담배꽁초 부주의로 추정되는 불이 나 70대 거주자가 심정지 상태로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218026200053",
       "newsSource": "연합뉴스",
-      "newsTitle": "대구 빌라서 담배꽁초 취급 부주의 추정 화재…70대 심정지",
+      "newsTitle": "대구 빌라서 담배꽁초 취급 부주의 추정 화재…70대 심정지 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -499,9 +479,9 @@
       ]
     },
     {
-      "id": "20261217_goyang_apartment_fire",
-      "sourceIdx": 62,
-      "title": "고양시 덕양구 아파트 화재",
+      "id": "fire_20261217_goyang",
+      "sourceIdx": 63,
+      "title": "경기도 고양시 덕양구 아파트 화재",
       "sido": "경기도",
       "sigungu": "고양시 덕양구",
       "ignitionTime": "2026-12-17T20:59:00+09:00",
@@ -510,8 +490,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 14층 세대 일부 소실",
-      "summary": "경기 고양시 덕양구의 16층 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입어 병원으로 이송되고 주민 18명이 대피했다.",
+      "propertyDamageText": "아파트 14층 세대 내부 화재 피해",
+      "summary": "경기 고양시 덕양구의 16층짜리 아파트 14층에서 불이 나 70대 남성 1명이 의식 저하 상태로 이송되고 주민 18명이 대피했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218025200060",
       "newsSource": "연합뉴스",
       "newsTitle": "고양 아파트 14층서 불…1명 중상 - 연합뉴스",
@@ -530,9 +510,9 @@
       ]
     },
     {
-      "id": "2026-12-17-naju-warehouse",
-      "sourceIdx": 11,
-      "title": "전라남도 나주시 창고 화재",
+      "id": "fire_20261218_06",
+      "sourceIdx": 16,
+      "title": "나주시 문평면 농기계 보관창고 화재",
       "sido": "전라남도",
       "sigungu": "나주시 문평면",
       "ignitionTime": "2026-12-17T21:52:00+09:00",
@@ -541,8 +521,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2000,
-      "propertyDamageText": "창고 1동 및 농기계(이양기, 트랙터 등) 소실",
-      "summary": "창고에서 철거 작업 중 불티가 옮겨붙어 화재가 발생하여 농기계 등이 소실됨.",
+      "propertyDamageText": "창고 1동 및 농기계 전소, 2,000만 원 상당",
+      "summary": "나주시 문평면의 한 농기계 보관 창고에서 철거 작업 중 튄 불티로 추정되는 화재가 발생해 소방서 추산 2,000만 원의 재산 피해가 났습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914224",
       "newsSource": "뉴시스",
       "newsTitle": "나주 창고서 불…농기계 등 태워 2000만원 피해",
@@ -556,9 +536,9 @@
       ]
     },
     {
-      "id": "2026-12-17-pohang-restaurant",
-      "sourceIdx": 12,
-      "title": "경상북도 포항시 음식점 화재",
+      "id": "fire_20261218_07",
+      "sourceIdx": 17,
+      "title": "포항시 북구 음식점 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 흥해읍",
       "ignitionTime": "2026-12-17T22:01:00+09:00",
@@ -567,8 +547,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 약 6㎡ 소실, 집기 및 비품 소실",
-      "summary": "음식점에서 원인 미상의 화재가 발생하여 건물 일부와 집기가 소실됨.",
+      "propertyDamageText": "단층 건물 일부 및 식당 집기 소실",
+      "summary": "포항시 북구 흥해읍 성내리의 한 음식점에서 불이 나 건물 일부와 집기가 소실되고 46분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914220",
       "newsSource": "뉴시스",
       "newsTitle": "포항 흥해읍 음식점서 불…46분 만에 진화",
@@ -576,9 +556,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-17-incheon-univ",
-      "sourceIdx": 3,
-      "title": "인천광역시 인천대학교 연구실 화재",
+      "id": "fire_20261218_01",
+      "sourceIdx": 6,
+      "title": "인천 연수구 인천대학교 연구실 화재",
       "sido": "인천광역시",
       "sigungu": "연수구 송도동",
       "ignitionTime": "2026-12-17T18:28:00+09:00",
@@ -588,23 +568,28 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "천장 및 실험기구 일부 소실, 수손 피해",
-      "summary": "대학교 연구실에서 실험기구 소독 중 에탄올 부주의로 화재가 발생하여 대학원생 1명이 화상을 입음.",
+      "summary": "인천대학교 연구실에서 실험기구를 라이터로 소독하던 중 에탄올에 불이 붙어 화재가 발생해 20대 대학원생 1명이 화상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218043800065",
       "newsSource": "연합뉴스",
       "newsTitle": "인천대 연구실 화재…불 끄던 대학원생 화상",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.khan.co.kr/article/202612181115001",
+          "source": "경향신문",
+          "title": "실험기구 라이터로 소독하다가 ‘화르륵’···인천대 실험실서 ‘불’ 20대 연구원 화상·20명 대피 - 경향신문"
+        },
+        {
           "url": "https://www.newsis.com/view/NISX20261218_0003914400",
           "source": "뉴시스",
-          "title": "인천, 대학교 실험실서 화재…불끄던 연구원생 2도 화상"
+          "title": "인천, 대학교 실험실서 화재…불끄던 연구원생 2도 화상 - 뉴시스"
         }
       ]
     },
     {
-      "id": "2026-12-17-gyeongsan-wonroom",
-      "sourceIdx": 8,
-      "title": "경상북도 경산시 원룸 화재",
+      "id": "fire_20261218_03",
+      "sourceIdx": 13,
+      "title": "경산시 하양읍 원룸 화재",
       "sido": "경상북도",
       "sigungu": "경산시 하양읍",
       "ignitionTime": "2026-12-17T16:41:00+09:00",
@@ -613,8 +598,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "원룸 1가구 전소, 냉장고 등 가재도구 소실",
-      "summary": "원룸 건물 3층에서 화재가 발생하여 3명이 구조되었으며, 원룸 1가구가 전소함.",
+      "propertyDamageText": "원룸 1가구 전소 및 가재도구 소실",
+      "summary": "경산시 하양읍의 한 원룸 건물 3층에서 불이 나 3명이 구조되었으며 1가구가 전소되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914411",
       "newsSource": "뉴시스",
       "newsTitle": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조",
@@ -653,9 +638,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-17-busan-villa",
-      "sourceIdx": 9,
-      "title": "부산광역시 다세대주택 화재",
+      "id": "fire_20261218_04",
+      "sourceIdx": 14,
+      "title": "부산 금정구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
       "ignitionTime": "2026-12-17T16:56:00+09:00",
@@ -664,11 +649,83 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 750,
-      "propertyDamageText": "침구류 및 생활 집기 소실",
-      "summary": "다세대주택 4층에서 화재가 발생하여 입주민 9명이 대피함.",
+      "propertyDamageText": "침구류 및 생활 집기 소실, 750만 원 상당",
+      "summary": "부산 금정구의 한 다세대주택 4층에서 불이 나 주민 9명이 대피하고 소방서 추산 750만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914287",
       "newsSource": "뉴시스",
       "newsTitle": "부산 금정구 다세대주택 불…9명 대피",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NNU9hRFBON1pvTml2NVlMU0Y5V21BZlNaUVVOVG81ajhVS2s5TmFGYXR6ZTRjUkZjYVZmZDU4UHVTZ3dZRWVCNVRXbnpPWDVOOWN5bmwtUHhSTHNQcHJST1NsN2xYSXpZbWNXc1I0cnA0Z9IBdkFVX3lxTE9NUEtDYnE5bG1HcmdwaXVSVnE1MWNtTGtkQi1ESU9hU0h1cEFYOVpXN0Rla1lKV3dCRnJVbXJ4RFBYRU9qRTRrNmFIYUI4TmlHUGh6UEVudUJza203VmtITUJNc0xEZmVITWhtZzk5bjRxVm5xaVE?oc=5",
+          "source": "LG헬로비전",
+          "title": "17일 오후 부산 금정구 다세대 주택 화재…인명피해 없어 - LG헬로비전"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261218_08",
+      "sourceIdx": 22,
+      "title": "안성시 죽산면 건축자재 공장 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 죽산면",
+      "ignitionTime": "2026-12-17T22:58:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "건축자재 공장 지붕 일부 소실",
+      "summary": "안성시 죽산면의 건축자재 공장 지붕에서 원인 미상의 화재가 발생해 인명피해 없이 약 1시간 만에 진화되었습니다.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261218580069",
+      "newsSource": "경기일보",
+      "newsTitle": "안성 공장 2곳서 잇따라 화재…인명피해 없어 - 경기일보",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261218_pohang",
+      "sourceIdx": 67,
+      "title": "경상북도 포항시 남구 연일읍 차량 화재",
+      "sido": "경상북도",
+      "sigungu": "포항시 남구 연일읍 우복리 국도 31호선",
+      "ignitionTime": "2026-12-18T07:29:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "쏘나타 승용차 1대 전소",
+      "summary": "경북 포항시 남구 연일읍 국도 31호선에서 3중 추돌 사고 후 쏘나타 승용차에 불이 나 차량 1대가 전소되었으며 인명피해는 발생하지 않았다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914774",
+      "newsSource": "뉴시스",
+      "newsTitle": "포항 31번 국도서 3중 추돌, 차량 1대 화재…인명 피해 없어 - 뉴시스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.kbmaeil.com/article/20261218500058",
+          "source": "경북매일",
+          "title": "포항 연일읍 우복리서 3중 추돌…차량 화재로 출근길 정체 - 경북매일"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261218_chuncheon",
+      "sourceIdx": 64,
+      "title": "강원특별자치도 춘천시 퇴계동 아파트 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "춘천시 퇴계동",
+      "ignitionTime": "2026-12-18T09:36:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "아파트 12층 세대 화재 피해",
+      "summary": "강원 춘천시 퇴계동의 한 아파트 12층에서 불이 나 출동한 소방대원에 의해 20분 만에 진화되었으며 주민 30명이 대피했다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261218067500062",
+      "newsSource": "연합뉴스",
+      "newsTitle": "춘천 퇴계동 아파트 12층서 불…주민 30명 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": []
     }
