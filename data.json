@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-18 15:39",
+  "updatedAt": "2026-12-18 16:53",
   "incidents": [
-    {
-      "id": "fire_20261215_anseong_house",
-      "sourceIdx": 37,
-      "title": "안성시 원곡면 단독주택 화재",
-      "sido": "경기도",
-      "sigungu": "안성시 원곡면",
-      "ignitionTime": "2026-12-15T16:49:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 165㎡ 반소",
-      "summary": "경기 안성시 원곡면의 단독주택 화목보일러에서 불이 나 주택 165㎡가 반소되고 35분 만에 완진됐다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261215580540",
-      "newsSource": "경기일보",
-      "newsTitle": "안성 원곡면 주택서 불…화목보일러서 발화 추정 - 경기일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "seodaemun_villas_fire_20261216",
       "sourceIdx": 0,
@@ -761,9 +741,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_04",
+      "id": "fire-2026-1218-dongdaemun",
       "sourceIdx": 10,
-      "title": "동대문구 전농동 단독주택 화재",
+      "title": "동대문구 전농동 다가구주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:32:00+09:00",
@@ -772,29 +752,29 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 일부 소실",
-      "summary": "동대문구 전농동의 한 단독주택에서 작업 중 불이 나 거주자와 작업자 등 2명이 화상을 입고 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915038",
+      "propertyDamageText": "주택 전소 및 단독주택 일부 소훼",
+      "summary": "냉장고 수리 작업 중 불이 나 2명이 화상을 입고 병원으로 이송됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915349",
       "newsSource": "뉴시스",
-      "newsTitle": "서울 동대문구 전농동 단독주택서 화재…2명 화상",
+      "newsTitle": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899619&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "[자막뉴스] 여인숙 밀집 지역에 큰 화재 발생…'붕괴 위험' 속 중상자 급히 이송"
+          "url": "https://www.yna.co.kr/view/AKR20261218100451004",
+          "source": "연합뉴스",
+          "title": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)"
         },
         {
-          "url": "https://www.fnnews.com/news/202612181403407209",
-          "source": "파이낸셜뉴스",
-          "title": "서울 동대문구 전농동서 화재…주민 2명 화상 - 파이낸셜뉴스"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899622&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 전농동 단독주택서 불…2명 화상"
         }
       ]
     },
     {
-      "id": "fire_20261218_02",
-      "sourceIdx": 1,
-      "title": "평창군 대관령면 호텔 화재",
+      "id": "fire-2026-1218-pyeongchang",
+      "sourceIdx": 6,
+      "title": "평창군 대관령면 호텔 객실 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
       "ignitionTime": "2026-12-18T13:36:00+09:00",
@@ -803,22 +783,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "객실 일부 소실",
-      "summary": "평창군 대관령면의 한 호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 30여 분 만에 진화되었으며 투숙객 1명이 연기를 흡입했습니다.",
+      "propertyDamageText": "객실 내부 일부 소실",
+      "summary": "호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261218_0003915248",
-          "source": "뉴시스",
-          "title": "평창 한 호텔 5층서 화재…투숙객 1명 연기흡입"
-        },
-        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899749&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "평창 호텔 객실서 불…투숙객 1명 구조·30여 분 만에 진화"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261218/135226206/1",
+          "source": "동아일보",
+          "title": "평창 대관령면 한 호텔서 불 40분 만에 진화…1명 연기흡입"
         }
       ]
     },
@@ -843,8 +823,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_10",
-      "sourceIdx": 56,
+      "id": "fire-2026-1218-gangbuk",
+      "sourceIdx": 55,
       "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
@@ -855,7 +835,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "강북구 미아동의 한 지하 봉제공장에서 불이 나 40여 분 만에 진화되었으며 인명피해 없이 3명이 자력 대피했습니다.",
+      "summary": "지하 봉제공장에서 불이 나 인명피해 없이 40여 분 만에 진화됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
