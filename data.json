@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 23:37",
+  "updatedAt": "2026-12-19 00:30",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -516,11 +516,11 @@
       ]
     },
     {
-      "id": "fire-2026-12-18-003",
-      "sourceIdx": 17,
-      "title": "경산시 하양읍 원룸 건물 화재",
+      "id": "fire_20261217_003",
+      "sourceIdx": 70,
+      "title": "경산시 하양읍 원룸 화재",
       "sido": "경상북도",
-      "sigungu": "경산시 하양읍",
+      "sigungu": "경산시 하양읍 금락리",
       "ignitionTime": "2026-12-17T16:41:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
@@ -528,16 +528,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "원룸 1가구 전소 및 가재도구 소실",
-      "summary": "경산시 하양읍 원룸 건물 3층에서 불이 나 1가구가 전소되고 3명이 구조됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914411",
-      "newsSource": "뉴시스",
-      "newsTitle": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조",
+      "summary": "경산시 하양읍 원룸 건물 3층에서 불이 나 3명이 구조되었으며 원룸 1개 가구가 전소됨.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/879669",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 경산 하양 원룸 화재···3명 구조 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://dgmbc.com/NewsArticle/879669",
-          "source": "대구MBC",
-          "title": "경산 하양 원룸 화재...3명 구조 - 대구MBC"
+          "url": "https://www.newsis.com/view/NISX20261218_0003914411",
+          "source": "뉴시스",
+          "title": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조 - 뉴시스"
         },
         {
           "url": "https://www.newspim.com/news/view/20261218000083",
@@ -690,9 +690,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261218-002",
+      "id": "fire_20261218_03",
       "sourceIdx": 5,
-      "title": "서울 동대문구 전농동 주택 화재",
+      "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -701,8 +701,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 다가구주택 전소 및 인근 주택 일부 소훼",
-      "summary": "서울 동대문구 전농동 다가구주택에서 냉장고 수리 작업 중 발화로 추정되는 불이 나 2명이 화상을 입고 건물 1채가 전소됐다.",
+      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
+      "summary": "서울 동대문구 전농동 다가구주택에서 냉장고 수리 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -752,8 +752,8 @@
       ]
     },
     {
-      "id": "fire-20261218-005",
-      "sourceIdx": 14,
+      "id": "fire_20261218_04",
+      "sourceIdx": 12,
       "title": "여수시 거문도 상점 화재",
       "sido": "전라남도",
       "sigungu": "여수시 거문도",
@@ -763,8 +763,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상점 내부 일부 소실",
-      "summary": "전남 여수시 거문도의 한 상점 콘센트에서 불이 나 60대 업주가 자체 진화 중 얼굴에 2도 화상을 입고 소방 헬기로 이송됐다.",
+      "propertyDamageText": "상점 내부 일부",
+      "summary": "전남 여수시 거문도 상점에서 자체 진화된 화재로 60대 주인이 얼굴에 2도 화상을 입고 헬기로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915131",
       "newsSource": "뉴시스",
       "newsTitle": "여수 거문도 상점서 불…60대 주인 화상, 헬기 이송",
@@ -823,8 +823,8 @@
       ]
     },
     {
-      "id": "fire-20261218-004",
-      "sourceIdx": 11,
+      "id": "fire_20261218_05",
+      "sourceIdx": 14,
       "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
@@ -834,8 +834,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "공장 건물 1동 및 기계 설비 소실 등 5억 7,700만 원 피해",
-      "summary": "충북 음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비 등을 태우고 소방서 추산 5억 7,700만 원의 재산 피해가 났다.",
+      "propertyDamageText": "건물 1동 및 기계 설비 소실, 5억 7,700만 원",
+      "summary": "충북 음성군 삼성면 도로 보수재 제조 공장에서 불이 나 건물과 설비를 태우고 45분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
@@ -850,7 +850,7 @@
     },
     {
       "id": "fire_20261218_01",
-      "sourceIdx": 61,
+      "sourceIdx": 0,
       "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
@@ -860,22 +860,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1개 동 및 창고용 건물 1개 동 소방서 추산 6천800만원 상당",
-      "summary": "전북 남원시 산동면의 한 주택에서 불이 나 50여 분 만에 진화되었으며, 이웃 주민 1명이 연기를 흡입함.",
-      "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
+      "propertyDamageText": "주택 1개 동 및 창고 2개 동 소실, 6,800만 원 상당",
+      "summary": "전북 남원시 산동면 주택에서 불이 나 50여 분 만에 진화되었으며, 이웃 주민 1명이 연기를 흡입하고 6,800만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
-      "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
+      "newsTitle": "남원서 주택 화재…6천800만원 피해",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTlZbVRtQ3BwczlkSzRPa045b3JNR3NoXzVZN180TUp4RWNDdWZIUEZ0X1R6bVd6S3V6c1RRX0cwVXJZakliVko1UnJTSXZYLXpBc3pjU2xocTB4RGl2R0tNa3hnMWJmdFkxYjg5MUxENkU5dGhWbk91X3JhUmZFZ21UcWM3WU5zbFh1Z3lVYw?oc=5",
-          "source": "news.sbs.co.kr",
-          "title": "전북 남원서 주택 화재…50여 분 만에 진화 - news.sbs.co.kr"
-        },
         {
           "url": "https://www.newsis.com/view/NISX20261218_0003915747",
           "source": "뉴시스",
           "title": "남원 산동면 주택서 불…6800여만원 피해"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900282&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "전북 남원서 주택 화재…50여 분 만에 진화"
         }
       ]
     }
