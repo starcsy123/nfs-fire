@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 17:41",
+  "updatedAt": "2026-12-18 18:38",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -741,8 +741,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261218-dongdaemun",
-      "sourceIdx": 3,
+      "id": "fire-2026-12-18-dongdaemun",
+      "sourceIdx": 4,
       "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
@@ -752,29 +752,29 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
-      "summary": "서울 동대문구 전농동 단독주택에서 냉장고 수리 작업 중 불이 나 거주자인 70대 남성과 40대 수리기사가 화상을 입고 3시간 만에 완전 진화됐다.",
+      "propertyDamageText": "2층 다가구주택 전소, 인근 단독주택 일부 소훼",
+      "summary": "동대문구 전농동의 다가구주택에서 냉장고 수리 작업 중 불이 시작되어 3시간여 만에 진화되었으며, 거주자와 수리기사 등 2명이 화상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899619&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "[자막뉴스] 여인숙 밀집 지역에 큰 화재 발생…'붕괴 위험' 속 중상자 급히 이송"
-        },
-        {
           "url": "https://www.newsis.com/view/NISX20261218_0003915349",
           "source": "뉴시스",
           "title": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899619&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "[자막뉴스] 여인숙 밀집 지역에 큰 화재 발생…'붕괴 위험' 속 중상자 급히 이송"
         }
       ]
     },
     {
-      "id": "fire-2026-1218-pyeongchang",
-      "sourceIdx": 6,
-      "title": "평창군 대관령면 호텔 객실 화재",
+      "id": "fire-2026-12-18-pyeongchang",
+      "sourceIdx": 7,
+      "title": "평창군 대관령면 호텔 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
       "ignitionTime": "2026-12-18T13:36:00+09:00",
@@ -783,8 +783,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "객실 내부 일부 소실",
-      "summary": "호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 구조됨.",
+      "propertyDamageText": "호텔 5층 객실 일부 소실",
+      "summary": "평창군 대관령면의 한 호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 30여 분 만에 진화되었으며, 투숙객 1명이 연기를 흡입했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화",
@@ -872,6 +872,26 @@
           "title": "7명 중경상 서대문구 빌라화재 '담뱃불' 20대 영장 청구(종합2보) - 연합뉴스"
         }
       ]
+    },
+    {
+      "id": "fire-2026-12-18-eumseong",
+      "sourceIdx": 9,
+      "title": "음성군 삼성면 공장 화재",
+      "sido": "충청북도",
+      "sigungu": "음성군 삼성면",
+      "ignitionTime": "2026-12-18T15:04:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 57700,
+      "propertyDamageText": "건물 1동 및 기계 설비 소실, 소방서 추산 5억 7,700만 원 피해",
+      "summary": "음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비 등을 태우고 45분 만에 진화되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
+      "newsSource": "뉴시스",
+      "newsTitle": "음성 공장서 불…5억7천만원 피해",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
