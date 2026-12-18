@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 19:34",
+  "updatedAt": "2026-12-18 20:29",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -218,9 +218,9 @@
       "relatedNews": []
     },
     {
-      "id": "73",
-      "sourceIdx": 73,
-      "title": "천안시 비닐 재생 공장 화재",
+      "id": "fire_20261216_68",
+      "sourceIdx": 68,
+      "title": "[천안시] 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
       "ignitionTime": "2026-12-16T19:15:00+09:00",
@@ -229,8 +229,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 기계 소실, 300만 원 상당",
-      "summary": "비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 화재가 발생해 300만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "건물 및 기계류 소실 등 300만 원",
+      "summary": "천안시 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 300만 원 상당의 재산 피해를 내고 진화됐다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -721,9 +721,9 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE_20261218_005",
+      "id": "2026-12-18-dongdaemun-house",
       "sourceIdx": 4,
-      "title": "서울특별시 동대문구 다가구주택 화재",
+      "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -732,8 +732,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 다가구주택 전소 및 인근 단독주택 일부 소훼",
-      "summary": "동대문구 전농동 다가구주택에서 냉장고 수리 작업 중 불이 나 2명이 화상을 입고 주택이 전소됐습니다.",
+      "propertyDamageText": "다가구주택 전소 및 인근 단독주택 일부 소훼",
+      "summary": "냉장고 수리 작업 중 화재가 발생해 거주자와 수리기사 2명이 화상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -752,9 +752,9 @@
       ]
     },
     {
-      "id": "FIRE_20261218_006",
-      "sourceIdx": 7,
-      "title": "강원특별자치도 평창군 호텔 화재",
+      "id": "2026-12-18-pyeongchang-hotel",
+      "sourceIdx": 8,
+      "title": "평창군 대관령면 호텔 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
       "ignitionTime": "2026-12-18T13:36:00+09:00",
@@ -763,8 +763,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "호텔 5층 객실 일부 소실",
-      "summary": "평창군 대관령면 호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 연기를 흡입했습니다.",
+      "propertyDamageText": "객실 일부 소실",
+      "summary": "호텔 5층 객실에서 스키 부츠 배터리 충전 중 화재가 발생해 투숙객 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화",
@@ -803,9 +803,9 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE_20261218_001",
-      "sourceIdx": 50,
-      "title": "서울특별시 강북구 봉제공장 화재",
+      "id": "2026-12-18-mia-factory",
+      "sourceIdx": 51,
+      "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
       "ignitionTime": "2026-12-18T03:50:00+09:00",
@@ -815,7 +815,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "강북구 미아동의 지하 봉제공장에서 불이 나 3명이 대피하였으며 40분 만에 완전 진화됐습니다.",
+      "summary": "지하 봉제공장에서 화재가 발생했으나 인명피해 없이 진화됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -854,9 +854,9 @@
       ]
     },
     {
-      "id": "FIRE_20261218_007",
+      "id": "2026-12-18-eumseong-factory",
       "sourceIdx": 9,
-      "title": "충청북도 음성군 도로 보수재 제조공장 화재",
+      "title": "음성군 도로 보수재 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -865,8 +865,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동(199㎡) 및 기계 설비 전소",
-      "summary": "음성군 삼성면 도로 보수재 제조 공장에서 불이 나 건물과 기계 설비를 태워 5억 7700만 원의 재산피해가 났습니다.",
+      "propertyDamageText": "건물 1동(약 199㎡) 및 기계 설비 소실",
+      "summary": "도로 보수재 제조 공장에서 화재가 발생해 5억 7천여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
