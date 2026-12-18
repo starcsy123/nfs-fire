@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 18:38",
+  "updatedAt": "2026-12-18 19:34",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -137,26 +137,6 @@
       "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910715",
       "newsSource": "뉴시스",
       "newsTitle": "화성 교차로서 한밤 화물차끼리 쾅, 1명 사망·1명 부상",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "jecheon_temple_fire_20261215",
-      "sourceIdx": 6,
-      "title": "제천시 송학면 사찰 화재",
-      "sido": "충청북도",
-      "sigungu": "제천시 송학면",
-      "ignitionTime": "2026-12-15T19:34:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 4400,
-      "propertyDamageText": "사찰 요사채 74㎡ 및 가재도구 전소 (소방서 추산 4400여만 원)",
-      "summary": "제천시 송학면의 한 사찰 비닐하우스에서 시작된 불이 요사채 등으로 번져 4400여만 원의 재산 피해가 발생했으나 인명 피해는 없었다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003911327",
-      "newsSource": "뉴시스",
-      "newsTitle": "제천 송학면 사찰서 불…4400만원 재산 피해",
       "timeVerified": true,
       "relatedNews": []
     },
@@ -346,9 +326,9 @@
       ]
     },
     {
-      "id": "fire_20261218_08",
-      "sourceIdx": 48,
-      "title": "구미시립도서관 옥상 화재",
+      "id": "FIRE_20261217_002",
+      "sourceIdx": 42,
+      "title": "경상북도 구미시 도서관 옥상 화재",
       "sido": "경상북도",
       "sigungu": "구미시 형곡동",
       "ignitionTime": "2026-12-17T15:17:00+09:00",
@@ -357,17 +337,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "옥상 냉각탑 일부 소실",
-      "summary": "구미시 형곡동 구미시립도서관 옥상에서 냉각탑 철거 용접 작업 중 불이 나 신속히 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.kbmaeil.com/article/20261217500743",
-      "newsSource": "경북매일",
-      "newsTitle": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일",
+      "propertyDamageText": "옥상 시설물 일부 소실",
+      "summary": "구미시 형곡도서관 옥상에서 냉각탑 철거 용접 작업 중 불이 났으나 신속히 진화되어 인명피해는 없었습니다.",
+      "newsUrl": "https://www.ktnnews.co.kr/135154",
+      "newsSource": "코리아투데이뉴스",
+      "newsTitle": "[구미화재] 구미 형곡도서관 옥상서 화재 발생…소방당국 신속 진화, 인명피해 없어 - 코리아투데이뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.ktnnews.co.kr/135154",
-          "source": "코리아투데이뉴스",
-          "title": "[구미화재] 구미 형곡도서관 옥상서 화재 발생…소방당국 신속 진화, 인명피해 없어 - 코리아투데이뉴스"
+          "url": "https://www.kbmaeil.com/article/20261217500743",
+          "source": "경북매일",
+          "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
@@ -536,9 +516,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261217-incheon-univ",
-      "sourceIdx": 47,
-      "title": "연수구 인천대학교 연구실 화재",
+      "id": "FIRE_20261217_004",
+      "sourceIdx": 48,
+      "title": "인천광역시 연수구 대학교 연구실 화재",
       "sido": "인천광역시",
       "sigungu": "연수구 송도동",
       "ignitionTime": "2026-12-17T18:28:00+09:00",
@@ -547,22 +527,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연구실 천장 및 실험기구 소훼, 스프링클러 작동 수손 피해 발생",
-      "summary": "인천 연수구 송도동 인천대학교 연구실에서 실험기구를 라이터로 소독하던 중 불이 나 20대 대학원생 1명이 손에 화상을 입었다.",
+      "propertyDamageText": "연구실 천장 및 실험기구 일부 소실",
+      "summary": "인천대학교 연구실에서 에탄올 소독 작업 중 불이 나 20대 대학원생 1명이 손 부위 화상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218043800065",
       "newsSource": "연합뉴스",
       "newsTitle": "인천대 연구실 화재…불 끄던 대학원생 화상 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "http://www.fpn119.co.kr/261160",
+          "source": "FPN-소방방재신문",
+          "title": "인천 연수구 대학교 연구실 화재… 불 끄던 대학원생 화상 - FPN-소방방재신문"
+        },
+        {
           "url": "https://www.kyeonggi.com/article/20261218580235",
           "source": "경기일보",
           "title": "인천대 연구실서 화재…대학원생 1명 화상 - 경기일보"
-        },
-        {
-          "url": "https://www.khan.co.kr/article/202612181115001",
-          "source": "경향신문",
-          "title": "실험기구 라이터로 소독하다가 ‘화르륵’···인천대 실험실서 ‘불’ 20대 연구원 화상·20명 대피 - 경향신문"
         }
       ]
     },
@@ -721,9 +701,9 @@
       ]
     },
     {
-      "id": "fire_20261218_05",
-      "sourceIdx": 12,
-      "title": "파주시 서패동 공사현장 화재",
+      "id": "FIRE_20261218_003",
+      "sourceIdx": 15,
+      "title": "경기도 파주시 공사 현장 화재",
       "sido": "경기도",
       "sigungu": "파주시 서패동",
       "ignitionTime": "2026-12-18T11:25:00+09:00",
@@ -732,8 +712,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "압축스티로폼 일부 소실",
-      "summary": "파주시 서패동의 한 공사현장 건물 내부 압축스티로폼에서 불이 나 약 25분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "공사장 내부 압축스티로폼 소실",
+      "summary": "파주시 서패동 공사 현장의 압축스티로폼에서 불이 났으나 출동한 소방당국에 의해 25분 만에 진화됐습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914935",
       "newsSource": "뉴시스",
       "newsTitle": "파주 공사 현장서 불…인명 피해 없어",
@@ -741,9 +721,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-18-dongdaemun",
+      "id": "FIRE_20261218_005",
       "sourceIdx": 4,
-      "title": "동대문구 전농동 주택 화재",
+      "title": "서울특별시 동대문구 다가구주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -752,8 +732,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 다가구주택 전소, 인근 단독주택 일부 소훼",
-      "summary": "동대문구 전농동의 다가구주택에서 냉장고 수리 작업 중 불이 시작되어 3시간여 만에 진화되었으며, 거주자와 수리기사 등 2명이 화상을 입었습니다.",
+      "propertyDamageText": "2층 다가구주택 전소 및 인근 단독주택 일부 소훼",
+      "summary": "동대문구 전농동 다가구주택에서 냉장고 수리 작업 중 불이 나 2명이 화상을 입고 주택이 전소됐습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -765,16 +745,16 @@
           "title": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899619&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "[자막뉴스] 여인숙 밀집 지역에 큰 화재 발생…'붕괴 위험' 속 중상자 급히 이송"
+          "url": "https://www.donga.com/news/Society/article/all/20261218/135227713/2",
+          "source": "동아일보",
+          "title": "동대문 다가구 주택서 화재로 2명 화상…옆집도 일부 타"
         }
       ]
     },
     {
-      "id": "fire-2026-12-18-pyeongchang",
+      "id": "FIRE_20261218_006",
       "sourceIdx": 7,
-      "title": "평창군 대관령면 호텔 화재",
+      "title": "강원특별자치도 평창군 호텔 화재",
       "sido": "강원특별자치도",
       "sigungu": "평창군 대관령면",
       "ignitionTime": "2026-12-18T13:36:00+09:00",
@@ -784,7 +764,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "호텔 5층 객실 일부 소실",
-      "summary": "평창군 대관령면의 한 호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 30여 분 만에 진화되었으며, 투숙객 1명이 연기를 흡입했습니다.",
+      "summary": "평창군 대관령면 호텔 5층 객실에서 스키 부츠 배터리 충전 중 불이 나 투숙객 1명이 연기를 흡입했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218117000062",
       "newsSource": "연합뉴스",
       "newsTitle": "평창 호텔 객실서 불…투숙객 1명 구조·30여분 만에 진화",
@@ -803,9 +783,9 @@
       ]
     },
     {
-      "id": "fire-20261218-yeosu",
-      "sourceIdx": 10,
-      "title": "여수시 거문도 상점 화재",
+      "id": "FIRE_20261218_004",
+      "sourceIdx": 12,
+      "title": "전라남도 여수시 거문도 상점 화재",
       "sido": "전라남도",
       "sigungu": "여수시 거문도",
       "ignitionTime": "2026-12-18T12:17:00+09:00",
@@ -814,8 +794,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상점 내부 일부 소훼",
-      "summary": "전남 여수시 거문도의 한 상점 콘센트에서 불이 나 자체 진화 시도 중 60대 점주가 얼굴에 2도 화상을 입어 헬기로 긴급 이송됐다.",
+      "propertyDamageText": "상점 내부 일부 소실",
+      "summary": "여수 거문도의 한 상점 콘센트에서 불이 나 자체 진화했으나 불을 끄던 60대 주인이 얼굴에 화상을 입어 이송됐습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915131",
       "newsSource": "뉴시스",
       "newsTitle": "여수 거문도 상점서 불…60대 주인 화상, 헬기 이송",
@@ -823,9 +803,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-1218-gangbuk",
-      "sourceIdx": 55,
-      "title": "강북구 미아동 봉제공장 화재",
+      "id": "FIRE_20261218_001",
+      "sourceIdx": 50,
+      "title": "서울특별시 강북구 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
       "ignitionTime": "2026-12-18T03:50:00+09:00",
@@ -835,7 +815,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "지하 봉제공장에서 불이 나 인명피해 없이 40여 분 만에 진화됨.",
+      "summary": "강북구 미아동의 지하 봉제공장에서 불이 나 3명이 대피하였으며 40분 만에 완전 진화됐습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -874,9 +854,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-18-eumseong",
+      "id": "FIRE_20261218_007",
       "sourceIdx": 9,
-      "title": "음성군 삼성면 공장 화재",
+      "title": "충청북도 음성군 도로 보수재 제조공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -885,8 +865,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 소실, 소방서 추산 5억 7,700만 원 피해",
-      "summary": "음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비 등을 태우고 45분 만에 진화되었습니다.",
+      "propertyDamageText": "건물 1동(199㎡) 및 기계 설비 전소",
+      "summary": "음성군 삼성면 도로 보수재 제조 공장에서 불이 나 건물과 기계 설비를 태워 5억 7700만 원의 재산피해가 났습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
