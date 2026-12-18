@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 00:30",
+  "updatedAt": "2026-12-19 01:27",
   "incidents": [
     {
       "id": "seodaemun_villas_fire_20261216",
@@ -33,32 +33,6 @@
       ]
     },
     {
-      "id": "uiryeong_warehouse_fire_20261216",
-      "sourceIdx": 10,
-      "title": "의령군 부림면 창고 화재",
-      "sido": "경상남도",
-      "sigungu": "의령군 부림면",
-      "ignitionTime": "2026-12-16T00:52:00+09:00",
-      "ignitionDate": "2026-12-16",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 1900,
-      "propertyDamageText": "66㎡ 규모 창고 1동 전소 (소방서 추산 1900여만 원)",
-      "summary": "의령군 부림면의 한 창고에서 불이 나 1시간여 만에 진화되었으며 인명 피해는 없었다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910767",
-      "newsSource": "뉴시스",
-      "newsTitle": "의령 창고서 불 1동 전소…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newspim.com/news/view/20261216000417",
-          "source": "뉴스핌",
-          "title": "의령 부림면 창고서 화재…인명피해 없어 - 뉴스핌"
-        }
-      ]
-    },
-    {
       "id": "fire-2026-12-16-부여군-단독주택",
       "sourceIdx": 48,
       "title": "부여군 규암면 단독주택 화재",
@@ -88,26 +62,6 @@
           "title": "부여 단독주택 화재…80대 여성 숨진 채 발견"
         }
       ]
-    },
-    {
-      "id": "hwaseong_truck_fire_20261216",
-      "sourceIdx": 11,
-      "title": "화성시 정남면 화물차 화재",
-      "sido": "경기도",
-      "sigungu": "화성시 정남면",
-      "ignitionTime": "2026-12-16T01:06:00+09:00",
-      "ignitionDate": "2026-12-16",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 1대 화재 피해",
-      "summary": "화성시 정남면 교차로에서 화물차 간 충돌 사고 후 전기차 화재가 발생해 1명이 숨지고 1명이 다쳤다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261216_0003910715",
-      "newsSource": "뉴시스",
-      "newsTitle": "화성 교차로서 한밤 화물차끼리 쾅, 1명 사망·1명 부상",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire-2026-12-16-001",
@@ -295,9 +249,9 @@
       ]
     },
     {
-      "id": "fire-20261217-002",
-      "sourceIdx": 48,
-      "title": "구미시 형곡동 도서관 화재",
+      "id": "fire_20261217_gumi",
+      "sourceIdx": 77,
+      "title": "구미시 형곡동 시립도서관 화재",
       "sido": "경상북도",
       "sigungu": "구미시 형곡동",
       "ignitionTime": "2026-12-17T15:17:00+09:00",
@@ -306,22 +260,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "형곡도서관 옥상 철거설비 일부 소실",
-      "summary": "경북 구미시 형곡도서관 옥상에서 용접 작업 중 불이 났으나 소방차 18대와 대원 43명이 투입되어 인명피해 없이 진화됐다.",
-      "newsUrl": "https://www.ktnnews.co.kr/135154",
-      "newsSource": "코리아투데이뉴스",
-      "newsTitle": "[구미화재] 구미 형곡도서관 옥상서 화재 발생…소방당국 신속 진화, 인명피해 없어 - 코리아투데이뉴스",
+      "propertyDamageText": "도서관 옥상 일부 소실",
+      "summary": "구미시 형곡동 시립도서관 옥상 리모델링 공사 현장에서 화재가 발생해 30여 분 만에 진화됨.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "구미 시립도서관 공사 중 옥상 화재…인명피해 없어 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.ktnnews.co.kr/135154",
+          "source": "코리아투데이뉴스",
+          "title": "[구미화재] 구미 형곡도서관 옥상서 화재 발생…소방당국 신속 진화, 인명피해 없어 - 코리아투데이뉴스"
+        },
         {
           "url": "https://www.kbmaeil.com/article/20261217500743",
           "source": "경북매일",
           "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
-        },
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
-          "source": "연합뉴스TV",
-          "title": "구미 시립도서관 공사 중 옥상 화재…인명피해 없어 - 연합뉴스TV"
         }
       ]
     },
@@ -593,19 +547,19 @@
       ]
     },
     {
-      "id": "fire-20261217-004",
-      "sourceIdx": 56,
-      "title": "안성시 죽산면 공장 화재",
+      "id": "2026-12-18-015",
+      "sourceIdx": 53,
+      "title": "안성시 죽산면 및 삼죽면 공장 화재",
       "sido": "경기도",
-      "sigungu": "안성시 죽산면",
+      "sigungu": "안성시 죽산면/삼죽면",
       "ignitionTime": "2026-12-17T22:58:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건축자재 공장 지붕 일부 소실",
-      "summary": "경기 안성시 죽산면 건축자재 공장 지붕에서 원인 미상의 화재가 발생해 소방대원들이 출동해 약 1시간 만에 완진했다.",
+      "propertyDamageText": "건축자재 공장 지붕 및 폐기물 소실",
+      "summary": "안성시 내 공장 2곳에서 잇따라 화재가 발생해 건축자재 공장 지붕과 폐기물 등이 소실됨.",
       "newsUrl": "https://www.kyeonggi.com/article/20261218580069",
       "newsSource": "경기일보",
       "newsTitle": "안성 공장 2곳서 잇따라 화재…인명피해 없어 - 경기일보",
@@ -690,9 +644,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_03",
+      "id": "2026-12-18-002",
       "sourceIdx": 5,
-      "title": "동대문구 전농동 주택 화재",
+      "title": "동대문구 전농동 다가구주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -701,8 +655,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
-      "summary": "서울 동대문구 전농동 다가구주택에서 냉장고 수리 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "다가구주택 전소, 인근 단독주택 일부 소훼",
+      "summary": "냉장고 수리 작업 중 화재가 발생해 거주자와 수리기사 2명이 화상을 입고 주택이 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -772,9 +726,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261218-008",
-      "sourceIdx": 57,
-      "title": "서울 강북구 미아동 봉제공장 화재",
+      "id": "2026-12-18-016",
+      "sourceIdx": 54,
+      "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
       "ignitionTime": "2026-12-18T03:50:00+09:00",
@@ -783,8 +737,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "지하 봉제공장 기계 및 원단 일부 소실",
-      "summary": "서울 강북구 미아동 지하 봉제공장에서 불이 나 봉제기계와 원단 일부를 타고 40분 만에 완진됐다.",
+      "propertyDamageText": "봉제기계 및 원단 일부 소실",
+      "summary": "지하 봉제공장에서 화재가 발생해 기계와 원단이 일부 소실됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -823,7 +777,7 @@
       ]
     },
     {
-      "id": "fire_20261218_05",
+      "id": "2026-12-18-003",
       "sourceIdx": 14,
       "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
@@ -834,8 +788,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 소실, 5억 7,700만 원",
-      "summary": "충북 음성군 삼성면 도로 보수재 제조 공장에서 불이 나 건물과 설비를 태우고 45분 만에 진화되었습니다.",
+      "propertyDamageText": "건물 1동 및 기계 설비 소실",
+      "summary": "도로 보수재 제조 공장에서 화재가 발생해 건물 1동과 설비가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
@@ -849,7 +803,7 @@
       ]
     },
     {
-      "id": "fire_20261218_01",
+      "id": "2026-12-18-001",
       "sourceIdx": 0,
       "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
@@ -860,8 +814,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1개 동 및 창고 2개 동 소실, 6,800만 원 상당",
-      "summary": "전북 남원시 산동면 주택에서 불이 나 50여 분 만에 진화되었으며, 이웃 주민 1명이 연기를 흡입하고 6,800만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "주택 1개 동, 창고 2개 동 소실",
+      "summary": "남원시 산동면 주택에서 화재가 발생해 주택과 창고 등이 소실되고 이웃 주민 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해",
