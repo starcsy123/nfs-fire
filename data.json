@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 03:33",
+  "updatedAt": "2026-12-19 04:36",
   "incidents": [
     {
       "id": "fire-2026-12-16-부여군-단독주택",
@@ -110,8 +110,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_cheonan_factory",
-      "sourceIdx": 70,
+      "id": "FIRE-2026-068",
+      "sourceIdx": 68,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
@@ -121,8 +121,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 기계 소실, 소방서 추산 300만 원 재산피해",
-      "summary": "충남 천안시의 한 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 완진되었으며, 건물과 기계 등이 타 소방서 추산 300만 원의 재산피해가 났습니다.",
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "천안시의 한 비닐 재생 공장 기계실에서 불이 나 약 1시간 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -625,7 +625,7 @@
       "injuries": 2,
       "propertyDamageManwon": 0,
       "propertyDamageText": "다가구주택 전소 및 인근 단독주택 일부 소훼",
-      "summary": "냉장고 수리 작업 중 발생한 화재로 거주자와 수리기사 등 2명이 화상을 입고 병원으로 이송됨.",
+      "summary": "다가구주택에서 냉장고 수리 작업 중 화재가 발생하여 거주자와 작업자 등 2명이 화상을 입고 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218100451004",
       "newsSource": "연합뉴스",
       "newsTitle": "동대문구 주택 화재 3시간 만에 완진…냉장고 수리중 발화 추정(종합)",
@@ -748,7 +748,7 @@
     {
       "id": "2026-12-18-003",
       "sourceIdx": 14,
-      "title": "음성군 삼성면 도로 보수재 공장 화재",
+      "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -757,7 +757,7 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "건물 1동 및 기계 설비 등 5억 7,700만 원 상당",
+      "propertyDamageText": "건물 1동 및 기계 설비 소실, 5억 7천700만원 상당",
       "summary": "도로 보수재 제조 공장에서 화재가 발생하여 건물과 설비가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
@@ -783,7 +783,7 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1개 동, 창고 2개 동 소실 등 6,800만 원 상당",
+      "propertyDamageText": "주택 1개 동 및 창고 2개 동 소실, 6천800만원 상당",
       "summary": "남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 소실되었으며, 이웃 주민 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
