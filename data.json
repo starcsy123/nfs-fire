@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-18 08:25",
+  "updatedAt": "2026-12-18 09:37",
   "incidents": [
-    {
-      "id": "fire-20261215-003",
-      "sourceIdx": 4,
-      "title": "평택시 자동차공업사 화재",
-      "sido": "경기도",
-      "sigungu": "평택시 가재동",
-      "ignitionTime": "2026-12-15T09:27:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "조립식 패널 구조 1층 건물 일부 소실",
-      "summary": "경기 평택시 가재동의 1층짜리 자동차공업사 조립식 판넬 건물에서 불이 나 소방당국이 진화 작업을 벌였다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003909168",
-      "newsSource": "뉴시스",
-      "newsTitle": "평택 자동차공업소 화재, 인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kyeonggi.com/article/20261215580057",
-          "source": "경기일보",
-          "title": "평택 가재동 자동차공업사서 화재…소방당국 진화 중 - 경기일보"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261215_0003909273",
-          "source": "뉴시스",
-          "title": "평택 자동차공업소 화재, 1시간 만 초진…인명피해 없어(종합)"
-        }
-      ]
-    },
     {
       "id": "fire_20261215_067",
       "sourceIdx": 67,
@@ -80,46 +49,6 @@
       "newsUrl": "https://www.kwnews.co.kr/article/20261215500595",
       "newsSource": "강원일보",
       "newsTitle": "원주 태장동 모 아파트 지하서 화재…20여분 만에 진화 - 강원일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261214_gyeryong",
-      "sourceIdx": 36,
-      "title": "계룡시 엄사면 상가주택 화재",
-      "sido": "충청남도",
-      "sigungu": "계룡시 엄사면",
-      "ignitionTime": "2026-12-15T09:27:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 6100,
-      "propertyDamageText": "소방 추산 약 6,100만 원",
-      "summary": "충남 계룡시 엄사면의 3층 상가주택에서 전기적 요인으로 추정되는 화재가 발생해 세대 내부가 소실되고 6,100만 원 상당의 재산 피해가 발생했다.",
-      "newsUrl": "https://www.newspim.com/news/view/20261215000231",
-      "newsSource": "뉴스핌",
-      "newsTitle": "계룡서 상가주택 화재…6100만 원 재산 피해 - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-2026-12-15-naju",
-      "sourceIdx": 14,
-      "title": "나주시 도로 경차 화재",
-      "sido": "전라남도",
-      "sigungu": "나주시",
-      "ignitionTime": "2026-12-15T09:30:00+09:00",
-      "ignitionDate": "2026-12-15",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 700,
-      "propertyDamageText": "차량 엔진룸 소실, 700여만 원 재산 피해",
-      "summary": "전남 나주시 도로에서 50대 운전자가 몰던 경차가 전봇대를 들이받은 후 엔진룸에서 불이 나 1명이 경상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261215_0003910305",
-      "newsSource": "뉴시스",
-      "newsTitle": "나주서 전봇대 들이받은 경차서 불…50대 운전자 부상",
       "timeVerified": true,
       "relatedNews": []
     },
@@ -400,8 +329,8 @@
       "relatedNews": []
     },
     {
-      "id": "cheonan_factory_fire_20261216",
-      "sourceIdx": 55,
+      "id": "fire_20261216_cheonan",
+      "sourceIdx": 60,
       "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
@@ -411,8 +340,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 기계 소실, 소방서 추산 300만 원",
-      "summary": "충남 천안시의 비닐 재생 공장에서 기계실 전기적 요인으로 추정되는 불이 나 약 1시간 만에 꺼졌으며 300만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "충남 천안시 비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 불이 나 약 1시간 만에 진화됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -570,10 +499,10 @@
       ]
     },
     {
-      "id": "gochang_chicken_farm_fire_20261217",
-      "sourceIdx": 13,
-      "title": "고창군 대산면 양계장 화재",
-      "sido": "전라북도",
+      "id": "fire_20261217_gochang_daesan",
+      "sourceIdx": 18,
+      "title": "고창군 양계장 화재",
+      "sido": "전북특별자치도",
       "sigungu": "고창군 대산면",
       "ignitionTime": "2026-12-17T06:36:00+09:00",
       "ignitionDate": "2026-12-17",
@@ -581,8 +510,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "양계장 건물 396㎡ 및 환풍시설 소실, 소방서 추산 1500만 원",
-      "summary": "전북 고창군 대산면의 공실 상태인 양계장 건물에서 화재가 발생해 건물 일부와 환풍시설이 소실되어 1500만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "양계장 건물 일부(396㎡) 및 환풍시설 소실 (소방서 추산 1,500만 원)",
+      "summary": "고창군의 비어있는 양계장 건물에서 불이 나 45분여 만에 꺼졌으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
       "newsSource": "뉴시스",
       "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
@@ -590,9 +519,9 @@
       "relatedNews": []
     },
     {
-      "id": "daegu_villa_fire_20261217",
-      "sourceIdx": 0,
-      "title": "남구 빌라 1층 안방 화재",
+      "id": "fire_20261217_daegu_daemyeong",
+      "sourceIdx": 3,
+      "title": "남구 빌라 화재",
       "sido": "대구광역시",
       "sigungu": "남구 대명동",
       "ignitionTime": "2026-12-17T15:08:00+09:00",
@@ -601,44 +530,55 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "소방서 추산 피해 미상",
-      "summary": "대구 남구 대명동의 한 빌라 1층 안방에서 담배꽁초 부주의로 추정되는 화재가 발생해 70대 거주자 1명이 심정지 상태로 병원에 이송되었습니다.",
+      "propertyDamageText": "안방 및 세대 내부 일부 소실",
+      "summary": "대구 남구의 한 빌라에서 담배꽁초 부주의로 추정되는 화재가 발생해 70대 거주자가 심정지 상태로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218026200053",
       "newsSource": "연합뉴스",
       "newsTitle": "대구 빌라서 담배꽁초 취급 부주의 추정 화재…70대 심정지",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261218_0003914411",
+          "source": "뉴시스",
+          "title": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조"
+        },
+        {
+          "url": "https://www.joongang.co.kr/article/25488743",
+          "source": "중앙일보",
+          "title": "“담배꽁초 취급 부주의 추정”…대구 빌라서 화재로 70대 심정지 - 중앙일보"
+        }
+      ]
     },
     {
-      "id": "fire_20261217_goyang",
-      "sourceIdx": 65,
-      "title": "고양시 덕양구 아파트 화재",
+      "id": "fire_20261217_goyang_hwajeong",
+      "sourceIdx": 14,
+      "title": "고양시 아파트 화재",
       "sido": "경기도",
-      "sigungu": "고양시 덕양구",
+      "sigungu": "고양시 덕양구 화정동",
       "ignitionTime": "2026-12-17T20:59:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 세대 내부 소실",
-      "summary": "고양시 덕양구의 16층 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입고 병원으로 이송됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261218025200060",
-      "newsSource": "연합뉴스",
-      "newsTitle": "고양 아파트 14층서 불…1명 중상 - 연합뉴스",
+      "propertyDamageText": "세대 내 싱크대 및 주방용품 소실",
+      "summary": "고양시 덕양구의 한 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입고 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914229",
+      "newsSource": "뉴시스",
+      "newsTitle": "고양 아파트 14층서 불…1명 중상·18명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261218_0003914229",
-          "source": "뉴시스",
-          "title": "고양 아파트 14층서 불…1명 중상·18명 대피"
+          "url": "https://www.yna.co.kr/view/AKR20261218025200060",
+          "source": "연합뉴스",
+          "title": "고양 아파트 14층서 불…1명 중상 - 연합뉴스"
         }
       ]
     },
     {
-      "id": "naju_warehouse_fire_20261217",
-      "sourceIdx": 9,
-      "title": "나주시 문평면 창고 화재",
+      "id": "fire_20261217_naju_munpyeong",
+      "sourceIdx": 15,
+      "title": "나주시 창고 화재",
       "sido": "전라남도",
       "sigungu": "나주시 문평면",
       "ignitionTime": "2026-12-17T21:52:00+09:00",
@@ -647,8 +587,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2000,
-      "propertyDamageText": "창고 1동 및 이양기 등 농기계 소실, 소방서 추산 2000만 원",
-      "summary": "전남 나주시 문평면의 한 창고에서 철거 작업 중 절단기 불티로 인한 화재가 발생해 창고와 농기계 등이 타 2000만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "창고 1동 및 이양기 등 농기계 소실 (소방서 추산 2,000만 원)",
+      "summary": "나주시 한 창고에서 철거 작업 중 절단기 불티로 인한 화재가 발생해 2,000만 원 상당의 재산피해가 났습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914224",
       "newsSource": "뉴시스",
       "newsTitle": "나주 창고서 불…농기계 등 태워 2000만원 피해",
@@ -656,9 +596,9 @@
       "relatedNews": []
     },
     {
-      "id": "pohang_restaurant_fire_20261217",
-      "sourceIdx": 10,
-      "title": "포항시 북구 음식점 화재",
+      "id": "fire_20261217_pohang_heunghae",
+      "sourceIdx": 16,
+      "title": "포항시 음식점 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 흥해읍 성내리",
       "ignitionTime": "2026-12-17T22:01:00+09:00",
@@ -667,11 +607,108 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 및 집기류 소실",
-      "summary": "경북 포항시 북구 흥해읍의 한 음식점에서 원인을 알 수 없는 화재가 발생해 46분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "건물 일부 및 식당 집기, 비품 소실",
+      "summary": "포항시 북구 흥해읍의 한 음식점에서 불이 나 46분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914220",
       "newsSource": "뉴시스",
       "newsTitle": "포항 흥해읍 음식점서 불…46분 만에 진화",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261217_incheon_univ",
+      "sourceIdx": 1,
+      "title": "연수구 인천대학교 연구실 화재",
+      "sido": "인천광역시",
+      "sigungu": "연수구 송도동",
+      "ignitionTime": "2026-12-17T18:28:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "연구실 천장 및 실험기구 일부 소실, 스프링클러 작동으로 인한 수손 피해",
+      "summary": "인천대학교 연구실에서 실험 중 에탄올에 불이 붙어 20대 연구원 1명이 화상을 입고 대피했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261218043800065",
+      "newsSource": "연합뉴스",
+      "newsTitle": "인천대 연구실 화재…불 끄던 대학원생 화상",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261218_0003914400",
+          "source": "뉴시스",
+          "title": "인천, 대학교 실험실서 화재…불끄던 연구원생 2도 화상"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261217_gyeongsan",
+      "sourceIdx": 67,
+      "title": "경산시 원룸 화재",
+      "sido": "경상북도",
+      "sigungu": "경산시 하양읍",
+      "ignitionTime": "2026-12-17T16:41:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "원룸 1가구 전소 및 가재도구 소실",
+      "summary": "경북 경산시 하양읍 원룸 건물 3층에서 불이 나 3명이 구조되었으며 49분 만에 완전히 꺼짐.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914411",
+      "newsSource": "뉴시스",
+      "newsTitle": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조 - 뉴시스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://dgmbc.com/NewsArticle/879669",
+          "source": "대구MBC",
+          "title": "경산 하양 원룸 화재...3명 구조 - 대구MBC"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261218000083",
+          "source": "뉴스핌",
+          "title": "경산 하양읍 원룸 3층 화재…3명 구조·인명피해 없어 - 뉴스핌"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261217_jinju_manggyeong",
+      "sourceIdx": 12,
+      "title": "진주시 에어컨 자재창고 화재",
+      "sido": "경상남도",
+      "sigungu": "진주시 망경동",
+      "ignitionTime": "2026-12-17T17:34:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 1272,
+      "propertyDamageText": "지하 창고 49.4㎡ 및 에어컨 자재 소실 (소방서 추산 12,725,000원)",
+      "summary": "진주시 망경동의 한 건물 지하 1층 에어컨 자재 창고에서 불이 나 약 3시간 40분 만에 진화되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914372",
+      "newsSource": "뉴시스",
+      "newsTitle": "진주 망경동 지하 자재 창고 화재…3시간40분만 진화",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261217_busan_geumjeong",
+      "sourceIdx": 13,
+      "title": "금정구 다세대주택 화재",
+      "sido": "부산광역시",
+      "sigungu": "금정구",
+      "ignitionTime": "2026-12-17T16:56:00+09:00",
+      "ignitionDate": "2026-12-17",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 750,
+      "propertyDamageText": "침구류 및 생활 집기 소실 (소방서 추산 750만 원)",
+      "summary": "부산 금정구의 한 다세대주택 4층에서 화재가 발생해 주민 9명이 대피하고 30여 분 만에 꺼졌습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914287",
+      "newsSource": "뉴시스",
+      "newsTitle": "부산 금정구 다세대주택 불…9명 대피",
       "timeVerified": true,
       "relatedNews": []
     }
