@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 12:37",
+  "updatedAt": "2026-12-18 13:38",
   "incidents": [
     {
       "id": "fire_20261215_anseong_house",
@@ -479,9 +479,9 @@
       ]
     },
     {
-      "id": "fire_20261217_2100_goyang",
-      "sourceIdx": 16,
-      "title": "고양시 덕양구 아파트 화재",
+      "id": "fire_20261218_18",
+      "sourceIdx": 18,
+      "title": "고양시 덕양구 화정동 아파트 화재",
       "sido": "경기도",
       "sigungu": "고양시 덕양구 화정동",
       "ignitionTime": "2026-12-17T20:59:00+09:00",
@@ -490,8 +490,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "세대 내부, 싱크대 및 주방용품 소실",
-      "summary": "고양시 덕양구 화정동 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입고 병원으로 옮겨졌으며 주민 18명이 대피했습니다.",
+      "propertyDamageText": "세대 내 싱크대 및 주방용품 소실",
+      "summary": "고양시 덕양구 화정동 한 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입고 병원으로 옮겨졌으며 주민 18명이 대피했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914229",
       "newsSource": "뉴시스",
       "newsTitle": "고양 아파트 14층서 불…1명 중상·18명 대피",
@@ -510,8 +510,8 @@
       ]
     },
     {
-      "id": "fire_20261217_2152_naju",
-      "sourceIdx": 17,
+      "id": "fire_20261218_19",
+      "sourceIdx": 19,
       "title": "나주시 문평면 창고 화재",
       "sido": "전라남도",
       "sigungu": "나주시 문평면",
@@ -521,8 +521,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2200,
-      "propertyDamageText": "창고 1동 및 농기계 소실 (2,200만 원 상당)",
-      "summary": "나주시 문평면 농기계 보관 창고에서 철거 작업 중 절단기 불티로 인한 화재가 발생해 창고 1동과 농기계가 타 2,200만 원의 재산 피해가 났습니다.",
+      "propertyDamageText": "창고 1동 및 이양기 등 농기계 소실, 소방서 추산 2000만원",
+      "summary": "나주시 문평면의 한 창고에서 절단기 불티로 추정되는 불이 나 5시간 20여 분 만에 꺼졌으며 2000만 원 상당의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914224",
       "newsSource": "뉴시스",
       "newsTitle": "나주 창고서 불…농기계 등 태워 2000만원 피해",
@@ -587,11 +587,11 @@
       ]
     },
     {
-      "id": "fire_20261217_1641_gyeongsan_hayang",
-      "sourceIdx": 14,
+      "id": "fire_20261218_16",
+      "sourceIdx": 16,
       "title": "경산시 하양읍 원룸 화재",
       "sido": "경상북도",
-      "sigungu": "경산시 하양읍 금락리",
+      "sigungu": "경산시 하양읍",
       "ignitionTime": "2026-12-17T16:41:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
@@ -599,7 +599,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "원룸 1가구 전소 및 가재도구 소실",
-      "summary": "경산시 하양읍 원룸 건물 3층에서 불이 나 원룸 1가구가 전소되었고, 소방당국이 수색을 통해 3명을 구조했습니다.",
+      "summary": "경산시 하양읍 한 원룸 건물 3층에서 불이 나 3명이 구조되었고 원룸 1가구가 전소했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914411",
       "newsSource": "뉴시스",
       "newsTitle": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조",
@@ -638,9 +638,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261217_1656_geumjeong",
-      "sourceIdx": 15,
-      "title": "금정구 다세대주택 화재",
+      "id": "fire_20261218_17",
+      "sourceIdx": 17,
+      "title": "부산 금정구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
       "ignitionTime": "2026-12-17T16:56:00+09:00",
@@ -649,8 +649,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 750,
-      "propertyDamageText": "침구류 및 생활 집기 소실 (750만 원 상당)",
-      "summary": "부산 금정구의 한 다세대주택 4층에서 불이 나 입주민 9명이 자력으로 대피하였으며 침구류 등을 태우고 30여 분 만에 진화되었습니다.",
+      "propertyDamageText": "침구류 및 생활 집기 소실, 소방 추산 750만원",
+      "summary": "부산 금정구의 한 다세대주택 4층에서 불이 나 9명이 스스로 대피하고 750만 원 상당의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914287",
       "newsSource": "뉴시스",
       "newsTitle": "부산 금정구 다세대주택 불…9명 대피",
@@ -684,9 +684,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_067",
-      "sourceIdx": 67,
-      "title": "포항시 남구 연일읍 국도 차량 화재",
+      "id": "fire_20261218_13",
+      "sourceIdx": 13,
+      "title": "포항시 남구 연일읍 31번 국도 차량 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 연일읍",
       "ignitionTime": "2026-12-18T07:29:00+09:00",
@@ -695,11 +695,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "쏘나타 1대 전소",
-      "summary": "포항시 남구 연일읍 31번 국도에서 3중 추돌사고 후 승용차 1대에 불이 나서 전소되었으나 인명 피해는 없었습니다.",
+      "propertyDamageText": "쏘나타 차량 1대 전소",
+      "summary": "포항시 남구 연일읍 31번 국도에서 차량 3대 추돌 사고 후 승용차 1대에서 불이 나 전소되었으나 인명피해는 없었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914774",
       "newsSource": "뉴시스",
-      "newsTitle": "포항 31번 국도서 3중 추돌, 차량 1대 화재…인명 피해 없어 - 뉴시스",
+      "newsTitle": "포항 31번 국도서 3중 추돌, 차량 1대 화재…인명 피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -710,8 +710,8 @@
       ]
     },
     {
-      "id": "fire_20261218_062",
-      "sourceIdx": 62,
+      "id": "fire_20261218_07",
+      "sourceIdx": 7,
       "title": "춘천시 퇴계동 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 퇴계동",
@@ -722,18 +722,43 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명 피해 없음, 주민 30명 대피",
-      "summary": "춘천시 퇴계동의 한 아파트 12층에서 화재가 발생해 20여 분 만에 진화되었으며 인명 피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261218067500062",
-      "newsSource": "연합뉴스",
-      "newsTitle": "춘천 퇴계동 아파트 12층서 불…주민 30명 대피 - 연합뉴스",
+      "summary": "춘천시 퇴계동 한 아파트 12층에서 불이 나 주민 30명이 대피했으나 인명피해는 발생하지 않았다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914979",
+      "newsSource": "뉴시스",
+      "newsTitle": "춘천 아파트 12층서 화재…주민 30명 긴급대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.news1.kr/local/kangwon/6391489",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tU0pVRnVQMnlhLV94WHRtamZzYlI5VTdJSlUwM1FBWnFveVcyelZIUlBkbG9FLUlTdTdqMDR3TE85V3E5MTlzLTU1dEl4WGJHZENBMA?oc=5",
           "source": "뉴스1",
           "title": "춘천 퇴계동 아파트 12층서 화재…주민 30명 대피 - 뉴스1"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261218067500062",
+          "source": "연합뉴스",
+          "title": "춘천 퇴계동 아파트 12층서 불…주민 30명 대피 - 연합뉴스"
         }
       ]
+    },
+    {
+      "id": "fire_20261218_09",
+      "sourceIdx": 9,
+      "title": "파주시 서패동 공사 현장 화재",
+      "sido": "경기도",
+      "sigungu": "파주시 서패동",
+      "ignitionTime": "2026-12-18T11:25:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "파주시 서패동 한 공사 현장 건물 내부 압축스티로폼에서 불이 시작되어 25분 만에 진화되었으며 인명피해는 없었다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914935",
+      "newsSource": "뉴시스",
+      "newsTitle": "파주 공사 현장서 불…인명 피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
