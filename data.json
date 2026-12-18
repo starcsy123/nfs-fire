@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 13:38",
+  "updatedAt": "2026-12-18 14:32",
   "incidents": [
     {
       "id": "fire_20261215_anseong_house",
@@ -258,9 +258,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-16-cheonan-factory",
-      "sourceIdx": 51,
-      "title": "충청남도 천안시 비닐 재생 공장 화재",
+      "id": "fire_20261217_067",
+      "sourceIdx": 67,
+      "title": "천안시 비닐 재생 공장 화재",
       "sido": "충청남도",
       "sigungu": "천안시",
       "ignitionTime": "2026-12-16T19:15:00+09:00",
@@ -269,8 +269,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "건물 및 기계 소실",
-      "summary": "비닐 재생 공장 기계실에서 전기적 요인으로 추정되는 화재가 발생함.",
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "천안시의 한 비닐 재생 공장 기계실에서 불이 나 약 1시간 만에 꺼졌으며 인명피해는 없고 재산피해 300만 원이 발생함.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001147_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충남 천안 비닐 재생 공장 화재‥인명피해 없어 - MBC 뉴스",
@@ -587,9 +587,9 @@
       ]
     },
     {
-      "id": "fire_20261218_16",
-      "sourceIdx": 16,
-      "title": "경산시 하양읍 원룸 화재",
+      "id": "fire-2026-12-18-003",
+      "sourceIdx": 17,
+      "title": "경산시 하양읍 원룸 건물 화재",
       "sido": "경상북도",
       "sigungu": "경산시 하양읍",
       "ignitionTime": "2026-12-17T16:41:00+09:00",
@@ -599,7 +599,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "원룸 1가구 전소 및 가재도구 소실",
-      "summary": "경산시 하양읍 한 원룸 건물 3층에서 불이 나 3명이 구조되었고 원룸 1가구가 전소했다.",
+      "summary": "경산시 하양읍 원룸 건물 3층에서 불이 나 1가구가 전소되고 3명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914411",
       "newsSource": "뉴시스",
       "newsTitle": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조",
@@ -684,8 +684,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_13",
-      "sourceIdx": 13,
+      "id": "fire-2026-12-18-002",
+      "sourceIdx": 14,
       "title": "포항시 남구 연일읍 31번 국도 차량 화재",
       "sido": "경상북도",
       "sigungu": "포항시 남구 연일읍",
@@ -696,7 +696,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "쏘나타 차량 1대 전소",
-      "summary": "포항시 남구 연일읍 31번 국도에서 차량 3대 추돌 사고 후 승용차 1대에서 불이 나 전소되었으나 인명피해는 없었다.",
+      "summary": "포항시 남구 31번 국도에서 차량 3대 추돌 사고 후 승용차 1대가 불에 타 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914774",
       "newsSource": "뉴시스",
       "newsTitle": "포항 31번 국도서 3중 추돌, 차량 1대 화재…인명 피해 없어",
@@ -759,6 +759,37 @@
       "newsTitle": "파주 공사 현장서 불…인명 피해 없어",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-18-001",
+      "sourceIdx": 8,
+      "title": "동대문구 전농동 단독주택 화재",
+      "sido": "서울특별시",
+      "sigungu": "동대문구 전농동",
+      "ignitionTime": "2026-12-18T12:32:00+09:00",
+      "ignitionDate": "2026-12-18",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 2,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 면적 및 재산피해 조사 중",
+      "summary": "동대문구 전농동 단독주택에서 불이 나 2명이 화상을 입고 병원으로 이송됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915038",
+      "newsSource": "뉴시스",
+      "newsTitle": "서울 동대문구 전농동 단독주택서 화재…2명 화상",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899622&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 전농동 단독주택서 불…2명 화상"
+        },
+        {
+          "url": "https://www.fnnews.com/news/202612181403407209",
+          "source": "파이낸셜뉴스",
+          "title": "서울 동대문구 전농동서 화재…주민 2명 화상 - 파이낸셜뉴스"
+        }
+      ]
     }
   ]
 }
