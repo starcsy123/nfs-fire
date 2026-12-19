@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 09:36",
+  "updatedAt": "2026-12-19 10:44",
   "incidents": [
     {
       "id": "fire-2026-12-16-001",
@@ -490,19 +490,19 @@
       ]
     },
     {
-      "id": "fire_20261217_안성공장",
-      "sourceIdx": 27,
-      "title": "안성시 죽산면·삼죽면 공장 화재",
+      "id": "fire_20261217_anseong_wood_factory",
+      "sourceIdx": 57,
+      "title": "안성시 삼죽면 목재 공장 화재",
       "sido": "경기도",
-      "sigungu": "안성시 죽산면",
+      "sigungu": "안성시 삼죽면",
       "ignitionTime": "2026-12-17T22:58:00+09:00",
       "ignitionDate": "2026-12-17",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건축자재 공장 지붕 및 폐기물 일부 소실",
-      "summary": "안성시 공장 2곳에서 잇따라 불이 나 인명피해 없이 진화됨.",
+      "propertyDamageText": "폐기물 1천t가량 연소",
+      "summary": "경기도 안성시 삼죽면의 목재 공장에 쌓아 놓은 폐기물에서 불이 나 1시간 30분 만에 진화됨.",
       "newsUrl": "https://www.kyeonggi.com/article/20261218580069",
       "newsSource": "경기일보",
       "newsTitle": "안성 공장 2곳서 잇따라 화재…인명피해 없어 - 경기일보",
@@ -587,9 +587,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_005",
-      "sourceIdx": 10,
-      "title": "동대문구 다가구주택 화재",
+      "id": "fire_20261218_seoul_dongdaemun_multi_house",
+      "sourceIdx": 18,
+      "title": "동대문구 전농동 다가구주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
       "ignitionTime": "2026-12-18T12:31:00+09:00",
@@ -598,8 +598,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 전소 및 단독주택 일부 소훼",
-      "summary": "서울 동대문구 전농동의 다가구주택에서 냉장고 수리 작업 중 불이 나 2명이 화상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "2층 다가구주택 전소 및 인근 단독주택 일부 소훼",
+      "summary": "서울 동대문구 전농동의 다가구주택에서 냉장고 분해 작업 중 불이 번져 2명이 화상을 입고 병원으로 이송되었으며 주택이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915349",
       "newsSource": "뉴시스",
       "newsTitle": "동대문구 전농동 주택화재 3시간만 완진…2명 화상(종합)",
@@ -669,9 +669,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_08",
-      "sourceIdx": 52,
-      "title": "강북구 봉제공장 화재",
+      "id": "fire_20261218_seoul_gangbuk_sewing_factory",
+      "sourceIdx": 58,
+      "title": "강북구 미아동 봉제공장 화재",
       "sido": "서울특별시",
       "sigungu": "강북구 미아동",
       "ignitionTime": "2026-12-18T03:50:00+09:00",
@@ -681,7 +681,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "서울 강북구 지하 봉제공장에서 불이 나 3명이 대피하고 봉제기계와 원단 일부가 탐.",
+      "summary": "서울 강북구 미아동의 지하 봉제공장에서 불이 나 3명이 대피하고 봉제기계와 원단이 일부 탐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
@@ -720,9 +720,9 @@
       ]
     },
     {
-      "id": "fire_20261219_006",
-      "sourceIdx": 13,
-      "title": "음성군 공장 화재",
+      "id": "fire_20261218_chungbuk_eumseong_factory",
+      "sourceIdx": 20,
+      "title": "음성군 삼성면 공장 화재",
       "sido": "충청북도",
       "sigungu": "음성군 삼성면",
       "ignitionTime": "2026-12-18T15:04:00+09:00",
@@ -731,8 +731,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 57700,
-      "propertyDamageText": "소방서 추산 5억 7,700만 원",
-      "summary": "충북 음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비 등이 소실되었습니다.",
+      "propertyDamageText": "건물 1동 및 기계 설비 소실, 소방서 추산 5억 7,700만 원 피해",
+      "summary": "충북 음성군 삼성면의 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비를 태워 5억 7,700만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
       "newsSource": "뉴시스",
       "newsTitle": "음성 공장서 불…5억7천만원 피해",
@@ -746,9 +746,9 @@
       ]
     },
     {
-      "id": "fire_20261219_004",
-      "sourceIdx": 3,
-      "title": "남원시 주택 화재",
+      "id": "fire_20261218_jeonbuk_namwon_house",
+      "sourceIdx": 7,
+      "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
@@ -757,8 +757,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "소방서 추산 6,800만 원",
-      "summary": "전북 남원시 산동면의 주택에서 불이 나서 주택과 창고 등이 소실되고 이웃 주민 1명이 연기를 흡입했습니다.",
+      "propertyDamageText": "주택 및 창고 소실, 소방서 추산 6,800만 원 피해",
+      "summary": "전북 남원시 산동면의 한 주택 및 창고에서 불이 나 주택과 창고 건물 등이 타 소방서 추산 6,800만 원의 재산 피해가 났으며 이웃 주민 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해",
@@ -777,9 +777,9 @@
       ]
     },
     {
-      "id": "fire_20261219_002",
-      "sourceIdx": 1,
-      "title": "대전시 다가구주택 화재",
+      "id": "fire_20261218_02",
+      "sourceIdx": 63,
+      "title": "유성구 다가구주택 화재",
       "sido": "대전광역시",
       "sigungu": "유성구 궁동",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -788,11 +788,11 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다가구주택 일부 소실",
+      "propertyDamageText": "1명 화상 및 주민 대피",
       "summary": "대전시 유성구 궁동의 다가구주택 3층에서 불이 나 1명이 화상을 입고 주민 22명이 대피했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
       "newsSource": "연합뉴스",
-      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": []
     },
@@ -828,8 +828,8 @@
       ]
     },
     {
-      "id": "fire_20261219_003",
-      "sourceIdx": 1,
+      "id": "fire_20261219_01",
+      "sourceIdx": 63,
       "title": "논산시 농장 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
@@ -839,18 +839,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "소방서 추산 480만 원",
-      "summary": "충남 논산시 채운면의 한 농장에서 불이 나서 염소 10마리가 폐사하고 재산피해가 발생했습니다.",
+      "propertyDamageText": "염소 10마리 폐사, 소방서 추산 480만 원",
+      "summary": "논산시 채운면의 한 농장에서 불이 나 염소 10마리가 죽고 재산피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
       "newsSource": "연합뉴스",
-      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_008",
-      "sourceIdx": 17,
-      "title": "강남구 상가 화재",
+      "id": "fire_20261218_seoul_gangnam_sinsa_shop",
+      "sourceIdx": 26,
+      "title": "강남구 신사역 인근 상가 화재",
       "sido": "서울특별시",
       "sigungu": "강남구 신사동",
       "ignitionTime": "2026-12-18T19:30:00+09:00",
@@ -859,8 +859,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 창고 일부 소실",
-      "summary": "서울 강남구 신사역 인근 상가 건물 창고에서 불이 나 13명이 대피했습니다.",
+      "propertyDamageText": "인명피해 없음, 13명 대피",
+      "summary": "서울 강남구 신사역 인근 상가 건물 1층 창고에서 불이 나 30분 만에 진화되었으며 13명이 대피함.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900233&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "서울 강남 신사역 인근 상가서 불…30분 만에 진화",
@@ -868,24 +868,66 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_007",
-      "sourceIdx": 14,
-      "title": "시흥시 아파트 화재",
+      "id": "fire_20261219_gyeonggi_siheung_apartment",
+      "sourceIdx": 15,
+      "title": "시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
-      "ignitionTime": "2026-12-19T00:30:00+09:00",
+      "ignitionTime": "2026-12-19T00:25:00+09:00",
       "ignitionDate": "2026-12-19",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 일부 소실",
-      "summary": "경기 시흥시 신천동의 주상복합아파트 필로티 천장에서 불이 나 주민들이 대피하고 구조되었습니다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900546&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "시흥 아파트서 한밤중 불…230여 명 대피",
+      "propertyDamageText": "필로티 천장 40여평 소실",
+      "summary": "경기도 시흥시 신천동의 한 주상복합아파트 필로티 천장에서 불이 나 주민 8명이 구조되고 220여 명이 대피하는 소동이 빚어짐.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915870",
+      "newsSource": "뉴시스",
+      "newsTitle": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900546&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "시흥 아파트서 한밤중 불…230여 명 대피"
+        },
+        {
+          "url": "https://www.kyeonggi.com/article/20261219580022",
+          "source": "경기일보",
+          "title": "시흥 아파트 필로티 화재…새벽에 231명 구조·대피 - 경기일보"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261219_02",
+      "sourceIdx": 74,
+      "title": "대덕구 숙박시설 화재",
+      "sido": "대전광역시",
+      "sigungu": "대덕구 중리동",
+      "ignitionTime": "2026-12-19T08:28:00+09:00",
+      "ignitionDate": "2026-12-19",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 7,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "심정지 1명, 중상 5명, 경상 1명 발생",
+      "summary": "대전시 대덕구 중리동의 숙박시설에서 불이 나 다수의 인명피해가 발생하고 소방당국이 진화 작업을 벌였습니다.",
+      "newsUrl": "https://www.ajunews.com/view/20261219101449186",
+      "newsSource": "아주경제",
+      "newsTitle": "韓총리, 대전 숙박시설 화재에 소방력 총동원 긴급지시 - 아주경제",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.asiae.co.kr/article/2026121910361072990",
+          "source": "아시아경제",
+          "title": "대전 숙박시설 화재로 5명 병원 이송…1명 심정지 - 아시아경제"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003915889",
+          "source": "뉴시스",
+          "title": "한준호, 대전 숙박시설 화재에 \"추가 인명수색·피해자 지원\" - 뉴시스"
+        }
+      ]
     }
   ]
 }
