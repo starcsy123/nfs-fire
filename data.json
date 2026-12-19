@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 06:21",
+  "updatedAt": "2026-12-20 07:21",
   "incidents": [
     {
       "id": "eumseong_apartment_fire_20261217",
@@ -88,26 +88,6 @@
           "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
         }
       ]
-    },
-    {
-      "id": "2026-12-17-gochang-farm",
-      "sourceIdx": 14,
-      "title": "전라북도 고창군 양계장 화재",
-      "sido": "전라북도",
-      "sigungu": "고창군 대산면",
-      "ignitionTime": "2026-12-17T06:36:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 1500,
-      "propertyDamageText": "건물 일부(396㎡) 및 환풍시설 소실",
-      "summary": "공실 상태인 양계장에서 화재가 발생하여 건물 일부와 시설이 소실됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003914053",
-      "newsSource": "뉴시스",
-      "newsTitle": "고창 공실 상태 양계장에서 불…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261217_1508_daegu",
@@ -587,7 +567,7 @@
       ]
     },
     {
-      "id": "fire_20261218_남원시_주택",
+      "id": "fire_20261218_namwon",
       "sourceIdx": 73,
       "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
@@ -598,8 +578,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 및 창고 건물 소실, 소방서 추산 6,800만 원",
-      "summary": "남원시 산동면의 한 주택 및 창고에서 불이 나 50여 분 만에 진화되었으며 이웃 주민 1명이 연기를 흡입함.",
+      "propertyDamageText": "소방서 추산 6800만원",
+      "summary": "전북 남원시 산동면의 주택에서 불이 나 주택 및 창고가 소실되고 6800만원의 재산피해가 발생했다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -680,9 +660,9 @@
       ]
     },
     {
-      "id": "fire_20261219_009",
-      "sourceIdx": 23,
-      "title": "논산시 채운면 비닐하우스 화재",
+      "id": "fire_20261219_0300_chungnam_nonsan",
+      "sourceIdx": 9,
+      "title": "충청남도 논산시 채운면 농장 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -691,17 +671,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "비닐하우스 및 사육 중인 염소 10여 마리 폐사 (소방서 추산 480만 원)",
-      "summary": "충청남도 논산시 채운면의 한 비닐하우스에서 화재가 발생해 염소 10여 마리가 폐사하고 480만 원의 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916004",
-      "newsSource": "뉴시스",
-      "newsTitle": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사",
+      "propertyDamageText": "480만원 상당",
+      "summary": "논산시 채운면 농장 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 480만 원의 재산피해가 남.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261219014500063",
-          "source": "연합뉴스",
-          "title": "대전 다가구주택 불로 1명 화상…22명 대피"
+          "url": "https://www.newsis.com/view/NISX20261219_0003916004",
+          "source": "뉴시스",
+          "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
         }
       ]
     },
@@ -726,9 +706,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_0025_gyeonggi_siheung",
+      "id": "fire_20261219_002500_21",
       "sourceIdx": 21,
-      "title": "경기도 시흥시 신천동 아파트 화재",
+      "title": "시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
       "ignitionTime": "2026-12-19T00:25:00+09:00",
@@ -737,8 +717,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 132㎡ 소실",
-      "summary": "시흥시 신천동 주상복합아파트 필로티 천장에서 불이 나 주민 230여 명이 대피함.",
+      "propertyDamageText": "필로티 천장 소실",
+      "summary": "경기 시흥시 신천동의 주상복합아파트 필로티 천장에서 불이 나 주민 230여 명이 대피 및 구조되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915870",
       "newsSource": "뉴시스",
       "newsTitle": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
@@ -788,9 +768,9 @@
       ]
     },
     {
-      "id": "fire_20261219_익산시_폐타이어저장창고",
-      "sourceIdx": 62,
-      "title": "익산시 폐타이어 저장 창고 화재",
+      "id": "fire_20261219_iksan",
+      "sourceIdx": 64,
+      "title": "익산시 오산면 폐타이어 창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 오산면",
       "ignitionTime": "2026-12-19T10:14:00+09:00",
@@ -799,8 +779,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "창고건물 159.3㎡ 및 보관물품 소실, 소방서 추산 1,470만 원",
-      "summary": "익산시 오산면의 폐타이어 저장 창고에서 불이 나 2시간 30분 만에 진화되었으며 인명피해는 없었음.",
+      "propertyDamageText": "소방서 추산 1470만원",
+      "summary": "전북 익산시 오산면의 폐타이어 저장 창고에서 불이 나 2시간 30분 만에 진화되었으며 인명피해는 없었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915936",
       "newsSource": "뉴시스",
       "newsTitle": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어 - 뉴시스",
@@ -819,9 +799,9 @@
       ]
     },
     {
-      "id": "fire_20261219_1325_jeonnam_wando",
+      "id": "fire_20261219_132500_1",
       "sourceIdx": 1,
-      "title": "전라남도 완도군 완도읍 어선 화재",
+      "title": "완도군 완도읍 어선 화재",
       "sido": "전라남도",
       "sigungu": "완도군 완도읍",
       "ignitionTime": "2026-12-19T13:25:00+09:00",
@@ -831,7 +811,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "갑판 위 시설물 소실",
-      "summary": "완도군 완도읍 수산물직매장 인근에 정박 중이던 24t급 어선에서 불이 나 1시간여 만에 꺼짐.",
+      "summary": "전남 완도군 완도항 인근에 정박 중이던 24t급 어선에서 불이 났으나 인명피해 없이 1시간여 만에 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219046800054",
       "newsSource": "연합뉴스",
       "newsTitle": "완도 수산물직매장 인근 정박 24t 어선서 화재…인명피해 없어",
@@ -850,9 +830,9 @@
       ]
     },
     {
-      "id": "fire_20261219_1748_seoul_guro",
+      "id": "fire_20261219_174800_14",
       "sourceIdx": 14,
-      "title": "서울특별시 구로구 신도림동 오피스텔 화재",
+      "title": "구로구 신도림동 오피스텔 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -862,7 +842,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명피해 없음",
-      "summary": "구로구 신도림동 오피스텔 1층 상가 식당 주방에서 불이 나 50명이 자력 대피함.",
+      "summary": "서울 구로구 신도림동 오피스텔 1층 상가에서 불이 나 50명이 대피했으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916073",
       "newsSource": "뉴시스",
       "newsTitle": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
@@ -901,9 +881,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_0526_chungnam_seosan",
+      "id": "fire_20261219_052600_13",
       "sourceIdx": 13,
-      "title": "충청남도 서산시 성연면 젖소농장 화재",
+      "title": "서산시 성연면 젖소농장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
       "ignitionTime": "2026-12-19T05:26:00+09:00",
@@ -912,8 +892,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3273,
-      "propertyDamageText": "3,200만원 상당",
-      "summary": "서산시 성연면 젖소농장 착유동에서 불이 나 3,200여만 원의 재산피해가 발생함.",
+      "propertyDamageText": "소방서 추산 약 3,200만 원",
+      "summary": "충남 서산시 성연면의 젖소농장에서 불이 나 착유동 일부와 장비가 타 소방서 추산 3,200여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
@@ -978,37 +958,17 @@
       "newsSource": "SBS",
       "newsTitle": "새벽 서울 신설동 옥탑방서 화재…1명 부상",
       "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261219_0300_chungnam_nonsan",
-      "sourceIdx": 9,
-      "title": "충청남도 논산시 채운면 농장 화재",
-      "sido": "충청남도",
-      "sigungu": "논산시 채운면",
-      "ignitionTime": "2026-12-18T23:56:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 480,
-      "propertyDamageText": "480만원 상당",
-      "summary": "논산시 채운면 농장 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 480만 원의 재산피해가 남.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
-      "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261219_0003916004",
-          "source": "뉴시스",
-          "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901136&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 신설동 옥탑방서 화재…70대 부상"
         }
       ]
     },
     {
-      "id": "fire_20261220_서대문구_천연동아파트",
-      "sourceIdx": 70,
+      "id": "fire_20261220_cheonyeon",
+      "sourceIdx": 72,
       "title": "서대문구 천연동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 천연동",
@@ -1019,12 +979,23 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "피해 규모 파악 중",
-      "summary": "서대문구 천연동의 아파트 3층에서 불이 나 주민 43명이 대피하고 대피 중 1명이 경상을 입음.",
+      "summary": "서울 서대문구 천연동의 한 아파트 3층에서 불이 나 주민 43명이 대피하고 1명이 다쳤다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261220004100004",
       "newsSource": "연합뉴스",
       "newsTitle": "한밤 서울 서대문구 아파트서 불…주민 43명 대피 - 연합뉴스",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901108&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "새벽 서울 서대문구 아파트서 불…주민 43명 대피"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901042&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "새벽 서울 신설동 옥탑방서 화재…1명 부상"
+        }
+      ]
     }
   ]
 }
