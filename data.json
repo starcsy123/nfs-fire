@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 00:24",
+  "updatedAt": "2026-12-20 01:25",
   "incidents": [
     {
       "id": "fire_20261217_0319_gwangyang",
@@ -618,9 +618,9 @@
       ]
     },
     {
-      "id": "2026-12-18-남원시-산동면주택화재-71",
-      "sourceIdx": 71,
-      "title": "[남원시] 산동면 주택 화재",
+      "id": "idx_69",
+      "sourceIdx": 69,
+      "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
@@ -629,8 +629,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "6,800만 원 상당",
-      "summary": "전북 남원시 산동면의 주택에서 불이 나 주택 및 창고 건물이 소실되고 소방서 추산 6,800만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "소방서 추산 6,800만 원",
+      "summary": "남원시 산동면의 한 주택 및 창고에서 불이 나 50여 분 만에 진화되었으며 이웃 주민 1명이 연기를 흡입했다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -711,9 +711,9 @@
       ]
     },
     {
-      "id": "fire_20261219_nonsan_greenhouse",
-      "sourceIdx": 16,
-      "title": "논산시 채운면 비닐하우스 화재",
+      "id": "fire_20261219_008",
+      "sourceIdx": 23,
+      "title": "논산시 농장 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -722,8 +722,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "비닐하우스 및 염소 10여 마리 폐사",
-      "summary": "논산시 채운면의 비닐하우스에서 불이 나 사육 중이던 염소 10여 마리가 폐사하고 480만 원의 재산피해가 발생했으나 인명피해는 없음.",
+      "propertyDamageText": "480만 원",
+      "summary": "논산시 농장에서 화재가 발생해 염소 10여 마리가 폐사함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916004",
       "newsSource": "뉴시스",
       "newsTitle": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사",
@@ -757,9 +757,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_008",
+      "id": "fire_20261219_006",
       "sourceIdx": 20,
-      "title": "시흥시 주상복합아파트 화재",
+      "title": "시흥시 아파트 필로티 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
       "ignitionTime": "2026-12-19T00:25:00+09:00",
@@ -768,8 +768,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 약 132㎡ 소실",
-      "summary": "시흥시 신천동의 한 주상복합아파트 필로티 천장에서 불이 나 1시간 50분 만에 진화되었으며 주민 230여 명이 대피 및 구조되었습니다.",
+      "propertyDamageText": "필로티 천장 132㎡ 소실",
+      "summary": "시흥시 아파트 3층 필로티 천장에서 화재가 발생해 주민 231명이 대피 및 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915870",
       "newsSource": "뉴시스",
       "newsTitle": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
@@ -819,9 +819,9 @@
       ]
     },
     {
-      "id": "2026-12-19-익산시-폐타이어저장창고화재-61",
-      "sourceIdx": 61,
-      "title": "[익산시] 폐타이어 저장 창고 화재",
+      "id": "idx_60",
+      "sourceIdx": 60,
+      "title": "익산시 오산면 폐타이어 저장 창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 오산면",
       "ignitionTime": "2026-12-19T10:14:00+09:00",
@@ -830,8 +830,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1470,
-      "propertyDamageText": "1,470만 원 상당",
-      "summary": "익산시 오산면의 한 폐타이어 저장 창고에서 불이 나 2시간 30분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "소방서 추산 1,470만 원",
+      "summary": "익산시 오산면의 폐타이어 저장 창고에서 불이 나 2시간 30분 만에 진화되었으며 인명피해는 없었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915936",
       "newsSource": "뉴시스",
       "newsTitle": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어 - 뉴시스",
@@ -932,7 +932,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_006",
+      "id": "fire_20261219_003",
       "sourceIdx": 12,
       "title": "서산시 젖소농장 화재",
       "sido": "충청남도",
@@ -942,9 +942,9 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 3200,
-      "propertyDamageText": "착유동 일부 및 착유기·냉각기 소실",
-      "summary": "서산시 성연면의 젖소농장에서 불이 나 1시간 만에 진화되었으며 소방서 추산 3,200여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageManwon": 3273,
+      "propertyDamageText": "3,273만 7천 원",
+      "summary": "서산시 젖소농장에서 화재가 발생해 착유동 일부와 착유기 등이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
