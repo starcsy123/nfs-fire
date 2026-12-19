@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 15:32",
+  "updatedAt": "2026-12-19 16:40",
   "incidents": [
     {
       "id": "jangseong_persimmon_dryer_fire_20261216",
@@ -802,9 +802,9 @@
       ]
     },
     {
-      "id": "fire_20261219_nonsan_chaeun_farm",
-      "sourceIdx": 7,
-      "title": "논산시 채운면 농장 화재",
+      "id": "fire-2026-12-19-nonsan-farm",
+      "sourceIdx": 8,
+      "title": "논산시 채운면 농장 비닐하우스 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -813,13 +813,19 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "소방서 추산 480만원",
-      "summary": "충남 논산시 채운면의 한 농장에서 불이 나 염소 10마리가 죽고 480만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "480만 원 소방서 추산, 염소 10여 마리 폐사",
+      "summary": "논산시 채운면의 한 농장 비닐하우스에서 불이 나 20분 만에 진화되었으며, 사육 중이던 염소 10마리가 죽어 소방서 추산 480만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003916004",
+          "source": "뉴시스",
+          "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
+        }
+      ]
     },
     {
       "id": "fire_20261218_gangnam_store",
@@ -842,9 +848,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_004",
-      "sourceIdx": 16,
-      "title": "시흥시 주상복합아파트 화재",
+      "id": "fire-2026-12-19-siheung-apt",
+      "sourceIdx": 20,
+      "title": "시흥시 신천동 주상복합아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
       "ignitionTime": "2026-12-19T00:25:00+09:00",
@@ -853,8 +859,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 40여평 소실",
-      "summary": "경기도 시흥시 신천동의 한 주상복합아파트 필로티 천장에서 불이 나 주민 230여 명이 대피 및 구조되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "인명피해 없음, 주민 230여 명 대피·구조",
+      "summary": "시흥시 신천동의 한 주상복합아파트 필로티 천장에서 불이 나서 1시간 50분 만에 꺼졌으며, 주민 230여 명이 대피하거나 구조되어 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915870",
       "newsSource": "뉴시스",
       "newsTitle": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
@@ -904,28 +910,59 @@
       ]
     },
     {
-      "id": "fire_20261218_03",
-      "sourceIdx": 65,
-      "title": "전북 익산시 창고 화재",
-      "sido": "전북특별자치도",
+      "id": "fire-2026-12-19-iksan-tire",
+      "sourceIdx": 2,
+      "title": "익산시 오산면 폐타이어 창고 화재",
+      "sido": "전라북도",
       "sigungu": "익산시 오산면",
       "ignitionTime": "2026-12-19T10:14:00+09:00",
       "ignitionDate": "2026-12-19",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "폐타이어 창고 화재 발생",
-      "summary": "전북 익산시의 폐타이어 저장 창고에서 불이 나 소방당국이 진화 작업을 벌였으며 인명피해는 없다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915936",
-      "newsSource": "뉴시스",
-      "newsTitle": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어 - 뉴시스",
+      "propertyDamageManwon": 1470,
+      "propertyDamageText": "1,470만 원 상당 소방서 추산",
+      "summary": "익산시 오산면의 한 폐타이어 보관 창고에서 불이 나 2시간 30분 만에 진화되었으며, 철골조 창고 1동과 보관 물품이 소실되어 1,470만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219034300055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "익산시 폐타이어 저장창고 불…진화 중",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261219034300055",
-          "source": "연합뉴스",
-          "title": "익산시 폐타이어 저장창고 불…진화 중"
+          "url": "https://www.newsis.com/view/NISX20261219_0003916024",
+          "source": "뉴시스",
+          "title": "익산 폐타이어 창고 화재…인명피해 없어(종합)"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003915936",
+          "source": "뉴시스",
+          "title": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-12-19-wando",
+      "sourceIdx": 0,
+      "title": "완도군 완도읍 수산물직매장 인근 어선 화재",
+      "sido": "전라남도",
+      "sigungu": "완도군 완도읍",
+      "ignitionTime": "2026-12-19T13:25:00+09:00",
+      "ignitionDate": "2026-12-19",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "인명피해 없음",
+      "summary": "완도군 완도항 수산물직매장 인근에 정박 중이던 24t급 어선에서 불이 나 1시간 11분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219046800054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "완도 수산물직매장 인근 정박 24t 어선서 화재…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003916014",
+          "source": "뉴시스",
+          "title": "완도항 계류 선박서 불…인명 피해 없어"
         }
       ]
     }
