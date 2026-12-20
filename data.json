@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-20 15:35",
+  "updatedAt": "2026-12-20 16:42",
   "incidents": [
-    {
-      "id": "eumseong_apartment_fire_20261217",
-      "sourceIdx": 15,
-      "title": "음성군 대소면 아파트 화재",
-      "sido": "충청북도",
-      "sigungu": "음성군 대소면",
-      "ignitionTime": "2026-12-17T15:50:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 500,
-      "propertyDamageText": "가구 일부(27㎡) 및 가재도구 소실",
-      "summary": "음성군 대소면의 15층 아파트 11층에서 화재가 발생해 주민 10여 명이 대피함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261217_0003913889",
-      "newsSource": "뉴시스",
-      "newsTitle": "음성 아파트서 불…주민 10여명 대피 소동",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261217174800064",
-          "source": "연합뉴스",
-          "title": "음성 아파트서 불…10여명 대피 - 연합뉴스"
-        }
-      ]
-    },
     {
       "id": "fire_20261218_02",
       "sourceIdx": 10,
@@ -163,37 +137,6 @@
           "url": "https://www.yna.co.kr/view/AKR20261218043800065",
           "source": "연합뉴스",
           "title": "인천대 연구실 화재…불 끄던 대학원생 화상 - 연합뉴스"
-        }
-      ]
-    },
-    {
-      "id": "FIRE-2026-085",
-      "sourceIdx": 85,
-      "title": "경산시 하양읍 원룸 화재",
-      "sido": "경상북도",
-      "sigungu": "경산시 하양읍",
-      "ignitionTime": "2026-12-17T16:41:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "3층 원룸 1개소(60여㎡) 전소",
-      "summary": "경북 경산시 하양읍 원룸에서 불이 나 3층에 있던 3명이 구조되었고 원룸 1개소가 불에 탔습니다.",
-      "newsUrl": "https://dgmbc.com/NewsArticle/879669",
-      "newsSource": "대구MBC",
-      "newsTitle": "경북 경산 하양 원룸 화재···3명 구조 - 대구MBC",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261218_0003914411",
-          "source": "뉴시스",
-          "title": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조 - 뉴시스"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261218000083",
-          "source": "뉴스핌",
-          "title": "경산 하양읍 원룸 3층 화재…3명 구조·인명피해 없어 - 뉴스핌"
         }
       ]
     },
@@ -675,8 +618,8 @@
       ]
     },
     {
-      "id": "fire_20261219_대전숙박업소",
-      "sourceIdx": 18,
+      "id": "fire_20261219_003",
+      "sourceIdx": 17,
       "title": "대전 대덕구 숙박시설 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
@@ -686,22 +629,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "객실 및 내부 집기 소실",
-      "summary": "대전 대덕구 중리동 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태에 빠지는 등 32명이 다치고 50여 분 만에 진화되었습니다.",
+      "propertyDamageText": "숙박시설 객실 및 내부 소실",
+      "summary": "대전 대덕구 중리동의 한 숙박시설에서 불이 나 30대 여성 1명이 심정지 상태로 이송되는 등 32명의 부상자가 발생했습니다.",
       "newsUrl": "https://www.khan.co.kr/article/202612191047001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.kmib.co.kr/article/20261219500063",
+          "source": "국민일보",
+          "title": "대전 숙박시설 화재 50여분 만에 진화…1명 심정지·5명 중상(종합) - 국민일보"
+        },
+        {
           "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
           "source": "연합뉴스TV",
           "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
-        },
-        {
-          "url": "https://www.ytn.co.kr/_ln/0115_202612192319388621",
-          "source": "YTN",
-          "title": "\"살려주세요\" 이불 흔들며 구조 요청...대전 숙박업소 화재로 7명 다쳐 - YTN"
         }
       ]
     },
@@ -768,9 +711,9 @@
       ]
     },
     {
-      "id": "fire_20261219_구로구오피스텔",
-      "sourceIdx": 11,
-      "title": "구로구 신도림동 오피스텔 상가 화재",
+      "id": "fire_20261219_002",
+      "sourceIdx": 10,
+      "title": "구로구 오피스텔 상가 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -779,8 +722,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 주방 일부 소실",
-      "summary": "구로구 신도림동 오피스텔 1층 상가 주방에서 불이 나 50명이 대피하고 50분 만에 꺼졌습니다.",
+      "propertyDamageText": "상가 식당 주방 일부 소실",
+      "summary": "서울 구로구 신도림동의 한 오피스텔 1층 식당에서 불이 나 50명이 대피했으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916073",
       "newsSource": "뉴시스",
       "newsTitle": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
@@ -819,9 +762,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_서산젖소농장",
-      "sourceIdx": 10,
-      "title": "서산시 성연면 젖소농장 화재",
+      "id": "fire_20261219_001",
+      "sourceIdx": 9,
+      "title": "서산시 젖소농장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
       "ignitionTime": "2026-12-19T05:26:00+09:00",
@@ -830,8 +773,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3274,
-      "propertyDamageText": "착유동 1동 중 99㎡ 및 착유기·냉각기 2기 소실 (3200만 원)",
-      "summary": "서산시 성연면 젖소농장에서 불이 나 1시간 만에 진화되었으며 재산피해 3200만 원이 발생했습니다.",
+      "propertyDamageText": "착유동 일부 및 착유기·냉각기 소실 (3,200만원 상당)",
+      "summary": "충남 서산시 성연면 젖소농장에서 불이 나 1시간 만에 진화되었으며 3,200만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
@@ -967,9 +910,9 @@
       ]
     },
     {
-      "id": "fire_20261220_광진문화예술회관",
-      "sourceIdx": 5,
-      "title": "광진구 자양동 광진문화예술회관 화재",
+      "id": "fire_20261220_002",
+      "sourceIdx": 4,
+      "title": "광진구 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
       "ignitionTime": "2026-12-20T08:38:00+09:00",
@@ -978,8 +921,8 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 외벽 및 1층 천장 그을음, 내부 일부 소실",
-      "summary": "광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원으로 옮겨졌으며 2시간여 만에 완진되었습니다.",
+      "propertyDamageText": "건물 1층 필로티 천장 일부 소실",
+      "summary": "서울 광진구 자양동 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원으로 이송되거나 치료를 받았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
