@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 17:34",
+  "updatedAt": "2026-12-20 18:27",
   "incidents": [
     {
       "id": "fire_20261218_18",
@@ -629,9 +629,9 @@
       ]
     },
     {
-      "id": "exp-2026-12-19-구로구-신도림동-오피스텔",
-      "sourceIdx": 31,
-      "title": "구로구 신도림동 오피스텔 화재",
+      "id": "fire_20261219_1750_seoul_구로",
+      "sourceIdx": 33,
+      "title": "구로구 신도림동 오피스텔 상가 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -640,8 +640,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 주방 일부 소실",
-      "summary": "서울 구로구 신도림동의 오피스텔 1층 상가 식당에서 불이 나 인명피해는 없었으나 50명이 자력으로 대피했습니다.",
+      "propertyDamageText": "식당 내부 일부 소실",
+      "summary": "구로구 신도림동 오피스텔 1층 주점(식당)에서 불이 나 50명이 대피하였으며 인명피해는 없었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스",
@@ -828,9 +828,9 @@
       ]
     },
     {
-      "id": "fire_20261220_002",
-      "sourceIdx": 4,
-      "title": "광진구 광진문화예술회관 화재",
+      "id": "fire_20261220_0838_seoul_광진",
+      "sourceIdx": 11,
+      "title": "광진구 자양동 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
       "ignitionTime": "2026-12-20T08:38:00+09:00",
@@ -839,22 +839,22 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 1층 필로티 천장 일부 소실",
-      "summary": "서울 광진구 자양동 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원으로 이송되거나 치료를 받았습니다.",
+      "propertyDamageText": "건물 일부 및 주차장 그을림",
+      "summary": "광진문화예술회관 1층 필로티 천장에서 불이 시작되어 6명이 다치고 이 중 3명이 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.nocutnews.co.kr/news/6624456",
+          "source": "노컷뉴스",
+          "title": "서울 광진문화예술회관서 화재…부상자 6명 중 3명 이송"
+        },
+        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901416&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "서울 광진문화예술회관 화재…건물 직원 등 2명 중상"
-        },
-        {
-          "url": "https://www.hankookilbo.com/news/article/A2026122009440000386",
-          "source": "한국일보",
-          "title": "서울 광진문화예술회관 화재…2명 병원 이송 - 한국일보"
         }
       ]
     },
@@ -895,6 +895,57 @@
       "newsUrl": "https://www.fpn119.co.kr/261173",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 안성시 단독주택 화재… 인명피해 없어, 화목보일러서 발화 추정 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "FIRE-2026-062",
+      "sourceIdx": 62,
+      "title": "화성시 승용차 화재",
+      "sido": "경기도",
+      "sigungu": "화성시 동탄구 반송동",
+      "ignitionTime": "2026-12-20T15:39:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "승용차 1대 전소",
+      "summary": "화성시 동탄구 반송동 도로를 달리던 승용차에서 불이 나서 25분 만에 진화되었으며 인명피해는 없었다.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261220580265",
+      "newsSource": "경기일보",
+      "newsTitle": "화성서 주행 중이던 승용차에 불… 25분 만에 진화 - 경기일보",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901671&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "동탄 도로 달리던 승용차에 불…블랙박스 보조배터리 발화 추정"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261220_0003916543",
+          "source": "뉴시스",
+          "title": "화성동탄 도로서 차량에 불…인명피해 없어"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261220_0743_gangwon_춘천",
+      "sourceIdx": 9,
+      "title": "춘천시 남산면 음식점 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "춘천시 남산면 서천리",
+      "ignitionTime": "2026-12-20T07:43:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 23000,
+      "propertyDamageText": "2억3000여만 원",
+      "summary": "춘천시 남산면의 한 3층 규모 음식점에서 불이 나 건물 2개 동 중 1개 동이 전소되고 소방서 추산 2억3000여만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
+      "newsSource": "뉴시스",
+      "newsTitle": "춘천 음식점서 불… 1개동 전소",
       "timeVerified": true,
       "relatedNews": []
     }
