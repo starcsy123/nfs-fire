@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 10:39",
+  "updatedAt": "2026-12-20 11:29",
   "incidents": [
     {
       "id": "eumseong_apartment_fire_20261217",
@@ -567,10 +567,10 @@
       ]
     },
     {
-      "id": "fire_20261218_namwon",
-      "sourceIdx": 67,
-      "title": "남원시 산동면 주택 화재",
-      "sido": "전라북도",
+      "id": "fire-2026-12-18-남원시-주택",
+      "sourceIdx": 58,
+      "title": "전북특별자치도 남원시 산동면 주택 화재",
+      "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
       "ignitionDate": "2026-12-18",
@@ -578,8 +578,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1개 동 및 창고 1개 동 소실, 6천8백만원 피해",
-      "summary": "남원시 산동면의 한 주택에서 불이 나 주택 및 창고가 타 소방서 추산 6천8백만 원의 재산피해가 발생하고 주민 1명이 연기를 흡입함.",
+      "propertyDamageText": "주택 1동 및 창고 1동 소실 (6,800만 원)",
+      "summary": "남원시 산동면 주택에서 불이 나 주택과 창고 등이 타 6,800만 원 상당의 재산피해 발생.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -660,9 +660,9 @@
       ]
     },
     {
-      "id": "fire_20261219_0300_chungnam_nonsan",
-      "sourceIdx": 9,
-      "title": "충청남도 논산시 채운면 농장 화재",
+      "id": "fire_20261219_030000_22",
+      "sourceIdx": 22,
+      "title": "논산시 채운면 비닐하우스 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -671,17 +671,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "480만원 상당",
-      "summary": "논산시 채운면 농장 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 480만 원의 재산피해가 남.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피",
+      "propertyDamageText": "비닐하우스 및 염소 10여 마리 폐사",
+      "summary": "충남 논산시 채운면의 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 소방서 추산 480만 원의 재산 피해가 발생했습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916004",
+      "newsSource": "뉴시스",
+      "newsTitle": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261219_0003916004",
-          "source": "뉴시스",
-          "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
+          "url": "https://www.yna.co.kr/view/AKR20261219014500063",
+          "source": "연합뉴스",
+          "title": "대전 다가구주택 불로 1명 화상…22명 대피"
         }
       ]
     },
@@ -706,9 +706,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_002500_20",
-      "sourceIdx": 20,
-      "title": "시흥시 신천동 주상복합아파트 화재",
+      "id": "fire-2026-12-19-시흥시-아파트",
+      "sourceIdx": 34,
+      "title": "경기도 시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
       "ignitionTime": "2026-12-19T00:25:00+09:00",
@@ -717,17 +717,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 소실",
-      "summary": "경기 시흥시 신천동의 주상복합아파트 필로티 천장에서 불이 나 주민 230여 명이 대피하거나 구조되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915870",
-      "newsSource": "뉴시스",
-      "newsTitle": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
+      "propertyDamageText": "필로티 천장 40여평 소실",
+      "summary": "시흥시 신천동 아파트 필로티 천장에서 불이 나 주민 8명이 구조되고 223명이 대피함.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261219580022",
+      "newsSource": "경기일보",
+      "newsTitle": "시흥 아파트 필로티 화재…새벽에 231명 구조·대피 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kyeonggi.com/article/20261219580022",
-          "source": "경기일보",
-          "title": "시흥 아파트 필로티 화재…새벽에 231명 구조·대피 - 경기일보"
+          "url": "https://www.newsis.com/view/NISX20261219_0003915870",
+          "source": "뉴시스",
+          "title": "시흥 아파트서 불…한밤중 주민 230명 대피·구조"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900546&plink=RSSLINK&cooper=RSSREADER",
@@ -737,9 +737,9 @@
       ]
     },
     {
-      "id": "fire_20261219_02",
-      "sourceIdx": 74,
-      "title": "대덕구 숙박시설 화재",
+      "id": "fire_20261219_daejeon_daedeok",
+      "sourceIdx": 70,
+      "title": "대전 대덕구 모텔 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -748,29 +748,29 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "심정지 1명, 중상 5명, 경상 1명 발생",
-      "summary": "대전시 대덕구 중리동의 숙박시설에서 불이 나 다수의 인명피해가 발생하고 소방당국이 진화 작업을 벌였습니다.",
-      "newsUrl": "https://www.ajunews.com/view/20261219101449186",
-      "newsSource": "아주경제",
-      "newsTitle": "韓총리, 대전 숙박시설 화재에 소방력 총동원 긴급지시 - 아주경제",
+      "propertyDamageText": "숙박시설 객실 일부 소실 및 부상자 발생",
+      "summary": "대전 대덕구 중리동의 한 모텔 2층에서 불이 나 투숙객 등 32명이 다쳐 병원으로 이송되거나 치료를 받았습니다.",
+      "newsUrl": "http://www.inews24.com/view/2039297",
+      "newsSource": "아이뉴스24",
+      "newsTitle": "대전 모텔서 전열기 발화 추정 화재⋯6명 중상 - 아이뉴스24",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.asiae.co.kr/article/2026121910361072990",
-          "source": "아시아경제",
-          "title": "대전 숙박시설 화재로 5명 병원 이송…1명 심정지 - 아시아경제"
+          "url": "https://www.newspim.com/news/view/20261219000070",
+          "source": "뉴스핌",
+          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261219_0003915889",
-          "source": "뉴시스",
-          "title": "한준호, 대전 숙박시설 화재에 \"추가 인명수색·피해자 지원\" - 뉴시스"
+          "url": "https://www.yna.co.kr/amp/view/MYH20261219006900038",
+          "source": "연합뉴스",
+          "title": "대전 숙박시설 화재…7명 병원 이송 - 연합뉴스"
         }
       ]
     },
     {
-      "id": "fire_20261219_익산시오산면폐타이어창고",
-      "sourceIdx": 6,
-      "title": "익산시 오산면 폐타이어 보관창고 화재",
+      "id": "fire-2026-12-19-익산시-폐타이어창고",
+      "sourceIdx": 9,
+      "title": "전북특별자치도 익산시 오산면 폐타이어 보관창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 오산면",
       "ignitionTime": "2026-12-19T10:14:00+09:00",
@@ -779,17 +779,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "철골조 창고 159.3㎡ 및 보관물품 소실",
-      "summary": "익산시 오산면의 한 폐타이어 보관창고에서 불이 나 창고 건물과 보관물품을 태우고 2시간 반 만에 진화됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219034300055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "익산시 폐타이어 저장창고 불…진화 중",
+      "propertyDamageText": "창고 건물 1동 및 물품 소실 (1,470만 원)",
+      "summary": "익산시 오산면 폐타이어 보관창고에서 불이 나 2시간 30분 만에 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916024",
+      "newsSource": "뉴시스",
+      "newsTitle": "익산 폐타이어 창고 화재…인명피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261219_0003916024",
-          "source": "뉴시스",
-          "title": "익산 폐타이어 창고 화재…인명피해 없어(종합)"
+          "url": "https://www.yna.co.kr/view/AKR20261220011900055",
+          "source": "연합뉴스",
+          "title": "익산 내화재 생산공장서 불…인명피해 없이 진화"
         },
         {
           "url": "https://www.munhwa.com/article/11639923",
@@ -861,9 +861,9 @@
       ]
     },
     {
-      "id": "fire_20261216_부산사상구",
-      "sourceIdx": 75,
-      "title": "사상구 덕포동 차량 정비소 화재",
+      "id": "fire_20261218_busan_sasang",
+      "sourceIdx": 63,
+      "title": "부산 사상구 차량 정비소 화재",
       "sido": "부산광역시",
       "sigungu": "사상구 덕포동",
       "ignitionTime": "2026-12-18T18:29:00+09:00",
@@ -872,8 +872,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "차량 일부 소실로 약 200만 원 피해",
-      "summary": "부산 사상구 덕포동의 차량 정비소에서 화재가 발생해 차량 일부가 소실되고 15분 만에 꺼짐.",
+      "propertyDamageText": "발화 차량 일부 소실로 200만원 재산피해",
+      "summary": "부산 사상구 덕포동의 한 차량 정비소에서 차량 화재가 발생해 15분 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261164",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "부산 사상구 차량 정비소서 차량 화재… 1대 부분소 - FPN-소방방재신문",
@@ -881,9 +881,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_서산시성연면젖소농장",
-      "sourceIdx": 13,
-      "title": "서산시 성연면 젖소농장 화재",
+      "id": "fire-2026-12-19-서산시-젖소농장",
+      "sourceIdx": 7,
+      "title": "충청남도 서산시 성연면 젖소농장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
       "ignitionTime": "2026-12-19T05:26:00+09:00",
@@ -892,8 +892,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3274,
-      "propertyDamageText": "착유동 1동 일부(99㎡) 및 착유기·냉각기 소실",
-      "summary": "충남 서산시 성연면 젖소농장 착유동에서 불이 나 1시간 만에 진화되었으며 소방서 추산 3,200여만 원의 재산 피해가 남.",
+      "propertyDamageText": "착유동 일부 및 장비 소실 (3,273만 원)",
+      "summary": "서산시 성연면 젖소농장에서 불이 나 1시간 만에 진화되었으며 3,200여만 원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
@@ -921,9 +921,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_제주시",
-      "sourceIdx": 78,
-      "title": "제주시 조천읍 SUV 차량 화재",
+      "id": "fire_20261218_jeju_jocheon",
+      "sourceIdx": 65,
+      "title": "제주시 조천읍 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-18T19:34:00+09:00",
@@ -933,7 +933,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량 1대가 전소되고 운전자는 대피해 인명피해는 없음.",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 1대가 전소되고 운전자가 대피해 인명피해는 없었습니다.",
       "newsUrl": "http://www.fpn119.co.kr/261166",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "제주 조천읍 주행 중이던 SUV 차량서 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
@@ -1003,29 +1003,9 @@
       ]
     },
     {
-      "id": "fire_20261219_030000_22",
-      "sourceIdx": 22,
-      "title": "논산시 채운면 비닐하우스 화재",
-      "sido": "충청남도",
-      "sigungu": "논산시 채운면",
-      "ignitionTime": "2026-12-19T03:00:00+09:00",
-      "ignitionDate": "2026-12-19",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 480,
-      "propertyDamageText": "비닐하우스 및 염소 10여 마리 폐사",
-      "summary": "충남 논산시 채운면의 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 소방서 추산 480만 원의 재산 피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916004",
-      "newsSource": "뉴시스",
-      "newsTitle": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261219_칠곡군동명면식당",
+      "id": "fire-2026-12-19-칠곡군-식당",
       "sourceIdx": 12,
-      "title": "칠곡군 동명면 식당 화재",
+      "title": "경상북도 칠곡군 동명면 식당 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 동명면",
       "ignitionTime": "2026-12-19T19:27:00+09:00",
@@ -1033,9 +1013,9 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 4990,
-      "propertyDamageText": "목조 건물 등 3동 전소 및 집기류 소실",
-      "summary": "경북 칠곡군 동명면의 한 식당에서 불이 나 건물 3동과 집기류가 타 5,000여만 원의 재산 피해가 발생함.",
+      "propertyDamageManwon": 5000,
+      "propertyDamageText": "건물 3동 전소 및 집기류 소실 (4,990만 원)",
+      "summary": "칠곡군 동명면 한 식당에서 불이 나 건물 3동이 전소되고 5천만 원 상당의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916199",
       "newsSource": "뉴시스",
       "newsTitle": "칠곡 동명면 식당 불, 건물 3동 전소…재산피해 5천만원",
@@ -1049,9 +1029,9 @@
       ]
     },
     {
-      "id": "fire_20261220_서울광진구광진문화예술회관",
-      "sourceIdx": 9,
-      "title": "광진구 자양동 광진문화예술회관 화재",
+      "id": "fire-2026-12-20-광진구-광진문화예술회관",
+      "sourceIdx": 4,
+      "title": "서울특별시 광진구 자양동 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
       "ignitionTime": "2026-12-20T08:38:00+09:00",
@@ -1060,22 +1040,22 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "내부 일부 그을림 및 연기 확산",
-      "summary": "서울 광진구 광진문화예술회관에서 불이 나 단순 연기 흡입 및 호흡곤란으로 3명이 병원으로 이송됨.",
+      "propertyDamageText": "건물 내부 일부 소실 및 외벽 그을림",
+      "summary": "광진문화예술회관에서 불이 나 단순 연기 흡입 등으로 3명이 병원으로 이송됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916287",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…3명 병원 이송(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261220_0003916211",
-          "source": "뉴시스",
-          "title": "광진문화예술회관서 화재…소방당국 화재 진압 중"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901405&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 광진문화예술회관 화재…건물 직원 등 2명 중상"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901279&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "서울 광진문화예술회관 화재…호흡곤란 1명 병원 이송"
+          "url": "https://www.hankookilbo.com/news/article/A2026122009440000386",
+          "source": "한국일보",
+          "title": "서울 광진문화예술회관 화재…2명 병원 이송 - 한국일보"
         }
       ]
     }
