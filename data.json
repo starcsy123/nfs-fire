@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-20 20:22",
+  "updatedAt": "2026-12-20 21:33",
   "incidents": [
-    {
-      "id": "fire_20261218_18",
-      "sourceIdx": 18,
-      "title": "고양시 덕양구 화정동 아파트 화재",
-      "sido": "경기도",
-      "sigungu": "고양시 덕양구 화정동",
-      "ignitionTime": "2026-12-17T20:59:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "세대 내 싱크대 및 주방용품 소실",
-      "summary": "고양시 덕양구 화정동 한 아파트 14층에서 불이 나 70대 남성 1명이 중상을 입고 병원으로 옮겨졌으며 주민 18명이 대피했다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914229",
-      "newsSource": "뉴시스",
-      "newsTitle": "고양 아파트 14층서 불…1명 중상·18명 대피",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261218025200060",
-          "source": "연합뉴스",
-          "title": "고양 아파트 14층서 불…1명 중상 - 연합뉴스"
-        },
-        {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10001501_36918.html",
-          "source": "MBC 뉴스",
-          "title": "경기 고양시 아파트 14층서 불‥70대 남성 중상 - MBC 뉴스"
-        }
-      ]
-    },
     {
       "id": "fire_20261218_19",
       "sourceIdx": 19,
@@ -797,8 +766,8 @@
       ]
     },
     {
-      "id": "fire_20261220_0838_seoul_광진",
-      "sourceIdx": 11,
+      "id": "fire-2026-12-20-seoul-gwangjin",
+      "sourceIdx": 13,
       "title": "광진구 자양동 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
@@ -808,8 +777,8 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 및 주차장 그을림",
-      "summary": "광진문화예술회관 1층 필로티 천장에서 불이 시작되어 6명이 다치고 이 중 3명이 병원으로 이송되었습니다.",
+      "propertyDamageText": "건물 1층 필로티 천장 일부 소실, 부상 6명",
+      "summary": "서울 광진구 자양동 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 다치고 이 중 3명이 병원으로 이송되었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
@@ -899,19 +868,19 @@
       ]
     },
     {
-      "id": "춘천시_남산면_음식점_화재_20261220",
-      "sourceIdx": 9,
+      "id": "fire-2026-12-20-chuncheon",
+      "sourceIdx": 11,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
-      "sigungu": "춘천시 남산면",
+      "sigungu": "춘천시 남산면 서천리",
       "ignitionTime": "2026-12-20T07:43:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "2억3000여만원 재산피해",
-      "summary": "춘천시 남산면 3층 규모 음식점에서 불이 나 건물 1개동이 전소되고 소방서 추산 2억3000여만 원의 재산피해가 발생함.",
+      "propertyDamageText": "음식점 건물 1개동 전소 (소방서 추산 2억 3000여만 원)",
+      "summary": "강원도 춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동이 전소되고 2억 3천여만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
@@ -919,7 +888,7 @@
       "relatedNews": []
     },
     {
-      "id": "시흥시_방산동_화물차_화재_20261220",
+      "id": "fire-2026-12-20-siheung",
       "sourceIdx": 24,
       "title": "시흥시 방산동 화물차 화재",
       "sido": "경기도",
@@ -930,13 +899,39 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 내부 소실",
-      "summary": "시흥시 방산동에서 달리던 화물차에 불이 나 50대 운전자가 양손에 화상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "화물차 내부 일부 소실, 부상 1명",
+      "summary": "경기도 시흥시 방산동에서 달리던 화물차에 불이 나 50대 운전자가 양손에 화상을 입고 병원으로 이송되었다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-20-bosung",
+      "sourceIdx": 0,
+      "title": "보성군 회천면 오봉산 야산 화재",
+      "sido": "전라남도",
+      "sigungu": "보성군 회천면",
+      "ignitionTime": "2026-12-20T20:11:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "인명피해 없음, 재산피해 조사 중",
+      "summary": "전남 보성군 회천면 오봉산 야산에서 불이 나 소방 및 산림 당국이 진화 작업을 벌이고 있다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261220055000054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "보성 오봉산서 산불…당국 진화 중",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261220_0003916603",
+          "source": "뉴시스",
+          "title": "보성 야산서 불…당국 진화 중"
+        }
+      ]
     }
   ]
 }
