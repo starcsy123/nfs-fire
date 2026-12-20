@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 14:27",
+  "updatedAt": "2026-12-20 15:35",
   "incidents": [
     {
       "id": "eumseong_apartment_fire_20261217",
@@ -24,37 +24,6 @@
           "url": "https://www.yna.co.kr/view/AKR20261217174800064",
           "source": "연합뉴스",
           "title": "음성 아파트서 불…10여명 대피 - 연합뉴스"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261217_1517_gumi",
-      "sourceIdx": 85,
-      "title": "구미시 형곡동 시립도서관 옥상 화재",
-      "sido": "경상북도",
-      "sigungu": "구미시 형곡동",
-      "ignitionTime": "2026-12-17T15:17:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "냉각탑 및 물탱크 철거 중 시설 일부 소실",
-      "summary": "구미시 형곡동 시립도서관 옥상에서 리모델링 용접 작업 중 불이 나 30여 분 만에 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261217165534T9x",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "구미 시립도서관 공사 중 옥상 화재…인명피해 없어 - 연합뉴스TV",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.ktnnews.co.kr/135154",
-          "source": "코리아투데이뉴스",
-          "title": "[구미화재] 구미 형곡도서관 옥상서 화재 발생…소방당국 신속 진화, 인명피해 없어 - 코리아투데이뉴스"
-        },
-        {
-          "url": "https://www.kbmaeil.com/article/20261217500743",
-          "source": "경북매일",
-          "title": "구미시립도서관 옥상서 화재…냉각탑 철거 작업 중 발화 - 경북매일"
         }
       ]
     },
@@ -86,37 +55,6 @@
           "url": "https://www.donga.com/news/Society/article/all/20261217/135219920/1",
           "source": "동아일보",
           "title": "평택 위험물 보관 창고서 대형 선반 붕괴…2명 고립"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261217_1508_daegu",
-      "sourceIdx": 89,
-      "title": "대구시 남구 대명동 빌라 화재",
-      "sido": "대구광역시",
-      "sigungu": "남구 대명동",
-      "ignitionTime": "2026-12-17T15:08:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 1층 안방 일부 소실",
-      "summary": "대구시 남구 대명동 한 빌라 1층 안방에서 담배꽁초 부주의로 추정되는 불이 나 70대 거주자가 심정지 상태로 병원에 이송됨.",
-      "newsUrl": "https://www.joongang.co.kr/article/25488743",
-      "newsSource": "중앙일보",
-      "newsTitle": "“담배꽁초 취급 부주의 추정”…대구 빌라서 화재로 70대 심정지 - 중앙일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261218026200053",
-          "source": "연합뉴스",
-          "title": "대구 빌라서 담배꽁초 취급 부주의 추정 화재…70대 심정지 - 연합뉴스"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261218_0003914411",
-          "source": "뉴시스",
-          "title": "대구·경산서 잇단 주택 화재…1명 중상·3명 구조"
         }
       ]
     },
@@ -567,9 +505,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-18-namwon",
-      "sourceIdx": 66,
-      "title": "남원시 주택 화재",
+      "id": "fire_20261218_남원주택",
+      "sourceIdx": 52,
+      "title": "남원시 산동면 주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
@@ -578,8 +516,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "6천800만원 상당",
-      "summary": "주택 및 창고 건물이 불에 타 소방서 추산 6800만 원의 재산피해가 발생함.",
+      "propertyDamageText": "주택 1동 및 창고 1동 소실 (6800만 원)",
+      "summary": "남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 타 소방서 추산 6800만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -737,9 +675,9 @@
       ]
     },
     {
-      "id": "fire_20261219_daejeon_daedeok",
-      "sourceIdx": 70,
-      "title": "대전 대덕구 모텔 화재",
+      "id": "fire_20261219_대전숙박업소",
+      "sourceIdx": 18,
+      "title": "대전 대덕구 숙박시설 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -748,22 +686,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "숙박시설 객실 일부 소실 및 부상자 발생",
-      "summary": "대전 대덕구 중리동의 한 모텔 2층에서 불이 나 투숙객 등 32명이 다쳐 병원으로 이송되거나 치료를 받았습니다.",
-      "newsUrl": "http://www.inews24.com/view/2039297",
-      "newsSource": "아이뉴스24",
-      "newsTitle": "대전 모텔서 전열기 발화 추정 화재⋯6명 중상 - 아이뉴스24",
+      "propertyDamageText": "객실 및 내부 집기 소실",
+      "summary": "대전 대덕구 중리동 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태에 빠지는 등 32명이 다치고 50여 분 만에 진화되었습니다.",
+      "newsUrl": "https://www.khan.co.kr/article/202612191047001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+      "newsSource": "경향신문",
+      "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261219000070",
-          "source": "뉴스핌",
-          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
+          "source": "연합뉴스TV",
+          "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
         },
         {
-          "url": "https://www.yna.co.kr/amp/view/MYH20261219006900038",
-          "source": "연합뉴스",
-          "title": "대전 숙박시설 화재…7명 병원 이송 - 연합뉴스"
+          "url": "https://www.ytn.co.kr/_ln/0115_202612192319388621",
+          "source": "YTN",
+          "title": "\"살려주세요\" 이불 흔들며 구조 요청...대전 숙박업소 화재로 7명 다쳐 - YTN"
         }
       ]
     },
@@ -830,9 +768,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-20-009",
-      "sourceIdx": 15,
-      "title": "구로구 신도림동 오피스텔 화재",
+      "id": "fire_20261219_구로구오피스텔",
+      "sourceIdx": 11,
+      "title": "구로구 신도림동 오피스텔 상가 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -841,8 +779,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "오피스텔 1층 상가 주방 일부 소실",
-      "summary": "서울 구로구 신도림동의 오피스텔 1층 상가 주방에서 불이 나 50명이 자력 대피했으며 인명피해는 없었습니다.",
+      "propertyDamageText": "상가 주방 일부 소실",
+      "summary": "구로구 신도림동 오피스텔 1층 상가 주방에서 불이 나 50명이 대피하고 50분 만에 꺼졌습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916073",
       "newsSource": "뉴시스",
       "newsTitle": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
@@ -881,8 +819,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_004",
-      "sourceIdx": 13,
+      "id": "fire_20261219_서산젖소농장",
+      "sourceIdx": 10,
       "title": "서산시 성연면 젖소농장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
@@ -892,8 +830,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3274,
-      "propertyDamageText": "소방서 추산 약 3273만원",
-      "summary": "서산시 성연면의 젖소농장에서 불이 나 착유동 일부와 장비가 타 3,200여만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "착유동 1동 중 99㎡ 및 착유기·냉각기 2기 소실 (3200만 원)",
+      "summary": "서산시 성연면 젖소농장에서 불이 나 1시간 만에 진화되었으며 재산피해 3200만 원이 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
@@ -1029,8 +967,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-20-007",
-      "sourceIdx": 9,
+      "id": "fire_20261220_광진문화예술회관",
+      "sourceIdx": 5,
       "title": "광진구 자양동 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
@@ -1040,8 +978,8 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 필로티 천장 일부 소실",
-      "summary": "서울 광진구 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 다치고 이 중 3명이 병원으로 이송되었습니다.",
+      "propertyDamageText": "건물 외벽 및 1층 천장 그을음, 내부 일부 소실",
+      "summary": "광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원으로 옮겨졌으며 2시간여 만에 완진되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
