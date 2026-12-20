@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 18:27",
+  "updatedAt": "2026-12-20 19:25",
   "incidents": [
     {
       "id": "fire_20261218_18",
@@ -77,37 +77,6 @@
       "newsTitle": "포항 흥해읍 음식점서 불…46분 만에 진화",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "fire-20261217-003",
-      "sourceIdx": 50,
-      "title": "인천 연수구 송도동 연구실 화재",
-      "sido": "인천광역시",
-      "sigungu": "연수구 송도동",
-      "ignitionTime": "2026-12-17T18:28:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "연구실 천장 그을음 및 실험도구 일부 소실",
-      "summary": "인천 연수구 송도동 인천대학교 연구실에서 라이터로 소독 작업 중 불이 나 20대 대학원생 1명이 손가락에 화상을 입었다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261218580235",
-      "newsSource": "경기일보",
-      "newsTitle": "인천대 연구실서 화재…대학원생 1명 화상 - 경기일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "http://www.fpn119.co.kr/261160",
-          "source": "FPN-소방방재신문",
-          "title": "인천 연수구 대학교 연구실 화재… 불 끄던 대학원생 화상 - FPN-소방방재신문"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261218043800065",
-          "source": "연합뉴스",
-          "title": "인천대 연구실 화재…불 끄던 대학원생 화상 - 연합뉴스"
-        }
-      ]
     },
     {
       "id": "fire_20261218_04",
@@ -536,9 +505,9 @@
       ]
     },
     {
-      "id": "fire_20261219_01",
+      "id": "FIRE-2026-064",
       "sourceIdx": 65,
-      "title": "대전시 대덕구 중리동 숙박시설 화재",
+      "title": "대전 대덕구 숙박업소 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -547,22 +516,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 소실 및 투숙객 대피",
-      "summary": "대전시 대덕구 중리동의 한 모텔에서 불이 나 30대 여성 1명이 심정지 상태로 병원에 이송되는 등 다수의 인명피해가 발생하고 50여 분 만에 진화됨.",
+      "propertyDamageText": "숙박업소 일부 소실 및 다수 부상 발생",
+      "summary": "대전 대덕구 중리동의 한 숙박업소에서 불이 나 30대 여성 1명이 심정지 상태로 이송되는 등 32명의 부상자가 발생하고 50여 분 만에 진화되었습니다.",
       "newsUrl": "https://www.khan.co.kr/article/202612191047001",
       "newsSource": "경향신문",
       "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
-          "source": "연합뉴스TV",
-          "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
+          "url": "https://www.donga.com/news/Society/article/all/20261220/135231995/1",
+          "source": "동아일보",
+          "title": "“열린 방문서 연기가”…대전 숙박업소 화재로 2명 중태 - 동아일보"
         },
         {
-          "url": "https://www.yna.co.kr/amp/view/MYH20261219006900038",
-          "source": "연합뉴스",
-          "title": "대전 숙박시설 화재…7명 병원 이송 - 연합뉴스"
+          "url": "https://www.newspim.com/news/view/20261219000070",
+          "source": "뉴스핌",
+          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
         }
       ]
     },
@@ -899,9 +868,9 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE-2026-062",
-      "sourceIdx": 62,
-      "title": "화성시 승용차 화재",
+      "id": "FIRE-2026-060",
+      "sourceIdx": 60,
+      "title": "화성시 반송동 승용차 화재",
       "sido": "경기도",
       "sigungu": "화성시 동탄구 반송동",
       "ignitionTime": "2026-12-20T15:39:00+09:00",
@@ -911,26 +880,26 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 1대 전소",
-      "summary": "화성시 동탄구 반송동 도로를 달리던 승용차에서 불이 나서 25분 만에 진화되었으며 인명피해는 없었다.",
+      "summary": "화성시 동탄구 반송동의 한 도로를 달리던 승용차에서 불이 나 25분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261220580265",
       "newsSource": "경기일보",
       "newsTitle": "화성서 주행 중이던 승용차에 불… 25분 만에 진화 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901671&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "동탄 도로 달리던 승용차에 불…블랙박스 보조배터리 발화 추정"
-        },
-        {
           "url": "https://www.newsis.com/view/NISX20261220_0003916543",
           "source": "뉴시스",
           "title": "화성동탄 도로서 차량에 불…인명피해 없어"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901671&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "동탄 도로 달리던 승용차에 불…블랙박스 보조배터리 발화 추정"
         }
       ]
     },
     {
-      "id": "fire_20261220_0743_gangwon_춘천",
+      "id": "춘천시_남산면_음식점_화재_20261220",
       "sourceIdx": 9,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
@@ -941,11 +910,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "2억3000여만 원",
-      "summary": "춘천시 남산면의 한 3층 규모 음식점에서 불이 나 건물 2개 동 중 1개 동이 전소되고 소방서 추산 2억3000여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "2억 3000여만 원",
+      "summary": "강원도 춘천시 남산면 3층 규모 음식점에서 불이 나 건물 2개 동 중 1개 동이 전소되고 소방서 추산 2억 3000여만 원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "시흥시_방산동_화물차_화재_20261220",
+      "sourceIdx": 26,
+      "title": "시흥시 방산동 화물차 화재",
+      "sido": "경기도",
+      "sigungu": "시흥시 방산동",
+      "ignitionTime": "2026-12-20T02:30:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "경기 시흥시 방산동에서 달리던 화물차에 불이 나 운전자인 50대 남성이 양손에 화상을 입고 병원으로 이송됨.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": []
     }
