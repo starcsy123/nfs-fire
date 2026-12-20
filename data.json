@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 19:25",
+  "updatedAt": "2026-12-20 20:22",
   "incidents": [
     {
       "id": "fire_20261218_18",
@@ -505,9 +505,9 @@
       ]
     },
     {
-      "id": "FIRE-2026-064",
-      "sourceIdx": 65,
-      "title": "대전 대덕구 숙박업소 화재",
+      "id": "fire_20261219_01",
+      "sourceIdx": 61,
+      "title": "대전시 대덕구 중리동 모텔 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -516,22 +516,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "숙박업소 일부 소실 및 다수 부상 발생",
-      "summary": "대전 대덕구 중리동의 한 숙박업소에서 불이 나 30대 여성 1명이 심정지 상태로 이송되는 등 32명의 부상자가 발생하고 50여 분 만에 진화되었습니다.",
+      "propertyDamageText": "숙박시설 일부 소실 및 그을음",
+      "summary": "대전시 대덕구 중리동의 한 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태로 병원으로 이송되는 등 32명이 부상함.",
       "newsUrl": "https://www.khan.co.kr/article/202612191047001",
       "newsSource": "경향신문",
       "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261220/135231995/1",
-          "source": "동아일보",
-          "title": "“열린 방문서 연기가”…대전 숙박업소 화재로 2명 중태 - 동아일보"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
+          "source": "연합뉴스TV",
+          "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
         },
         {
-          "url": "https://www.newspim.com/news/view/20261219000070",
-          "source": "뉴스핌",
-          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
+          "url": "https://www.ytn.co.kr/_ln/0115_202612192319388621",
+          "source": "YTN",
+          "title": "\"살려주세요\" 이불 흔들며 구조 요청...대전 숙박업소 화재로 7명 다쳐 - YTN"
         }
       ]
     },
@@ -903,15 +903,15 @@
       "sourceIdx": 9,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
-      "sigungu": "춘천시 남산면 서천리",
+      "sigungu": "춘천시 남산면",
       "ignitionTime": "2026-12-20T07:43:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "2억 3000여만 원",
-      "summary": "강원도 춘천시 남산면 3층 규모 음식점에서 불이 나 건물 2개 동 중 1개 동이 전소되고 소방서 추산 2억 3000여만 원의 재산피해 발생.",
+      "propertyDamageText": "2억3000여만원 재산피해",
+      "summary": "춘천시 남산면 3층 규모 음식점에서 불이 나 건물 1개동이 전소되고 소방서 추산 2억3000여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
@@ -920,7 +920,7 @@
     },
     {
       "id": "시흥시_방산동_화물차_화재_20261220",
-      "sourceIdx": 26,
+      "sourceIdx": 24,
       "title": "시흥시 방산동 화물차 화재",
       "sido": "경기도",
       "sigungu": "시흥시 방산동",
@@ -930,8 +930,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "경기 시흥시 방산동에서 달리던 화물차에 불이 나 운전자인 50대 남성이 양손에 화상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "차량 내부 소실",
+      "summary": "시흥시 방산동에서 달리던 화물차에 불이 나 50대 운전자가 양손에 화상을 입고 병원으로 이송됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
