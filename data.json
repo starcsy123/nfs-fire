@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 09:28",
+  "updatedAt": "2026-12-20 10:39",
   "incidents": [
     {
       "id": "eumseong_apartment_fire_20261217",
@@ -567,10 +567,10 @@
       ]
     },
     {
-      "id": "fire_2026_070",
-      "sourceIdx": 70,
+      "id": "fire_20261218_namwon",
+      "sourceIdx": 67,
       "title": "남원시 산동면 주택 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
       "ignitionDate": "2026-12-18",
@@ -578,8 +578,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "6800만원 상당",
-      "summary": "남원시 산동면의 한 주택에서 불이 나 주택 및 창고 건물이 타서 6800만 원의 재산 피해가 발생했다.",
+      "propertyDamageText": "주택 1개 동 및 창고 1개 동 소실, 6천8백만원 피해",
+      "summary": "남원시 산동면의 한 주택에서 불이 나 주택 및 창고가 타 소방서 추산 6천8백만 원의 재산피해가 발생하고 주민 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -768,9 +768,9 @@
       ]
     },
     {
-      "id": "fire_2026_060",
-      "sourceIdx": 60,
-      "title": "익산시 오산면 폐타이어 저장 창고 화재",
+      "id": "fire_20261219_익산시오산면폐타이어창고",
+      "sourceIdx": 6,
+      "title": "익산시 오산면 폐타이어 보관창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 오산면",
       "ignitionTime": "2026-12-19T10:14:00+09:00",
@@ -779,27 +779,27 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "1470만원 상당",
-      "summary": "익산시 오산면의 폐타이어 저장 창고에서 불이 나 2시간 30여 분 만에 진화되었으며 인명피해는 없었다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003915936",
-      "newsSource": "뉴시스",
-      "newsTitle": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어 - 뉴시스",
+      "propertyDamageText": "철골조 창고 159.3㎡ 및 보관물품 소실",
+      "summary": "익산시 오산면의 한 폐타이어 보관창고에서 불이 나 창고 건물과 보관물품을 태우고 2시간 반 만에 진화됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219034300055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "익산시 폐타이어 저장창고 불…진화 중",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261219_0003916024",
+          "source": "뉴시스",
+          "title": "익산 폐타이어 창고 화재…인명피해 없어(종합)"
+        },
         {
           "url": "https://www.munhwa.com/article/11639923",
           "source": "문화일보",
           "title": "익산 폐타이어 창고 화재…2시간 반만에 진화 - 문화일보"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261219034300055",
-          "source": "연합뉴스",
-          "title": "익산시 폐타이어 저장창고 불…진화 중"
         }
       ]
     },
     {
-      "id": "fire_20261219_132500_4",
+      "id": "fire_20261219_완도금일수협수산물직매장어선",
       "sourceIdx": 4,
       "title": "완도군 완도읍 어선 화재",
       "sido": "전라남도",
@@ -810,8 +810,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "24t급 어선 일부 피해",
-      "summary": "전남 완도군 완도항에 정박 중이던 24t급 어선에서 불이 났으나 인명피해 없이 진화되었습니다.",
+      "propertyDamageText": "24t급 어선 일부 소실",
+      "summary": "전남 완도군 수산물직매장 인근에 정박 중이던 24t급 어선에서 불이 나 1시간여 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261219046800054",
       "newsSource": "연합뉴스",
       "newsTitle": "완도 수산물직매장 인근 정박 24t 어선서 화재…인명피해 없어",
@@ -830,9 +830,9 @@
       ]
     },
     {
-      "id": "fire_20261219_174800_13",
-      "sourceIdx": 13,
-      "title": "구로구 신도림동 오피스텔 상가 화재",
+      "id": "fire_20261219_구로구신도림동오피스텔",
+      "sourceIdx": 14,
+      "title": "구로구 신도림동 오피스텔 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -841,22 +841,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 주방 일부 소실",
-      "summary": "서울 구로구 신도림동의 오피스텔 1층 상가 식당에서 불이 나 50명이 대피했습니다.",
+      "propertyDamageText": "상가 주방 일부 소실",
+      "summary": "서울 구로구 신도림동 오피스텔 1층 식당 주방에서 불이 나 50명이 대피했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916073",
       "newsSource": "뉴시스",
       "newsTitle": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900947&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "서울 신도림동 오피스텔 1층 상가서 불…50명 대피"
-        },
-        {
           "url": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
           "source": "MBC 뉴스",
           "title": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스"
+        },
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20261219057651004",
+          "source": "연합뉴스",
+          "title": "서울 신도림동 오피스텔 1층 상가서 불…50분만에 꺼져(종합) - 연합뉴스"
         }
       ]
     },
@@ -881,8 +881,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_052600_12",
-      "sourceIdx": 12,
+      "id": "fire_20261219_서산시성연면젖소농장",
+      "sourceIdx": 13,
       "title": "서산시 성연면 젖소농장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
@@ -891,9 +891,9 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 3273,
-      "propertyDamageText": "착유동 일부 및 착유기·냉각기 소실",
-      "summary": "충남 서산시 성연면의 한 젖소농장에서 불이 나 착유동 일부와 장비가 타 3,200만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageManwon": 3274,
+      "propertyDamageText": "착유동 1동 일부(99㎡) 및 착유기·냉각기 소실",
+      "summary": "충남 서산시 성연면 젖소농장 착유동에서 불이 나 1시간 만에 진화되었으며 소방서 추산 3,200여만 원의 재산 피해가 남.",
       "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916098",
       "newsSource": "뉴시스",
       "newsTitle": "서산 젖소농장서 불 나 1시간 만에 진화…3200만원 피해",
@@ -1023,8 +1023,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_192700_11",
-      "sourceIdx": 11,
+      "id": "fire_20261219_칠곡군동명면식당",
+      "sourceIdx": 12,
       "title": "칠곡군 동명면 식당 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 동명면",
@@ -1034,8 +1034,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4990,
-      "propertyDamageText": "목조 건물 등 3동 전소, 집기류 소실",
-      "summary": "경북 칠곡군 동명면의 한 식당에서 불이 나 건물 3동과 집기류 등이 타 약 5,000만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "목조 건물 등 3동 전소 및 집기류 소실",
+      "summary": "경북 칠곡군 동명면의 한 식당에서 불이 나 건물 3동과 집기류가 타 5,000여만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916199",
       "newsSource": "뉴시스",
       "newsTitle": "칠곡 동명면 식당 불, 건물 3동 전소…재산피해 5천만원",
@@ -1045,6 +1045,37 @@
           "url": "https://www.newspim.com/news/view/20261220000008",
           "source": "뉴스핌",
           "title": "칠곡 동명면 음식점 화재…3동 전소, 인명피해는 없어 - 뉴스핌"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261220_서울광진구광진문화예술회관",
+      "sourceIdx": 9,
+      "title": "광진구 자양동 광진문화예술회관 화재",
+      "sido": "서울특별시",
+      "sigungu": "광진구 자양동",
+      "ignitionTime": "2026-12-20T08:38:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 3,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "내부 일부 그을림 및 연기 확산",
+      "summary": "서울 광진구 광진문화예술회관에서 불이 나 단순 연기 흡입 및 호흡곤란으로 3명이 병원으로 이송됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916287",
+      "newsSource": "뉴시스",
+      "newsTitle": "광진문화예술회관서 화재…3명 병원 이송(종합)",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261220_0003916211",
+          "source": "뉴시스",
+          "title": "광진문화예술회관서 화재…소방당국 화재 진압 중"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901279&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 광진문화예술회관 화재…호흡곤란 1명 병원 이송"
         }
       ]
     }
