@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 02:43",
+  "updatedAt": "2026-12-21 03:38",
   "incidents": [
     {
       "id": "fire_20261218_06",
@@ -592,8 +592,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-18-001",
-      "sourceIdx": 61,
+      "id": "fire_20261218_01",
+      "sourceIdx": 60,
       "title": "제주시 조천읍 SUV 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
@@ -604,7 +604,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 25분 만에 진화되었으며 인명피해는 없었습니다.",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 1대가 전소되었습니다.",
       "newsUrl": "http://www.fpn119.co.kr/261166",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "제주 조천읍 주행 중이던 SUV 차량서 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
@@ -700,9 +700,9 @@
       ]
     },
     {
-      "id": "gwangjin_art_center_fire_20261220",
+      "id": "fire_20261220_gwangjin",
       "sourceIdx": 15,
-      "title": "광진구 광진문화예술회관 화재",
+      "title": "광진구 자양동 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
       "ignitionTime": "2026-12-20T08:38:00+09:00",
@@ -711,8 +711,8 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "필로티 천장 등 소실",
-      "summary": "서울 광진구 광진문화예술회관 1층 필로티 천장에서 불이 시작되어 6명이 부상을 입고 진화되었습니다.",
+      "propertyDamageText": "1층 필로티 천장 일부 소실",
+      "summary": "서울 광진구 자양동 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원 등으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
@@ -802,7 +802,7 @@
       ]
     },
     {
-      "id": "chuncheon_restaurant_fire_20261220",
+      "id": "fire_20261220_chuncheon",
       "sourceIdx": 13,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
@@ -813,8 +813,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "음식점 건물 2개 동 중 1개 동 전소 (2억 3천만 원 상당)",
-      "summary": "강원도 춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동이 전소되고 재산피해가 발생했습니다.",
+      "propertyDamageText": "음식점 건물 1개 동 전소 (소방서 추산 2억 3천만 원)",
+      "summary": "춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동이 전소되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
@@ -828,8 +828,8 @@
       ]
     },
     {
-      "id": "siheung_truck_fire_20261220",
-      "sourceIdx": 29,
+      "id": "fire_20261220_siheung_truck",
+      "sourceIdx": 28,
       "title": "시흥시 방산동 화물차 화재",
       "sido": "경기도",
       "sigungu": "시흥시 방산동",
@@ -839,8 +839,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 일부 소실",
-      "summary": "경기도 시흥시 방산동에서 달리던 화물차에서 불이 나 운전자가 양손에 화상을 입고 병원으로 옮겨졌습니다.",
+      "propertyDamageText": "차량 부분소",
+      "summary": "경기도 시흥시 방산동에서 달리던 화물차에 불이 나 운전자가 양손에 화상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
@@ -848,9 +848,9 @@
       "relatedNews": []
     },
     {
-      "id": "boseong_obongsan_fire_20261220",
+      "id": "fire_20261220_boseong",
       "sourceIdx": 0,
-      "title": "보성군 오봉산 산불",
+      "title": "보성군 회천면 오봉산 야산 화재",
       "sido": "전라남도",
       "sigungu": "보성군 회천면",
       "ignitionTime": "2026-12-20T20:11:00+09:00",
@@ -860,7 +860,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "임야 일부 소실",
-      "summary": "전라남도 보성군 오봉산 일대에서 산불이 발생하여 소방 및 산림 당국에 의해 약 2시간 만에 진화되었습니다.",
+      "summary": "보성군 회천면 오봉산 야산에서 불이 나 2시간여 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261220055051054",
       "newsSource": "연합뉴스",
       "newsTitle": "보성 오봉산서 산불…2시간여 만에 진화(종합)",
