@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 03:38",
+  "updatedAt": "2026-12-21 04:32",
   "incidents": [
     {
       "id": "fire_20261218_06",
@@ -161,26 +161,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261218_seoul_gangbuk_sewing_factory",
-      "sourceIdx": 58,
-      "title": "강북구 미아동 봉제공장 화재",
-      "sido": "서울특별시",
-      "sigungu": "강북구 미아동",
-      "ignitionTime": "2026-12-18T03:50:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "봉제기계 및 원단 일부 소실",
-      "summary": "서울 강북구 미아동의 지하 봉제공장에서 불이 나 3명이 대피하고 봉제기계와 원단이 일부 탐.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001590_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "새벽 서울 미아동 봉제공장 불‥다친 사람 없어 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261216_01",
       "sourceIdx": 62,
       "title": "서울 서대문구 빌라 화재",
@@ -238,10 +218,10 @@
       ]
     },
     {
-      "id": "fire_20261218_남원주택",
-      "sourceIdx": 52,
+      "id": "fire_20261218_namwon",
+      "sourceIdx": 57,
       "title": "남원시 산동면 주택 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "남원시 산동면",
       "ignitionTime": "2026-12-18T15:31:00+09:00",
       "ignitionDate": "2026-12-18",
@@ -249,8 +229,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 6800,
-      "propertyDamageText": "주택 1동 및 창고 1동 소실 (6800만 원)",
-      "summary": "남원시 산동면의 한 주택에서 불이 나 주택과 창고 등이 타 소방서 추산 6800만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "주택 1동 및 창고 1동 소실 (6,800만 원)",
+      "summary": "남원시 산동면의 한 주택에서 불이 나 50여 분 만에 꺼졌으며, 주택과 창고가 타서 6,800만 원 상당의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
@@ -501,7 +481,7 @@
       ]
     },
     {
-      "id": "guro_officetel_fire_20261219",
+      "id": "fire_20261219_guro",
       "sourceIdx": 36,
       "title": "구로구 신도림동 오피스텔 상가 화재",
       "sido": "서울특별시",
@@ -512,8 +492,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 일부 소실 및 50명 대피",
-      "summary": "서울 구로구 신도림동의 한 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피했으며 인명피해는 없었습니다.",
+      "propertyDamageText": "상가 식당 내부 소실",
+      "summary": "구로구 신도림동 오피스텔 1층 상가 식당에서 불이 나 50여 명이 자력 대피하였으며 인명피해 없이 50분 만에 진화되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스",
@@ -701,8 +681,8 @@
     },
     {
       "id": "fire_20261220_gwangjin",
-      "sourceIdx": 15,
-      "title": "광진구 자양동 광진문화예술회관 화재",
+      "sourceIdx": 14,
+      "title": "광진구 광진문화예술회관 화재",
       "sido": "서울특별시",
       "sigungu": "광진구 자양동",
       "ignitionTime": "2026-12-20T08:38:00+09:00",
@@ -711,8 +691,8 @@
       "deaths": 0,
       "injuries": 6,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 필로티 천장 일부 소실",
-      "summary": "서울 광진구 자양동 광진문화예술회관 1층 필로티 천장에서 불이 나 6명이 부상을 입고 병원 등으로 이송되었습니다.",
+      "propertyDamageText": "건물 1층 필로티 천장 및 그을림",
+      "summary": "광진문화예술회관 1층 필로티 천장에서 불이 시작되어 2시간여 만에 진화되었으며, 연기 흡입 등으로 6명이 부상당해 이 중 3명이 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916341",
       "newsSource": "뉴시스",
       "newsTitle": "광진문화예술회관서 화재…6명 부상·3명 병원 이송(종합2보)",
@@ -772,8 +752,8 @@
     },
     {
       "id": "fire-2026-12-20-001",
-      "sourceIdx": 60,
-      "title": "화성시 동탄구 승용차 화재",
+      "sourceIdx": 62,
+      "title": "화성시 승용차 화재",
       "sido": "경기도",
       "sigungu": "화성시 동탄구 반송동",
       "ignitionTime": "2026-12-20T15:39:00+09:00",
@@ -783,7 +763,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 1대 전소",
-      "summary": "화성시 동탄구 반송동 도로를 달리던 승용차에서 블랙박스 보조배터리 발화로 추정되는 불이 나 25분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "summary": "화성시 동탄구 반송동 도로를 달리던 승용차에서 불이 나 25분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261220580265",
       "newsSource": "경기일보",
       "newsTitle": "화성서 주행 중이던 승용차에 불… 25분 만에 진화 - 경기일보",
@@ -803,7 +783,7 @@
     },
     {
       "id": "fire_20261220_chuncheon",
-      "sourceIdx": 13,
+      "sourceIdx": 19,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 남산면",
@@ -813,8 +793,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "음식점 건물 1개 동 전소 (소방서 추산 2억 3천만 원)",
-      "summary": "춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동이 전소되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "음식점 건물 2개 동 중 1개 동 전소 (2억 3천여만 원)",
+      "summary": "춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동을 태우고 소방서 추산 2억 3천여만 원의 재산피해를 냈으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
@@ -839,8 +819,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 부분소",
-      "summary": "경기도 시흥시 방산동에서 달리던 화물차에 불이 나 운전자가 양손에 화상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "차량 내부 소실",
+      "summary": "시흥시 방산동에서 달리던 화물차 내부 보조배터리에서 불이 시작되어 50대 운전자가 양손에 화상을 입고 병원으로 이송되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
@@ -850,7 +830,7 @@
     {
       "id": "fire_20261220_boseong",
       "sourceIdx": 0,
-      "title": "보성군 회천면 오봉산 야산 화재",
+      "title": "보성군 오봉산 산불",
       "sido": "전라남도",
       "sigungu": "보성군 회천면",
       "ignitionTime": "2026-12-20T20:11:00+09:00",
@@ -860,7 +840,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "임야 일부 소실",
-      "summary": "보성군 회천면 오봉산 야산에서 불이 나 2시간여 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "summary": "보성군 오봉산 야산에서 불이 나 소방·산림 당국에 의해 2시간여 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261220055051054",
       "newsSource": "연합뉴스",
       "newsTitle": "보성 오봉산서 산불…2시간여 만에 진화(종합)",
@@ -879,8 +859,8 @@
       ]
     },
     {
-      "id": "fire_20261220_hwaseong_songsan",
-      "sourceIdx": 25,
+      "id": "fire_20261220_hwaseong_factory",
+      "sourceIdx": 9,
       "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
@@ -890,17 +870,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 일부 연소",
-      "summary": "화성시 송산면 마산리 공장에서 불이 나 소방당국이 진화 작업을 벌였습니다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261220580385",
-      "newsSource": "경기일보",
-      "newsTitle": "화성 송산면 공장서 화재…소방당국 진화 중 - 경기일보",
+      "propertyDamageText": "다량의 연기 발생 및 소실",
+      "summary": "화성시 송산면의 한 공장에서 불이 나 소방당국이 장비와 인력을 동원해 진화 작업을 벌였으며 인명피해는 확인되지 않았습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916640",
+      "newsSource": "뉴시스",
+      "newsTitle": "화성 송산면 공장에서 불…진화 중",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003916640",
-          "source": "뉴시스",
-          "title": "화성 송산면 공장에서 불…진화 중"
+          "url": "https://www.kyeonggi.com/article/20261220580385",
+          "source": "경기일보",
+          "title": "화성 송산면 공장서 화재…소방당국 진화 중 - 경기일보"
         }
       ]
     }
