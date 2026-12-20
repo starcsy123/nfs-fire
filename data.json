@@ -1,52 +1,6 @@
 {
-  "updatedAt": "2026-12-20 21:33",
+  "updatedAt": "2026-12-20 22:44",
   "incidents": [
-    {
-      "id": "fire_20261218_19",
-      "sourceIdx": 19,
-      "title": "나주시 문평면 창고 화재",
-      "sido": "전라남도",
-      "sigungu": "나주시 문평면",
-      "ignitionTime": "2026-12-17T21:52:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 2200,
-      "propertyDamageText": "창고 1동 및 이양기 등 농기계 소실, 소방서 추산 2000만원",
-      "summary": "나주시 문평면의 한 창고에서 절단기 불티로 추정되는 불이 나 5시간 20여 분 만에 꺼졌으며 2000만 원 상당의 재산 피해가 발생했다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914224",
-      "newsSource": "뉴시스",
-      "newsTitle": "나주 창고서 불…농기계 등 태워 2000만원 피해",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.ikbc.co.kr/article/view/kbc202612180020",
-          "source": "KBC광주방송",
-          "title": "한밤중 농기계 보관 창고에 불…수천만 원 재산 피해 - KBC광주방송"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261217_2201_pohang",
-      "sourceIdx": 18,
-      "title": "포항시 북구 흥해읍 음식점 화재",
-      "sido": "경상북도",
-      "sigungu": "포항시 북구 흥해읍",
-      "ignitionTime": "2026-12-17T22:01:00+09:00",
-      "ignitionDate": "2026-12-17",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "경량 철골조 단층 건물 일부 및 식당 집기 소실",
-      "summary": "포항시 북구 흥해읍 성내리 음식점에서 원인을 알 수 없는 불이 나 46분 만에 진화되었으며 인명피해는 없습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914220",
-      "newsSource": "뉴시스",
-      "newsTitle": "포항 흥해읍 음식점서 불…46분 만에 진화",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire_20261218_04",
       "sourceIdx": 71,
@@ -474,9 +428,9 @@
       ]
     },
     {
-      "id": "fire_20261219_01",
-      "sourceIdx": 61,
-      "title": "대전시 대덕구 중리동 모텔 화재",
+      "id": "FIRE-20261219-001",
+      "sourceIdx": 66,
+      "title": "대전 대덕구 중리동 숙박시설 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -485,22 +439,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "숙박시설 일부 소실 및 그을음",
-      "summary": "대전시 대덕구 중리동의 한 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태로 병원으로 이송되는 등 32명이 부상함.",
+      "propertyDamageText": "건물 일부 및 객실 그을음 등",
+      "summary": "대전 대덕구 중리동의 한 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태로 이송되는 등 32명의 부상자가 발생함.",
       "newsUrl": "https://www.khan.co.kr/article/202612191047001",
       "newsSource": "경향신문",
       "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.newspim.com/news/view/20261219000070",
+          "source": "뉴스핌",
+          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
+        },
+        {
           "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
           "source": "연합뉴스TV",
           "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
-        },
-        {
-          "url": "https://www.ytn.co.kr/_ln/0115_202612192319388621",
-          "source": "YTN",
-          "title": "\"살려주세요\" 이불 흔들며 구조 요청...대전 숙박업소 화재로 7명 다쳐 - YTN"
         }
       ]
     },
@@ -598,8 +552,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-16-busan-sasang",
-      "sourceIdx": 72,
+      "id": "FIRE-20261218-001",
+      "sourceIdx": 60,
       "title": "부산 사상구 차량 정비소 화재",
       "sido": "부산광역시",
       "sigungu": "사상구 덕포동",
@@ -609,8 +563,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "약 200만원",
-      "summary": "차량 정비소에서 화재가 발생해 차량 일부가 소실됨.",
+      "propertyDamageText": "약 200만원 재산피해 (차량 일부 소실)",
+      "summary": "부산 사상구 덕포동의 한 차량 정비소에서 불이 나 차량 일부가 소실되고 약 200만 원의 재산피해가 발생했으나 인명피해는 없었음.",
       "newsUrl": "https://www.fpn119.co.kr/261164",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "부산 사상구 차량 정비소서 차량 화재… 1대 부분소 - FPN-소방방재신문",
@@ -658,9 +612,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-12-jeju",
-      "sourceIdx": 74,
-      "title": "제주시 SUV 차량 화재",
+      "id": "FIRE-20261218-002",
+      "sourceIdx": 61,
+      "title": "제주시 조천읍 도로 주행 SUV 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 조천읍",
       "ignitionTime": "2026-12-18T19:34:00+09:00",
@@ -670,7 +624,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 1대 전소",
-      "summary": "주행 중이던 SUV 차량에서 불이 나 차량 1대가 전소됨.",
+      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나 차량 1대가 전소되었으나 운전자가 대피하여 인명피해는 없음.",
       "newsUrl": "http://www.fpn119.co.kr/261166",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "제주 조천읍 주행 중이던 SUV 차량서 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
@@ -868,28 +822,34 @@
       ]
     },
     {
-      "id": "fire-2026-12-20-chuncheon",
+      "id": "chuncheon_restaurant_fire_20261220",
       "sourceIdx": 11,
       "title": "춘천시 남산면 음식점 화재",
       "sido": "강원특별자치도",
-      "sigungu": "춘천시 남산면 서천리",
+      "sigungu": "춘천시 남산면",
       "ignitionTime": "2026-12-20T07:43:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 23000,
-      "propertyDamageText": "음식점 건물 1개동 전소 (소방서 추산 2억 3000여만 원)",
-      "summary": "강원도 춘천시 남산면의 3층 규모 음식점에서 불이 나 건물 1개 동이 전소되고 2억 3천여만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "음식점 건물 1개동 전소 (소방서 추산 2억 3천여만 원)",
+      "summary": "춘천시 남산면 서천리 음식점에서 불이 나 건물 1개 동이 전소되고 2억 3천여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916549",
       "newsSource": "뉴시스",
       "newsTitle": "춘천 음식점서 불… 1개동 전소",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.mbceg.co.kr/post/143150",
+          "source": "MBC 강원영동",
+          "title": "춘천 음식점 화재.. 2억 3천여만 원 재산 피해 > 뉴스데스크 - MBC 강원영동"
+        }
+      ]
     },
     {
-      "id": "fire-2026-12-20-siheung",
-      "sourceIdx": 24,
+      "id": "siheung_bangsan_truck_fire_20261220",
+      "sourceIdx": 23,
       "title": "시흥시 방산동 화물차 화재",
       "sido": "경기도",
       "sigungu": "시흥시 방산동",
@@ -899,8 +859,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 내부 일부 소실, 부상 1명",
-      "summary": "경기도 시흥시 방산동에서 달리던 화물차에 불이 나 50대 운전자가 양손에 화상을 입고 병원으로 이송되었다.",
+      "propertyDamageText": "화물차 일부 소실",
+      "summary": "시흥시 방산동에서 주행 중이던 화물차에 불이 나 50대 운전자가 양손에 화상을 입음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001896_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 시흥에서 달리던 화물차 화재‥50대 양손 화상 - MBC 뉴스",
@@ -908,9 +868,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-20-bosung",
-      "sourceIdx": 0,
-      "title": "보성군 회천면 오봉산 야산 화재",
+      "id": "boseong_obongsan_fire_20261220",
+      "sourceIdx": 8,
+      "title": "보성군 오봉산 야산 화재",
       "sido": "전라남도",
       "sigungu": "보성군 회천면",
       "ignitionTime": "2026-12-20T20:11:00+09:00",
@@ -919,13 +879,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 재산피해 조사 중",
-      "summary": "전남 보성군 회천면 오봉산 야산에서 불이 나 소방 및 산림 당국이 진화 작업을 벌이고 있다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261220055000054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "보성 오봉산서 산불…당국 진화 중",
+      "propertyDamageText": "임야 일부 소실",
+      "summary": "보성군 회천면 오봉산 야산에서 불이 나 소방 당국이 진화 작업을 벌여 초진됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261220_0003916619",
+      "newsSource": "뉴시스",
+      "newsTitle": "보성 오봉산서 불…1시간40여분 만에 초진(종합)",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261220055000054",
+          "source": "연합뉴스",
+          "title": "보성 오봉산서 산불…당국 진화 중"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261220_0003916603",
           "source": "뉴시스",
