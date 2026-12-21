@@ -1,41 +1,10 @@
 {
-  "updatedAt": "2026-12-22 00:39",
+  "updatedAt": "2026-12-22 01:37",
   "incidents": [
     {
-      "id": "fire_20261219_01",
-      "sourceIdx": 1,
-      "title": "용인시 처인구 양돈농장 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 처인구 백암면",
-      "ignitionTime": "2026-12-19T00:57:00+09:00",
-      "ignitionDate": "2026-12-19",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 8개 동 소실, 돼지 6700마리 폐사",
-      "summary": "용인시 처인구 백암면의 한 양돈농장에서 불이 나 돈사 10개 동 중 6개 동이 탔습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219012600061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "용인 양돈농장서 화재…돈사 6개동 불타",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261219_0003915830",
-          "source": "뉴시스",
-          "title": "용인 양돈농장에서 불…돼지 6700마리 폐사"
-        },
-        {
-          "url": "https://stock.mk.co.kr/news/view/1220460",
-          "source": "매일경제 마켓",
-          "title": "용인 양돈농장서 화재…돈사 6개동 불타 - 매일경제 마켓"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261219_daejeon_daedeok",
-      "sourceIdx": 10,
-      "title": "대덕구 중리동 숙박시설 화재",
+      "id": "fire-20261219-daedeok-01",
+      "sourceIdx": 45,
+      "title": "대덕구 중리동 모텔 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -44,22 +13,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "객실 및 내부 집기 소실, 다수 부상",
-      "summary": "대전 대덕구 중리동의 숙박시설에서 불이 나 30대 여성 등 다수의 부상자가 발생함.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261221/135235259/2",
-      "newsSource": "동아일보",
-      "newsTitle": "대전 모텔 화재로 2명 중태",
+      "propertyDamageText": "모텔 2층 객실 전소 및 3층 일부 소실",
+      "summary": "대덕구 중리동 6층짜리 모텔 2층에서 불이 나 심정지로 이송됐던 투숙객 1명이 사망하고 다수의 부상자가 발생했으며 52분 만에 진화됐다.",
+      "newsUrl": "https://www.khan.co.kr/article/202612191047001",
+      "newsSource": "경향신문",
+      "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kmib.co.kr/article/20261219500063",
-          "source": "국민일보",
-          "title": "대전 숙박시설 화재 50여분 만에 진화…1명 심정지·5명 중상(종합) - 국민일보"
+          "url": "https://www.fpn119.co.kr/261213",
+          "source": "FPN-소방방재신문",
+          "title": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독 - FPN-소방방재신문"
         },
         {
-          "url": "https://www.mk.co.kr/news/society/12238759",
-          "source": "매일경제",
-          "title": "대전 모텔서 화재…30대女 의식 불명"
+          "url": "https://www.donga.com/news/Society/article/all/20261221/135235259/2",
+          "source": "동아일보",
+          "title": "대전 모텔 화재로 2명 중태"
         }
       ]
     },
@@ -126,8 +95,8 @@
       ]
     },
     {
-      "id": "fire_20261219_guro_sindorim",
-      "sourceIdx": 21,
+      "id": "fire-20261219-guro-01",
+      "sourceIdx": 30,
       "title": "구로구 신도림동 오피스텔 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
@@ -137,8 +106,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 일부 소실",
-      "summary": "서울 구로구 신도림동 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피함.",
+      "propertyDamageText": "오피스텔 1층 주점 내부 일부 소실",
+      "summary": "구로구 신도림동 오피스텔 1층 주점에서 화재가 발생해 건물 내 50명이 대피하였으며 50분 만에 진화됐다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스",
@@ -420,8 +389,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-19-002",
-      "sourceIdx": 24,
+      "id": "fire-20261220-hwaseong-01",
+      "sourceIdx": 18,
       "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
@@ -431,13 +400,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 2개 동 전소",
-      "summary": "화성시 송산면의 금속 탱크 및 저장용기 제조공장에서 불이 나 건물 2개 동이 전소되었으며 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261220580385",
-      "newsSource": "경기일보",
-      "newsTitle": "화성 송산면 공장서 불…건물 2개 동 전소 - 경기일보",
+      "propertyDamageText": "공장 2개 동 전소 및 1개 동 외벽 일부 소실",
+      "summary": "화성시 송산면의 금속탱크 제조 공장에서 불이 나 공장 2개 동이 전소되었으며 소방대원에 의해 3시간여 만에 완진됐다.",
+      "newsUrl": "https://www.fpn119.co.kr/261247",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.kyeonggi.com/article/20261220580385",
+          "source": "경기일보",
+          "title": "화성 송산면 공장서 불…건물 2개 동 전소 - 경기일보"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261221_0003916640",
           "source": "뉴시스",
@@ -568,19 +542,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_003",
-      "sourceIdx": 2,
+      "id": "fire-20261221-seogwipo-01",
+      "sourceIdx": 3,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "서귀포시 대정읍 가파도 해상",
+      "sigungu": "서귀포시 가파도 서쪽 해상",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "20톤급 어선 전소 및 전복",
-      "summary": "제주 서귀포시 가파도 해상에서 항해 중이던 어선에 불이 나 승선원 8명이 인근 어선에 전원 구조되었습니다.",
+      "propertyDamageText": "20톤급 근해유자망 어선 상부 소실 후 전복",
+      "summary": "가파도 서쪽 해상에서 20톤급 어선에 화재가 발생해 선체가 전복되었으나, 승선원 8명 전원은 인근 어선에 무사히 구조됐다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
@@ -592,17 +566,17 @@
           "title": "제주 가파도 해상 화재 어선 전복…인명 피해 없어(종합)"
         },
         {
-          "url": "https://www.mk.co.kr/news/society/12239293",
-          "source": "매일경제",
-          "title": "가파도 해상서 어선 화재…승선원 8명 모두 구조"
+          "url": "https://www.khan.co.kr/article/202612211516011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "제주 가파도 해상 어선서 화재···선원 8명 전원 구조"
         }
       ]
     },
     {
-      "id": "fire_20261221_004",
-      "sourceIdx": 9,
+      "id": "fire-20261221-jeonju-01",
+      "sourceIdx": 10,
       "title": "전주시 완산구 상가 건물 화재",
-      "sido": "전라북도",
+      "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2026-12-21T13:14:00+09:00",
       "ignitionDate": "2026-12-21",
@@ -610,8 +584,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "내부 인테리어 공사장 일부 그을림 및 피해 미미",
-      "summary": "전북 전주시 완산구의 인테리어 공사 중인 상가 건물에서 불이 나 작업자 1명이 병원으로 이송되었습니다.",
+      "propertyDamageText": "인테리어 공사 중이던 상가 내부 일부 소실",
+      "summary": "전주시 완산구 효자동 상가 건물 내부 공사 현장에서 불이 나 작업자 1명이 연기 흡입으로 병원에 이송되었으며 1시간여 만에 진화됐다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
       "newsSource": "뉴시스",
       "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
@@ -645,19 +619,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_001",
-      "sourceIdx": 0,
+      "id": "fire-20261221-anseong-01",
+      "sourceIdx": 1,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
-      "sigungu": "안성시 미양면",
+      "sigungu": "안성시 미양면 고지리",
       "ignitionTime": "2026-12-21T17:10:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 91제곱미터 전소",
-      "summary": "경기도 안성시 미양면의 1층 단독주택에서 불이 나 80대 거주자가 숨졌습니다.",
+      "propertyDamageText": "단층 주택 연면적 91㎡ 대부분 소실",
+      "summary": "안성시 미양면 단독주택에서 화재가 발생해 거동이 불편하던 80대 남성이 숨진 채 발견되었고 주택 대부분이 소실됐다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
       "newsSource": "연합뉴스",
       "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
@@ -669,9 +643,9 @@
           "title": "안성 미양면 단독주택서 불…80대 숨진 채 발견"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
-          "source": "동아일보",
-          "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견"
+          "url": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "안성 단독주택서 불···거동 불편 80대 남성 숨져"
         }
       ]
     },
@@ -713,6 +687,26 @@
       "newsSource": "스페셜타임스",
       "newsTitle": "대구광역시 달성군 12월 21일 20:48 대구시 달성군 하빈면 무등리 598-3도에서 산불 발생 화재 접수 - 스페셜타임스",
       "timeVerified": false,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261221-gunsan-01",
+      "sourceIdx": 0,
+      "title": "군산시 나운동 아파트 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "군산시 나운동",
+      "ignitionTime": "2026-12-21T22:39:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 4,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "아파트 5층 세대 일부 소실",
+      "summary": "군산시 나운동 15층짜리 아파트 5층에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송되었으며 20여 분 만에 완진됐다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261222001100055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "군산 한 아파트에서 화재…4명 경상",
+      "timeVerified": true,
       "relatedNews": []
     }
   ]
