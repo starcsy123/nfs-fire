@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 03:34",
+  "updatedAt": "2026-12-22 04:36",
   "incidents": [
     {
       "id": "fire-2026-12-19-daejeon-motel",
@@ -471,8 +471,8 @@
       ]
     },
     {
-      "id": "fire_20261221_08",
-      "sourceIdx": 8,
+      "id": "fire_20261221_007",
+      "sourceIdx": 54,
       "title": "구미시 신평동 다가구주택 화재",
       "sido": "경상북도",
       "sigungu": "구미시 신평동",
@@ -482,22 +482,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1937,
-      "propertyDamageText": "1천937만 원 상당 재산피해",
-      "summary": "경북 구미시 신평동의 다가구주택에서 불이 나 30대 여성이 화상을 입고 1천여만 원의 재산피해가 발생함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
-      "newsSource": "뉴시스",
-      "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해",
+      "propertyDamageText": "1층 일부 소실 및 2~3층 그을음",
+      "summary": "구미시 신평동의 다가구주택에서 화재가 발생해 30대 여성 1명이 화상을 입고 재산피해 발생.",
+      "newsUrl": "https://www.ktnnews.co.kr/135286",
+      "newsSource": "코리아투데이뉴스",
+      "newsTitle": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.ktnnews.co.kr/135286",
-          "source": "코리아투데이뉴스",
-          "title": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스"
-        },
         {
           "url": "https://www.newspim.com/news/view/20261221000219",
           "source": "뉴스핌",
           "title": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261221_0003916853",
+          "source": "뉴시스",
+          "title": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스"
         }
       ]
     },
@@ -542,7 +542,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_004",
+      "id": "fire_20261221_003",
       "sourceIdx": 4,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
@@ -553,8 +553,8 @@
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 전복",
-      "summary": "서귀포시 가파도 해상에서 조업 중이던 어선에서 화재가 발생하여 승선원 8명 전원 구조됨.",
+      "propertyDamageText": "선박 전복 및 침몰",
+      "summary": "서귀포시 가파도 해상에서 조업 중이던 어선에서 화재가 발생해 승선원 8명 전원 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
@@ -620,7 +620,7 @@
     },
     {
       "id": "fire_20261221_002",
-      "sourceIdx": 2,
+      "sourceIdx": 9,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안성시 미양면",
@@ -631,16 +631,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 전소",
-      "summary": "안성시 미양면의 단독주택에서 화재가 발생하여 거동이 불편한 80대 남성 1명이 사망함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
+      "summary": "안성시 미양면의 단독주택에서 화재가 발생해 거동이 불편한 80대 남성 1명이 사망함.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003918278",
+      "newsSource": "뉴시스",
+      "newsTitle": "안성 미양면 단독주택서 불…80대 숨진 채 발견",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003918278",
-          "source": "뉴시스",
-          "title": "안성 미양면 단독주택서 불…80대 숨진 채 발견"
+          "url": "https://www.yna.co.kr/view/AKR20261221158400061",
+          "source": "연합뉴스",
+          "title": "안성 단독주택서 불…거동 불편 80대 남성 숨져"
         },
         {
           "url": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -670,19 +670,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_dalseong",
-      "sourceIdx": 153,
-      "title": "달성군 하빈면 산불",
+      "id": "fire_20261221_daegu_dalseong_mountain",
+      "sourceIdx": 152,
+      "title": "달성군 하빈면 야산 산불",
       "sido": "대구광역시",
-      "sigungu": "달성군 하빈면 무등리",
+      "sigungu": "달성군 하빈면",
       "ignitionTime": "2026-12-21T20:48:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "대구광역시 달성군 하빈면 무등리 일대에서 산불이 발생하여 소방 당국이 대응함.",
+      "propertyDamageText": "피해 내역 미상",
+      "summary": "대구시 달성군 하빈면 무등리 야산에서 산불이 발생하여 소방당국이 대응함.",
       "newsUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjTkhVYnk1U3YwSHpCVlpkT2o5N1k5Ym02Nm00eGktelBvTG1rZWxtNHhtYmZtU3YtYmIyMi1LWlRQVjlPZVRSVTZEMjVrTloyVUJQbEc0XzhpNDBlVGhZVW5YLUxGaDZ1QndOUGVVcVRFdw?oc=5",
       "newsSource": "스페셜타임스",
       "newsTitle": "대구광역시 달성군 12월 21일 20:48 대구시 달성군 하빈면 무등리 598-3도에서 산불 발생 화재 접수 - 스페셜타임스",
