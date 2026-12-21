@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 18:48",
+  "updatedAt": "2026-12-21 19:43",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_gungdong",
@@ -88,26 +88,6 @@
           "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
         }
       ]
-    },
-    {
-      "id": "fire_20261218_gangnam_store",
-      "sourceIdx": 27,
-      "title": "서울특별시 강남구 상가 건물 화재",
-      "sido": "서울특별시",
-      "sigungu": "강남구 신사동",
-      "ignitionTime": "2026-12-18T19:30:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 건물 창고 발생 및 13명 대피",
-      "summary": "강남구 신사역 인근 상가 건물 1층 창고에서 불이 나 30분 만에 진화되고 13명이 대피함.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900233&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "서울 강남 신사역 인근 상가서 불…30분 만에 진화",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261221_20",
@@ -285,46 +265,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261216_부산기장군",
-      "sourceIdx": 74,
-      "title": "기장군 대라리 상가 건물 화재",
-      "sido": "부산광역시",
-      "sigungu": "기장군 기장읍 대라리",
-      "ignitionTime": "2026-12-18T19:07:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 500,
-      "propertyDamageText": "점포 내부 소실 및 집기류 전소로 약 500만 원 피해",
-      "summary": "부산 기장군 대라리의 상가 점포에서 불이 나 내부와 집기류를 태우고 30분 만에 진화됨.",
-      "newsUrl": "https://www.fpn119.co.kr/261165",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "부산 기장군 상가 건물 화재… 재산피해 500만원 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261218_01",
-      "sourceIdx": 60,
-      "title": "제주시 조천읍 SUV 차량 화재",
-      "sido": "제주특별자치도",
-      "sigungu": "제주시 조천읍",
-      "ignitionTime": "2026-12-18T19:34:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 1대 전소",
-      "summary": "제주시 조천읍 번영로를 달리던 SUV 차량에서 불이 나서 1대가 전소되었습니다.",
-      "newsUrl": "http://www.fpn119.co.kr/261166",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "제주 조천읍 주행 중이던 SUV 차량서 화재… 1대 전소, 인명피해 없어 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261220_001",
       "sourceIdx": 24,
       "title": "동대문구 신설동 건물 옥탑방 화재",
@@ -442,26 +382,6 @@
           "title": "공연장 화재로 6명 다쳐...여객기 보조배터리 '연기' - YTN"
         }
       ]
-    },
-    {
-      "id": "fire_20261218_03",
-      "sourceIdx": 64,
-      "title": "평택시 독곡동 아파트 화재",
-      "sido": "경기도",
-      "sigungu": "평택시 독곡동",
-      "ignitionTime": "2026-12-18T19:33:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 7,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주민 7명 연기 흡입",
-      "summary": "평택시 독곡동의 한 아파트 9층 세대에서 화재가 발생해 주민 7명이 연기를 흡입하여 병원으로 이송됨.",
-      "newsUrl": "https://www.fpn119.co.kr/261168",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "경기 평택시 아파트 화재… 주민 7명 연기 흡입 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire-2026-12-15-anseong",
@@ -756,19 +676,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_01",
-      "sourceIdx": 1,
+      "id": "2026-12-21-jeju-ship",
+      "sourceIdx": 2,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "서귀포시 가파도 해상",
+      "sigungu": "서귀포시 대정읍 가파도 해상",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 전복 및 침몰",
-      "summary": "가파도 해상에서 어선 화재가 발생해 승선원 8명은 전원 구조되었으나 어선은 전복됨.",
+      "propertyDamageText": "20t급 어선 상부 구조물 소실 및 전복",
+      "summary": "제주 서귀포시 가파도 해상에서 항해 중이던 어선에 불이 나 승선원 8명이 인근 어선에 의해 구조되었으나 이후 선체가 전복되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
@@ -787,9 +707,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-21-003",
+      "id": "2026-12-21-jeonju-store",
       "sourceIdx": 9,
-      "title": "전주시 완산구 효자동 상가 건물 화재",
+      "title": "전주시 완산구 상가 건물 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2026-12-21T13:14:00+09:00",
@@ -798,8 +718,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 내부 일부 소실",
-      "summary": "전북 전주시 완산구 효자동 빈 상가 건물에서 인테리어 작업 중 불이 나 작업자 4명이 연기를 마셔 병원으로 이송됨.",
+      "propertyDamageText": "내부 인테리어 공사 현장 일부 그을림 및 연기 피해",
+      "summary": "전북 전주시 완산구 효자동의 인테리어 공사 중인 상가 건물에서 불이 나 작업자 1명이 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
       "newsSource": "뉴시스",
       "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
@@ -813,8 +733,8 @@
       ]
     },
     {
-      "id": "fire_20261221_00",
-      "sourceIdx": 0,
+      "id": "2026-12-21-geumsan-mountain",
+      "sourceIdx": 1,
       "title": "금산군 제원면 야산 화재",
       "sido": "충청남도",
       "sigungu": "금산군 제원면",
@@ -824,11 +744,62 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "금산군 제원면 야산에서 불이 나 21분 만에 진화됨.",
+      "propertyDamageText": "임야 소실 (피해 면적 조사 중)",
+      "summary": "충청남도 금산군 제원면 야산에서 불이 나서 21분 만에 주불이 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221150200063",
       "newsSource": "연합뉴스",
       "newsTitle": "충남 금산 야산서 불…21분 만에 주불 진화",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "2026-12-21-ansung-house",
+      "sourceIdx": 0,
+      "title": "안성시 미양면 단독주택 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 미양면",
+      "ignitionTime": "2026-12-21T17:10:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "단층 주택 91㎡ 대부분 소실",
+      "summary": "경기도 안성시 미양면 단독주택에서 불이 나 80대 거주자 1명이 숨진 채 발견되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261221_0003918278",
+          "source": "뉴시스",
+          "title": "안성 미양면 단독주택서 불…80대 숨진 채 발견"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
+          "source": "동아일보",
+          "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-uiwang-car",
+      "sourceIdx": 29,
+      "title": "의왕시 고천동 자동차 전시장 화재",
+      "sido": "경기도",
+      "sigungu": "의왕시 고천동",
+      "ignitionTime": "2026-12-21T14:10:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "차량 3대 전소 및 일부 차량 그을림",
+      "summary": "경기도 의왕시 고천동의 자동차 전시장에서 불이 나 차량 3대가 전소되었으며 직원 4명이 대피했습니다.",
+      "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612211610176622_",
+      "newsSource": "YTN",
+      "newsTitle": "의왕 자동차 전시장에서 불나 4명 대피...\"전기차 화재 추정\" - YTN",
       "timeVerified": true,
       "relatedNews": []
     }
