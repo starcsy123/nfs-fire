@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-21 08:29",
+  "updatedAt": "2026-12-21 09:47",
   "incidents": [
-    {
-      "id": "fire_20261218_07",
-      "sourceIdx": 43,
-      "title": "춘천시 퇴계동 아파트 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "춘천시 퇴계동",
-      "ignitionTime": "2026-12-18T09:36:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 내부 일부 소실",
-      "summary": "춘천시 퇴계동의 한 아파트 12층에서 불이 나 20여 분 만에 꺼졌으며 주민 30명이 긴급 대피하고 인명피해는 없었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003914979",
-      "newsSource": "뉴시스",
-      "newsTitle": "춘천 아파트 12층서 화재…주민 30명 긴급대피 - 뉴시스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tU0pVRnVQMnlhLV94WHRtamZzYlI5VTdJSlUwM1FBWnFveVcyelZIUlBkbG9FLUlTdTdqMDR3TE85V3E5MTlzLTU1dEl4WGJHZENBMA?oc=5",
-          "source": "뉴스1",
-          "title": "춘천 퇴계동 아파트 12층서 화재…주민 30명 대피 - 뉴스1"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261218067500062",
-          "source": "연합뉴스",
-          "title": "춘천 퇴계동 아파트 12층서 불…주민 30명 대피 - 연합뉴스"
-        }
-      ]
-    },
     {
       "id": "fire-20261218-006",
       "sourceIdx": 15,
@@ -455,9 +424,9 @@
       ]
     },
     {
-      "id": "exp-2026-12-19-02",
-      "sourceIdx": 33,
-      "title": "구로구 오피스텔 화재",
+      "id": "구로구_오피스텔_화재_20261219",
+      "sourceIdx": 29,
+      "title": "구로구 신도림동 오피스텔 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
       "ignitionTime": "2026-12-19T17:48:00+09:00",
@@ -466,8 +435,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 내부 소실",
-      "summary": "구로구 신도림동 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피했으나 인명피해는 없음.",
+      "propertyDamageText": "상가 식당 내부 일부 소실",
+      "summary": "구로구 신도림동의 한 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피했으며 인명피해는 없었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스",
@@ -597,9 +566,9 @@
       ]
     },
     {
-      "id": "exp-2026-12-20-09",
+      "id": "서대문구_천연동_아파트_화재_20261220",
       "sourceIdx": 40,
-      "title": "서대문구 아파트 화재",
+      "title": "서대문구 천연동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 천연동",
       "ignitionTime": "2026-12-20T03:10:00+09:00",
@@ -608,8 +577,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 세대 내부 일부 소실",
-      "summary": "서대문구 천연동 아파트에서 불이 나 대피 과정에서 50대 여성 1명이 부상당함.",
+      "propertyDamageText": "아파트 내부 일부 소실",
+      "summary": "서대문구 천연동의 한 아파트에서 전기적 요인으로 추정되는 불이 나 50대 여성이 발목을 다쳤습니다.",
       "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612201044192438",
       "newsSource": "YTN",
       "newsTitle": "서울 천연동 아파트 화재로 1명 부상...\"실화 추정\" - YTN",
@@ -818,11 +787,11 @@
       ]
     },
     {
-      "id": "exp-2026-12-20-01",
+      "id": "보성군_오봉산_산불_20261220",
       "sourceIdx": 2,
-      "title": "보성군 오봉산 산불",
+      "title": "보성군 회천면 오봉산 산불",
       "sido": "전라남도",
-      "sigungu": "보성군 회천면",
+      "sigungu": "보성군 회천면 오봉산",
       "ignitionTime": "2026-12-20T20:11:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
@@ -830,7 +799,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "임야 일부 소실",
-      "summary": "보성군 회천면 오봉산 일대에서 산불이 발생해 2시간여 만에 진화되었으며 인명피해는 없음.",
+      "summary": "보성군 회천면 오봉산 일대에서 산불이 발생해 2시간여 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261220055051054",
       "newsSource": "연합뉴스",
       "newsTitle": "보성 오봉산서 산불…2시간여 만에 진화(종합)",
@@ -849,19 +818,19 @@
       ]
     },
     {
-      "id": "exp-2026-12-20-04",
-      "sourceIdx": 12,
-      "title": "화성시 공장 화재",
+      "id": "화성시_공장_화재_20261220",
+      "sourceIdx": 10,
+      "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
-      "sigungu": "화성시 송산면",
+      "sigungu": "화성시 만세구 송산면",
       "ignitionTime": "2026-12-20T22:17:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소, 1개 동 외벽 일부 소실",
-      "summary": "화성시 송산면 금속 탱크 제조공장에서 불이 나 건물 2개 동이 전소되었으나 인명피해는 없음.",
+      "propertyDamageText": "공장 건물 2개 동 전소, 1개 동 외벽 일부 그을림",
+      "summary": "화성시 송산면의 금속 탱크 제조 공장에서 불이 나 건물 2개 동이 전소되었으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916640",
       "newsSource": "뉴시스",
       "newsTitle": "화성 송산면 공장에서 불…진화 중",
@@ -875,19 +844,19 @@
       ]
     },
     {
-      "id": "exp-2026-12-20-03",
-      "sourceIdx": 11,
-      "title": "서산시 단독주택 화재",
+      "id": "서산시_주택_화재_20261220",
+      "sourceIdx": 14,
+      "title": "서산시 인지면 단독주택 화재",
       "sido": "충청남도",
-      "sigungu": "서산시 인지면",
+      "sigungu": "서산시 인지면 화수리",
       "ignitionTime": "2026-12-20T15:38:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "주택 100㎡ 및 가재도구 소실, 소방서 추산 1500만 원",
-      "summary": "서산시 인지면 단독주택에서 화재가 발생해 주택과 가재도구를 태우고 2시간 만에 진화됨.",
+      "propertyDamageText": "주택 100㎡ 및 가재도구 전소 (약 1,500만 원)",
+      "summary": "서산시 인지면의 한 단독주택에서 전기적 요인으로 추정되는 불이 나서 2시간 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916667",
       "newsSource": "뉴시스",
       "newsTitle": "서산시 단독주택 화재…1500만원 피해",
@@ -895,8 +864,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261221-iksan",
-      "sourceIdx": 73,
+      "id": "익산_어린이집_화재_20261221",
+      "sourceIdx": 1,
       "title": "익산시 부송동 어린이집 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 부송동",
@@ -906,19 +875,75 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부(80㎡) 및 사무실 집기 소실",
-      "summary": "익산시 부송동의 한 어린이집에서 불이 나 50여 분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916759",
-      "newsSource": "뉴시스",
-      "newsTitle": "익산 어린이집서 '화재', 인명피해 없어…건물 80㎡ 소실 - 뉴시스",
+      "propertyDamageText": "건물 80㎡ 및 사무실 집기 소실",
+      "summary": "익산시 부송동 한 어린이집에서 불이 나 50여 분 만에 진화되었으며 인명피해는 없었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261221014200055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "익산 어린이집서 화재, 인명피해 없어…80㎡ 소실",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261221014200055",
-          "source": "연합뉴스",
-          "title": "익산 어린이집서 화재, 인명피해 없어…80㎡ 소실"
+          "url": "https://www.newsis.com/view/NISX20261221_0003916759",
+          "source": "뉴시스",
+          "title": "익산 어린이집서 '화재', 인명피해 없어…건물 80㎡ 소실"
+        },
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221085659q3w",
+          "source": "연합뉴스TV",
+          "title": "익산 어린이집서 화재, 인명피해 없어…50여분 만에 진화 - 연합뉴스TV"
         }
       ]
+    },
+    {
+      "id": "구미시_다가구주택_화재_20261220",
+      "sourceIdx": 8,
+      "title": "구미시 신평동 다가구주택 화재",
+      "sido": "경상북도",
+      "sigungu": "구미시 신평동",
+      "ignitionTime": "2026-12-20T19:27:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 1937,
+      "propertyDamageText": "1층 일부 소실 및 2~3층 그을림, 집기류 소실 (약 1,937만 원)",
+      "summary": "구미시 신평동의 다가구주택에서 화재가 발생해 1층 일부가 타고 30대 여성이 부상을 입었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
+      "newsSource": "뉴시스",
+      "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newspim.com/news/view/20261221000219",
+          "source": "뉴스핌",
+          "title": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌"
+        },
+        {
+          "url": "https://www.ktnnews.co.kr/135286",
+          "source": "코리아투데이뉴스",
+          "title": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스"
+        }
+      ]
+    },
+    {
+      "id": "포항시_상가_화재_20261221",
+      "sourceIdx": 8,
+      "title": "포항시 북구 창포동 상가 화재",
+      "sido": "경상북도",
+      "sigungu": "포항시 북구 창포동",
+      "ignitionTime": "2026-12-20T19:27:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "상가 일부 시설 소실",
+      "summary": "포항시 창포동의 한 상가에서 불이 나 일부 시설이 소실되는 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
+      "newsSource": "뉴시스",
+      "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
