@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 16:00",
+  "updatedAt": "2026-12-21 17:50",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_gungdong",
@@ -797,38 +797,38 @@
     },
     {
       "id": "fire-2026-12-21-002",
-      "sourceIdx": 3,
+      "sourceIdx": 8,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "서귀포시 가파도 해상",
+      "sigungu": "서귀포시 대정읍",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "서귀포시 가파도 인근 해상을 항해하던 20t급 근해유자망 어선에서 불이 났으나 승선원 8명 전원이 인근 어선에 의해 무사히 구조되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917530",
+      "propertyDamageText": "선체 전복 및 침몰 방지 작업 중",
+      "summary": "제주 서귀포시 가파도 서쪽 해상에서 20t급 어선에 불이 나 승선원 8명이 구조되었으며 이후 선체가 전복됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003918208",
       "newsSource": "뉴시스",
-      "newsTitle": "제주 가파도 해상서 8명 탄 어선 화재…전원 구조",
+      "newsTitle": "제주 가파도 해상 화재 어선 전복…인명 피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261221091051056",
+          "source": "연합뉴스",
+          "title": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)"
+        },
         {
           "url": "https://www.khan.co.kr/article/202612211516011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
           "source": "경향신문",
           "title": "제주 가파도 해상 어선서 화재···선원 8명 전원 구조"
-        },
-        {
-          "url": "https://www.yna.co.kr/amp/view/AKR20261221091000056",
-          "source": "연합뉴스",
-          "title": "제주해상서 한림선적 어선 화재…\"승선원 8명 모두 구조\" - 연합뉴스"
         }
       ]
     },
     {
-      "id": "fire-2026-12-21-001",
-      "sourceIdx": 1,
+      "id": "fire-2026-12-21-003",
+      "sourceIdx": 9,
       "title": "전주시 완산구 효자동 상가 건물 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
@@ -838,19 +838,39 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "전주시 완산구 효자동의 인테리어 공사 중이던 빈 상가 건물에서 불이 나 작업자 4명이 연기를 흡입하고 이 중 1명이 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221115100055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "전주 상가 건물서 불…근로자 4명 연기 흡입",
+      "propertyDamageText": "상가 내부 일부 소실",
+      "summary": "전북 전주시 완산구 효자동 빈 상가 건물에서 인테리어 작업 중 불이 나 작업자 4명이 연기를 마셔 병원으로 이송됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
+      "newsSource": "뉴시스",
+      "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003917866",
-          "source": "뉴시스",
-          "title": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송"
+          "url": "https://www.yna.co.kr/view/AKR20261221115100055",
+          "source": "연합뉴스",
+          "title": "전주 상가 건물서 불…근로자 4명 연기 흡입"
         }
       ]
+    },
+    {
+      "id": "fire-2026-12-21-001",
+      "sourceIdx": 0,
+      "title": "금산군 제원면 야산 화재",
+      "sido": "충청남도",
+      "sigungu": "금산군 제원면",
+      "ignitionTime": "2026-12-21T16:23:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "조사 중",
+      "summary": "충남 금산군 제원면 신안리 야산에서 불이 나 21분 만에 진화됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261221150200063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "충남 금산 야산서 불…21분 만에 주불 진화",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
