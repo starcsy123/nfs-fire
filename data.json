@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 07:29",
+  "updatedAt": "2026-12-22 08:27",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_motel",
@@ -522,7 +522,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_gapado_ship_b",
+      "id": "fire_20261221_jeju_ship2",
       "sourceIdx": 5,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
@@ -533,8 +533,8 @@
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선(20t) 전복 및 파손",
-      "summary": "서귀포시 가파도 서쪽 해상에서 근해유자망 어선에 불이 나 승선원 8명이 모두 구조되었으나 선체는 전복됐다.",
+      "propertyDamageText": "선박 전복",
+      "summary": "조업 중이던 어선에서 화재가 발생해 승선원 8명 전원 구조되었으나 선박은 전복됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
@@ -601,7 +601,7 @@
     {
       "id": "fire_20261221_anseong_house",
       "sourceIdx": 3,
-      "title": "안성시 단독주택 화재",
+      "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안성시 미양면",
       "ignitionTime": "2026-12-21T17:10:00+09:00",
@@ -610,8 +610,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 주택(91㎡) 대부분 전소",
-      "summary": "안성시 미양면의 단독주택에서 불이 나 거동이 불편한 80대 남성이 숨진 채 발견되고 주택 대부분이 불에 탔다.",
+      "propertyDamageText": "단독주택 91㎡ 소실",
+      "summary": "단독주택에서 화재가 발생해 거동이 불편한 80대 남성 1명이 사망함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
       "newsSource": "연합뉴스",
       "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
@@ -623,9 +623,9 @@
           "title": "안성 미양면 단독주택서 불…80대 숨진 채 발견"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
-          "source": "동아일보",
-          "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견 - 동아일보"
+          "url": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "안성 단독주택서 불···거동 불편 80대 남성 숨져"
         }
       ]
     },
@@ -680,7 +680,7 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 4,
-      "propertyDamageManwon": 1778,
+      "propertyDamageManwon": 1780,
       "propertyDamageText": "아파트 내부 및 가재도구 소실 (소방 추산 1,778만 원)",
       "summary": "군산시 나운동의 한 15층 아파트 5층에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송되고 1,778만 원의 재산피해가 났다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222001100055",
@@ -692,6 +692,11 @@
           "url": "https://www.donga.com/news/Society/article/all/20261222/135243466/1",
           "source": "동아일보",
           "title": "군산 아파트 5층서 불…2명 연기흡입·11명 대피"
+        },
+        {
+          "url": "https://www.nocutnews.co.kr/news/6625260",
+          "source": "노컷뉴스",
+          "title": "늦은 밤 군산 아파트서 불…2명 병원이송·11명 대피"
         }
       ]
     },
@@ -733,7 +738,44 @@
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\"",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261222_0003918492",
+          "source": "뉴시스",
+          "title": "당진 고교 실습실 불, 학생 4명 대피…3600만원 재산피해"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261222_anseong_highway",
+      "sourceIdx": 10,
+      "title": "안성시 평택영월고속도로 화물차 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 원곡면",
+      "ignitionTime": "2026-12-22T02:40:00+09:00",
+      "ignitionDate": "2026-12-22",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "화물차 1대 전소",
+      "summary": "고속도로에서 3중 추돌 사고 후 화물차 1대에 화재가 발생해 전소되고 운전자 1명이 경상을 입음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918480",
+      "newsSource": "뉴시스",
+      "newsTitle": "평택영월고속도서 3중 추돌→화물차 1대 전소…1명 경상",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903684&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "고속도로에서 3중 추돌…화물차 전소"
+        },
+        {
+          "url": "https://www.kyeonggi.com/article/20261222580017",
+          "source": "경기일보",
+          "title": "안성 고속도로서 3중 추돌사고로 트럭 화재…40대 운전자 부상 - 경기일보"
+        }
+      ]
     }
   ]
 }
