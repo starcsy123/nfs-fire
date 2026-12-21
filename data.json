@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 09:47",
+  "updatedAt": "2026-12-21 11:09",
   "incidents": [
     {
       "id": "fire-20261218-006",
@@ -102,37 +102,6 @@
       "newsTitle": "여수 거문도 상점서 불…60대 주인 화상, 헬기 이송",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "fire_20261216_01",
-      "sourceIdx": 62,
-      "title": "서울 서대문구 빌라 화재",
-      "sido": "서울특별시",
-      "sigungu": "서대문구 남가좌동",
-      "ignitionTime": "2026-12-18T10:23:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 7,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 한 세대 전소 및 건물 그을음",
-      "summary": "서울 서대문구 빌라에서 담뱃불 부주의로 인한 화재가 발생해 20대 여성 1명이 숨지고 여러 명이 중경상을 입었다.",
-      "newsUrl": "https://www.mt.co.kr/society/2026/12/18/2026121815223092761",
-      "newsSource": "머니투데이",
-      "newsTitle": "집에서 피운 담배에 7명 부상…서대문구 빌라 화재 20대 여성 구속 - 머니투데이",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://ichannela.com/news/detail/000000565264.do",
-          "source": "채널A",
-          "title": "서대문 빌라 ‘담뱃불’ 화재 사흘 만에 비극…20대 여성 끝내 숨져 - 채널A"
-        },
-        {
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612182213590209_005.html",
-          "source": "YTN",
-          "title": "'담뱃불 빌라 화재' 20대 구속...피해자 2명 여전히 의식불명 - YTN"
-        }
-      ]
     },
     {
       "id": "fire_20261218_001",
@@ -300,9 +269,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_007",
-      "sourceIdx": 36,
-      "title": "시흥시 신천동 아파트 화재",
+      "id": "fire_20261219_siheung_sincheon",
+      "sourceIdx": 22,
+      "title": "시흥시 신천동 주상복합아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
       "ignitionTime": "2026-12-19T00:25:00+09:00",
@@ -311,29 +280,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "3층 필로티 천장 40여평 소실",
-      "summary": "시흥시 신천동의 한 아파트 필로티 천장에서 불이 나 주민들이 구조 및 대피했습니다.",
+      "propertyDamageText": "필로티 천장 132㎡ 소실",
+      "summary": "시흥시 신천동 아파트 필로티 천장에서 불이 나서 230여 명이 대피함.",
       "newsUrl": "https://www.kyeonggi.com/article/20261219580022",
       "newsSource": "경기일보",
       "newsTitle": "시흥 아파트 필로티 화재…새벽에 231명 구조·대피 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.yna.co.kr/view/AKR20261219023100061",
+          "source": "연합뉴스",
+          "title": "시흥 주상복합아파트서 한밤중 불…230여명 대피 - 연합뉴스"
+        },
+        {
           "url": "https://www.newsis.com/view/NISX20261219_0003915870",
           "source": "뉴시스",
           "title": "시흥 아파트서 불…한밤중 주민 230명 대피·구조"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900546&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "시흥 아파트서 한밤중 불…230여 명 대피"
         }
       ]
     },
     {
-      "id": "FIRE-20261219-001",
-      "sourceIdx": 66,
-      "title": "대전 대덕구 중리동 숙박시설 화재",
+      "id": "fire_20261219_daejeon_daedeok",
+      "sourceIdx": 10,
+      "title": "대덕구 중리동 숙박시설 화재",
       "sido": "대전광역시",
       "sigungu": "대덕구 중리동",
       "ignitionTime": "2026-12-19T08:28:00+09:00",
@@ -342,22 +311,22 @@
       "deaths": 1,
       "injuries": 32,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 일부 및 객실 그을음 등",
-      "summary": "대전 대덕구 중리동의 한 숙박시설 2층에서 불이 나 30대 여성 1명이 심정지 상태로 이송되는 등 32명의 부상자가 발생함.",
-      "newsUrl": "https://www.khan.co.kr/article/202612191047001",
-      "newsSource": "경향신문",
-      "newsTitle": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
+      "propertyDamageText": "객실 및 내부 집기 소실, 다수 부상",
+      "summary": "대전 대덕구 중리동의 숙박시설에서 불이 나 30대 여성 등 다수의 부상자가 발생함.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261221/135235259/2",
+      "newsSource": "동아일보",
+      "newsTitle": "대전 모텔 화재로 2명 중태",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261219000070",
-          "source": "뉴스핌",
-          "title": "[속보] 대전 중리동 모텔 화재...1명 심정지·대응 1단계 발령 - 뉴스핌"
+          "url": "https://www.kmib.co.kr/article/20261219500063",
+          "source": "국민일보",
+          "title": "대전 숙박시설 화재 50여분 만에 진화…1명 심정지·5명 중상(종합) - 국민일보"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261220090914wc5",
-          "source": "연합뉴스TV",
-          "title": "대전 숙박시설 화재…1명 심정지·5명 중상 - 연합뉴스TV"
+          "url": "https://www.mk.co.kr/news/society/12238759",
+          "source": "매일경제",
+          "title": "대전 모텔서 화재…30대女 의식 불명"
         }
       ]
     },
@@ -424,8 +393,8 @@
       ]
     },
     {
-      "id": "구로구_오피스텔_화재_20261219",
-      "sourceIdx": 29,
+      "id": "fire_20261219_guro_sindorim",
+      "sourceIdx": 21,
       "title": "구로구 신도림동 오피스텔 화재",
       "sido": "서울특별시",
       "sigungu": "구로구 신도림동",
@@ -435,8 +404,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 식당 내부 일부 소실",
-      "summary": "구로구 신도림동의 한 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피했으며 인명피해는 없었습니다.",
+      "propertyDamageText": "상가 식당 일부 소실",
+      "summary": "서울 구로구 신도림동 오피스텔 1층 상가 식당에서 불이 나 50여 명이 대피함.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10001800_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 구로구 오피스텔 1층서 화재‥50명 대피 - MBC 뉴스",
@@ -566,8 +535,8 @@
       ]
     },
     {
-      "id": "서대문구_천연동_아파트_화재_20261220",
-      "sourceIdx": 40,
+      "id": "fire_20261220_seoul_cheonyeon",
+      "sourceIdx": 31,
       "title": "서대문구 천연동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 천연동",
@@ -577,8 +546,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 내부 일부 소실",
-      "summary": "서대문구 천연동의 한 아파트에서 전기적 요인으로 추정되는 불이 나 50대 여성이 발목을 다쳤습니다.",
+      "propertyDamageText": "주민 대피 및 1명 부상",
+      "summary": "서울 서대문구 천연동 아파트에서 불이 나 주민 40여 명이 대피하고 1명이 다침.",
       "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612201044192438",
       "newsSource": "YTN",
       "newsTitle": "서울 천연동 아파트 화재로 1명 부상...\"실화 추정\" - YTN",
@@ -694,9 +663,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261220-hwaseong",
-      "sourceIdx": 63,
-      "title": "화성시 동탄구 승용차 화재",
+      "id": "fire_20261220_hwaseong_dongtan",
+      "sourceIdx": 46,
+      "title": "화성시 반송동 승용차 화재",
       "sido": "경기도",
       "sigungu": "화성시 동탄구 반송동",
       "ignitionTime": "2026-12-20T15:39:00+09:00",
@@ -706,7 +675,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 1대 전소",
-      "summary": "화성시 동탄구 반송동 도로를 달리던 승용차에서 블랙박스 보조배터리 발화로 추정되는 불이 나 25분 만에 진화되었으며 인명피해는 없었습니다.",
+      "summary": "화성시 동탄구 도로를 달리던 승용차에서 불이 나 전소됨.",
       "newsUrl": "https://www.kyeonggi.com/article/20261220580265",
       "newsSource": "경기일보",
       "newsTitle": "화성서 주행 중이던 승용차에 불… 25분 만에 진화 - 경기일보",
@@ -818,19 +787,19 @@
       ]
     },
     {
-      "id": "화성시_공장_화재_20261220",
-      "sourceIdx": 10,
+      "id": "fire_20261220_hwaseong_songsan",
+      "sourceIdx": 6,
       "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
-      "sigungu": "화성시 만세구 송산면",
+      "sigungu": "화성시 송산면",
       "ignitionTime": "2026-12-20T22:17:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소, 1개 동 외벽 일부 그을림",
-      "summary": "화성시 송산면의 금속 탱크 제조 공장에서 불이 나 건물 2개 동이 전소되었으나 인명피해는 없었습니다.",
+      "propertyDamageText": "건물 2개 동 전소, 1개 동 외벽 일부 소실",
+      "summary": "화성시 송산면의 한 공장에서 불이 나 건물 2개 동이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916640",
       "newsSource": "뉴시스",
       "newsTitle": "화성 송산면 공장에서 불…진화 중",
@@ -839,33 +808,33 @@
         {
           "url": "https://www.kyeonggi.com/article/20261220580385",
           "source": "경기일보",
-          "title": "화성 송산면 공장서 화재…소방당국 진화 중 - 경기일보"
+          "title": "화성 송산면 공장서 불…건물 2개 동 전소 - 경기일보"
         }
       ]
     },
     {
-      "id": "서산시_주택_화재_20261220",
-      "sourceIdx": 14,
+      "id": "fire_20261220_seosan_injeong",
+      "sourceIdx": 35,
       "title": "서산시 인지면 단독주택 화재",
       "sido": "충청남도",
-      "sigungu": "서산시 인지면 화수리",
+      "sigungu": "서산시 인지면",
       "ignitionTime": "2026-12-20T15:38:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1500,
-      "propertyDamageText": "주택 100㎡ 및 가재도구 전소 (약 1,500만 원)",
-      "summary": "서산시 인지면의 한 단독주택에서 전기적 요인으로 추정되는 불이 나서 2시간 만에 진화되었습니다.",
+      "propertyDamageText": "주택 100㎡ 및 가재도구 전소",
+      "summary": "서산시 인지면의 주택에서 불이 나 가재도구 등을 태우고 2시간 만에 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916667",
       "newsSource": "뉴시스",
-      "newsTitle": "서산시 단독주택 화재…1500만원 피해",
+      "newsTitle": "서산시 단독주택 화재…1500만원 피해 - 뉴시스",
       "timeVerified": true,
       "relatedNews": []
     },
     {
-      "id": "익산_어린이집_화재_20261221",
-      "sourceIdx": 1,
+      "id": "fire_20261221_iksan_busong",
+      "sourceIdx": 5,
       "title": "익산시 부송동 어린이집 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 부송동",
@@ -876,16 +845,16 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "건물 80㎡ 및 사무실 집기 소실",
-      "summary": "익산시 부송동 한 어린이집에서 불이 나 50여 분 만에 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221014200055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "익산 어린이집서 화재, 인명피해 없어…80㎡ 소실",
+      "summary": "익산시 부송동의 어린이집에서 화재가 발생해 건물 일부와 집기가 소실되었으나 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916759",
+      "newsSource": "뉴시스",
+      "newsTitle": "익산 어린이집서 '화재', 인명피해 없어…건물 80㎡ 소실",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003916759",
-          "source": "뉴시스",
-          "title": "익산 어린이집서 '화재', 인명피해 없어…건물 80㎡ 소실"
+          "url": "https://www.yna.co.kr/view/AKR20261221014200055",
+          "source": "연합뉴스",
+          "title": "익산 어린이집서 화재, 인명피해 없어…80㎡ 소실 - 연합뉴스"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221085659q3w",
@@ -895,8 +864,8 @@
       ]
     },
     {
-      "id": "구미시_다가구주택_화재_20261220",
-      "sourceIdx": 8,
+      "id": "fire_20261220_gumi_shinpyeong",
+      "sourceIdx": 4,
       "title": "구미시 신평동 다가구주택 화재",
       "sido": "경상북도",
       "sigungu": "구미시 신평동",
@@ -906,8 +875,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1937,
-      "propertyDamageText": "1층 일부 소실 및 2~3층 그을림, 집기류 소실 (약 1,937만 원)",
-      "summary": "구미시 신평동의 다가구주택에서 화재가 발생해 1층 일부가 타고 30대 여성이 부상을 입었습니다.",
+      "propertyDamageText": "1층 일부 소실, 2~3층 그을음 및 집기류 소실",
+      "summary": "구미시 신평동 다가구주택에서 불이 나 30대 여성이 화상을 입고 1900여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
       "newsSource": "뉴시스",
       "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해",
@@ -926,9 +895,9 @@
       ]
     },
     {
-      "id": "포항시_상가_화재_20261221",
-      "sourceIdx": 8,
-      "title": "포항시 북구 창포동 상가 화재",
+      "id": "fire_20261220_pohang_changpo",
+      "sourceIdx": 4,
+      "title": "포항시 창포동 상가 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 창포동",
       "ignitionTime": "2026-12-20T19:27:00+09:00",
@@ -937,11 +906,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 일부 시설 소실",
-      "summary": "포항시 창포동의 한 상가에서 불이 나 일부 시설이 소실되는 재산피해가 발생했습니다.",
+      "propertyDamageText": "일부 시설 소실",
+      "summary": "포항시 창포동의 한 상가에서 불이 나 일부 시설이 불에 탔음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
       "newsSource": "뉴시스",
       "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261220_gimhae_jinyeong",
+      "sourceIdx": 3,
+      "title": "김해시 진영읍 승용차 화재",
+      "sido": "경상남도",
+      "sigungu": "김해시 진영읍",
+      "ignitionTime": "2026-12-20T21:37:00+09:00",
+      "ignitionDate": "2026-12-20",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 330,
+      "propertyDamageText": "승용차 전소",
+      "summary": "김해시 진영읍에 주차된 승용차에서 불이 나서 전소됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917126",
+      "newsSource": "뉴시스",
+      "newsTitle": "김해서 차량화재 전소…인명피해 없어",
       "timeVerified": true,
       "relatedNews": []
     }
