@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 19:43",
+  "updatedAt": "2026-12-21 20:37",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_gungdong",
@@ -676,19 +676,19 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-21-jeju-ship",
+      "id": "fire_20261221_003",
       "sourceIdx": 2,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "서귀포시 대정읍 가파도 해상",
+      "sigungu": "서귀포시 대정읍",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "20t급 어선 상부 구조물 소실 및 전복",
-      "summary": "제주 서귀포시 가파도 해상에서 항해 중이던 어선에 불이 나 승선원 8명이 인근 어선에 의해 구조되었으나 이후 선체가 전복되었습니다.",
+      "propertyDamageText": "어선 전소 및 전복",
+      "summary": "제주 서귀포시 가파도 해상에서 어선에 불이 나 승선원 8명은 전원 구조되었으나 선체는 전복됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
       "newsSource": "연합뉴스",
       "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
@@ -707,19 +707,19 @@
       ]
     },
     {
-      "id": "2026-12-21-jeonju-store",
+      "id": "fire_20261221_004",
       "sourceIdx": 9,
       "title": "전주시 완산구 상가 건물 화재",
       "sido": "전북특별자치도",
-      "sigungu": "전주시 완산구 효자동",
+      "sigungu": "전주시 완산구",
       "ignitionTime": "2026-12-21T13:14:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "내부 인테리어 공사 현장 일부 그을림 및 연기 피해",
-      "summary": "전북 전주시 완산구 효자동의 인테리어 공사 중인 상가 건물에서 불이 나 작업자 1명이 병원으로 이송되었습니다.",
+      "propertyDamageText": "내부 인테리어 공사 현장 그을음 및 일부 소실",
+      "summary": "전주시 완산구 효자동 상가 건물 인테리어 공사 현장에서 불이 나 작업자 1명이 병원으로 이송됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
       "newsSource": "뉴시스",
       "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
@@ -733,9 +733,9 @@
       ]
     },
     {
-      "id": "2026-12-21-geumsan-mountain",
+      "id": "fire_20261221_002",
       "sourceIdx": 1,
-      "title": "금산군 제원면 야산 화재",
+      "title": "금산군 야산 화재",
       "sido": "충청남도",
       "sigungu": "금산군 제원면",
       "ignitionTime": "2026-12-21T16:23:00+09:00",
@@ -744,8 +744,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "임야 소실 (피해 면적 조사 중)",
-      "summary": "충청남도 금산군 제원면 야산에서 불이 나서 21분 만에 주불이 진화되었습니다.",
+      "propertyDamageText": "야산 일부 소실",
+      "summary": "금산군 제원면 신안리 야산에서 불이 나 21분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221150200063",
       "newsSource": "연합뉴스",
       "newsTitle": "충남 금산 야산서 불…21분 만에 주불 진화",
@@ -753,8 +753,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-21-ansung-house",
-      "sourceIdx": 0,
+      "id": "fire_20261221_001",
+      "sourceIdx": 7,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안성시 미양면",
@@ -764,17 +764,17 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 주택 91㎡ 대부분 소실",
-      "summary": "경기도 안성시 미양면 단독주택에서 불이 나 80대 거주자 1명이 숨진 채 발견되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
+      "propertyDamageText": "단층 주택 대부분 소실",
+      "summary": "안성시 미양면 단독주택에서 불이 나 80대 거주자가 숨진 채 발견됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003918278",
+      "newsSource": "뉴시스",
+      "newsTitle": "안성 미양면 단독주택서 불…80대 숨진 채 발견",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003918278",
-          "source": "뉴시스",
-          "title": "안성 미양면 단독주택서 불…80대 숨진 채 발견"
+          "url": "https://www.yna.co.kr/view/AKR20261221158400061",
+          "source": "연합뉴스",
+          "title": "안성 단독주택서 불…거동 불편 80대 남성 숨져"
         },
         {
           "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
