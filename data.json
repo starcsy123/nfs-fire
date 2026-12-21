@@ -1,63 +1,6 @@
 {
-  "updatedAt": "2026-12-21 14:52",
+  "updatedAt": "2026-12-21 16:00",
   "incidents": [
-    {
-      "id": "fire_20261218_001",
-      "sourceIdx": 20,
-      "title": "음성군 도로 보수재 공장 화재",
-      "sido": "충청북도",
-      "sigungu": "음성군 삼성면",
-      "ignitionTime": "2026-12-18T15:04:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 57700,
-      "propertyDamageText": "소방서 추산 5억 7,700만 원",
-      "summary": "충북 음성군 삼성면의 한 도로 보수재 제조 공장에서 불이 나 건물 1동과 기계 설비 등을 태워 5억 7,700만 원의 재산 피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261218_0003915641",
-      "newsSource": "뉴시스",
-      "newsTitle": "음성 공장서 불…5억7천만원 피해",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900278&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "음성 아스콘 제조공장서 불…5억 7천여만 원 재산 피해"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261218_1531_namwon",
-      "sourceIdx": 33,
-      "title": "남원시 산동면 주택 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "남원시 산동면",
-      "ignitionTime": "2026-12-18T15:31:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 6800,
-      "propertyDamageText": "6,800만원",
-      "summary": "주택 및 창고용 건물 등이 타서 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.yna.co.kr/amp/view/AKR20261218177600055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "남원서 주택 화재…6천800만원 피해 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261218_0003915747",
-          "source": "뉴시스",
-          "title": "남원 산동면 주택서 불…6800여만원 피해"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTlZbVRtQ3BwczlkSzRPa045b3JNR3NoXzVZN180TUp4RWNDdWZIUEZ0X1R6bVd6S3V6c1RRX0cwVXJZakliVko1UnJTSXZYLXpBc3pjU2xocTB4RGl2R0tNa3hnMWJmdFkxYjg5MUxENkU5dGhWbk91X3JhUmZFZ21UcWM3WU5zbFh1Z3lVYw?oc=5",
-          "source": "news.sbs.co.kr",
-          "title": "전북 남원서 주택 화재…50여 분 만에 진화 - news.sbs.co.kr"
-        }
-      ]
-    },
     {
       "id": "fire_20261219_daejeon_gungdong",
       "sourceIdx": 66,
@@ -685,9 +628,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-20-hwaseongsongsan",
-      "sourceIdx": 27,
-      "title": "[화성시] 송산면 공장 화재",
+      "id": "fire-2026-12-19-002",
+      "sourceIdx": 24,
+      "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
       "ignitionTime": "2026-12-19T22:17:00+09:00",
@@ -697,7 +640,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "건물 2개 동 전소",
-      "summary": "화성시 송산면의 한 공장에서 불이 나 건물 2개 동이 전소됨.",
+      "summary": "화성시 송산면의 금속 탱크 및 저장용기 제조공장에서 불이 나 건물 2개 동이 전소되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261220580385",
       "newsSource": "경기일보",
       "newsTitle": "화성 송산면 공장서 불…건물 2개 동 전소 - 경기일보",
@@ -853,9 +796,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-jejuseogwipo",
-      "sourceIdx": 0,
-      "title": "[서귀포시] 가파도 해상 어선 화재",
+      "id": "fire-2026-12-21-002",
+      "sourceIdx": 3,
+      "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
       "sigungu": "서귀포시 가파도 해상",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
@@ -864,22 +807,48 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 내용 미상",
-      "summary": "제주 서귀포시 가파도 해상에서 어선에 불이 났으나 승선원 8명 전원 구조됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221091000056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주해상서 한림선적 어선 화재…\"승선원 8명 모두 구조\"",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "서귀포시 가파도 인근 해상을 항해하던 20t급 근해유자망 어선에서 불이 났으나 승선원 8명 전원이 인근 어선에 의해 무사히 구조되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917530",
+      "newsSource": "뉴시스",
+      "newsTitle": "제주 가파도 해상서 8명 탄 어선 화재…전원 구조",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261221_0003917530",
-          "source": "뉴시스",
-          "title": "제주 가파도 해상서 8명 탄 어선 화재…전원 구조"
+          "url": "https://www.khan.co.kr/article/202612211516011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "제주 가파도 해상 어선서 화재···선원 8명 전원 구조"
         },
         {
           "url": "https://www.yna.co.kr/amp/view/AKR20261221091000056",
           "source": "연합뉴스",
           "title": "제주해상서 한림선적 어선 화재…\"승선원 8명 모두 구조\" - 연합뉴스"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-12-21-001",
+      "sourceIdx": 1,
+      "title": "전주시 완산구 효자동 상가 건물 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "전주시 완산구 효자동",
+      "ignitionTime": "2026-12-21T13:14:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 4,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "전주시 완산구 효자동의 인테리어 공사 중이던 빈 상가 건물에서 불이 나 작업자 4명이 연기를 흡입하고 이 중 1명이 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261221115100055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "전주 상가 건물서 불…근로자 4명 연기 흡입",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261221_0003917866",
+          "source": "뉴시스",
+          "title": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송"
         }
       ]
     }
