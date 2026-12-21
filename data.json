@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 20:37",
+  "updatedAt": "2026-12-21 21:44",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_gungdong",
@@ -384,26 +384,6 @@
       ]
     },
     {
-      "id": "fire-2026-12-15-anseong",
-      "sourceIdx": 64,
-      "title": "안성시 단독주택 화재",
-      "sido": "경기도",
-      "sigungu": "안성시 원곡면",
-      "ignitionTime": "2026-12-18T20:53:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 및 가재도구 절반 소실",
-      "summary": "화목보일러에서 발화한 것으로 추정되는 불로 주택과 가재도구가 절반 소실됨.",
-      "newsUrl": "https://www.fpn119.co.kr/261173",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "경기 안성시 단독주택 화재… 인명피해 없어, 화목보일러서 발화 추정 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261220_hwaseong_dongtan",
       "sourceIdx": 46,
       "title": "화성시 반송동 승용차 화재",
@@ -707,19 +687,19 @@
       ]
     },
     {
-      "id": "fire_20261221_004",
+      "id": "fire-2026-12-21-004",
       "sourceIdx": 9,
       "title": "전주시 완산구 상가 건물 화재",
       "sido": "전북특별자치도",
-      "sigungu": "전주시 완산구",
+      "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2026-12-21T13:14:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "내부 인테리어 공사 현장 그을음 및 일부 소실",
-      "summary": "전주시 완산구 효자동 상가 건물 인테리어 공사 현장에서 불이 나 작업자 1명이 병원으로 이송됨.",
+      "propertyDamageText": "내부 인테리어 공사장 일부 그을림 등 미미",
+      "summary": "전주시 완산구의 상가 인테리어 공사장에서 불이 나 작업자 4명이 연기를 흡입하고 1명이 병원으로 이송됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
       "newsSource": "뉴시스",
       "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
@@ -753,7 +733,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_001",
+      "id": "fire-2026-12-21-001",
       "sourceIdx": 7,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
@@ -764,8 +744,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 주택 대부분 소실",
-      "summary": "안성시 미양면 단독주택에서 불이 나 80대 거주자가 숨진 채 발견됨.",
+      "propertyDamageText": "단층 주택 약 91㎡ 전소",
+      "summary": "안성시 미양면의 단독주택에서 불이 나 80대 거주자가 숨지고 주택 대부분이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003918278",
       "newsSource": "뉴시스",
       "newsTitle": "안성 미양면 단독주택서 불…80대 숨진 채 발견",
@@ -777,9 +757,9 @@
           "title": "안성 단독주택서 불…거동 불편 80대 남성 숨져"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
-          "source": "동아일보",
-          "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견"
+          "url": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "안성 단독주택서 불···거동 불편 80대 남성 숨져"
         }
       ]
     },
