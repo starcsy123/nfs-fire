@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 17:50",
+  "updatedAt": "2026-12-21 18:48",
   "incidents": [
     {
       "id": "fire_20261219_daejeon_gungdong",
@@ -64,9 +64,9 @@
       ]
     },
     {
-      "id": "fire_20261219_030000_22",
-      "sourceIdx": 22,
-      "title": "논산시 채운면 비닐하우스 화재",
+      "id": "fire_20261219_0300_nonsan",
+      "sourceIdx": 19,
+      "title": "논산시 채운면 농장 화재",
       "sido": "충청남도",
       "sigungu": "논산시 채운면",
       "ignitionTime": "2026-12-18T23:56:00+09:00",
@@ -75,17 +75,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 480,
-      "propertyDamageText": "비닐하우스 및 염소 10여 마리 폐사",
-      "summary": "충남 논산시 채운면의 비닐하우스에서 불이 나 염소 10여 마리가 폐사하고 소방서 추산 480만 원의 재산 피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261219_0003916004",
-      "newsSource": "뉴시스",
-      "newsTitle": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사",
+      "propertyDamageText": "480만원",
+      "summary": "농장에서 불이 나 염소 10마리가 폐사하고 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261219014500063",
-          "source": "연합뉴스",
-          "title": "대전 다가구주택 불로 1명 화상…22명 대피"
+          "url": "https://www.newsis.com/view/NISX20261219_0003916004",
+          "source": "뉴시스",
+          "title": "충남 논산 비닐하우스서 불…염소 10여 마리 폐사"
         }
       ]
     },
@@ -263,26 +263,6 @@
           "title": "서울 구로구 한 오피스텔 건물 화재…50여 명 대피 - 아시아투데이"
         }
       ]
-    },
-    {
-      "id": "fire_20261218_01",
-      "sourceIdx": 61,
-      "title": "부산 사상구 차량 정비소 화재",
-      "sido": "부산광역시",
-      "sigungu": "사상구 덕포동",
-      "ignitionTime": "2026-12-18T18:29:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 200,
-      "propertyDamageText": "차량 1대 부분소, 재산피해 약 200만원",
-      "summary": "부산 사상구의 한 차량 정비소에서 화재가 발생해 차량 1대가 부분소되었으나 인명피해는 없었음.",
-      "newsUrl": "https://www.fpn119.co.kr/261164",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "부산 사상구 차량 정비소서 차량 화재… 1대 부분소 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "exp-2026-12-19-서산시-젖소농장",
@@ -736,9 +716,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-20-pohangchangpo",
-      "sourceIdx": 33,
-      "title": "[포항시] 창포동 상가 화재",
+      "id": "fire_20261221_35_2",
+      "sourceIdx": 35,
+      "title": "포항시 창포동 상가 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 창포동",
       "ignitionTime": "2026-12-20T19:27:00+09:00",
@@ -748,7 +728,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "일부 시설 소실",
-      "summary": "포항시 창포동 상가에서 불이 나 일부 시설이 소실됨.",
+      "summary": "포항시 창포동 상가에서 화재가 발생해 일부 시설이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
       "newsSource": "뉴시스",
       "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스",
@@ -776,48 +756,28 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261219_0300_nonsan",
-      "sourceIdx": 19,
-      "title": "논산시 채운면 농장 화재",
-      "sido": "충청남도",
-      "sigungu": "논산시 채운면",
-      "ignitionTime": "2026-12-18T23:56:00+09:00",
-      "ignitionDate": "2026-12-18",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 480,
-      "propertyDamageText": "480만원",
-      "summary": "농장에서 불이 나 염소 10마리가 폐사하고 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219014500063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "대전 다가구주택 불로 1명 화상…22명 대피 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire-2026-12-21-002",
-      "sourceIdx": 8,
+      "id": "fire_20261221_01",
+      "sourceIdx": 1,
       "title": "서귀포시 가파도 해상 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "서귀포시 대정읍",
+      "sigungu": "서귀포시 가파도 해상",
       "ignitionTime": "2026-12-21T12:45:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선체 전복 및 침몰 방지 작업 중",
-      "summary": "제주 서귀포시 가파도 서쪽 해상에서 20t급 어선에 불이 나 승선원 8명이 구조되었으며 이후 선체가 전복됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003918208",
-      "newsSource": "뉴시스",
-      "newsTitle": "제주 가파도 해상 화재 어선 전복…인명 피해 없어(종합)",
+      "propertyDamageText": "어선 전복 및 침몰",
+      "summary": "가파도 해상에서 어선 화재가 발생해 승선원 8명은 전원 구조되었으나 어선은 전복됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
+      "newsSource": "연합뉴스",
+      "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261221091051056",
-          "source": "연합뉴스",
-          "title": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)"
+          "url": "https://www.newsis.com/view/NISX20261221_0003918208",
+          "source": "뉴시스",
+          "title": "제주 가파도 해상 화재 어선 전복…인명 피해 없어(종합)"
         },
         {
           "url": "https://www.khan.co.kr/article/202612211516011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
@@ -853,7 +813,7 @@
       ]
     },
     {
-      "id": "fire-2026-12-21-001",
+      "id": "fire_20261221_00",
       "sourceIdx": 0,
       "title": "금산군 제원면 야산 화재",
       "sido": "충청남도",
@@ -864,8 +824,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "조사 중",
-      "summary": "충남 금산군 제원면 신안리 야산에서 불이 나 21분 만에 진화됨.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "금산군 제원면 야산에서 불이 나 21분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221150200063",
       "newsSource": "연합뉴스",
       "newsTitle": "충남 금산 야산서 불…21분 만에 주불 진화",
