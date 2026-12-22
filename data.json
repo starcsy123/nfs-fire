@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-22 12:40",
+  "updatedAt": "2026-12-22 13:42",
   "incidents": [
-    {
-      "id": "fire-2026-12-20-004",
-      "sourceIdx": 6,
-      "title": "완도군 완도읍 어선 화재",
-      "sido": "전라남도",
-      "sigungu": "완도군 완도읍",
-      "ignitionTime": "2026-12-19T13:25:00+09:00",
-      "ignitionDate": "2026-12-19",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 일부 소실",
-      "summary": "전남 완도군 수산물직매장 인근에 정박 중이던 24t급 어선에서 불이 나 1시간여 만에 꺼졌으며 인명피해는 없습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261219046800054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "완도 수산물직매장 인근 정박 24t 어선서 화재…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261219_0003916014",
-          "source": "뉴시스",
-          "title": "완도항 계류 선박서 불…인명 피해 없어"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900939&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "완도서 정박 중이던 24톤 어선 화재…인명피해는 없어"
-        }
-      ]
-    },
     {
       "id": "fire_20261219_seoul_guro_officetel",
       "sourceIdx": 21,
@@ -537,19 +506,19 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-21-ANSEONG-HOUSE",
-      "sourceIdx": 11,
+      "id": "fire_20261221_006",
+      "sourceIdx": 10,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
-      "sigungu": "안성시 미양면 고지리",
+      "sigungu": "안성시 미양면",
       "ignitionTime": "2026-12-21T17:10:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 약 91㎡ 소실",
-      "summary": "안성시 미양면의 단독주택에서 화재가 발생해 거주하던 80대 남성 1명이 사망함.",
+      "propertyDamageText": "단층 주택 대부분 소실",
+      "summary": "안성시 미양면의 단독주택에서 불이 나 80대 거주자가 숨진 채 발견됐다.",
       "newsUrl": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "안성 단독주택서 불···거동 불편 80대 남성 숨져",
@@ -665,8 +634,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-21-DANGJIN-SCHOOL",
-      "sourceIdx": 17,
+      "id": "fire_20261221_008",
+      "sourceIdx": 18,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시 합덕읍",
@@ -676,8 +645,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "건물 일부 및 밀링머신 소실",
-      "summary": "당진시의 한 고등학교 철강제조 실습동에서 화재가 발생해 3600만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "실습동 건물 일부 및 밀링머신 소실",
+      "summary": "당진시의 한 고등학교 철강제조 실습동에서 불이 나 3600만 원의 재산 피해가 발생했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -696,9 +665,9 @@
       ]
     },
     {
-      "id": "2026-12-22-ANSEONG-HIGHWAY",
-      "sourceIdx": 22,
-      "title": "안성시 평택영월고속도로 화물차 화재",
+      "id": "fire_20261222_010",
+      "sourceIdx": 32,
+      "title": "안성시 평택영월고속도로 트럭 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-22T02:40:00+09:00",
@@ -707,8 +676,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1t 트럭 전소",
-      "summary": "평택영월고속도로에서 3중 추돌사고 후 1t 트럭에서 화재가 발생해 운전자 1명이 부상을 입음.",
+      "propertyDamageText": "1t 트럭 1대 전소",
+      "summary": "평택영월고속도로 평택방향 송탄IC 인근에서 3중 추돌사고 후 1t 트럭에 불이 나 운전자가 부상을 입었다.",
       "newsUrl": "https://www.kyeonggi.com/article/20261222580017",
       "newsSource": "경기일보",
       "newsTitle": "안성 고속도로서 3중 추돌사고로 트럭 화재…40대 운전자 부상 - 경기일보",
@@ -727,19 +696,19 @@
       ]
     },
     {
-      "id": "2026-12-21-BUSAN-FIRE",
-      "sourceIdx": 16,
-      "title": "부산 영도구 음식점 및 사상구 주택 화재",
+      "id": "fire_20261221_007",
+      "sourceIdx": 15,
+      "title": "영도구 음식점 및 사상구 주택 화재",
       "sido": "부산광역시",
-      "sigungu": "영도구 및 사상구",
+      "sigungu": "영도구 / 사상구",
       "ignitionTime": "2026-12-21T19:33:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "음식점 및 주택 일부 소실",
-      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 화재가 발생해 1명이 연기를 흡입함.",
+      "propertyDamageText": "음식점 및 다가구주택 일부 소실",
+      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 불이 나 1명이 연기를 흡입했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
@@ -799,9 +768,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-22-DAEGU-TRUCK",
-      "sourceIdx": 4,
-      "title": "대구 동구 경부고속도로 냉동탑차 화재",
+      "id": "fire_20261222_004",
+      "sourceIdx": 5,
+      "title": "동구 경부고속도로 냉동탑차 화재",
       "sido": "대구광역시",
       "sigungu": "동구 방촌동",
       "ignitionTime": "2026-12-22T00:52:00+09:00",
@@ -810,8 +779,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3410,
-      "propertyDamageText": "냉동탑차 전소",
-      "summary": "경부고속도로 동대구분기점 인근을 달리던 7.5t 냉동탑차에서 화재가 발생해 3410만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "냉동탑차 일부 및 적재물 소실",
+      "summary": "경부고속도로 동대구분기점 인근을 달리던 냉동탑차에서 불이 나 3400여만 원의 재산 피해가 났다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003919027",
       "newsSource": "뉴시스",
       "newsTitle": "대구 경부고속도로서 냉동탑차 화재…3400만원 재산피해",
@@ -819,8 +788,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-22-OSAN-VILLA",
-      "sourceIdx": 0,
+      "id": "fire_20261222_002",
+      "sourceIdx": 1,
       "title": "오산시 궐동 빌라 화재",
       "sido": "경기도",
       "sigungu": "오산시 궐동",
@@ -830,8 +799,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "오산시 궐동의 4층 빌라 반지하에서 화재가 발생해 1명이 연기를 흡입하고 10명이 구조됨.",
+      "propertyDamageText": "빌라 반지하 일부 소실",
+      "summary": "오산시의 한 4층 빌라 반지하에서 불이 나 20대 여성 1명이 연기를 흡입하고 주민들이 대피했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222081000061",
       "newsSource": "연합뉴스",
       "newsTitle": "오산 4층 빌라 반지하서 불…10명 구조·1명 연기 흡입",
@@ -867,6 +836,32 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uWmJZS2V3VGFQWEdMd2s2cUN1V0NQX1FvTVFCWTIwSHpKN3VhbWFTSkY4SGJLNzdSdWU1Zi00c19fWWZfbG5ZR2lReGtRSll2d1pnTDdOSjBwLWU3R0xnMWF1Q1lJdHJBN2c?oc=5",
           "source": "한국재난뉴스",
           "title": "대전 모텔 화재로 40대 여성 사망... 경찰, 2층 객실 전기설비 집중 조사 - 한국재난뉴스"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261222_001",
+      "sourceIdx": 0,
+      "title": "함양군 통영대전고속도로 화물차 화재",
+      "sido": "경상남도",
+      "sigungu": "함양군 서상면",
+      "ignitionTime": "2026-12-22T11:50:00+09:00",
+      "ignitionDate": "2026-12-22",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "화물차 1대 화재",
+      "summary": "통영대전고속도로에서 22t 화물차가 앞서가던 화물차를 추돌한 뒤 화재가 발생해 1명이 숨졌다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261222101600052",
+      "newsSource": "연합뉴스",
+      "newsTitle": "함양 통영대전고속도서 화물차 추돌 후 화재…운전자 1명 숨져",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222132726hww",
+          "source": "연합뉴스TV",
+          "title": "함양 통영대전고속도 화물차 추돌로 화재…1명 숨져 - 연합뉴스TV"
         }
       ]
     }
