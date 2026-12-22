@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-22 08:27",
+  "updatedAt": "2026-12-22 09:38",
   "incidents": [
-    {
-      "id": "fire_20261219_daejeon_motel",
-      "sourceIdx": 17,
-      "title": "대전 대덕구 숙박시설 화재",
-      "sido": "대전광역시",
-      "sigungu": "대덕구 중리동",
-      "ignitionTime": "2026-12-19T08:28:00+09:00",
-      "ignitionDate": "2026-12-19",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 32,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "모텔 객실 내부 상당수 소실",
-      "summary": "대전 대덕구 중리동의 한 모텔 2층 객실에서 불이 나 심정지 상태로 이송되었던 30대 여성이 숨지고 7명이 중경상을 입었다.",
-      "newsUrl": "https://www.khan.co.kr/article/202612211452001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-      "newsSource": "경향신문",
-      "newsTitle": "대전 모텔 화재로 의식 잃은 30대 여성 끝내 숨져···또 다른 1명 위독",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.ikbc.co.kr/article/view/kbc202612210038",
-          "source": "KBC광주방송",
-          "title": "대전 모텔 화재 심정지 40대 여성, 결국 숨져..방화 가능성 낮아 - KBC광주방송"
-        },
-        {
-          "url": "https://www.fpn119.co.kr/261213",
-          "source": "FPN-소방방재신문",
-          "title": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독 - FPN-소방방재신문"
-        }
-      ]
-    },
     {
       "id": "fire_20261219_003",
       "sourceIdx": 6,
@@ -599,8 +568,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_anseong_house",
-      "sourceIdx": 3,
+      "id": "fire_20261221_anseong_01",
+      "sourceIdx": 5,
       "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안성시 미양면",
@@ -610,8 +579,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 91㎡ 소실",
-      "summary": "단독주택에서 화재가 발생해 거동이 불편한 80대 남성 1명이 사망함.",
+      "propertyDamageText": "단독주택 전소",
+      "summary": "경기 안성시 미양면의 단독주택에서 불이 나 거동이 불편한 80대 거주자 1명이 숨진 채 발견되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261221158400061",
       "newsSource": "연합뉴스",
       "newsTitle": "안성 단독주택서 불…거동 불편 80대 남성 숨져",
@@ -630,8 +599,8 @@
       ]
     },
     {
-      "id": "fire_20261221_006",
-      "sourceIdx": 18,
+      "id": "fire_20261221_uiwang_01",
+      "sourceIdx": 37,
       "title": "의왕시 고천동 자동차 전시장 화재",
       "sido": "경기도",
       "sigungu": "의왕시 고천동",
@@ -642,7 +611,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 3대 전소 및 일부 그을림",
-      "summary": "의왕시 고천동의 자동차 전시장에서 불이 나 차량 3대가 타는 등의 피해가 발생했으나 인명피해는 없음.",
+      "summary": "경기 의왕시 자동차 전시장에서 전기차 화재로 추정되는 불이 나 차량 3대가 전소되었으나 직원들이 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612211610176622_",
       "newsSource": "YTN",
       "newsTitle": "의왕 자동차 전시장에서 불나 4명 대피...\"전기차 화재 추정\" - YTN",
@@ -670,9 +639,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_gunsan_apt",
-      "sourceIdx": 2,
-      "title": "군산시 아파트 화재",
+      "id": "fire_20261221_gunsan_01",
+      "sourceIdx": 4,
+      "title": "군산시 나운동 아파트 화재",
       "sido": "전북특별자치도",
       "sigungu": "군산시 나운동",
       "ignitionTime": "2026-12-21T22:39:00+09:00",
@@ -681,17 +650,17 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 1780,
-      "propertyDamageText": "아파트 내부 및 가재도구 소실 (소방 추산 1,778만 원)",
-      "summary": "군산시 나운동의 한 15층 아파트 5층에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송되고 1,778만 원의 재산피해가 났다.",
+      "propertyDamageText": "소방서 추산 약 1,780만 원 재산 피해",
+      "summary": "전북 군산시 나운동의 한 아파트 5층에서 불이 나 20여 분 만에 꺼졌으며, 거주자 2명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222001100055",
       "newsSource": "연합뉴스",
       "newsTitle": "군산 한 아파트에서 화재…4명 경상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261222/135243466/1",
-          "source": "동아일보",
-          "title": "군산 아파트 5층서 불…2명 연기흡입·11명 대피"
+          "url": "https://www.newsis.com/view/NISX20261222_0003918487",
+          "source": "뉴시스",
+          "title": "군산 아파트서 화재, 2명 연기흡입…입주민 11명은 대피"
         },
         {
           "url": "https://www.nocutnews.co.kr/news/6625260",
@@ -721,19 +690,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_dangjin",
-      "sourceIdx": 0,
+      "id": "fire_20261221_dangjin_01",
+      "sourceIdx": 2,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
-      "sigungu": "당진시",
+      "sigungu": "당진시 합덕읍",
       "ignitionTime": "2026-12-21T20:18:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "실습동 건물 일부 및 밀링머신 2대 전소 (소방 추산 3,600만 원)",
-      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 기계 등이 불에 타 3,600만 원의 재산피해가 났으며 학생 4명이 대피했다.",
+      "propertyDamageText": "소방서 추산 3,600만 원 재산 피해",
+      "summary": "충남 당진시 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등이 불에 타 3,600만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\"",
@@ -743,13 +712,18 @@
           "url": "https://www.newsis.com/view/NISX20261222_0003918492",
           "source": "뉴시스",
           "title": "당진 고교 실습실 불, 학생 4명 대피…3600만원 재산피해"
+        },
+        {
+          "url": "https://dj.nocutnews.co.kr/news/6625283",
+          "source": "대전노컷",
+          "title": "충남 당진 고교 실습동서 화재…학생 4명 대피 - 대전노컷"
         }
       ]
     },
     {
-      "id": "fire_20261222_anseong_highway",
-      "sourceIdx": 10,
-      "title": "안성시 평택영월고속도로 화물차 화재",
+      "id": "fire_20261222_anseong_01",
+      "sourceIdx": 12,
+      "title": "안성시 원곡면 고속도로 화물차 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-22T02:40:00+09:00",
@@ -759,23 +733,95 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "화물차 1대 전소",
-      "summary": "고속도로에서 3중 추돌 사고 후 화물차 1대에 화재가 발생해 전소되고 운전자 1명이 경상을 입음.",
+      "summary": "평택영월고속도로 평택방향 송탄IC 인근에서 화물차 등 3대가 연쇄 추돌하는 사고가 발생해 화물차 1대가 전소되고 1명이 경상을 입었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918480",
       "newsSource": "뉴시스",
       "newsTitle": "평택영월고속도서 3중 추돌→화물차 1대 전소…1명 경상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903684&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "고속도로에서 3중 추돌…화물차 전소"
-        },
-        {
           "url": "https://www.kyeonggi.com/article/20261222580017",
           "source": "경기일보",
           "title": "안성 고속도로서 3중 추돌사고로 트럭 화재…40대 운전자 부상 - 경기일보"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903684&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "고속도로에서 3중 추돌…화물차 전소"
         }
       ]
+    },
+    {
+      "id": "fire_20261221_busan_01",
+      "sourceIdx": 0,
+      "title": "부산 영도구 음식점 화재",
+      "sido": "부산광역시",
+      "sigungu": "영도구",
+      "ignitionTime": "2026-12-21T19:33:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 100,
+      "propertyDamageText": "소방서 추산 100만 원 재산 피해",
+      "summary": "부산 영도구 한 건물 1층 음식점에서 배기관 기름 찌꺼기에 착화된 것으로 추정되는 화재가 발생해 40분 만에 진화되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
+      "newsSource": "연합뉴스",
+      "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261222_0003918637",
+          "source": "뉴시스",
+          "title": "부산 다가구주택·식당서 잇단 불…1명 연기 흡입"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261221_busan_02",
+      "sourceIdx": 9,
+      "title": "부산 사하구 다가구주택 화재",
+      "sido": "부산광역시",
+      "sigungu": "사하구",
+      "ignitionTime": "2026-12-21T14:57:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 120,
+      "propertyDamageText": "소방서 추산 120만 원 재산 피해",
+      "summary": "부산 사하구 다가구주택 1층에서 불이 나 20여 분 만에 꺼졌으며 거주자 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918637",
+      "newsSource": "뉴시스",
+      "newsTitle": "부산 다가구주택·식당서 잇단 불…1명 연기 흡입",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261222041800051",
+          "source": "연합뉴스",
+          "title": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261221_seogwipo_01",
+      "sourceIdx": 8,
+      "title": "서귀포시 하원동 차량 화재",
+      "sido": "제주특별자치도",
+      "sigungu": "서귀포시 하원동",
+      "ignitionTime": "2026-12-21T20:49:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 4,
+      "propertyDamageManwon": 3700,
+      "propertyDamageText": "차량 전소 및 3,700만 원 재산 피해",
+      "summary": "제주 서귀포시 하원동 도로를 달리던 차량이 나무와 충돌한 후 화재가 발생해 탑승자 4명이 부상을 입고 병원으로 이송되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918691",
+      "newsSource": "뉴시스",
+      "newsTitle": "서귀포서 나무 충돌 차량 화재…4명 중경상",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
