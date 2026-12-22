@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 10:54",
+  "updatedAt": "2026-12-22 11:43",
   "incidents": [
     {
       "id": "fire-2026-12-20-004",
@@ -307,8 +307,8 @@
       ]
     },
     {
-      "id": "fire_20261221_007",
-      "sourceIdx": 19,
+      "id": "hwaseong_factory_fire_20261220",
+      "sourceIdx": 32,
       "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
@@ -318,8 +318,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 2개 동 전소",
-      "summary": "화성시 송산면의 금속탱크 제조 공장에서 화재가 발생하여 공장 2개 동이 전소됨.",
+      "propertyDamageText": "공장 2개 동 전소, 1개 동 외벽 소실",
+      "summary": "화성시 송산면 금속탱크 제조 공장에서 불이 나 공장 2개 동이 전소됨.",
       "newsUrl": "https://www.fpn119.co.kr/261247",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
@@ -537,9 +537,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_019",
-      "sourceIdx": 19,
-      "title": "안성시 단독주택 화재",
+      "id": "anseong_house_fire_20261221",
+      "sourceIdx": 16,
+      "title": "안성시 미양면 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안성시 미양면",
       "ignitionTime": "2026-12-21T17:10:00+09:00",
@@ -548,29 +548,29 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 주택 대부분 소실",
-      "summary": "경기도 안성시 단독주택에서 불이 나서 거동이 불편한 80대 거주자가 숨진 채 발견되었습니다.",
+      "propertyDamageText": "주택 대부분 소실",
+      "summary": "안성시 미양면 단독주택에서 불이 나 80대 거주자가 숨진 채 발견됨.",
       "newsUrl": "https://www.khan.co.kr/article/202612212104001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "안성 단독주택서 불···거동 불편 80대 남성 숨져",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002255_37012.html",
-          "source": "MBC 뉴스",
-          "title": "화물차 추돌·화재‥갓길·휴게소 1명 숨져 - MBC 뉴스"
-        },
-        {
           "url": "https://www.donga.com/news/Society/article/all/20261221/135242093/2",
           "source": "동아일보",
           "title": "안성 단독주택서 화재…80대 남성 1명 숨진 채 발견 - 동아일보"
+        },
+        {
+          "url": "https://www.mt.co.kr/society/2026/12/21/2026122120134424916",
+          "source": "머니투데이",
+          "title": "안성 단독주택서 화재…80대 남성 숨진 채 발견 - 머니투데이"
         }
       ]
     },
     {
-      "id": "fire_20261222_031",
-      "sourceIdx": 31,
-      "title": "의왕시 자동차 전시장 화재",
+      "id": "uiwang_showroom_fire_20261221",
+      "sourceIdx": 30,
+      "title": "의왕시 고천동 자동차 전시장 화재",
       "sido": "경기도",
       "sigungu": "의왕시 고천동",
       "ignitionTime": "2026-12-21T14:10:00+09:00",
@@ -579,8 +579,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 3대 소실 및 일부 그을림",
-      "summary": "경기도 의왕시 자동차 전시장에서 전기차 화재로 추정되는 불이 나 차량 3대가 타는 피해가 발생했습니다.",
+      "propertyDamageText": "차량 3대 전소 및 그을림",
+      "summary": "의왕시 자동차 전시장에서 전기차 화재로 추정되는 불이 나 차량 3대가 타는 등의 피해가 발생함.",
       "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612211610176622_",
       "newsSource": "YTN",
       "newsTitle": "의왕 자동차 전시장에서 불나 4명 대피...\"전기차 화재 추정\" - YTN",
@@ -614,9 +614,9 @@
       ]
     },
     {
-      "id": "fire_20261222_009",
-      "sourceIdx": 9,
-      "title": "군산시 아파트 화재",
+      "id": "gunsan_apartment_fire_20261221",
+      "sourceIdx": 7,
+      "title": "군산시 나운동 아파트 화재",
       "sido": "전북특별자치도",
       "sigungu": "군산시 나운동",
       "ignitionTime": "2026-12-21T22:39:00+09:00",
@@ -625,8 +625,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 1780,
-      "propertyDamageText": "약 1780만 원 재산 피해",
-      "summary": "전북 군산시 나운동의 한 아파트 5층에서 불이 나 2명이 연기를 흡입하고 주민들이 대피했습니다.",
+      "propertyDamageText": "소방서 추산 약 1780만원",
+      "summary": "군산시 나운동의 한 아파트 5층에서 불이 나 2명이 연기를 흡입하고 주민들이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918487",
       "newsSource": "뉴시스",
       "newsTitle": "군산 아파트서 화재, 2명 연기흡입…입주민 11명은 대피",
@@ -696,9 +696,9 @@
       ]
     },
     {
-      "id": "fire_20261222_010",
-      "sourceIdx": 10,
-      "title": "안성시 평택영월고속도로 화물차 화재",
+      "id": "anseong_highway_fire_20261222",
+      "sourceIdx": 8,
+      "title": "안성시 원곡면 평택영월고속도로 화물차 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-22T02:40:00+09:00",
@@ -708,38 +708,38 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "화물차 1대 전소",
-      "summary": "경기도 안성시 평택영월고속도로에서 3중 추돌 사고 후 화물차에 불이 나 1명이 다치고 차량이 전소되었습니다.",
+      "summary": "평택영월고속도로에서 3중 추돌 사고 후 화물차에 불이 나 1명이 경상을 입고 차량이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918480",
       "newsSource": "뉴시스",
       "newsTitle": "평택영월고속도서 3중 추돌→화물차 1대 전소…1명 경상",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903684&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "고속도로에서 3중 추돌…화물차 전소"
-        },
-        {
           "url": "https://www.kyeonggi.com/article/20261222580017",
           "source": "경기일보",
           "title": "안성 고속도로서 3중 추돌사고로 트럭 화재…40대 운전자 부상 - 경기일보"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903684&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "고속도로에서 3중 추돌…화물차 전소"
         }
       ]
     },
     {
-      "id": "fire_20261221_busan_01",
-      "sourceIdx": 0,
-      "title": "부산 영도구 음식점 화재",
+      "id": "fire_20261222_002",
+      "sourceIdx": 2,
+      "title": "부산시 음식점 및 다가구주택 화재",
       "sido": "부산광역시",
-      "sigungu": "영도구",
+      "sigungu": "영동구 및 사상구",
       "ignitionTime": "2026-12-21T19:33:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 100,
-      "propertyDamageText": "소방서 추산 100만 원 재산 피해",
-      "summary": "부산 영도구 한 건물 1층 음식점에서 배기관 기름 찌꺼기에 착화된 것으로 추정되는 화재가 발생해 40분 만에 진화되었습니다.",
+      "injuries": 1,
+      "propertyDamageManwon": 200,
+      "propertyDamageText": "소방서 추산 200만 원 재산 피해",
+      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 불이 나 1명이 연기를 흡입하고 소방서 추산 200만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입",
@@ -779,9 +779,9 @@
       ]
     },
     {
-      "id": "fire_20261222_007",
-      "sourceIdx": 7,
-      "title": "서귀포시 도로 차량 충돌 화재",
+      "id": "seogwipo_car_fire_20261221",
+      "sourceIdx": 5,
+      "title": "서귀포시 하원동 도로 차량 화재",
       "sido": "제주특별자치도",
       "sigungu": "서귀포시 하원동",
       "ignitionTime": "2026-12-21T20:49:00+09:00",
@@ -790,8 +790,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 3700,
-      "propertyDamageText": "3700여만 원 재산 피해 및 차량 전소",
-      "summary": "서귀포시 도로에서 주행 중이던 차량이 나무와 충돌한 뒤 불이 나 4명이 중경상을 입고 차량이 전소되었습니다.",
+      "propertyDamageText": "소방서 추산 3700여만원",
+      "summary": "서귀포시 도로에서 차량이 나무와 충돌한 뒤 불이 나 4명이 중경상를 입고 차량이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918691",
       "newsSource": "뉴시스",
       "newsTitle": "서귀포서 나무 충돌 차량 화재…4명 중경상",
@@ -799,29 +799,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_002",
-      "sourceIdx": 2,
-      "title": "부산시 음식점 및 다가구주택 화재",
-      "sido": "부산광역시",
-      "sigungu": "영동구 및 사상구",
-      "ignitionTime": "2026-12-21T19:33:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 200,
-      "propertyDamageText": "소방서 추산 200만 원 재산 피해",
-      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 불이 나 1명이 연기를 흡입하고 소방서 추산 200만 원의 재산 피해가 발생했습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
-      "newsSource": "연합뉴스",
-      "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261222_006",
-      "sourceIdx": 6,
-      "title": "동구 경부고속도로 냉동탑차 화재",
+      "id": "daegu_truck_fire_20261222",
+      "sourceIdx": 4,
+      "title": "동구 방촌동 경부고속도로 냉동탑차 화재",
       "sido": "대구광역시",
       "sigungu": "동구 방촌동",
       "ignitionTime": "2026-12-22T00:52:00+09:00",
@@ -830,13 +810,39 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3410,
-      "propertyDamageText": "소방서 추산 3410만 원 재산 피해",
-      "summary": "대구 동구 경부고속도로를 달리던 냉동탑차에서 불이 나 3410만 원 상당의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "소방서 추산 3410만원",
+      "summary": "경부고속도로 동대구분기점 인근을 달리던 냉동탑차에 불이 나 3400여만원의 재산 피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261222_0003919027",
       "newsSource": "뉴시스",
       "newsTitle": "대구 경부고속도로서 냉동탑차 화재…3400만원 재산피해",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "osan_villa_fire_20261222",
+      "sourceIdx": 0,
+      "title": "오산시 궐동 빌라 반지하 화재",
+      "sido": "경기도",
+      "sigungu": "오산시 궐동",
+      "ignitionTime": "2026-12-22T09:57:00+09:00",
+      "ignitionDate": "2026-12-22",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "오산시 궐동 4층 빌라 반지하에서 불이 나 1명이 연기를 마셔 병원으로 이송되고 10명이 구조됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261222081000061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "오산 4층 빌라 반지하서 불…10명 구조·1명 연기 흡입",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904307&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "[영상] 경기 오산 빌라서 불…연기 흡입 20대 여성 1명 병원 이송"
+        }
+      ]
     }
   ]
 }
