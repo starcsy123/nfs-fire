@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 04:41",
+  "updatedAt": "2026-12-23 05:33",
   "incidents": [
     {
       "id": "fire_20261220_gwangjin",
@@ -252,9 +252,9 @@
           "title": "창원터널 내부 달리던 승용차 불…차량 전소·창원 방향 정체"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261222_0003919761",
-          "source": "뉴시스",
-          "title": "창원터널 창원 방향서 승용차 화재, 28분 만에 진화 - 뉴시스"
+          "url": "https://www.etoday.co.kr/news/view/2664128",
+          "source": "이투데이",
+          "title": "[속보] 창원터널 차량 화재 사고…김해→창원 방향 전면 통제 - 이투데이"
         }
       ]
     },
@@ -387,9 +387,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_006",
-      "sourceIdx": 49,
-      "title": "달성군 사찰 화재",
+      "id": "fire_20261222_008",
+      "sourceIdx": 50,
+      "title": "달성군 하빈면 사찰 화재",
       "sido": "대구광역시",
       "sigungu": "달성군 하빈면",
       "ignitionTime": "2026-12-21T20:47:00+09:00",
@@ -398,8 +398,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2300,
-      "propertyDamageText": "사찰 건물 1개 동 전소",
-      "summary": "사찰에서 화재가 발생해 건물 1개 동이 전소되고 2,300만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "건물 1개 동 및 가재도구 전소, 약 2,300만 원 피해",
+      "summary": "대구 달성군 하빈면 무등리의 한 사찰에서 불이 나 건물 1개 동이 전소되고 약 2,300만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122215310636895",
       "newsSource": "프레시안",
       "newsTitle": "대구 달성군 하빈면 사찰서 화재...건물 1개 동 전소, 인명피해 없어 - 프레시안",
@@ -469,8 +469,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_005",
-      "sourceIdx": 41,
+      "id": "fire_20261222_007",
+      "sourceIdx": 43,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시 합덕읍",
@@ -480,8 +480,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "실습동 건물 일부 및 밀링머신 2대 소실",
-      "summary": "고등학교 철강제조 실습동에서 화재가 발생해 3,600만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "건물 일부 및 밀링머신 2대 소실, 소방서 추산 3,600만 원",
+      "summary": "충남 당진시 합덕읍 한 고등학교 실습동에서 불이 나 건물 일부와 밀링머신 등이 불에 타 3,600만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -624,8 +624,8 @@
     },
     {
       "id": "fire_20261222_005",
-      "sourceIdx": 37,
-      "title": "오산시 빌라 화재",
+      "sourceIdx": 36,
+      "title": "오산시 궐동 빌라 화재",
       "sido": "경기도",
       "sigungu": "오산시 궐동",
       "ignitionTime": "2026-12-22T09:57:00+09:00",
@@ -634,8 +634,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 지하 1층 소실",
-      "summary": "빌라 지하 1층에서 화재가 발생해 20대 여성 1명이 연기를 흡입하여 병원으로 이송됨.",
+      "propertyDamageText": "지하 1층 일부 소실",
+      "summary": "경기 오산시 궐동 빌라 지하 1층에서 불이 나 20대 여성 1명이 연기를 흡입해 병원으로 이송되고 10명이 구조됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002348_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 오산 4층 빌라서 불‥1명 이송 - MBC 뉴스",
@@ -654,9 +654,9 @@
       ]
     },
     {
-      "id": "fire_20261222_004",
+      "id": "fire_20261222_003",
       "sourceIdx": 10,
-      "title": "함양군 통영대전고속도로 화물차 화재",
+      "title": "함양군 서상면 통영대전고속도로 화물차 추돌 화재",
       "sido": "경상남도",
       "sigungu": "함양군 서상면",
       "ignitionTime": "2026-12-22T11:50:00+09:00",
@@ -665,8 +665,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 전소",
-      "summary": "통영대전고속도로에서 화물차 추돌 사고 후 화재가 발생해 운전자 1명이 사망함.",
+      "propertyDamageText": "화물차 전소 및 부분 파손",
+      "summary": "통영대전고속도로 대전 방향 서상나들목 인근에서 22t 화물차가 25t 화물차를 추돌한 뒤 화재가 발생하여 1명이 사망함.",
       "newsUrl": "https://www.khan.co.kr/article/202612221357011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "함양 통영대전고속도서 화물차 추돌 화재···운전자 숨져",
@@ -749,7 +749,7 @@
     {
       "id": "fire_20261222_001",
       "sourceIdx": 0,
-      "title": "철원군 돼지농장 화재",
+      "title": "철원군 서면 돼지농장 화재",
       "sido": "강원특별자치도",
       "sigungu": "철원군 서면",
       "ignitionTime": "2026-12-22T10:14:00+09:00",
@@ -758,8 +758,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 16000,
-      "propertyDamageText": "돼지 500마리 폐사, 돈사 450㎡ 소실",
-      "summary": "철원군 돼지농장에서 전기적 요인으로 추정되는 화재가 발생해 돼지 500마리가 폐사하고 1억 6천만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "돈사 450㎡ 전소 및 돼지 500마리 폐사, 1억 6천만원 상당",
+      "summary": "강원 철원군 서면 자등리 돼지농장에서 전기적 요인으로 추정되는 화재가 발생해 돼지 500마리가 폐사하고 1억 6천만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222171000062",
       "newsSource": "연합뉴스",
       "newsTitle": "철원 돼지농장서 불…500마리 소사·1억6천만원 피해",
@@ -798,9 +798,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_002",
-      "sourceIdx": 36,
-      "title": "부산시 영도구 음식점 화재",
+      "id": "fire_20261222_004",
+      "sourceIdx": 35,
+      "title": "부산 영도구 음식점 화재",
       "sido": "부산광역시",
       "sigungu": "영도구",
       "ignitionTime": "2026-12-21T19:33:00+09:00",
@@ -809,8 +809,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "주방 배기관 소실",
-      "summary": "음식점 주방 배기관에서 화재가 발생해 100만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "소방서 추산 100만원 재산 피해",
+      "summary": "부산 영도구의 한 건물 1층 음식점 주방 배기관에서 화덕 불티로 인한 화재가 발생하여 40여 분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
