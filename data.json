@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 11:41",
+  "updatedAt": "2026-12-23 12:40",
   "incidents": [
     {
       "id": "fire_20261220_hwaseong_dongtan",
@@ -705,19 +705,19 @@
       "relatedNews": []
     },
     {
-      "id": "칠곡_경부고속도로_탱크로리_화재",
+      "id": "칠곡_경부고속도로_화물차_추돌",
       "sourceIdx": 8,
-      "title": "칠곡군 경부고속도로 탱크로리 화재",
+      "title": "칠곡군 경부고속도로 화물차 3대 추돌",
       "sido": "경상북도",
       "sigungu": "칠곡군 지천면",
-      "ignitionTime": "2026-12-23T06:51:00+09:00",
+      "ignitionTime": "2026-12-23T06:32:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "탱크로리 하부 소실",
-      "summary": "경부고속도로 서울 방향 칠곡물류IC 인근에서 주행 중이던 탱크로리 하부에서 화재가 발생함.",
+      "propertyDamageText": "화물차 3대 추돌",
+      "summary": "경부고속도로 부산 방향 대평교 인근에서 화물차 3대가 추돌하여 운전자들이 경상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261223020151053",
       "newsSource": "연합뉴스",
       "newsTitle": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합) - 연합뉴스",
@@ -762,9 +762,9 @@
       ]
     },
     {
-      "id": "인천_제2경인고속도로_화물차_화재",
-      "sourceIdx": 4,
-      "title": "인천 제2경인고속도로 화물차 화재",
+      "id": "fire_2026_12_23_003",
+      "sourceIdx": 5,
+      "title": "미추홀구 학익동 제2경인고속도로 화물차 화재",
       "sido": "인천광역시",
       "sigungu": "미추홀구 학익동",
       "ignitionTime": "2026-12-23T08:29:00+09:00",
@@ -773,8 +773,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 1대 전소, 인근 야산으로 불 번짐",
-      "summary": "제2경인고속도로를 달리던 22.5톤 화물차에서 화재가 발생해 차량이 전소되고 인근 야산으로 불이 번짐.",
+      "propertyDamageText": "22.5톤 화물차 전소 및 인근 야산 일부 소실",
+      "summary": "인천 미추홀구 제2경인고속도로를 달리던 화물차에서 불이 나 인근 야산으로 번졌으나 약 30분 만에 진화되었고 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906013&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "인천 제2경인고속도로서 화물차 화재…야산 번져 약 30분 만에 진화",
@@ -786,16 +786,16 @@
           "title": "제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화"
         },
         {
-          "url": "http://www.fpn119.co.kr/261310",
+          "url": "https://www.fpn119.co.kr/261310",
           "source": "소방방재신문",
           "title": "인천 미추홀구 고속도로 22.5t 화물차 화재… 1대 전소, 인명피해 없어 - 소방방재신문"
         }
       ]
     },
     {
-      "id": "고령_비닐하우스_화재",
-      "sourceIdx": 2,
-      "title": "고령군 농자재 보관 비닐하우스 화재",
+      "id": "fire_2026_12_23_002",
+      "sourceIdx": 4,
+      "title": "고령군 다산면 농자재 비닐하우스 화재",
       "sido": "경상북도",
       "sigungu": "고령군 다산면",
       "ignitionTime": "2026-12-23T00:50:00+09:00",
@@ -804,13 +804,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "비닐하우스 1동 일부, 토마토 1t, 모종 및 농자재 소실",
-      "summary": "고령군 농자재 보관용 비닐하우스에서 화재가 발생해 농작물과 자재 등이 소실됨.",
+      "propertyDamageText": "비닐하우스 1동 일부 및 토마토, 모종, 농자재 소실",
+      "summary": "경북 고령군 다산면 농자재 보관 비닐하우스에서 화재가 발생해 1시간 50여 분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920562",
       "newsSource": "뉴시스",
       "newsTitle": "경북 고령 비닐하우스 불…농자재 등 소실",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.fpn119.co.kr/261309",
+          "source": "소방방재신문",
+          "title": "경북 고령군 비닐하우스 화재… 인명피해 없어 - 소방방재신문"
+        },
         {
           "url": "http://www.fpn119.co.kr/261309",
           "source": "소방방재신문",
@@ -819,8 +824,8 @@
       ]
     },
     {
-      "id": "태안_바다낚시_좌대_화재",
-      "sourceIdx": 1,
+      "id": "fire_2026_12_23_001",
+      "sourceIdx": 3,
       "title": "태안군 고남면 바다낚시 좌대 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
@@ -830,8 +835,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "좌대 1동 전소",
-      "summary": "태안군 고남면 바다낚시 좌대에서 화재가 발생해 3명이 연기를 흡입하고 좌대 1동이 소실됨.",
+      "propertyDamageText": "좌대 1동 소실",
+      "summary": "충남 태안군 고남면 바다낚시 좌대에서 불이 나 1시간 23분 만에 진화되었으며, 3명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920768",
       "newsSource": "뉴시스",
       "newsTitle": "태안 고남면 바다낚시 좌대서 불…1시간 23분 만에 진화",
@@ -863,37 +868,6 @@
       "newsTitle": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독 - FPN-소방방재신문",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "칠곡_경부고속도로_화물차_추돌",
-      "sourceIdx": 8,
-      "title": "칠곡군 경부고속도로 화물차 3대 추돌",
-      "sido": "경상북도",
-      "sigungu": "칠곡군 지천면",
-      "ignitionTime": "2026-12-23T06:32:00+09:00",
-      "ignitionDate": "2026-12-23",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 3,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 3대 추돌",
-      "summary": "경부고속도로 부산 방향 대평교 인근에서 화물차 3대가 추돌하여 운전자들이 경상을 입음.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261223020151053",
-      "newsSource": "연합뉴스",
-      "newsTitle": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합) - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092002psp",
-          "source": "연합뉴스TV",
-          "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 정체 - 연합뉴스TV"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261223000264",
-          "source": "뉴스핌",
-          "title": "칠곡 경부고속도로서 달리던 탱크로리 화재…유해물질 유출 없어 - 뉴스핌"
-        }
-      ]
     },
     {
       "id": "부산_다가구주택_화재",
