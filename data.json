@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-24 05:28",
+  "updatedAt": "2026-12-24 06:28",
   "incidents": [
-    {
-      "id": "fire_20261221_09",
-      "sourceIdx": 9,
-      "title": "익산시 부송동 어린이집 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "익산시 부송동",
-      "ignitionTime": "2026-12-21T05:51:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "어린이집 건물 일부(80㎡) 및 사무실 집기 소실",
-      "summary": "전북 익산시 부송동 어린이집에서 불이 나 50여 분 만에 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916759",
-      "newsSource": "뉴시스",
-      "newsTitle": "익산 어린이집서 '화재', 인명피해 없어…건물 80㎡ 소실",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261221014200055",
-          "source": "연합뉴스",
-          "title": "익산 어린이집서 화재, 인명피해 없어…80㎡ 소실 - 연합뉴스"
-        },
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221085659q3w",
-          "source": "연합뉴스TV",
-          "title": "익산 어린이집서 화재, 인명피해 없어…50여분 만에 진화 - 연합뉴스TV"
-        }
-      ]
-    },
     {
       "id": "fire_20261221_jeju_ship2",
       "sourceIdx": 5,
@@ -243,8 +212,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_027",
-      "sourceIdx": 27,
+      "id": "fire-2026-12-21-충남-당진시-고등학교-실습동-화재",
+      "sourceIdx": 28,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -254,8 +223,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "3,600만 원 상당",
-      "summary": "당진시의 한 고등학교 실습동에서 불이 나 건물 일부와 밀링머신 등이 불에 타 3천600만 원의 재산 피해가 발생했으나 인명피해는 없음.",
+      "propertyDamageText": "건물 일부 및 밀링머신 등 소방서 추산 3,600만 원",
+      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등이 소실되었으며 학생 4명이 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -578,9 +547,9 @@
       ]
     },
     {
-      "id": "fire_2026_012",
-      "sourceIdx": 12,
-      "title": "인천 미추홀구 제경인고속도로 화물차 화재",
+      "id": "fire-2026-12-23-인천-미추홀구-학익동-제2경인고속도로-화물차-화재",
+      "sourceIdx": 13,
+      "title": "인천 미추홀구 학익동 제2경인고속도로 화물차 화재",
       "sido": "인천광역시",
       "sigungu": "미추홀구 학익동",
       "ignitionTime": "2026-12-23T08:29:00+09:00",
@@ -590,7 +559,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "화물차 1대 전소 및 인근 야산 일부 소실",
-      "summary": "제2경인고속도로를 달리던 화물차에서 불이 나 트럭이 전소되고 튄 불꽃이 인근 야산으로 옮겨붙었으나 인명피해는 없음.",
+      "summary": "인천 미추홀구 제2경인고속도로를 달리던 22톤 화물차에서 불이 나 트럭이 전소되고 불꽃이 인근 야산으로 옮겨붙었으나 인명피해는 없었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002587_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "제2경인고속도로 달리던 화물차서 불‥야산 옮겨붙어 진화 - MBC 뉴스",
@@ -609,9 +578,9 @@
       ]
     },
     {
-      "id": "fire_2026_016",
-      "sourceIdx": 16,
-      "title": "고령군 농자재 보관 비닐하우스 화재",
+      "id": "fire-2026-12-23-경북-고령군-다산면-비닐하우스-화재",
+      "sourceIdx": 17,
+      "title": "고령군 다산면 비닐하우스 화재",
       "sido": "경상북도",
       "sigungu": "고령군 다산면",
       "ignitionTime": "2026-12-23T00:50:00+09:00",
@@ -620,8 +589,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "비닐하우스 1개 동 일부 및 농자재 소실",
-      "summary": "고령군 다산면의 농자재 보관용 비닐하우스에서 불이 나 토마토와 모종 등이 소실되었으나 인명피해는 없음.",
+      "propertyDamageText": "비닐하우스 1개 동 일부, 농자재 및 농산물 소실",
+      "summary": "경북 고령군 다산면의 농자재 보관용 비닐하우스에서 불이 나 비닐하우스와 토마토, 모종 등이 소실되었으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261309",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 고령군 비닐하우스 화재… 인명피해 없어 - 소방방재신문",
@@ -640,9 +609,9 @@
       ]
     },
     {
-      "id": "fire_2026_003",
+      "id": "fire-2026-12-23-태안군-구매항-인근-해상-좌대-낚시터-화재",
       "sourceIdx": 3,
-      "title": "태안군 구매항 인근 해상 좌대낚시터 화재",
+      "title": "태안군 구매항 인근 해상 좌대 낚시터 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
       "ignitionTime": "2026-12-23T06:30:00+09:00",
@@ -652,7 +621,7 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "컨테이너 및 창고 소실",
-      "summary": "태안군 구매항 인근 해상 좌대 낚시터에서 불이 나 3명이 연기를 흡입해 병원으로 이송되고 컨테이너와 창고 등이 소실됨.",
+      "summary": "충남 태안군 구매항 인근 해상 좌대 낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://www.khan.co.kr/article/202612231517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "바다 한복판 낚시터서 불길···낚시객 등 4명 긴급 대피",
@@ -742,9 +711,9 @@
       ]
     },
     {
-      "id": "fire_2026_038",
-      "sourceIdx": 38,
-      "title": "창원시 창원터널 승용차 화재",
+      "id": "fire-2026-12-22-경남-창원시-창원터널-승용차-화재",
+      "sourceIdx": 39,
+      "title": "창원시 성산구 창원터널 승용차 화재",
       "sido": "경상남도",
       "sigungu": "창원시 성산구",
       "ignitionTime": "2026-12-22T00:00:00+09:00",
@@ -753,8 +722,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재",
-      "summary": "창원터널 내부를 달리던 승용차에서 불이 나 약 28분 만에 진화되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "승용차 일부 소실 및 터널 통행 차질",
+      "summary": "경남 창원터널 내부를 달리던 승용차에서 불이 나 약 28분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
       "newsSource": "연합뉴스",
       "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
@@ -773,9 +742,9 @@
       ]
     },
     {
-      "id": "fire_2026_004",
-      "sourceIdx": 4,
-      "title": "안성시 경부고속도로 승용차 화재",
+      "id": "fire-2026-12-24-안성시-경부고속도로-안성휴게소-인근-승용차-화재",
+      "sourceIdx": 5,
+      "title": "안성시 경부고속도로 안성휴게소 인근 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -784,11 +753,31 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 운전자가 부상을 입고 구조됨.",
+      "propertyDamageText": "차량 일부 소실",
+      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 구조되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-21-경기-화성시-송산면-공장-화재",
+      "sourceIdx": 21,
+      "title": "화성시 송산면 공장 화재",
+      "sido": "경기도",
+      "sigungu": "화성시 송산면",
+      "ignitionTime": "2026-12-21T19:41:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "공장 2개 동 전소, 1개 동 외벽 일부 소실",
+      "summary": "경기도 화성시 송산면의 한 금속탱크 제조 공장에서 불이 나 인근 공장을 포함해 2개 동이 전소되었으며 관계자 2명이 자력 대피했습니다.",
+      "newsUrl": "https://www.fpn119.co.kr/261247",
+      "newsSource": "FPN-소방방재신문",
+      "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
       "timeVerified": true,
       "relatedNews": []
     }
