@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 06:28",
+  "updatedAt": "2026-12-24 07:29",
   "incidents": [
     {
       "id": "fire_20261221_jeju_ship2",
@@ -212,8 +212,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-충남-당진시-고등학교-실습동-화재",
-      "sourceIdx": 28,
+      "id": "fire-2026-12-21-dangjin-school",
+      "sourceIdx": 26,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -223,8 +223,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "건물 일부 및 밀링머신 등 소방서 추산 3,600만 원",
-      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등이 소실되었으며 학생 4명이 대피해 인명피해는 없었습니다.",
+      "propertyDamageText": "3천600만 원 상당 재산 피해",
+      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 집기가 소실되었으나 학생 4명이 대피해 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -274,19 +274,19 @@
       ]
     },
     {
-      "id": "fire_2026_037",
-      "sourceIdx": 37,
-      "title": "부산 영도구 음식점 및 사상구 주택 화재",
+      "id": "fire-2026-12-21-busan-restaurant-house",
+      "sourceIdx": 35,
+      "title": "부산 영도구 음식점 및 사상구 다가구주택 화재",
       "sido": "부산광역시",
-      "sigungu": "영도구",
+      "sigungu": "영도구 / 사상구",
       "ignitionTime": "2026-12-21T19:33:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "소방서 추산 100만 원",
-      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 불이 나 사상구 주택 거주자 1명이 연기를 흡입해 치료를 받음.",
+      "propertyDamageText": "재산피해 각 100만 원",
+      "summary": "부산 영도구 음식점과 사상구 다가구주택에서 잇따라 불이 나 사상구 주택 화재로 거주자 1명이 연기를 흡입해 병원 치료를 받음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
@@ -609,9 +609,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-태안군-구매항-인근-해상-좌대-낚시터-화재",
+      "id": "fire-2026-12-23-taean-fishing",
       "sourceIdx": 3,
-      "title": "태안군 구매항 인근 해상 좌대 낚시터 화재",
+      "title": "태안군 고남면 구매항 인근 해상 낚시터 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
       "ignitionTime": "2026-12-23T06:30:00+09:00",
@@ -621,7 +621,7 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "컨테이너 및 창고 소실",
-      "summary": "충남 태안군 구매항 인근 해상 좌대 낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "summary": "충남 태안군 해상 좌대 낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.khan.co.kr/article/202612231517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "바다 한복판 낚시터서 불길···낚시객 등 4명 긴급 대피",
@@ -660,9 +660,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_013",
-      "sourceIdx": 39,
-      "title": "구미시 다가구주택 화재",
+      "id": "fire-2026-12-21-gumi-house",
+      "sourceIdx": 38,
+      "title": "구미시 신평동 다가구주택 화재",
       "sido": "경상북도",
       "sigungu": "구미시 신평동",
       "ignitionTime": "2026-12-21T09:42:00+09:00",
@@ -671,8 +671,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 세대 전소 및 2, 3층 그을림",
-      "summary": "다가구주택에서 화재가 발생해 1층 세대가 전소되고 30대 여성이 부상을 입음.",
+      "propertyDamageText": "1층 세대 전소 및 집기류 소실",
+      "summary": "경북 구미시 다가구주택에서 불이 나서 1층 세대가 전소되고 30대 여성이 화상을 입음.",
       "newsUrl": "https://www.newspim.com/news/view/20261221000219",
       "newsSource": "뉴스핌",
       "newsTitle": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌",
@@ -711,9 +711,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-22-경남-창원시-창원터널-승용차-화재",
-      "sourceIdx": 39,
-      "title": "창원시 성산구 창원터널 승용차 화재",
+      "id": "fire-2026-12-22-changwon-tunnel-car",
+      "sourceIdx": 36,
+      "title": "창원시 창원터널 승용차 화재",
       "sido": "경상남도",
       "sigungu": "창원시 성산구",
       "ignitionTime": "2026-12-22T00:00:00+09:00",
@@ -722,8 +722,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 일부 소실 및 터널 통행 차질",
-      "summary": "경남 창원터널 내부를 달리던 승용차에서 불이 나 약 28분 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "승용차 화재 및 도로 통제",
+      "summary": "경남 창원터널 내부를 달리던 승용차에서 불이 나 진화되었으며 인명피해는 없었으나 김해 방향 통행이 일시 통제됨.",
       "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
       "newsSource": "연합뉴스",
       "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
@@ -742,9 +742,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-안성시-경부고속도로-안성휴게소-인근-승용차-화재",
+      "id": "fire-2026-12-24-anseong-car",
       "sourceIdx": 5,
-      "title": "안성시 경부고속도로 안성휴게소 인근 승용차 화재",
+      "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -753,13 +753,19 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 일부 소실",
-      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 구조되었습니다.",
+      "propertyDamageText": "승용차 화재",
+      "summary": "경기도 안성시 경부고속도로 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 운전자가 부상을 입고 병원으로 옮겨짐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002827_37012.html",
+          "source": "MBC 뉴스",
+          "title": "의식불명 운전자 가까스로 구조‥차량 화재 잇따라 - MBC 뉴스"
+        }
+      ]
     },
     {
       "id": "fire-2026-12-21-경기-화성시-송산면-공장-화재",
