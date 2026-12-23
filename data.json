@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 18:42",
+  "updatedAt": "2026-12-23 19:39",
   "incidents": [
     {
       "id": "보성군_오봉산_산불_20261220",
@@ -62,57 +62,6 @@
           "title": "익산 어린이집서 화재, 인명피해 없어…50여분 만에 진화 - 연합뉴스TV"
         }
       ]
-    },
-    {
-      "id": "구미_다가구주택_화재",
-      "sourceIdx": 59,
-      "title": "구미시 신평동 다가구주택 화재",
-      "sido": "경상북도",
-      "sigungu": "구미시 신평동",
-      "ignitionTime": "2026-12-20T19:27:00+09:00",
-      "ignitionDate": "2026-12-20",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 1937,
-      "propertyDamageText": "1층 세대 전소, 2~3층 그을림",
-      "summary": "구미시 신평동의 한 다가구주택에서 화재가 발생해 1층 세대가 전소되고 30대 여성이 화상을 입음.",
-      "newsUrl": "https://www.newspim.com/news/view/20261221000219",
-      "newsSource": "뉴스핌",
-      "newsTitle": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261221_0003916853",
-          "source": "뉴시스",
-          "title": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스"
-        },
-        {
-          "url": "https://www.ktnnews.co.kr/135286",
-          "source": "코리아투데이뉴스",
-          "title": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스"
-        }
-      ]
-    },
-    {
-      "id": "FIRE-2026-061-2",
-      "sourceIdx": 61,
-      "title": "포항시 창포동 상가 화재",
-      "sido": "경상북도",
-      "sigungu": "포항시 북구 창포동",
-      "ignitionTime": "2026-12-20T19:27:00+09:00",
-      "ignitionDate": "2026-12-20",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 일부 시설 소실",
-      "summary": "경북 포항시 창포동의 한 상가에서 화재가 발생하여 일부 시설이 불에 탔습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
-      "newsSource": "뉴시스",
-      "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "창원터널_승용차_화재",
@@ -274,8 +223,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_40",
-      "sourceIdx": 40,
+      "id": "fire_20261222_37",
+      "sourceIdx": 37,
       "title": "달성군 하빈면 사찰 화재",
       "sido": "대구광역시",
       "sigungu": "달성군 하빈면",
@@ -285,8 +234,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2300,
-      "propertyDamageText": "사찰 건물 1개 동 및 내부 가재도구 전소 (소방서 추산 2,300만 원)",
-      "summary": "달성군 하빈면 무등리의 한 사찰에서 불이 나 건물 1개 동이 전소되고 47분 만에 큰불이 잡힘.",
+      "propertyDamageText": "약 2,300만 원",
+      "summary": "대구 달성군 하빈면의 한 사찰에서 불이 나 건물 1개 동과 가재도구가 전소되어 약 2,300만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122215310636895",
       "newsSource": "프레시안",
       "newsTitle": "대구 달성군 하빈면 사찰서 화재...건물 1개 동 전소, 인명피해 없어 - 프레시안",
@@ -356,8 +305,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_28",
-      "sourceIdx": 28,
+      "id": "fire_20261222_26",
+      "sourceIdx": 26,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -367,8 +316,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "철근콘크리트조 건물 1동 일부 및 밀링머신 등 소실 (소방서 추산 3,600만 원)",
-      "summary": "당진시 한 고등학교 철강제조 실습동에서 불이 나 57분 만에 꺼졌으며 학생 4명이 대피함.",
+      "propertyDamageText": "3,600만 원 상당",
+      "summary": "충남 당진의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등이 타 소방서 추산 3,600만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -634,9 +583,9 @@
       ]
     },
     {
-      "id": "fire_20261221_001",
-      "sourceIdx": 24,
-      "title": "화성시 공장 화재",
+      "id": "fire_20261222_20",
+      "sourceIdx": 20,
+      "title": "화성시 송산면 금속탱크 제조 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
       "ignitionTime": "2026-12-20T22:17:00+09:00",
@@ -645,8 +594,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 2개 동 전소 및 1개 동 외벽 일부 소실",
-      "summary": "금속탱크 제조 공장에서 화재가 발생해 공장 건물 2개 동이 전소됨.",
+      "propertyDamageText": "공장 2개 동 전소, 1개 동 외벽 일부 소실",
+      "summary": "경기 화성시의 금속탱크 제조 공장에서 불이 나 인근 공장 포함 2개 동이 전소되었으나 인명피해는 없음.",
       "newsUrl": "https://www.fpn119.co.kr/261247",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
@@ -775,7 +724,7 @@
     {
       "id": "fire_20261223_03",
       "sourceIdx": 3,
-      "title": "태안군 고남면 해상 낚시터 화재",
+      "title": "태안군 구매항 인근 해상 좌대낚시터 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
       "ignitionTime": "2026-12-23T06:30:00+09:00",
@@ -785,7 +734,7 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "컨테이너 및 창고 소실",
-      "summary": "태안군 구매항 인근 해상 좌대 낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송됨.",
+      "summary": "충남 태안의 해상 낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.khan.co.kr/article/202612231517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "바다 한복판 낚시터서 불길···낚시객 등 4명 긴급 대피",
@@ -840,6 +789,26 @@
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261222_38",
+      "sourceIdx": 38,
+      "title": "구미시 신평동 다가구주택 화재",
+      "sido": "경상북도",
+      "sigungu": "구미시 신평동",
+      "ignitionTime": "2026-12-21T09:42:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "1층 세대 전소 및 2·3층 그을림",
+      "summary": "경북 구미의 다가구주택에서 불이 나 1층 세대가 전소되고 30대 1명이 화상을 입음.",
+      "newsUrl": "https://www.newspim.com/news/view/20261221000219",
+      "newsSource": "뉴스핌",
+      "newsTitle": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌",
       "timeVerified": true,
       "relatedNews": []
     }
