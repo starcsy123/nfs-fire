@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 10:53",
+  "updatedAt": "2026-12-23 11:41",
   "incidents": [
     {
       "id": "fire_20261220_hwaseong_dongtan",
@@ -115,8 +115,8 @@
       ]
     },
     {
-      "id": "fire_20261221_007",
-      "sourceIdx": 54,
+      "id": "구미_다가구주택_화재",
+      "sourceIdx": 59,
       "title": "구미시 신평동 다가구주택 화재",
       "sido": "경상북도",
       "sigungu": "구미시 신평동",
@@ -126,29 +126,29 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 1937,
-      "propertyDamageText": "1층 일부 소실 및 2~3층 그을음",
-      "summary": "구미시 신평동의 다가구주택에서 화재가 발생해 30대 여성 1명이 화상을 입고 재산피해 발생.",
-      "newsUrl": "https://www.ktnnews.co.kr/135286",
-      "newsSource": "코리아투데이뉴스",
-      "newsTitle": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스",
+      "propertyDamageText": "1층 세대 전소, 2~3층 그을림",
+      "summary": "구미시 신평동의 한 다가구주택에서 화재가 발생해 1층 세대가 전소되고 30대 여성이 화상을 입음.",
+      "newsUrl": "https://www.newspim.com/news/view/20261221000219",
+      "newsSource": "뉴스핌",
+      "newsTitle": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.newspim.com/news/view/20261221000219",
-          "source": "뉴스핌",
-          "title": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌"
-        },
         {
           "url": "https://www.newsis.com/view/NISX20261221_0003916853",
           "source": "뉴시스",
           "title": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스"
+        },
+        {
+          "url": "https://www.ktnnews.co.kr/135286",
+          "source": "코리아투데이뉴스",
+          "title": "구미 신평동 다가구주택서 화재… 1명 경상, 1천937만 원 재산피해 - 코리아투데이뉴스"
         }
       ]
     },
     {
-      "id": "fire_20261221_pohang_store",
-      "sourceIdx": 40,
-      "title": "포항시 상가 화재",
+      "id": "FIRE-2026-061-2",
+      "sourceIdx": 61,
+      "title": "포항시 창포동 상가 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 창포동",
       "ignitionTime": "2026-12-20T19:27:00+09:00",
@@ -157,8 +157,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 내부 시설 일부 소실",
-      "summary": "포항시 북구 창포동의 한 상가에서 불이 나 일부 시설이 타는 재산피해가 발생했다.",
+      "propertyDamageText": "상가 일부 시설 소실",
+      "summary": "경북 포항시 창포동의 한 상가에서 화재가 발생하여 일부 시설이 불에 탔습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261221_0003916853",
       "newsSource": "뉴시스",
       "newsTitle": "구미는 다가구주택, 포항은 상가서 화재…인명·재산피해 - 뉴시스",
@@ -166,33 +166,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-20-gimhaejinyeong",
-      "sourceIdx": 6,
-      "title": "[김해시] 진영읍 승용차 화재",
+      "id": "창원터널_승용차_화재",
+      "sourceIdx": 23,
+      "title": "창원터널 승용차 화재",
       "sido": "경상남도",
-      "sigungu": "김해시 진영읍",
+      "sigungu": "김해시 대청동",
       "ignitionTime": "2026-12-20T21:37:00+09:00",
       "ignitionDate": "2026-12-20",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 330,
-      "propertyDamageText": "차량 전소, 소방서 추산 330만 원",
-      "summary": "김해시 진영읍 주차된 승용차에서 불이 나서 전소됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917126",
+      "propertyDamageText": "승용차 소실",
+      "summary": "창원터널 창원 방향에서 주행 중이던 승용차에서 화재가 발생함.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003919761",
       "newsSource": "뉴시스",
-      "newsTitle": "김해서 차량화재 전소…인명피해 없어",
+      "newsTitle": "창원터널 창원 방향서 승용차 화재, 28분 만에 진화 - 뉴시스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261222145800052",
-          "source": "연합뉴스",
-          "title": "창원터널 내부 달리던 승용차 불…차량 전소·창원 방향 정체"
+          "url": "https://www.newspim.com/news/view/20261222001084",
+          "source": "뉴스핌",
+          "title": "창원터널 창원방향 주행 승용차서 화재…인명피해 없어 - 뉴스핌"
         },
         {
-          "url": "https://www.etoday.co.kr/news/view/2664128",
-          "source": "이투데이",
-          "title": "[속보] 창원터널 차량 화재 사고…김해→창원 방향 전면 통제 - 이투데이"
+          "url": "https://www.yna.co.kr/view/PYH20261222212800052",
+          "source": "연합뉴스",
+          "title": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스"
         }
       ]
     },
@@ -407,8 +407,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-2018-chungcheongnam-do-dangjin",
-      "sourceIdx": 46,
+      "id": "당진_고등학교_실습동_화재",
+      "sourceIdx": 50,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -418,8 +418,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "실습동 건물 1동 일부 및 밀링머신 등 소실 (3,600만 원)",
-      "summary": "당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 기계류가 타 3,600만 원의 재산피해가 발생했으나 학생 4명이 대피해 인명피해는 없음.",
+      "propertyDamageText": "실습동 1동 일부 및 밀링머신 2대 소실",
+      "summary": "당진시의 한 고등학교 철강제조 실습동에서 화재가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -469,8 +469,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-21-1933-busan-yeongdo",
-      "sourceIdx": 37,
+      "id": "부산_음식점_화재",
+      "sourceIdx": 41,
       "title": "부산 영도구 음식점 화재",
       "sido": "부산광역시",
       "sigungu": "영도구",
@@ -480,8 +480,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "주방 배기관 및 집기 소실 (100만 원)",
-      "summary": "부산 영도구의 한 건물 1층 음식점 주방 배기관에서 불티로 인한 화재가 발생해 100만 원의 재산피해를 내고 40분 만에 진화됨.",
+      "propertyDamageText": "주방 배기관 등 소실",
+      "summary": "부산 영도구의 한 음식점 주방 배기관에서 화재가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
@@ -561,8 +561,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-22-1000-gyeonggi-osan",
-      "sourceIdx": 40,
+      "id": "오산_빌라_화재",
+      "sourceIdx": 44,
       "title": "오산시 궐동 빌라 화재",
       "sido": "경기도",
       "sigungu": "오산시 궐동",
@@ -572,8 +572,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 지하 1층 일부 소실",
-      "summary": "오산시 궐동의 4층짜리 빌라 지하 1층에서 불이 나 20대 여성 1명이 연기를 마셔 병원으로 이송됨.",
+      "propertyDamageText": "빌라 지하 1층 소실",
+      "summary": "오산시 궐동의 한 빌라 지하 1층에서 화재가 발생해 1명이 부상을 입고 10명이 구조됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002348_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 오산 4층 빌라서 불‥1명 이송 - MBC 뉴스",
@@ -619,37 +619,6 @@
           "url": "https://www.yna.co.kr/view/AKR20261222101600052",
           "source": "연합뉴스",
           "title": "함양 통영대전고속도서 화물차 추돌 후 화재…운전자 1명 숨져 - 연합뉴스"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261222_02",
-      "sourceIdx": 18,
-      "title": "창원시 창원터널 승용차 화재",
-      "sido": "경상남도",
-      "sigungu": "창원시 성산구",
-      "ignitionTime": "2026-12-22T15:10:00+09:00",
-      "ignitionDate": "2026-12-22",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 일부 소실",
-      "summary": "창원터널 내부를 달리던 승용차에 불이 나 약 28분 만에 진화됨.",
-      "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
-      "newsSource": "연합뉴스",
-      "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261222_0003919761",
-          "source": "뉴시스",
-          "title": "창원터널 창원 방향서 승용차 화재, 28분 만에 진화 - 뉴시스"
-        },
-        {
-          "url": "https://www.etoday.co.kr/news/view/2664128",
-          "source": "이투데이",
-          "title": "[속보] 창원터널 차량 화재 사고…김해→창원 방향 전면 통제 - 이투데이"
         }
       ]
     },
@@ -716,8 +685,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-21-1017-gyeonggi-hwaseong",
-      "sourceIdx": 32,
+      "id": "화성_공장_화재",
+      "sourceIdx": 37,
       "title": "화성시 송산면 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
@@ -727,8 +696,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인근 공장 포함 2개 동 전소 및 1개 동 외벽 소실",
-      "summary": "화성시 송산면의 금속탱크 제조 공장에서 불이 나 인근 공장 등 2개 동이 전소되었으나 관계자 2명이 자력 대피해 인명피해는 없음.",
+      "propertyDamageText": "공장 2개 동 전소, 1개 동 외벽 일부 소실",
+      "summary": "화성시 송산면의 한 금속탱크 제조 공장에서 화재가 발생해 공장 2개 동이 전소됨.",
       "newsUrl": "https://www.fpn119.co.kr/261247",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
@@ -736,8 +705,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-23-0651-gyeongsangbuk-do-chilgok",
-      "sourceIdx": 1,
+      "id": "칠곡_경부고속도로_탱크로리_화재",
+      "sourceIdx": 8,
       "title": "칠곡군 경부고속도로 탱크로리 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 지천면",
@@ -747,11 +716,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "탱크로리 하부 일부 소실 (유해물질 누출 없음)",
-      "summary": "경부고속도로 서울 방향을 달리던 27t 탱크로리에서 불이 나 30여 분 만에 진화되었으며, 가성소다 유해물질 누출 및 인명피해는 없음.",
+      "propertyDamageText": "탱크로리 하부 소실",
+      "summary": "경부고속도로 서울 방향 칠곡물류IC 인근에서 주행 중이던 탱크로리 하부에서 화재가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261223020151053",
       "newsSource": "연합뉴스",
-      "newsTitle": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합)",
+      "newsTitle": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합) - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -767,8 +736,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-0049-seoul-seongdong",
-      "sourceIdx": 4,
+      "id": "성동구_아파트_화재",
+      "sourceIdx": 3,
       "title": "성동구 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "성동구",
@@ -778,8 +747,8 @@
       "deaths": 0,
       "injuries": 8,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 내부 일부 소실 및 주민 대피",
-      "summary": "성동구의 한 15층 아파트 4층에서 불이 나 주민 60명이 대피하고 8명이 연기를 흡입해 병원으로 이송됨.",
+      "propertyDamageText": "주민 60명 대피, 8명 부상",
+      "summary": "성동구의 한 아파트 4층에서 화재가 발생해 주민 8명이 연기를 흡입하고 60명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920282",
       "newsSource": "뉴시스",
       "newsTitle": "성동구 15층 아파트 4층서 화재…주민 8명 병원 이송",
@@ -793,9 +762,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-0829-incheon-michuhol",
-      "sourceIdx": 41,
-      "title": "인천 미추홀구 제2경인고속도로 화물차 화재",
+      "id": "인천_제2경인고속도로_화물차_화재",
+      "sourceIdx": 4,
+      "title": "인천 제2경인고속도로 화물차 화재",
       "sido": "인천광역시",
       "sigungu": "미추홀구 학익동",
       "ignitionTime": "2026-12-23T08:29:00+09:00",
@@ -804,29 +773,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 1대 전소 및 인근 야산 일부 소실",
-      "summary": "제2경인고속도로를 달리던 22.5t 화물차에서 불이 나 트럭이 전소되고 인근 야산으로 불이 번졌으나 32분 만에 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.seoul.co.kr/news/society/2026/12/23/20261223500032",
-      "newsSource": "서울신문",
-      "newsTitle": "제2경인고속도로서 22.5t 화물차 화재…출근길 차량 정체 - 서울신문",
+      "propertyDamageText": "화물차 1대 전소, 인근 야산으로 불 번짐",
+      "summary": "제2경인고속도로를 달리던 22.5톤 화물차에서 화재가 발생해 차량이 전소되고 인근 야산으로 불이 번짐.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906013&plink=RSSLINK&cooper=RSSREADER",
+      "newsSource": "SBS",
+      "newsTitle": "인천 제2경인고속도로서 화물차 화재…야산 번져 약 30분 만에 진화",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261223040700065",
-          "source": "연합뉴스",
-          "title": "제2경인고속도로 달리던 화물차서 불…야산 번져 32분만에 진화"
+          "url": "https://www.donga.com/news/Society/article/all/20261223/135252771/1",
+          "source": "동아일보",
+          "title": "제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261223_0003920616",
-          "source": "뉴시스",
-          "title": "제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화"
+          "url": "http://www.fpn119.co.kr/261310",
+          "source": "소방방재신문",
+          "title": "인천 미추홀구 고속도로 22.5t 화물차 화재… 1대 전소, 인명피해 없어 - 소방방재신문"
         }
       ]
     },
     {
-      "id": "fire-2026-12-23-0050-gyeongsangbuk-do-goryeong",
-      "sourceIdx": 3,
-      "title": "고령군 농자재 비닐하우스 화재",
+      "id": "고령_비닐하우스_화재",
+      "sourceIdx": 2,
+      "title": "고령군 농자재 보관 비닐하우스 화재",
       "sido": "경상북도",
       "sigungu": "고령군 다산면",
       "ignitionTime": "2026-12-23T00:50:00+09:00",
@@ -835,8 +804,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "비닐하우스 1동 일부 및 토마토 1t, 모종, 농자재 소실",
-      "summary": "고령군의 한 농자재 보관용 비닐하우스에서 불이 나 1시간 50여 분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "비닐하우스 1동 일부, 토마토 1t, 모종 및 농자재 소실",
+      "summary": "고령군 농자재 보관용 비닐하우스에서 화재가 발생해 농작물과 자재 등이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920562",
       "newsSource": "뉴시스",
       "newsTitle": "경북 고령 비닐하우스 불…농자재 등 소실",
@@ -850,8 +819,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-0630-chungcheongnam-do-taean",
-      "sourceIdx": 2,
+      "id": "태안_바다낚시_좌대_화재",
+      "sourceIdx": 1,
       "title": "태안군 고남면 바다낚시 좌대 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
@@ -861,13 +830,19 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "바다낚시 좌대 숙박동 1동 전소",
-      "summary": "태안군 고남면 바다낚시 좌대에서 불이 나 1시간 23분 만에 진화되었으며, 투숙객 3명이 연기를 흡입해 병원으로 이송됨.",
+      "propertyDamageText": "좌대 1동 전소",
+      "summary": "태안군 고남면 바다낚시 좌대에서 화재가 발생해 3명이 연기를 흡입하고 좌대 1동이 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920768",
       "newsSource": "뉴시스",
       "newsTitle": "태안 고남면 바다낚시 좌대서 불…1시간 23분 만에 진화",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261223/135253452/1",
+          "source": "동아일보",
+          "title": "태안 좌대 낚시터서 화재…1시간20여 분 만에 진화"
+        }
+      ]
     },
     {
       "id": "fire-2026-12-21-1546-daejeon-daedeok",
@@ -886,6 +861,57 @@
       "newsUrl": "https://www.fpn119.co.kr/261213",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독 - FPN-소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "칠곡_경부고속도로_화물차_추돌",
+      "sourceIdx": 8,
+      "title": "칠곡군 경부고속도로 화물차 3대 추돌",
+      "sido": "경상북도",
+      "sigungu": "칠곡군 지천면",
+      "ignitionTime": "2026-12-23T06:32:00+09:00",
+      "ignitionDate": "2026-12-23",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 3,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "화물차 3대 추돌",
+      "summary": "경부고속도로 부산 방향 대평교 인근에서 화물차 3대가 추돌하여 운전자들이 경상을 입음.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261223020151053",
+      "newsSource": "연합뉴스",
+      "newsTitle": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합) - 연합뉴스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261223092002psp",
+          "source": "연합뉴스TV",
+          "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 정체 - 연합뉴스TV"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261223000264",
+          "source": "뉴스핌",
+          "title": "칠곡 경부고속도로서 달리던 탱크로리 화재…유해물질 유출 없어 - 뉴스핌"
+        }
+      ]
+    },
+    {
+      "id": "부산_다가구주택_화재",
+      "sourceIdx": 41,
+      "title": "부산 사상구 다가구주택 화재",
+      "sido": "부산광역시",
+      "sigungu": "사상구",
+      "ignitionTime": "2026-12-21T19:33:00+09:00",
+      "ignitionDate": "2026-12-21",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 100,
+      "propertyDamageText": "주택 1층 일부 소실",
+      "summary": "부산 사상구의 한 다가구주택 1층에서 화재가 발생해 거주자 1명이 연기를 흡입함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
+      "newsSource": "연합뉴스",
+      "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": []
     }
