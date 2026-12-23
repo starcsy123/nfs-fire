@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 00:38",
+  "updatedAt": "2026-12-24 01:39",
   "incidents": [
     {
       "id": "fire_20261221_09",
@@ -243,8 +243,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-dangjin",
-      "sourceIdx": 24,
+      "id": "fire_20261221_01",
+      "sourceIdx": 26,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -254,8 +254,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "3천600만 원 상당 재산 피해",
-      "summary": "당진시 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등이 소실되었으며 학생 4명이 대피해 인명피해는 없음.",
+      "propertyDamageText": "건물 1동 일부 및 밀링머신 2대 소실(소방 추산 3,600만 원)",
+      "summary": "충남 당진시의 한 고등학교 철강제조 실습동 건물에서 불이 나 건물 일부와 기자재가 타 3천600만 원 상당의 재산 피해가 났으며 학생 4명은 대피하여 인명피해는 없었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -521,8 +521,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-chilgok",
-      "sourceIdx": 18,
+      "id": "fire_20261223_06",
+      "sourceIdx": 20,
       "title": "칠곡군 경부고속도로 화물차 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군",
@@ -532,8 +532,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 및 도로 일부 통제 피해",
-      "summary": "경부고속도로 서울방향 칠곡물류IC 인근에서 화물차 화재가 발생하여 출근길 차량 정체가 빚어짐.",
+      "propertyDamageText": "화물차 화재 및 도로 차로 통제",
+      "summary": "경북 칠곡군 경부고속도로 서울 방향 칠곡물류IC 인근에서 화물차 화재가 발생하여 출근길 해당 구간의 일부 차로가 통제되고 정체가 빚어졌다.",
       "newsUrl": "https://www.etoday.co.kr/news/view/2664270",
       "newsSource": "이투데이",
       "newsTitle": "[속보] 경부고속도로 칠곡물류IC 인근 화물차 화재 발생 - 이투데이",
@@ -609,9 +609,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-goryeong",
-      "sourceIdx": 13,
-      "title": "고령군 비닐하우스 화재",
+      "id": "fire_20261223_05",
+      "sourceIdx": 14,
+      "title": "고령군 농자재 보관 비닐하우스 화재",
       "sido": "경상북도",
       "sigungu": "고령군 다산면",
       "ignitionTime": "2026-12-23T00:50:00+09:00",
@@ -620,8 +620,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "비닐하우스 1동 일부 및 농자재 소실",
-      "summary": "고령군 다산면의 농자재 보관용 비닐하우스에서 불이 나 토마토 및 농자재 등이 소실되었으나 인명피해는 없음.",
+      "propertyDamageText": "비닐하우스 1개 동 일부, 토마토 1t, 모종 및 농자재 소실",
+      "summary": "경북 고령군 다산면 좌학리의 농자재 보관용 비닐하우스에서 불이 나 비닐하우스 일부와 농자재 등이 소실되었으며, 인명피해는 발생하지 않았다.",
       "newsUrl": "https://www.fpn119.co.kr/261309",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 고령군 비닐하우스 화재… 인명피해 없어 - 소방방재신문",
@@ -640,9 +640,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-tae-an",
-      "sourceIdx": 2,
-      "title": "태안군 구매항 인근 해상 좌대낚시터 화재",
+      "id": "fire_20261223_02",
+      "sourceIdx": 3,
+      "title": "태안군 해상 좌대 낚시터 화재",
       "sido": "충청남도",
       "sigungu": "태안군 고남면",
       "ignitionTime": "2026-12-23T06:30:00+09:00",
@@ -651,8 +651,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "컨테이너 및 창고 소실",
-      "summary": "태안군 구매항 인근 해상 좌대낚시터에서 불이 나 4명이 대피하고 3명이 연기를 흡입해 병원으로 이송됨.",
+      "propertyDamageText": "좌대에 설치된 컨테이너 및 창고 소실",
+      "summary": "충남 태안군 고남면 구매항 인근 해상 좌대 낚시터에서 불이 나 4명이 대피하고, 이 중 3명이 연기를 흡입하여 병원으로 이송되었다.",
       "newsUrl": "https://www.khan.co.kr/article/202612231517001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
       "newsSource": "경향신문",
       "newsTitle": "바다 한복판 낚시터서 불길···낚시객 등 4명 긴급 대피",
@@ -716,7 +716,7 @@
       "title": "광명시 철산동 안양천로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
-      "ignitionTime": "2026-12-23T19:00:00+09:00",
+      "ignitionTime": "2026-12-23T18:50:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
@@ -733,32 +733,42 @@
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Q0M3Mk1VZnE4NHFobWxFWi1FMVBpSHpKblJVMkppSzN5S2xUWktScGtrLUJ5NlFjS2wyUUxxdmplVEJLQmtqOTQ2WW90a1hqRXRwTjQ0SnZEUWNPN1E1eV9FM1o1VXph?oc=5",
           "source": "CBC뉴스",
           "title": "[속보] 광명시 철산동 안양천로 차량 화재…교통 정체 발생 - CBC뉴스"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907559&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "광명 안양천로 달리던 SUV 차량 화재…퇴근길 정체"
         }
       ]
     },
     {
-      "id": "fire-2026-12-22-changwon-tunnel-2",
-      "sourceIdx": 34,
-      "title": "김해시 대청동 창원터널 승용차 화재",
+      "id": "fire_20261222_02",
+      "sourceIdx": 35,
+      "title": "창원시 창원터널 승용차 화재",
       "sido": "경상남도",
-      "sigungu": "김해시 대청동",
+      "sigungu": "창원시 성산구",
       "ignitionTime": "2026-12-22T00:00:00+09:00",
       "ignitionDate": "2026-12-22",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 부분 소실",
-      "summary": "창원터널 창원방향을 달리던 승용차에서 불이 나 28분 만에 진압되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.newspim.com/news/view/20261222001084",
-      "newsSource": "뉴스핌",
-      "newsTitle": "창원터널 창원방향 주행 승용차서 화재…인명피해 없어 - 뉴스핌",
+      "propertyDamageText": "승용차 1대 화재",
+      "summary": "경남 창원시 성산구 창원터널 내부를 달리던 승용차에서 불이 나 도로 통행이 전면 통제되었으나, 28분 만에 진화되었고 인명피해는 없었다.",
+      "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
+      "newsSource": "연합뉴스",
+      "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
           "url": "https://www.etoday.co.kr/news/view/2664128",
           "source": "이투데이",
           "title": "[속보] 창원터널 차량 화재 사고…김해→창원 방향 전면 통제 - 이투데이"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261222001084",
+          "source": "뉴스핌",
+          "title": "창원터널 창원방향 주행 승용차서 화재…인명피해 없어 - 뉴스핌"
         }
       ]
     }
