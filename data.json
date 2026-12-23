@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 13:43",
+  "updatedAt": "2026-12-23 14:40",
   "incidents": [
     {
       "id": "fire_20261220_hwaseong_dongtan",
@@ -835,8 +835,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "숙박 가능 바다낚시 좌대 1동 소실",
-      "summary": "충남 태안군 고남면 바다낚시 좌대에서 불이 나 1시간 23분 만에 진화되었으며, 3명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "propertyDamageText": "바다낚시 좌대 1동 소실",
+      "summary": "충남 태안군 고남면 바다낚시 좌대에서 불이 나 3명이 연기를 마셔 병원으로 이송되고 1시간 23분 만에 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261223_0003920768",
       "newsSource": "뉴시스",
       "newsTitle": "태안 고남면 바다낚시 좌대서 불…1시간 23분 만에 진화",
