@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-24 21:42",
+  "updatedAt": "2026-12-24 22:50",
   "incidents": [
-    {
-      "id": "fire_20261222_008",
-      "sourceIdx": 20,
-      "title": "군산시 나운동 아파트 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "군산시 나운동",
-      "ignitionTime": "2026-12-21T22:39:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 4,
-      "propertyDamageManwon": 1780,
-      "propertyDamageText": "세대 면적 70㎡ 소실, 소방서 추산 1700만원",
-      "summary": "전북 군산시 나운동의 아파트 5층에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918487",
-      "newsSource": "뉴시스",
-      "newsTitle": "군산 아파트서 화재, 2명 연기흡입…입주민 11명은 대피 - 뉴시스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261222001100055",
-          "source": "연합뉴스",
-          "title": "군산 한 아파트에서 화재…4명 경상 - 연합뉴스"
-        },
-        {
-          "url": "https://www.jjan.kr/article/20261222500007",
-          "source": "전북일보 인터넷신문",
-          "title": "군산시 나운동 아파트에서 불···부녀 경상 입고 이송 - 전북일보 인터넷신문"
-        }
-      ]
-    },
     {
       "id": "fire_20261224_001",
       "sourceIdx": 32,
@@ -389,7 +358,7 @@
       ]
     },
     {
-      "id": "fire_20261224_06",
+      "id": "fire_20261224_006",
       "sourceIdx": 24,
       "title": "장흥군 맛김·김부각 제조공장 화재",
       "sido": "전라남도",
@@ -400,8 +369,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군 안양면의 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간여 만에 꺼짐.",
+      "propertyDamageText": "공장 일부 및 내부 설비 소실",
+      "summary": "전남 장흥군 안양면의 맛김·김부각 제조공장에서 심야에 불이 나 공장 일부와 설비가 소실되었으나 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -415,9 +384,9 @@
       ]
     },
     {
-      "id": "fire_20261224_07",
-      "sourceIdx": 37,
-      "title": "구미시 인의동 공원 쓰레기장 화재",
+      "id": "fire_20261224_007",
+      "sourceIdx": 46,
+      "title": "구미시 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
       "ignitionTime": "2026-12-24T00:38:00+09:00",
@@ -427,7 +396,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 30여 분 만에 꺼짐.",
+      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 꺼졌으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -472,19 +441,19 @@
       ]
     },
     {
-      "id": "fire_20261224_039",
-      "sourceIdx": 39,
+      "id": "fire_20261224_008",
+      "sourceIdx": 41,
       "title": "금정구 인쇄소 및 강서구 화물차 화재",
       "sido": "부산광역시",
-      "sigungu": "금정구",
+      "sigungu": "금정구 / 강서구",
       "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 736,
-      "propertyDamageText": "소방서 추산 총 736만 원",
-      "summary": "부산 금정구의 한 인쇄소와 강서구 을숙도대교 인근 화물차에서 잇따라 화재가 발생해 소방서 추산 총 736만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "소방서 추산 총 736만원",
+      "summary": "부산 금정구 인쇄소와 강서구 명지동 을숙도대교 인근 화물차에서 잇따라 불이 나 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
       "newsSource": "연합뉴스TV",
       "newsTitle": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV",
@@ -660,9 +629,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_031",
-      "sourceIdx": 31,
-      "title": "광명시 철산동 안양천로 차량 화재",
+      "id": "fire_20261224_009",
+      "sourceIdx": 30,
+      "title": "광명시 안양천로 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
       "ignitionTime": "2026-12-23T06:50:00+09:00",
@@ -672,7 +641,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "경기 광명시 안양천로를 달리던 SUV 차량에서 불이 나서 차량이 전소되었으나 운전자가 대피해 인명피해는 없었다.",
+      "summary": "경기 광명시 철산동 안양천로를 달리던 SUV 차량에 불이 나 50분 만에 꺼졌으며 운전자가 대피하여 인명피해는 없었습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
       "newsSource": "연합뉴스TV",
       "newsTitle": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV",
@@ -717,7 +686,7 @@
       "title": "당진시 송악읍 우드펠릿 제조 업체 창고 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
-      "ignitionTime": "2026-12-24T19:10:00+09:00",
+      "ignitionTime": "2026-12-24T19:06:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
@@ -734,13 +703,18 @@
           "url": "https://imnews.imbc.com/news/2026/society/article/10003084_36918.html",
           "source": "MBC 뉴스",
           "title": "충남 당진 폐기물 창고서 불‥다친 사람 없어 - MBC 뉴스"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261224_0003923810",
+          "source": "뉴시스",
+          "title": "당진 송악읍 폐비닐 적재장서 불…2시간 만에 초진"
         }
       ]
     },
     {
-      "id": "fire_20261224_001",
-      "sourceIdx": 62,
-      "title": "안성시 경부고속도로 차량 화재",
+      "id": "fire_20261224_002",
+      "sourceIdx": 34,
+      "title": "안성시 경부고속도로 카니발 차량 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -750,21 +724,21 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 안성휴게소 인근에서 주행 중이던 차량이 가드레일을 들이받고 화재가 발생하여 운전자가 부상을 입음.",
-      "newsUrl": "https://www.mk.co.kr/news/society/12241976",
+      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 50대 운전자가 몰던 카니발 차량이 가드레일을 들이받은 뒤 화재가 발생해 지나던 시민에게 구조되었으며 인명피해(부상 1명)가 발생했습니다.",
+      "newsUrl": "https://m.mk.co.kr/amp/12241976",
       "newsSource": "매일경제",
       "newsTitle": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 - 매일경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4dE1OR1JDbHI5WDFtcVo5WkszUnJLUEl1RG9BSHVTamQwd3o5M004eFgxWFY4Vml0OVRhVkVGTHR2VTlMOUgxOEdPcHRiSTVqemNWX1hFcjUtcVEy?oc=5",
-          "source": "한국안전뉴스",
-          "title": "경부고속도로 안성휴게소 근처 차량 화재… 1명 중상 - 한국안전뉴스"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907937&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "[현장영상] 새벽 3시 불붙은 차량 속 환자…크리스마스 기적이 일어났다"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUFnUF9xbXIxNTNQRFQyYkJqYUZCUnNuNWxnTUZiSmV6c0RWZHRtTVM4T1FiRC1KV3VET2tGUDl2dTFBSEs4V0JCN3RPMW9WbElZMktEU3hySWFJNF80U2V3cTBpUQ?oc=5",
-          "source": "KBS 뉴스",
-          "title": "화재 차량 후미등이 ‘깜박’…안에 사람이 있다고 판단한 시민 [제보] - KBS 뉴스"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
+          "source": "MBC 뉴스",
+          "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
         }
       ]
     }
