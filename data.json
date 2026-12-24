@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 23:40",
+  "updatedAt": "2026-12-25 01:37",
   "incidents": [
     {
       "id": "fire_20261224_001",
@@ -31,26 +31,6 @@
           "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 - 매일경제"
         }
       ]
-    },
-    {
-      "id": "fire_20261222_003",
-      "sourceIdx": 2,
-      "title": "동구 동대구분기점 인근 냉동탑차 화재",
-      "sido": "대구광역시",
-      "sigungu": "동구 방촌동",
-      "ignitionTime": "2026-12-22T00:52:00+09:00",
-      "ignitionDate": "2026-12-22",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 3410,
-      "propertyDamageText": "소방서 추산 3410만원 상당",
-      "summary": "경부고속도로 동대구분기점 인근을 달리던 7.5t 냉동탑차에서 불이 나 차량이 전소되고 3410만원의 재산피해 발생.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003919027",
-      "newsSource": "뉴시스",
-      "newsTitle": "대구 경부고속도로서 냉동탑차 화재…3400만원 재산피해",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "오산_빌라_화재",
@@ -327,42 +307,11 @@
       ]
     },
     {
-      "id": "fire_20261222_49",
-      "sourceIdx": 49,
-      "title": "창원시 성산구 창원터널 승용차 화재",
-      "sido": "경상남도",
-      "sigungu": "창원시 성산구",
-      "ignitionTime": "2026-12-22T00:00:00+09:00",
-      "ignitionDate": "2026-12-22",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 부분 소실",
-      "summary": "창원터널 내부를 달리던 승용차에 불이 나 약 28분 만에 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
-      "newsSource": "연합뉴스",
-      "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.etoday.co.kr/news/view/2664128",
-          "source": "이투데이",
-          "title": "[속보] 창원터널 차량 화재 사고…김해→창원 방향 전면 통제 - 이투데이"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261222001084",
-          "source": "뉴스핌",
-          "title": "창원터널 창원방향 주행 승용차서 화재…인명피해 없어 - 뉴스핌"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261224_06",
-      "sourceIdx": 27,
-      "title": "장흥군 식품가공공장 화재",
+      "id": "jangheung_food_factory_fire_20261223",
+      "sourceIdx": 30,
+      "title": "장흥군 맛김·김부각 제조공장 화재",
       "sido": "전라남도",
-      "sigungu": "장흥군 안양면 수양리",
+      "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-23T23:22:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
@@ -370,7 +319,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군 안양면의 한 맛김·김부각 제조공장에서 심야 화재가 발생해 공장 일부와 설비가 탔으나 인명피해 없이 3시간여 만에 진화되었습니다.",
+      "summary": "전남 장흥군 안양면의 한 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간 11분 만에 진화됐다.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -384,19 +333,19 @@
       ]
     },
     {
-      "id": "fire_20261224_08",
+      "id": "gumi_inidong_park_trash_fire_20261224",
       "sourceIdx": 47,
-      "title": "구미시 공원 쓰레기장 화재",
+      "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
-      "sigungu": "구미시 인의동",
+      "sigungu": "구미시",
       "ignitionTime": "2026-12-24T00:38:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 공원 쓰레기장에서 불이 나 재활용 수거장 일부를 태우고 32분 만에 진화되었습니다.",
+      "propertyDamageText": "쓰레기 수거장 일부 및 배선함 소실",
+      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 완전히 진화됐다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -410,19 +359,19 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-001",
-      "sourceIdx": 60,
-      "title": "부산광역시 부산진구 인쇄소 화재",
+      "id": "busan_printing_shop_fire",
+      "sourceIdx": 63,
+      "title": "부산광역시 금정구 인쇄소 화재",
       "sido": "부산광역시",
-      "sigungu": "부산진구 부곡동",
+      "sigungu": "금정구 부곡동",
       "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 736,
-      "propertyDamageText": "소방 추산 400여만 원 상당의 재산피해 발생",
-      "summary": "부산의 한 인쇄소에서 전기히터 요인으로 추정되는 화재가 발생하여 30여 분 만에 꺼졌으며 4명이 대피했습니다.",
+      "propertyDamageText": "사무실 내부 등 소방 추산 400만 원",
+      "summary": "인쇄소 내부 전기히터 과열로 추정되는 화재가 발생하여 4명이 대피하고 재산피해가 발생함.",
       "newsUrl": "https://news.knn.co.kr/news/article/196242",
       "newsSource": "부산경남대표방송 KNN 뉴스",
       "newsTitle": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스",
@@ -437,37 +386,6 @@
           "url": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
           "source": "연합뉴스TV",
           "title": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261224_008",
-      "sourceIdx": 41,
-      "title": "금정구 인쇄소 및 강서구 화물차 화재",
-      "sido": "부산광역시",
-      "sigungu": "금정구 / 강서구",
-      "ignitionTime": "2026-12-23T21:00:00+09:00",
-      "ignitionDate": "2026-12-23",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 736,
-      "propertyDamageText": "소방서 추산 총 736만원",
-      "summary": "부산 금정구 인쇄소와 강서구 명지동 을숙도대교 인근 화물차에서 잇따라 불이 나 인명피해 없이 진화되었습니다.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://idsn.co.kr/news/view/1065580827403033",
-          "source": "매일안전신문",
-          "title": "부산 금정구 인쇄소 화재로 4명 대피…을숙도대교 인근 화물차에서도 불 - 매일안전신문"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261224040400051",
-          "source": "연합뉴스",
-          "title": "\"전기히터 켜두고 퇴근\" 인쇄소 화재…인명피해 없어"
         }
       ]
     },
@@ -712,9 +630,9 @@
       ]
     },
     {
-      "id": "fire_20261224_002",
-      "sourceIdx": 34,
-      "title": "안성시 경부고속도로 카니발 차량 화재",
+      "id": "anseong_gyeongbu_car_fire_20261224",
+      "sourceIdx": 38,
+      "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -724,21 +642,21 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 50대 운전자가 몰던 카니발 차량이 가드레일을 들이받은 뒤 화재가 발생해 지나던 시민에게 구조되었으며 인명피해(부상 1명)가 발생했습니다.",
+      "summary": "경부고속도로 서울 방향 안성휴게소 인근에서 승용차가 가드레일을 들이받은 뒤 불이 나 운전자가 부상을 입고 구조됐다.",
       "newsUrl": "https://m.mk.co.kr/amp/12241976",
       "newsSource": "매일경제",
       "newsTitle": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 - 매일경제",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907937&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "[현장영상] 새벽 3시 불붙은 차량 속 환자…크리스마스 기적이 일어났다"
-        },
-        {
           "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
           "source": "MBC 뉴스",
           "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907937&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "[현장영상] 새벽 3시 불붙은 차량 속 환자…크리스마스 기적이 일어났다"
         }
       ]
     }
