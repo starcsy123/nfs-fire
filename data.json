@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 14:41",
+  "updatedAt": "2026-12-24 15:47",
   "incidents": [
     {
       "id": "fire_20261221_002",
@@ -135,7 +135,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261221_38",
+      "id": "fire-2026-12-23-09",
       "sourceIdx": 38,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
@@ -146,8 +146,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "실습동 건물 일부 및 밀링머신 소실, 소방서 추산 3,600만 원 피해",
-      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 57분 만에 꺼졌으며 학생 4명이 대피함.",
+      "propertyDamageText": "건물 일부 및 밀링머신 2개 등 소실, 소방서 추산 3,600만 원",
+      "summary": "당진시 한 고등학교 철강제조 실습동에서 불이 나 학생 4명이 대피하고 소방서 추산 3,600만 원의 재산피해 발생.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -219,32 +219,6 @@
           "url": "https://www.newsis.com/view/NISX20261222_0003918637",
           "source": "뉴시스",
           "title": "부산 다가구주택·식당서 잇단 불…1명 연기 흡입"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261221_busan_02",
-      "sourceIdx": 9,
-      "title": "부산 사하구 다가구주택 화재",
-      "sido": "부산광역시",
-      "sigungu": "사하구",
-      "ignitionTime": "2026-12-21T14:57:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 120,
-      "propertyDamageText": "소방서 추산 120만 원 재산 피해",
-      "summary": "부산 사하구 다가구주택 1층에서 불이 나 20여 분 만에 꺼졌으며 거주자 1명이 연기를 흡입해 병원으로 이송되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261222_0003918637",
-      "newsSource": "뉴시스",
-      "newsTitle": "부산 다가구주택·식당서 잇단 불…1명 연기 흡입",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261222041800051",
-          "source": "연합뉴스",
-          "title": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입"
         }
       ]
     },
@@ -563,26 +537,6 @@
       ]
     },
     {
-      "id": "fire_20261219_011",
-      "sourceIdx": 33,
-      "title": "대전 대덕구 모텔 화재",
-      "sido": "대전광역시",
-      "sigungu": "대덕구 중리동",
-      "ignitionTime": "2026-12-21T15:46:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 32,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "모텔 객실 및 내부 소실",
-      "summary": "대덕구 중리동 모텔 화재로 심정지 상태로 이송되었던 30대 투숙객이 21일 사망 판정을 받는 등 다수의 사상자가 발생함.",
-      "newsUrl": "https://www.fpn119.co.kr/261213",
-      "newsSource": "FPN-소방방재신문",
-      "newsTitle": "‘대전 모텔 화재’ 심정지 30대 여성 끝내 사망… 다른 1명도 위독 - FPN-소방방재신문",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261222_49",
       "sourceIdx": 49,
       "title": "창원시 성산구 창원터널 승용차 화재",
@@ -614,9 +568,9 @@
       ]
     },
     {
-      "id": "anseong_highway_suv_fire_20261224",
-      "sourceIdx": 3,
-      "title": "안성시 원곡면 경부고속도로 SUV 차량 화재",
+      "id": "fire-2026-12-23-08",
+      "sourceIdx": 33,
+      "title": "안성시 원곡면 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -626,21 +580,21 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 안성휴게소 인근에서 50대 운전자가 몰던 SUV가 가드레일을 들이받은 후 화재가 발생해 지나가던 시민에 의해 구조됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
-      "newsSource": "뉴시스",
-      "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
+      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받은 뒤 화재가 발생해 운전자가 구조되고 부상을 입음.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
-          "source": "MBC 뉴스",
-          "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
-        },
         {
           "url": "https://www.mk.co.kr/news/society/12241976",
           "source": "매일경제",
           "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ZUFnUF9xbXIxNTNQRFQyYkJqYUZCUnNuNWxnTUZiSmV6c0RWZHRtTVM4T1FiRC1KV3VET2tGUDl2dTFBSEs4V0JCN3RPMW9WbElZMktEU3hySWFJNF80U2V3cTBpUQ?oc=5",
+          "source": "KBS 뉴스",
+          "title": "화재 차량 후미등이 ‘깜박’…안에 사람이 있다고 판단한 시민 [제보] - KBS 뉴스"
         }
       ]
     },
@@ -665,9 +619,9 @@
       "relatedNews": []
     },
     {
-      "id": "jangheung_food_factory_fire_20261223",
-      "sourceIdx": 23,
-      "title": "장흥군 식품가공공장 화재",
+      "id": "fire-2026-12-23-05",
+      "sourceIdx": 24,
+      "title": "장흥군 안양면 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-23T23:22:00+09:00",
@@ -676,18 +630,24 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실·그을림",
-      "summary": "전남 장흥군의 한 식품가공공장에서 불이 나 3시간여 만에 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922191",
-      "newsSource": "뉴시스",
-      "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타 - 뉴시스",
+      "propertyDamageText": "공장 일부 및 내부 설비 소실",
+      "summary": "장흥군 안양면의 맛김·김부각 제조공장에서 심야 화재가 발생해 공장 일부와 설비가 탔으나 인명피해는 없음.",
+      "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
+      "newsSource": "프레시안",
+      "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261224_0003922191",
+          "source": "뉴시스",
+          "title": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타 - 뉴시스"
+        }
+      ]
     },
     {
-      "id": "gumi_park_trash_fire_20261224",
-      "sourceIdx": 4,
-      "title": "구미시 인의동 공원 쓰레기수거장 화재",
+      "id": "fire-2026-12-23-10",
+      "sourceIdx": 43,
+      "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
       "ignitionTime": "2026-12-24T00:38:00+09:00",
@@ -696,43 +656,48 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재활용 쓰레기수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922301",
-      "newsSource": "뉴시스",
-      "newsTitle": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화",
+      "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
+      "summary": "구미시 인의동의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼짐.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/880775",
+      "newsSource": "대구MBC",
+      "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://dgmbc.com/NewsArticle/880775",
-          "source": "대구MBC",
-          "title": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC"
+          "url": "https://www.newsis.com/view/NISX20261224_0003922301",
+          "source": "뉴시스",
+          "title": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화 - 뉴시스"
         }
       ]
     },
     {
-      "id": "fire_20261223_04",
-      "sourceIdx": 4,
+      "id": "fire-2026-12-23-02",
+      "sourceIdx": 8,
       "title": "부산 금정구 인쇄소 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
-      "ignitionTime": "2026-12-23T21:01:00+09:00",
+      "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 425,
-      "propertyDamageText": "내부 사무기기 등 소실, 소방서 추산 425만 원 피해",
-      "summary": "부산 금정구의 한 건물 1층 인쇄소에서 전기히터 부주의로 추정되는 화재가 발생해 32분 만에 꺼짐.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261224040400051",
-      "newsSource": "연합뉴스",
-      "newsTitle": "\"전기히터 켜두고 퇴근\" 인쇄소 화재…인명피해 없어",
+      "propertyDamageText": "사무기기 등 소실, 소방서 추산 425만 원",
+      "summary": "부산 금정구의 한 건물 1층 인쇄소에서 전기히터 부주의로 추정되는 불이 나 4명이 대피하고 소방서 추산 425만 원의 재산피해가 발생함.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
-          "source": "연합뉴스TV",
-          "title": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV"
+          "url": "https://idsn.co.kr/news/view/1065580827403033",
+          "source": "매일안전신문",
+          "title": "부산 금정구 인쇄소 화재로 4명 대피…을숙도대교 인근 화물차에서도 불 - 매일안전신문"
+        },
+        {
+          "url": "https://news.knn.co.kr/news/article/196242",
+          "source": "부산경남대표방송 KNN 뉴스",
+          "title": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스"
         }
       ]
     },
@@ -783,9 +748,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_17",
-      "sourceIdx": 17,
-      "title": "태안군 단독주택 화재",
+      "id": "fire-2026-12-23-06",
+      "sourceIdx": 31,
+      "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
       "ignitionTime": "2026-12-24T09:25:00+09:00",
@@ -794,8 +759,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실, 소방서 추산 약 400만 원 피해",
-      "summary": "충남 태안군 소원면의 단독주택에서 화목보일러 과열 등으로 추정되는 불이 나 70대 부부가 대피함.",
+      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실, 소방서 추산 약 400만 원",
+      "summary": "태안군 소원면의 단독주택 화목보일러실에서 불이 나 70대 부부가 대피했으며 재산피해 발생.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -803,8 +768,8 @@
       "relatedNews": []
     },
     {
-      "id": "hapcheon_pig_farm_fire_20261224",
-      "sourceIdx": 9,
+      "id": "fire-2026-12-23-03",
+      "sourceIdx": 16,
       "title": "합천군 묘산면 돈사 화재",
       "sido": "경상남도",
       "sigungu": "합천군 묘산면",
@@ -814,8 +779,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 10929,
-      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사로 소방서 추산 1억929만여 원 재산피해",
-      "summary": "경남 합천군의 한 돈사에서 불이 나 돼지 445마리가 폐사하고 1억여 원의 재산피해가 발생함.",
+      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사, 소방서 추산 1억 929만여 원",
+      "summary": "합천군 묘산면의 한 돈사에서 불이 나 돈사 일부가 소실되고 돼지 445마리가 폐사함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224042400052",
       "newsSource": "연합뉴스",
       "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해 - 연합뉴스",
@@ -829,8 +794,8 @@
       ]
     },
     {
-      "id": "fire_20261223_003",
-      "sourceIdx": 3,
+      "id": "fire-2026-12-23-01",
+      "sourceIdx": 6,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -840,22 +805,22 @@
       "deaths": 2,
       "injuries": 5,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 내부 소실 및 사상자 발생",
-      "summary": "서울 서대문구 남가좌동의 한 빌라에서 불이 나 20대 여성 2명이 숨지고 5명이 다친 사건으로, 경찰이 20대 거주자를 방화 혐의로 구속 송치했습니다.",
+      "propertyDamageText": "2층 세대 전소 및 건물 약 300㎡ 그을림",
+      "summary": "서대문구 남가좌동 빌라에서 발생한 화재로 주민 2명이 숨지고 5명이 부상을 입음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224043900004",
       "newsSource": "연합뉴스",
-      "newsTitle": "'2명 사망' 서대문구 빌라 화재 담뱃불 20대 송치…\"방화 고의성\"",
+      "newsTitle": "'2명 사망' 서대문구 빌라 화재 담뱃불 20대 송치…\"방화 고의성\" - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.nocutnews.co.kr/news/6626636",
-          "source": "노컷뉴스",
-          "title": "\"담뱃불 실수라더니\"…빌라 화재 20대 '방화' 혐의 구속송치"
+          "url": "https://www.newsis.com/view/NISX20261224_0003922571",
+          "source": "뉴시스",
+          "title": "서대문 빌라 화재 20대 '방화'로 혐의 변경…경찰 \"감식 통해 고의성 판단\"(종합)"
         },
         {
-          "url": "https://www.hani.co.kr/arti/society/society_general/1293482.html",
-          "source": "한겨레",
-          "title": "‘2명 사망’ 대학가 화재…실화 아닌 ‘방화 혐의’ 적용 - 한겨레"
+          "url": "https://www.khan.co.kr/article/202612240957001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "“담뱃불 실수” 주장 서대문 빌라 화재 피의자···경찰 “고의성” 판단 ‘방화 혐의’로 공소청 송치"
         }
       ]
     }
