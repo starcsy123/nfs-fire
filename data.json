@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 06:27",
+  "updatedAt": "2026-12-25 07:29",
   "incidents": [
     {
       "id": "오산_빌라_화재",
@@ -302,8 +302,8 @@
       ]
     },
     {
-      "id": "fire_20261224_gumi_trash",
-      "sourceIdx": 46,
+      "id": "fire-2026-12-24-gumi",
+      "sourceIdx": 49,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -313,8 +313,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재활용 쓰레기 수거장 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 꺼졌다.",
+      "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
+      "summary": "경북 구미시 인의동 한 공원 쓰레기장에서 불이 나 32분 만에 진화되었습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -425,8 +425,8 @@
       ]
     },
     {
-      "id": "fire_20261224_03",
-      "sourceIdx": 22,
+      "id": "fire-2026-12-24-seodaemun",
+      "sourceIdx": 21,
       "title": "서대문구 남가좌동 빌라 화재",
       "sido": "서울특별시",
       "sigungu": "서대문구 남가좌동",
@@ -436,8 +436,8 @@
       "deaths": 2,
       "injuries": 5,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 내부 및 집기 소실",
-      "summary": "서울 서대문구 남가좌동 빌라에서 발생한 화재로 부상으로 병원 치료를 받던 20대 여성 2명이 숨지고 5명이 다쳤으며, 경찰은 방화 혐의로 20대 거주자를 구속 송치했습니다.",
+      "propertyDamageText": "빌라 내부 소실 및 사상자 발생",
+      "summary": "서울 서대문구 남가좌동 빌라에서 발생한 화재로 2명이 숨지고 5명이 다쳤으며, 경찰은 방화 혐의로 20대 여성을 구속 송치했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224043900004",
       "newsSource": "연합뉴스",
       "newsTitle": "'2명 사망' 서대문구 빌라 화재 담뱃불 20대 송치…\"방화 고의성\" - 연합뉴스",
@@ -449,9 +449,9 @@
           "title": "'7명 사상' 빌라 담뱃불 화재 20대 여성 송치...방화 혐의 적용 - YTN"
         },
         {
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003071_37004.html",
-          "source": "MBC 뉴스",
-          "title": "\"담뱃불? 수상한데‥\" '2명 사망' 원룸 화재 '반전' - MBC 뉴스"
+          "url": "https://www.koreadaily.com/article/20261223185944022",
+          "source": "미주중앙일보",
+          "title": "“담뱃불 실수였다”더니…2명 숨진 서대문 빌라 화재, 20대 여성 방화 혐의 송치 - 미주중앙일보"
         }
       ]
     },
@@ -476,8 +476,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_06",
-      "sourceIdx": 6,
+      "id": "fire-2026-12-24-buyeo",
+      "sourceIdx": 8,
       "title": "부여군 구룡면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 구룡면",
@@ -487,17 +487,23 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 규모 조사 중",
-      "summary": "충남 부여군 단독주택에서 화재가 발생해 80대 1명이 숨지고 1명은 대피함.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003923365",
-      "newsSource": "뉴시스",
-      "newsTitle": "부여 구룡면 단독주택서 불…80대 숨져",
+      "propertyDamageText": "주택 일부 소실",
+      "summary": "충남 부여군 단독주택에서 화재가 발생해 80대 남성 1명이 숨졌습니다.",
+      "newsUrl": "https://www.munhwa.com/article/11641216",
+      "newsSource": "문화일보",
+      "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261224_0003923365",
+          "source": "뉴시스",
+          "title": "부여 구룡면 단독주택서 불…80대 숨져"
+        }
+      ]
     },
     {
-      "id": "fire_20261224_yeongwol_building",
-      "sourceIdx": 16,
+      "id": "fire-2026-12-24-yeongwol",
+      "sourceIdx": 17,
       "title": "영월군 영월읍 건물 화재",
       "sido": "강원특별자치도",
       "sigungu": "영월군 영월읍",
@@ -507,8 +513,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 2층 일부 소실",
-      "summary": "강원 영월군 영월읍의 한 건물 2층에서 불이 나 소방당국이 진화 작업을 벌였다.",
+      "propertyDamageText": "건물 일부 소실",
+      "summary": "강원 영월군 영월읍의 한 건물 2층에서 불이 나 소방당국에 의해 진화되었습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261224500531",
       "newsSource": "강원일보",
       "newsTitle": "영월 삼옥리 건물서 화재…소방당국 진화 중 - 강원일보",
@@ -568,9 +574,9 @@
       ]
     },
     {
-      "id": "fire_20261224_dangjin_01",
+      "id": "fire-2026-12-24-dangjin",
       "sourceIdx": 0,
-      "title": "당진시 송악읍 우드펠릿 제조 업체 창고 화재",
+      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -579,28 +585,28 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 1개 동 및 폐기물 150톤 전소",
-      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조 업체 창고에서 불이 나 4시간여 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "창고 1동 전소 및 폐기물 소실",
+      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조업체 창고에서 불이 나 4시간여 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261224_0003923810",
-          "source": "뉴시스",
-          "title": "당진 송악읍 폐비닐 적재장서 불…2시간 만에 초진"
-        },
-        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909268&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "충남 당진 우드펠릿 제조 업체서 불…인명피해 없어"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261224_0003923810",
+          "source": "뉴시스",
+          "title": "당진 송악읍 폐비닐 적재장서 불…2시간 만에 초진"
         }
       ]
     },
     {
-      "id": "fire_20261224_anseong_01",
-      "sourceIdx": 36,
+      "id": "fire-2026-12-24-anseong",
+      "sourceIdx": 37,
       "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
@@ -611,7 +617,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 전소",
-      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 불이 나 시민 구조로 운전자가 부상을 입고 병원으로 옮겨졌습니다.",
+      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 불이 나 40분 만에 진화되었습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
