@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 13:43",
+  "updatedAt": "2026-12-24 14:41",
   "incidents": [
     {
       "id": "fire_20261221_002",
@@ -51,26 +51,6 @@
           "title": "화물차 추돌·화재‥갓길·휴게소 1명 숨져 - MBC 뉴스"
         }
       ]
-    },
-    {
-      "id": "2026-12-21-UIWANG-SHOWROOM",
-      "sourceIdx": 29,
-      "title": "의왕시 자동차 전시장 화재",
-      "sido": "경기도",
-      "sigungu": "의왕시 고천동",
-      "ignitionTime": "2026-12-21T14:10:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 3대 전소 및 일부 그을림",
-      "summary": "의왕시의 한 자동차 전시장에서 화재가 발생해 차량 3대가 전소됨.",
-      "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612211610176622_",
-      "newsSource": "YTN",
-      "newsTitle": "의왕 자동차 전시장에서 불나 4명 대피...\"전기차 화재 추정\" - YTN",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261223_012",
@@ -634,9 +614,9 @@
       ]
     },
     {
-      "id": "fire_20261224_07",
-      "sourceIdx": 7,
-      "title": "안성시 원곡면 경부고속도로 SUV 화재",
+      "id": "anseong_highway_suv_fire_20261224",
+      "sourceIdx": 3,
+      "title": "안성시 원곡면 경부고속도로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
@@ -646,7 +626,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 50대 운전자가 몰던 SUV가 갓길을 들이받은 뒤 화재가 발생해 운전자가 부상을 입었습니다.",
+      "summary": "경부고속도로 안성휴게소 인근에서 50대 운전자가 몰던 SUV가 가드레일을 들이받은 후 화재가 발생해 지나가던 시민에 의해 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
       "newsSource": "뉴시스",
       "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
@@ -685,8 +665,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_08",
-      "sourceIdx": 8,
+      "id": "jangheung_food_factory_fire_20261223",
+      "sourceIdx": 23,
       "title": "장흥군 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
@@ -696,17 +676,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군 안양면의 한 식품가공공장에서 불이 나 3시간여 만에 진화되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "공장 일부 및 설비 소실·그을림",
+      "summary": "전남 장흥군의 한 식품가공공장에서 불이 나 3시간여 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922191",
       "newsSource": "뉴시스",
-      "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타",
+      "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타 - 뉴시스",
       "timeVerified": true,
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_07",
-      "sourceIdx": 7,
+      "id": "gumi_park_trash_fire_20261224",
+      "sourceIdx": 4,
       "title": "구미시 인의동 공원 쓰레기수거장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -717,7 +697,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없음.",
+      "summary": "경북 구미시의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922301",
       "newsSource": "뉴시스",
       "newsTitle": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화",
@@ -823,8 +803,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_03",
-      "sourceIdx": 3,
+      "id": "hapcheon_pig_farm_fire_20261224",
+      "sourceIdx": 9,
       "title": "합천군 묘산면 돈사 화재",
       "sido": "경상남도",
       "sigungu": "합천군 묘산면",
@@ -834,11 +814,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 10929,
-      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사로 소방서 추산 1억 929만 원 상당 피해",
-      "summary": "경남 합천군 묘산면의 한 돈사에서 화재가 발생해 돼지 445마리가 폐사하고 1억여 원의 재산 피해가 발생함.",
+      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사로 소방서 추산 1억929만여 원 재산피해",
+      "summary": "경남 합천군의 한 돈사에서 불이 나 돼지 445마리가 폐사하고 1억여 원의 재산피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224042400052",
       "newsSource": "연합뉴스",
-      "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해",
+      "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
