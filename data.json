@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-24 15:47",
+  "updatedAt": "2026-12-24 16:57",
   "incidents": [
-    {
-      "id": "fire_20261221_002",
-      "sourceIdx": 1,
-      "title": "금산군 야산 화재",
-      "sido": "충청남도",
-      "sigungu": "금산군 제원면",
-      "ignitionTime": "2026-12-21T16:23:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "야산 일부 소실",
-      "summary": "금산군 제원면 신안리 야산에서 불이 나 21분 만에 진화됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221150200063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "충남 금산 야산서 불…21분 만에 주불 진화",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire_20261222_02",
       "sourceIdx": 5,
@@ -619,7 +599,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-23-05",
+      "id": "fire_20261224_24",
       "sourceIdx": 24,
       "title": "장흥군 안양면 식품가공공장 화재",
       "sido": "전라남도",
@@ -631,7 +611,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 일부 및 내부 설비 소실",
-      "summary": "장흥군 안양면의 맛김·김부각 제조공장에서 심야 화재가 발생해 공장 일부와 설비가 탔으나 인명피해는 없음.",
+      "summary": "전남 장흥군 식품가공공장에서 심야 화재가 발생해 3시간여 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -645,8 +625,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-10",
-      "sourceIdx": 43,
+      "id": "fire_20261224_42",
+      "sourceIdx": 42,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -657,7 +637,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "구미시 인의동의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼짐.",
+      "summary": "경북 구미시 공원 쓰레기 수거장에서 불이 나 30여 분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -671,8 +651,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-02",
-      "sourceIdx": 8,
+      "id": "fire_20261224_19",
+      "sourceIdx": 19,
       "title": "부산 금정구 인쇄소 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
@@ -682,8 +662,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 425,
-      "propertyDamageText": "사무기기 등 소실, 소방서 추산 425만 원",
-      "summary": "부산 금정구의 한 건물 1층 인쇄소에서 전기히터 부주의로 추정되는 불이 나 4명이 대피하고 소방서 추산 425만 원의 재산피해가 발생함.",
+      "propertyDamageText": "소방서 추산 425만원",
+      "summary": "부산 금정구 인쇄소에서 전기히터 부주의로 추정되는 불이 나 4명이 대피하고 소방서 추산 425만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
       "newsSource": "연합뉴스TV",
       "newsTitle": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV",
@@ -748,8 +728,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-23-06",
-      "sourceIdx": 31,
+      "id": "fire_20261224_29",
+      "sourceIdx": 29,
       "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
@@ -759,8 +739,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실, 소방서 추산 약 400만 원",
-      "summary": "태안군 소원면의 단독주택 화목보일러실에서 불이 나 70대 부부가 대피했으며 재산피해 발생.",
+      "propertyDamageText": "소방서 추산 약 400만원",
+      "summary": "충남 태안군 단독주택 화목보일러실에서 불이 나 70대 부부가 대피하고 400만 원의 재산피해가 발생함.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -823,6 +803,66 @@
           "title": "“담뱃불 실수” 주장 서대문 빌라 화재 피의자···경찰 “고의성” 판단 ‘방화 혐의’로 공소청 송치"
         }
       ]
+    },
+    {
+      "id": "fire_20261224_05",
+      "sourceIdx": 5,
+      "title": "순천시 목욕탕 화재",
+      "sido": "전라남도",
+      "sigungu": "순천시",
+      "ignitionTime": "2026-12-24T14:17:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "전남 순천시 한 목욕탕에서 불이 나서 이용객 10여 명이 대피하는 소동이 빚어졌으나 인명피해는 없었음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003923260",
+      "newsSource": "뉴시스",
+      "newsTitle": "순천 목욕탕서 불, 10여명 대피 소동…인명 피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261224_06",
+      "sourceIdx": 6,
+      "title": "부여군 구룡면 단독주택 화재",
+      "sido": "충청남도",
+      "sigungu": "부여군 구룡면",
+      "ignitionTime": "2026-12-24T08:22:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 규모 조사 중",
+      "summary": "충남 부여군 단독주택에서 화재가 발생해 80대 1명이 숨지고 1명은 대피함.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003923365",
+      "newsSource": "뉴시스",
+      "newsTitle": "부여 구룡면 단독주택서 불…80대 숨져",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261224_11",
+      "sourceIdx": 11,
+      "title": "영월군 영월읍 건물 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "영월군 영월읍",
+      "ignitionTime": "2026-12-24T14:44:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 규모 조사 중",
+      "summary": "강원 영월군 영월읍 건물 2층에서 불이 나 소방당국이 진화 작업을 벌임.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261224500531",
+      "newsSource": "강원일보",
+      "newsTitle": "영월 삼옥리 건물서 화재…소방당국 진화 중 - 강원일보",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
