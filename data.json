@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 05:29",
+  "updatedAt": "2026-12-25 06:27",
   "incidents": [
     {
       "id": "오산_빌라_화재",
@@ -276,9 +276,9 @@
       ]
     },
     {
-      "id": "fire_20261223_jangheung_factory",
+      "id": "fire_20261223_jangheung_01",
       "sourceIdx": 30,
-      "title": "장흥군 안양면 맛김 제조공장 화재",
+      "title": "장흥군 맛김·김부각 제조공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-23T23:22:00+09:00",
@@ -287,8 +287,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 내부 설비 소실",
-      "summary": "전남 장흥군 안양면의 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간여 만에 진화됐다.",
+      "propertyDamageText": "공장 일부 및 설비 소실",
+      "summary": "전남 장흥군 안양면의 한 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간 11분 만에 진화되었으나 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -328,28 +328,28 @@
       ]
     },
     {
-      "id": "fire_20261223_busan_01",
-      "sourceIdx": 62,
-      "title": "부산진구 부곡동 인쇄소 화재",
+      "id": "fire_20261223_busan",
+      "sourceIdx": 60,
+      "title": "부산시 인쇄소 화재",
       "sido": "부산광역시",
-      "sigungu": "금정구 부곡동",
+      "sigungu": "부산진구",
       "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 736,
-      "propertyDamageText": "사무실 내부 등 소방추산 400여만 원 상당 재산피해",
-      "summary": "인쇄소 내 전기히터 부주의로 추정되는 불이 나 30여 분 만에 진화됨.",
+      "propertyDamageText": "사무실 내부 등이 불에 타 소방 추산 400여만 원 상당의 재산피해",
+      "summary": "부산의 한 인쇄소에서 전기히터 부주의로 추정되는 화재가 발생해 4명이 대피하고 4백만 원의 재산피해가 발생함.",
       "newsUrl": "https://news.knn.co.kr/news/article/196242",
       "newsSource": "부산경남대표방송 KNN 뉴스",
       "newsTitle": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10Z0lVV0ViYk8yV2dSWmUzc0haak9iQ1FYcG15WXlVQ0dON21HM3hLa3BhR2txcVRyOHc0QTRWd0V4VVZ5TEhNZEY2eEYwd2c4OGJadVExaGVDWWE1eW5ET0NmMmU1cHlyc2tKZjEzNmZFUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUVZaMzljdUcwOXpmTW9yZ09Zajd6Qmg3R2lNS01zQXFyMi1SUnh1bURJLVJlcG9jSFlNNmNaeERxdlc3c0k1bTV6bjQ3NWF2R1dQMnBJVG9pellIbzZCaS1WV1FzU2ZGREZLbGdST0t3Z3ppVHc?oc=5",
           "source": "LG헬로비전",
-          "title": "부산 인쇄공장 화재…\"전기히터 켜둔 채 퇴근\" - LG헬로비전"
+          "title": "부산 인쇄공장 화재…\"전기히터 켜둔 채 퇴근\" | - LG헬로비전"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
@@ -379,19 +379,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_taean_house",
-      "sourceIdx": 31,
+      "id": "fire_20261224_taean_01",
+      "sourceIdx": 32,
       "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
-      "ignitionTime": "2026-12-24T09:25:00+09:00",
+      "ignitionTime": "2026-12-24T09:23:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실, 400만원 피해",
-      "summary": "충남 태안군 소원면의 단독주택에서 화목보일러 부주의로 추정되는 불이 나서 40분 만에 꺼졌다.",
+      "propertyDamageText": "소방서 추산 약 400만원",
+      "summary": "충남 태안군 소원면의 한 단독주택에서 화목보일러실 발화로 추정되는 불이 나 70대 부부가 대피하고 재산피해가 발생했습니다.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -516,9 +516,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_gwangmyeong_suv",
-      "sourceIdx": 33,
-      "title": "광명시 철산동 차량 화재",
+      "id": "fire_20261223_gwangmyeong_01",
+      "sourceIdx": 38,
+      "title": "광명시 안양천로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
       "ignitionTime": "2026-12-23T06:50:00+09:00",
@@ -527,17 +527,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "경기도 광명시 철산동 안양천로를 달리던 SUV 차량에서 불이 나 50분 만에 진화됐다.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV",
+      "propertyDamageText": "SUV 차량 전소",
+      "summary": "경기도 광명시 철산동 안양천로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피해 인명피해는 없었습니다.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
-          "source": "MBC 뉴스",
-          "title": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
+          "source": "연합뉴스TV",
+          "title": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV"
         }
       ]
     },
@@ -568,9 +568,9 @@
       ]
     },
     {
-      "id": "fire_20261224_dangjin_wood",
+      "id": "fire_20261224_dangjin_01",
       "sourceIdx": 0,
-      "title": "당진시 송악읍 우드펠릿 제조 업체 화재",
+      "title": "당진시 송악읍 우드펠릿 제조 업체 창고 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -579,11 +579,11 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "목재 100t 적재장 화재 발생",
-      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조 업체에서 불이 나 소방당국이 진화 작업을 벌였다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169400063",
+      "propertyDamageText": "창고 1개 동 및 폐기물 150톤 전소",
+      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조 업체 창고에서 불이 나 4시간여 만에 꺼졌으며 인명피해는 없었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
       "newsSource": "연합뉴스",
-      "newsTitle": "당진 우드펠릿 제조 업체서 불…\"화재 진압중\"",
+      "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -599,8 +599,8 @@
       ]
     },
     {
-      "id": "fire_20261224_anseong_car",
-      "sourceIdx": 35,
+      "id": "fire_20261224_anseong_01",
+      "sourceIdx": 36,
       "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
@@ -610,8 +610,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재 및 1명 부상",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 운전자가 부상을 입고 구조됐다.",
+      "propertyDamageText": "승용차 전소",
+      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 불이 나 시민 구조로 운전자가 부상을 입고 병원으로 옮겨졌습니다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
