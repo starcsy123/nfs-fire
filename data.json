@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 01:37",
+  "updatedAt": "2026-12-25 02:32",
   "incidents": [
     {
       "id": "fire_20261224_001",
@@ -307,9 +307,9 @@
       ]
     },
     {
-      "id": "jangheung_food_factory_fire_20261223",
-      "sourceIdx": 30,
-      "title": "장흥군 맛김·김부각 제조공장 화재",
+      "id": "fire-2026-12-23-jangheung-factory",
+      "sourceIdx": 31,
+      "title": "장흥군 안양면 맛김 제조공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-23T23:22:00+09:00",
@@ -318,8 +318,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군 안양면의 한 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간 11분 만에 진화됐다.",
+      "propertyDamageText": "공장 일부 및 내부 설비 소실",
+      "summary": "전남 장흥군 안양면 수양리의 맛김·김부각 제조공장에서 불이 나 3시간 11분 만에 완전히 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -333,19 +333,19 @@
       ]
     },
     {
-      "id": "gumi_inidong_park_trash_fire_20261224",
-      "sourceIdx": 47,
+      "id": "fire-2026-12-23-gumi-trash",
+      "sourceIdx": 49,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
-      "sigungu": "구미시",
+      "sigungu": "구미시 인의동",
       "ignitionTime": "2026-12-24T00:38:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 완전히 진화됐다.",
+      "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
+      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
