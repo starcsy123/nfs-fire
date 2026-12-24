@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 11:41",
+  "updatedAt": "2026-12-24 12:41",
   "incidents": [
     {
       "id": "fire_20261221_jeju_ship2",
@@ -243,9 +243,9 @@
       ]
     },
     {
-      "id": "fire_20261222_004",
-      "sourceIdx": 30,
-      "title": "안성시 평택영월고속도로 트럭 화재",
+      "id": "fire_20261224_008",
+      "sourceIdx": 8,
+      "title": "안성시 원곡면 경부고속도로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-22T02:40:00+09:00",
@@ -254,22 +254,22 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1t 트럭 1대 전소",
-      "summary": "평택영월고속도로에서 3중 추돌사고 후 1t 트럭에서 불이 나 1명이 다치고 차량이 전소되었습니다.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261222580017",
-      "newsSource": "경기일보",
-      "newsTitle": "안성 고속도로서 3중 추돌사고로 트럭 화재…40대 운전자 부상 - 경기일보",
+      "propertyDamageText": "차량 전소",
+      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 SUV가 갓길 가드레일을 들이받은 뒤 화재가 발생해 운전자가 부상을 입고 구조되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
+      "newsSource": "뉴시스",
+      "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002255_37012.html",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
           "source": "MBC 뉴스",
-          "title": "화물차 추돌·화재‥갓길·휴게소 1명 숨져 - MBC 뉴스"
+          "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261222_0003918480",
-          "source": "뉴시스",
-          "title": "평택영월고속도서 3중 추돌→화물차 1대 전소…1명 경상"
+          "url": "https://www.mk.co.kr/news/society/12241976",
+          "source": "매일경제",
+          "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조"
         }
       ]
     },
@@ -660,37 +660,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_002",
-      "sourceIdx": 7,
-      "title": "광명시 안양천로 SUV 차량 화재",
-      "sido": "경기도",
-      "sigungu": "광명시 철산동",
-      "ignitionTime": "2026-12-23T06:50:00+09:00",
-      "ignitionDate": "2026-12-23",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "광명시 안양천로를 달리던 SUV 차량에서 불이 나 40분 만에 꺼졌으며, 운전자가 대피해 인명피해는 없었으나 차량이 전소됨.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907559&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "광명 안양천로 달리던 SUV 차량 화재…퇴근길 정체"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84Q0M3Mk1VZnE4NHFobWxFWi1FMVBpSHpKblJVMkppSzN5S2xUWktScGtrLUJ5NlFjS2wyUUxxdmplVEJLQmtqOTQ2WW90a1hqRXRwTjQ0SnZEUWNPN1E1eV9FM1o1VXph?oc=5",
-          "source": "CBC뉴스",
-          "title": "[속보] 광명시 철산동 안양천로 차량 화재…교통 정체 발생 - CBC뉴스"
-        }
-      ]
-    },
-    {
       "id": "fire_20261222_013",
       "sourceIdx": 41,
       "title": "창원시 창원터널 승용차 화재",
@@ -773,8 +742,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_09",
-      "sourceIdx": 9,
+      "id": "fire_20261223_010",
+      "sourceIdx": 10,
       "title": "장흥군 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
@@ -784,8 +753,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실·그을림",
-      "summary": "장흥군의 한 식품가공공장에서 불이 나 공장 일부와 설비를 태우고 3시간여 만에 진화되었습니다.",
+      "propertyDamageText": "공장 일부 및 설비 소실",
+      "summary": "전남 장흥군의 한 식품가공공장에서 불이 나 공장 일부와 설비가 탔으나 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922191",
       "newsSource": "뉴시스",
       "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타",
@@ -793,8 +762,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_08",
-      "sourceIdx": 8,
+      "id": "fire_20261224_009",
+      "sourceIdx": 9,
       "title": "구미시 인의동 공원 쓰레기수거장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -805,7 +774,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기수거장 일부 및 배선함 소실",
-      "summary": "구미시 인의동 한 공원의 쓰레기 수거장에서 불이 나 30여 분 만에 진화되었습니다.",
+      "summary": "경북 구미시 인의동 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922301",
       "newsSource": "뉴시스",
       "newsTitle": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화",
@@ -911,8 +880,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_03",
-      "sourceIdx": 3,
+      "id": "fire_20261224_004",
+      "sourceIdx": 4,
       "title": "합천군 묘산면 돈사 화재",
       "sido": "경상남도",
       "sigungu": "합천군 묘산면",
@@ -922,8 +891,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 10929,
-      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사 (소방서 추산 1억 929만 원)",
-      "summary": "합천군 묘산면의 한 돈사에서 화재가 발생해 돼지 445마리가 폐사하고 소방서 추산 약 1억 900만 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사, 소방서 추산 1억 929만 원 재산 피해",
+      "summary": "경남 합천군 묘산면의 한 돈사에서 원인을 알 수 없는 불이 나 돼지 445마리가 폐사하고 1억여 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224042400052",
       "newsSource": "연합뉴스",
       "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해",
@@ -933,6 +902,37 @@
           "url": "https://www.newsis.com/view/NISX20261224_0003922542",
           "source": "뉴시스",
           "title": "합천 돈사 화재 445마리 폐사…재산피해 1.1억"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261223_003",
+      "sourceIdx": 3,
+      "title": "서대문구 남가좌동 빌라 화재",
+      "sido": "서울특별시",
+      "sigungu": "서대문구 남가좌동",
+      "ignitionTime": "2026-12-24T09:53:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 2,
+      "injuries": 5,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "주택 내부 소실 및 사상자 발생",
+      "summary": "서울 서대문구 남가좌동의 한 빌라에서 불이 나 20대 여성 2명이 숨지고 5명이 다친 사건으로, 경찰이 20대 거주자를 방화 혐의로 구속 송치했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261224043900004",
+      "newsSource": "연합뉴스",
+      "newsTitle": "'2명 사망' 서대문구 빌라 화재 담뱃불 20대 송치…\"방화 고의성\"",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.nocutnews.co.kr/news/6626636",
+          "source": "노컷뉴스",
+          "title": "\"담뱃불 실수라더니\"…빌라 화재 20대 '방화' 혐의 구속송치"
+        },
+        {
+          "url": "https://www.hani.co.kr/arti/society/society_general/1293482.html",
+          "source": "한겨레",
+          "title": "‘2명 사망’ 대학가 화재…실화 아닌 ‘방화 혐의’ 적용 - 한겨레"
         }
       ]
     }
