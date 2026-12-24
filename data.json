@@ -1,63 +1,6 @@
 {
-  "updatedAt": "2026-12-24 12:41",
+  "updatedAt": "2026-12-24 13:43",
   "incidents": [
-    {
-      "id": "fire_20261221_jeju_ship2",
-      "sourceIdx": 5,
-      "title": "서귀포시 가파도 해상 어선 화재",
-      "sido": "제주특별자치도",
-      "sigungu": "서귀포시 가파도 해상",
-      "ignitionTime": "2026-12-21T12:45:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 8,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 전복",
-      "summary": "조업 중이던 어선에서 화재가 발생해 승선원 8명 전원 구조되었으나 선박은 전복됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261221091051056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주해상서 어선 화재, 승선원 8명 모두 인근 어선이 구조(종합)",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261221_0003918208",
-          "source": "뉴시스",
-          "title": "제주 가파도 해상 화재 어선 전복…인명 피해 없어(종합)"
-        },
-        {
-          "url": "https://www.khan.co.kr/article/202612211516011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "제주 가파도 해상 어선서 화재···선원 8명 전원 구조"
-        }
-      ]
-    },
-    {
-      "id": "fire-20261221-jeonju-01",
-      "sourceIdx": 10,
-      "title": "전주시 완산구 상가 건물 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "전주시 완산구 효자동",
-      "ignitionTime": "2026-12-21T13:14:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 4,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "인테리어 공사 중이던 상가 내부 일부 소실",
-      "summary": "전주시 완산구 효자동 상가 건물 내부 공사 현장에서 불이 나 작업자 1명이 연기 흡입으로 병원에 이송되었으며 1시간여 만에 진화됐다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261221_0003917866",
-      "newsSource": "뉴시스",
-      "newsTitle": "전주 효자동 상가 건물서 불…작업자 1명 병원 이송",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261221115100055",
-          "source": "연합뉴스",
-          "title": "전주 상가 건물서 불…근로자 4명 연기 흡입"
-        }
-      ]
-    },
     {
       "id": "fire_20261221_002",
       "sourceIdx": 1,
@@ -212,8 +155,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_44",
-      "sourceIdx": 44,
+      "id": "fire_20261221_38",
+      "sourceIdx": 38,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -223,8 +166,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "철근콘크리트조 건물 일부 및 밀링머신 2대 소실 (소방서 추산 3,600만 원)",
-      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 건물 일부와 밀링머신 등을 태우고 57분 만에 꺼졌습니다.",
+      "propertyDamageText": "실습동 건물 일부 및 밀링머신 소실, 소방서 추산 3,600만 원 피해",
+      "summary": "충남 당진시의 한 고등학교 철강제조 실습동에서 불이 나 57분 만에 꺼졌으며 학생 4명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -243,8 +186,8 @@
       ]
     },
     {
-      "id": "fire_20261224_008",
-      "sourceIdx": 8,
+      "id": "fire_20261224_06",
+      "sourceIdx": 6,
       "title": "안성시 원곡면 경부고속도로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "안성시 원곡면",
@@ -254,8 +197,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 SUV가 갓길 가드레일을 들이받은 뒤 화재가 발생해 운전자가 부상을 입고 구조되었습니다.",
+      "propertyDamageText": "SUV 차량 전소",
+      "summary": "경부고속도로 안성휴게소 인근에서 50대 운전자가 몰던 SUV가 가드레일을 들이받은 뒤 화재가 발생해 운전자가 부상을 입고 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
       "newsSource": "뉴시스",
       "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
@@ -267,26 +210,26 @@
           "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
         },
         {
-          "url": "https://www.mk.co.kr/news/society/12241976",
-          "source": "매일경제",
-          "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
+          "source": "연합뉴스TV",
+          "title": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV"
         }
       ]
     },
     {
-      "id": "fire-2026-12-21-busan-yeongdo-sasang",
-      "sourceIdx": 45,
-      "title": "부산 사상구 다가구주택 화재",
+      "id": "fire_20261221_48",
+      "sourceIdx": 48,
+      "title": "부산 영동구 음식점 및 사상구 주택 화재",
       "sido": "부산광역시",
-      "sigungu": "사상구",
+      "sigungu": "영도구 / 사상구",
       "ignitionTime": "2026-12-21T19:33:00+09:00",
       "ignitionDate": "2026-12-21",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 200,
-      "propertyDamageText": "소방서 추산 100만원",
-      "summary": "부산 사상구의 다가구주택에서 불이 나 거주자가 연기를 흡입해 병원 치료를 받았다.",
+      "propertyDamageText": "음식점 및 다가구주택 각각 100만 원 상당 재산 피해",
+      "summary": "부산 영도구 음식점 주방 및 사상구 다가구주택에서 잇따라 화재가 발생해 1명이 연기를 흡입함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222041800051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 주택과 상가서 잇따라 화재…1명 연기 흡입 - 연합뉴스",
@@ -578,8 +521,8 @@
       ]
     },
     {
-      "id": "fire_20261224_58",
-      "sourceIdx": 58,
+      "id": "fire_20261223_52",
+      "sourceIdx": 52,
       "title": "고령군 비닐하우스 화재",
       "sido": "경상북도",
       "sigungu": "고령군 다산면",
@@ -589,8 +532,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "비닐하우스 1개 동 일부, 토마토 1t 및 농자재 소실",
-      "summary": "경북 고령군 다산면의 농자재 보관용 비닐하우스에서 불이 나 2시간 10분 만에 진화되었습니다.",
+      "propertyDamageText": "비닐하우스 일부, 토마토 1t, 모종 및 농자재 소실",
+      "summary": "경북 고령군 다산면의 농자재 보관용 비닐하우스에서 불이 나 2시간 10분 만에 진화됨.",
       "newsUrl": "https://www.fpn119.co.kr/261309",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 고령군 비닐하우스 화재… 인명피해 없어 - 소방방재신문",
@@ -660,19 +603,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261222_013",
-      "sourceIdx": 41,
-      "title": "창원시 창원터널 승용차 화재",
+      "id": "fire_20261222_49",
+      "sourceIdx": 49,
+      "title": "창원시 성산구 창원터널 승용차 화재",
       "sido": "경상남도",
-      "sigungu": "창원시 성산구 / 김해시",
+      "sigungu": "창원시 성산구",
       "ignitionTime": "2026-12-22T00:00:00+09:00",
       "ignitionDate": "2026-12-22",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 전소 및 터널 통행 통제",
-      "summary": "창원터널 내부를 달리던 승용차에서 불이 나 28분 만에 꺼졌으며 인명피해는 없었으나 일대 교통이 통제됨.",
+      "propertyDamageText": "승용차 부분 소실",
+      "summary": "창원터널 내부를 달리던 승용차에 불이 나 약 28분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/amp/view/PYH20261222213300052",
       "newsSource": "연합뉴스",
       "newsTitle": "창원터널 내부 승용차 화재…시민 대피 - 연합뉴스",
@@ -722,9 +665,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-21-hwaseong-songsan",
-      "sourceIdx": 27,
-      "title": "화성시 송산면 공장 화재",
+      "id": "fire_20261221_29",
+      "sourceIdx": 29,
+      "title": "화성시 송산면 금속탱크 공장 화재",
       "sido": "경기도",
       "sigungu": "화성시 송산면",
       "ignitionTime": "2026-12-21T19:41:00+09:00",
@@ -733,8 +676,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 2개 동 전소, 1개 동 외벽 일부 소실",
-      "summary": "경기 화성시의 한 금속탱크 제조 공장에서 불이 나 3시간여 만에 꺼졌으며 인명피해는 없었다.",
+      "propertyDamageText": "공장 2개 동 전소 및 1개 동 외벽 소실",
+      "summary": "경기 화성시 송산면의 금속탱크 및 저장용기 제조 공장에서 불이 나 3시간여 만에 진화됨.",
       "newsUrl": "https://www.fpn119.co.kr/261247",
       "newsSource": "FPN-소방방재신문",
       "newsTitle": "경기 화성시 공장 화재… 3시간여 만에 진화, 인명피해 없어 - FPN-소방방재신문",
@@ -742,8 +685,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_010",
-      "sourceIdx": 10,
+      "id": "fire_20261223_08",
+      "sourceIdx": 8,
       "title": "장흥군 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
@@ -754,7 +697,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군의 한 식품가공공장에서 불이 나 공장 일부와 설비가 탔으나 인명피해 없이 진화되었습니다.",
+      "summary": "전남 장흥군 안양면의 한 식품가공공장에서 불이 나 3시간여 만에 진화되었으며 인명피해는 발생하지 않음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922191",
       "newsSource": "뉴시스",
       "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타",
@@ -762,8 +705,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_009",
-      "sourceIdx": 9,
+      "id": "fire_20261224_07",
+      "sourceIdx": 7,
       "title": "구미시 인의동 공원 쓰레기수거장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -774,7 +717,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "summary": "경북 구미시 인의동의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922301",
       "newsSource": "뉴시스",
       "newsTitle": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화",
@@ -788,9 +731,9 @@
       ]
     },
     {
-      "id": "fire_20261224_04_1",
+      "id": "fire_20261223_04",
       "sourceIdx": 4,
-      "title": "금정구 인쇄소 화재",
+      "title": "부산 금정구 인쇄소 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
       "ignitionTime": "2026-12-23T21:01:00+09:00",
@@ -799,8 +742,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 425,
-      "propertyDamageText": "내부 사무기기 등 소실 (소방서 추산 425만 원)",
-      "summary": "부산 금정구의 한 인쇄소에서 전기히터 과열로 추정되는 불이 나 내부 사무기기를 태우고 32분 만에 진화되었습니다.",
+      "propertyDamageText": "내부 사무기기 등 소실, 소방서 추산 425만 원 피해",
+      "summary": "부산 금정구의 한 건물 1층 인쇄소에서 전기히터 부주의로 추정되는 화재가 발생해 32분 만에 꺼짐.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224040400051",
       "newsSource": "연합뉴스",
       "newsTitle": "\"전기히터 켜두고 퇴근\" 인쇄소 화재…인명피해 없어",
@@ -860,9 +803,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_18",
-      "sourceIdx": 18,
-      "title": "태안군 소원면 단독주택 화재",
+      "id": "fire_20261223_17",
+      "sourceIdx": 17,
+      "title": "태안군 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
       "ignitionTime": "2026-12-24T09:25:00+09:00",
@@ -871,8 +814,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실 (소방서 추산 약 400만 원)",
-      "summary": "충남 태안군 소원면의 한 단독주택 화목보일러실에서 불이 나 70대 부부가 대피했으며 인명피해는 없었습니다.",
+      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실, 소방서 추산 약 400만 원 피해",
+      "summary": "충남 태안군 소원면의 단독주택에서 화목보일러 과열 등으로 추정되는 불이 나 70대 부부가 대피함.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -880,8 +823,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_004",
-      "sourceIdx": 4,
+      "id": "fire_20261224_03",
+      "sourceIdx": 3,
       "title": "합천군 묘산면 돈사 화재",
       "sido": "경상남도",
       "sigungu": "합천군 묘산면",
@@ -891,8 +834,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 10929,
-      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사, 소방서 추산 1억 929만 원 재산 피해",
-      "summary": "경남 합천군 묘산면의 한 돈사에서 원인을 알 수 없는 불이 나 돼지 445마리가 폐사하고 1억여 원의 재산 피해가 발생했습니다.",
+      "propertyDamageText": "돈사 50㎡ 소실 및 돼지 445마리 폐사로 소방서 추산 1억 929만 원 상당 피해",
+      "summary": "경남 합천군 묘산면의 한 돈사에서 화재가 발생해 돼지 445마리가 폐사하고 1억여 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224042400052",
       "newsSource": "연합뉴스",
       "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해",
