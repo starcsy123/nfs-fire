@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 09:38",
+  "updatedAt": "2026-12-24 10:53",
   "incidents": [
     {
       "id": "fire_20261221_jeju_ship2",
@@ -212,8 +212,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-dangjin-school",
-      "sourceIdx": 35,
+      "id": "fire_20261222_2018_dangjin",
+      "sourceIdx": 40,
       "title": "당진시 고등학교 실습동 화재",
       "sido": "충청남도",
       "sigungu": "당진시",
@@ -223,8 +223,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3600,
-      "propertyDamageText": "소방서 추산 3천600만원",
-      "summary": "충남 당진시의 한 고등학교 실습동에서 불이 나 밀링머신 등이 불타고 3천600만원의 재산피해가 발생했으나 학생 4명이 대피해 인명피해는 없었다.",
+      "propertyDamageText": "3천600만원 상당",
+      "summary": "고등학교 철강제조 실습동에서 불이 나 건물 일부와 장비가 타고 57분 만에 꺼짐",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261222010800063",
       "newsSource": "연합뉴스",
       "newsTitle": "당진 고교 실습동서 화재…\"인명피해 없어\" - 연합뉴스",
@@ -547,8 +547,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-incheon-michuhol",
-      "sourceIdx": 17,
+      "id": "fire_20261223_0830_incheon",
+      "sourceIdx": 26,
       "title": "인천 미추홀구 제2경인고속도로 화물차 화재",
       "sido": "인천광역시",
       "sigungu": "미추홀구 학익동",
@@ -558,8 +558,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 전소 및 야산 일부 소실",
-      "summary": "인천 미추홀구 제2경인고속도로를 달리던 화물차에서 불이 나 인근 야산으로 번졌으나 인명피해 없이 진화됐다.",
+      "propertyDamageText": "화물차 1대 전소 및 야산 일부 소실",
+      "summary": "고속도로를 달리던 화물차에서 불이 나 인근 야산으로 번졌으나 30여 분 만에 진화됨",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002587_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "제2경인고속도로 달리던 화물차서 불‥야산 옮겨붙어 진화 - MBC 뉴스",
@@ -660,32 +660,12 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-21-gumi-house",
-      "sourceIdx": 38,
-      "title": "구미시 신평동 다가구주택 화재",
-      "sido": "경상북도",
-      "sigungu": "구미시 신평동",
-      "ignitionTime": "2026-12-21T09:42:00+09:00",
-      "ignitionDate": "2026-12-21",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 세대 전소 및 집기류 소실",
-      "summary": "경북 구미시 다가구주택에서 불이 나서 1층 세대가 전소되고 30대 여성이 화상을 입음.",
-      "newsUrl": "https://www.newspim.com/news/view/20261221000219",
-      "newsSource": "뉴스핌",
-      "newsTitle": "구미 신평동 다가구주택서 화재...30대 부상 - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_2026_002",
       "sourceIdx": 7,
       "title": "광명시 안양천로 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
-      "ignitionTime": "2026-12-23T18:50:00+09:00",
+      "ignitionTime": "2026-12-23T06:50:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
@@ -742,28 +722,33 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-anseong-highway",
-      "sourceIdx": 9,
-      "title": "안성시 경부고속도로 승용차 화재",
+      "id": "fire_20261224_0301_anseong",
+      "sourceIdx": 6,
+      "title": "안성시 원곡면 경부고속도로 SUV 화재",
       "sido": "경기도",
-      "sigungu": "안성시",
+      "sigungu": "안성시 원곡면",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재",
-      "summary": "경기도 안성시 경부고속도로 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 운전자가 부상을 입고 구조됐다.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
+      "propertyDamageText": "차량 전소",
+      "summary": "경부고속도로에서 50대 운전자가 몰던 SUV가 갓길 가드레일을 들이받아 화재가 발생하고 운전자가 구조됨",
+      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
+      "newsSource": "뉴시스",
+      "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002827_37012.html",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
           "source": "MBC 뉴스",
-          "title": "의식불명 운전자 가까스로 구조‥차량 화재 잇따라 - MBC 뉴스"
+          "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
+        },
+        {
+          "url": "https://www.mk.co.kr/news/society/12241976",
+          "source": "매일경제",
+          "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조"
         }
       ]
     },
@@ -788,8 +773,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-23-jangheung-anyang",
-      "sourceIdx": 4,
+      "id": "fire_20261223_2322_jangheung",
+      "sourceIdx": 8,
       "title": "장흥군 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
@@ -799,8 +784,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군의 한 식품가공공장에서 불이 나 3시간여 만에 꺼졌으며 인명피해는 없었다.",
+      "propertyDamageText": "공장 일부 및 설비 소실·그을림",
+      "summary": "장흥군의 식품가공공장에서 불이 나 3시간여 만에 진화됨",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922191",
       "newsSource": "뉴시스",
       "newsTitle": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타",
@@ -808,8 +793,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-24-gumi-inidong",
-      "sourceIdx": 3,
+      "id": "fire_20261224_0038_gumi",
+      "sourceIdx": 7,
       "title": "구미시 인의동 공원 쓰레기수거장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -819,8 +804,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "쓰레기수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 진화됐다.",
+      "propertyDamageText": "재활용 쓰레기수거장 일부 및 배선함 소실",
+      "summary": "구미시의 한 공원 쓰레기 수거장에서 불이 나 30여 분 만에 꺼짐",
       "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922301",
       "newsSource": "뉴시스",
       "newsTitle": "구미 공원 쓰레기수거장 화재, 사상없어…30분만에 진화",
@@ -834,8 +819,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-23-busan-geumjeong",
-      "sourceIdx": 0,
+      "id": "fire_20261223_2101_busan",
+      "sourceIdx": 3,
       "title": "부산 금정구 인쇄소 화재",
       "sido": "부산광역시",
       "sigungu": "금정구",
@@ -846,12 +831,18 @@
       "injuries": 0,
       "propertyDamageManwon": 425,
       "propertyDamageText": "소방서 추산 425만원",
-      "summary": "부산 금정구의 한 인쇄소에서 전기히터 부주의로 추정되는 불이 나 425만원의 재산피해가 발생했다.",
+      "summary": "건물 1층 인쇄소에서 전기히터 과열로 추정되는 불이 나 32분 만에 꺼짐",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261224040400051",
       "newsSource": "연합뉴스",
       "newsTitle": "\"전기히터 켜두고 퇴근\" 인쇄소 화재…인명피해 없어",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
+          "source": "연합뉴스TV",
+          "title": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV"
+        }
+      ]
     },
     {
       "id": "fire-2026-12-23-busan-gangseo",
@@ -912,6 +903,32 @@
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": []
+    },
+    {
+      "id": "fire_20261224_0239_hapcheon",
+      "sourceIdx": 2,
+      "title": "합천군 묘산면 돈사 화재",
+      "sido": "경상남도",
+      "sigungu": "합천군 묘산면",
+      "ignitionTime": "2026-12-24T02:39:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 10929,
+      "propertyDamageText": "1억929만여원 상당",
+      "summary": "합천군 돈사에서 불이 나 돈사 50㎡가 소실되고 돼지 445마리가 폐사함",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261224042400052",
+      "newsSource": "연합뉴스",
+      "newsTitle": "합천서 돈사 화재…돼지 445마리 폐사·1억900만원 재산피해",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261224_0003922542",
+          "source": "뉴시스",
+          "title": "합천 돈사 화재 445마리 폐사…재산피해 1.1억"
+        }
+      ]
     }
   ]
 }
