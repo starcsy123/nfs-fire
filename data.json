@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 17:50",
+  "updatedAt": "2026-12-24 18:42",
   "incidents": [
     {
       "id": "fire_20261223_012",
@@ -115,33 +115,33 @@
       ]
     },
     {
-      "id": "fire_20261224_06",
-      "sourceIdx": 6,
-      "title": "안성시 원곡면 경부고속도로 SUV 차량 화재",
+      "id": "fire_20261224_001",
+      "sourceIdx": 32,
+      "title": "안성시 경부고속도로 안성휴게소 인근 승용차 화재",
       "sido": "경기도",
-      "sigungu": "안성시 원곡면",
+      "sigungu": "안성시",
       "ignitionTime": "2026-12-22T02:40:00+09:00",
       "ignitionDate": "2026-12-22",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "SUV 차량 전소",
-      "summary": "경부고속도로 안성휴게소 인근에서 50대 운전자가 몰던 SUV가 가드레일을 들이받은 뒤 화재가 발생해 운전자가 부상을 입고 구조됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261224_0003922454",
-      "newsSource": "뉴시스",
-      "newsTitle": "50대 운전자 몰던 SUV 고속도로 갓길 들이받고 화재",
+      "propertyDamageText": "차량 일부 소실",
+      "summary": "경부고속도로 안성휴게소 인근에서 가드레일을 들이받은 차량에 불이 나 시민이 50대 운전자를 구조했으며 40분 만에 진화되었습니다.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
-          "source": "MBC 뉴스",
-          "title": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907937&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "불난 차량서 '깜빡'…\"일단 꺼내겠다\" 생명 구한 눈썰미"
         },
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
-          "source": "연합뉴스TV",
-          "title": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV"
+          "url": "https://www.mk.co.kr/news/society/12241976",
+          "source": "매일경제",
+          "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 - 매일경제"
         }
       ]
     },
@@ -517,37 +517,6 @@
       ]
     },
     {
-      "id": "fire_20261224_04",
-      "sourceIdx": 29,
-      "title": "안성시 안성휴게소 인근 승용차 화재",
-      "sido": "경기도",
-      "sigungu": "안성시",
-      "ignitionTime": "2026-12-24T03:00:00+09:00",
-      "ignitionDate": "2026-12-24",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "경부고속도로 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 운전자 1명이 구조되었습니다.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907937&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "불난 차량서 '깜빡'…\"일단 꺼내겠다\" 생명 구한 눈썰미"
-        },
-        {
-          "url": "https://www.mk.co.kr/news/society/12241976",
-          "source": "매일경제",
-          "title": "“눈썰미가 살렸다”…경부고속도로 차량 화재, 지나던 운전자가 50대 구조 - 매일경제"
-        }
-      ]
-    },
-    {
       "id": "fire_20261221_29",
       "sourceIdx": 29,
       "title": "화성시 송산면 금속탱크 공장 화재",
@@ -568,9 +537,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_24",
-      "sourceIdx": 24,
-      "title": "장흥군 식품제조공장 화재",
+      "id": "fire_20261224_005",
+      "sourceIdx": 25,
+      "title": "장흥군 식품가공공장 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-23T23:22:00+09:00",
@@ -580,7 +549,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 일부 및 내부 설비 소실",
-      "summary": "장흥군 한 맛김·김부각 제조공장에서 심야에 불이 나 공장 일부와 설비가 소실되었으나 인명피해는 없었습니다.",
+      "summary": "장흥군 안양면의 한 맛김·김부각 제조공장에서 불이 나 3시간 11분 만에 완전히 진화되었으며 인명피해는 없습니다.",
       "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
       "newsSource": "프레시안",
       "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
@@ -594,8 +563,8 @@
       ]
     },
     {
-      "id": "fire_20261224_38",
-      "sourceIdx": 38,
+      "id": "fire_20261224_009",
+      "sourceIdx": 43,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -606,7 +575,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "구미시 한 공원 쓰레기장에서 불이 나 재활용 수거장 일부를 태우고 32분 만에 진화되었습니다.",
+      "summary": "구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 꺼졌으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -620,33 +589,33 @@
       ]
     },
     {
-      "id": "fire_20261224_19",
-      "sourceIdx": 19,
-      "title": "부산 금정구 인쇄소 화재",
+      "id": "fire-2026-12-24-001",
+      "sourceIdx": 60,
+      "title": "부산광역시 부산진구 인쇄소 화재",
       "sido": "부산광역시",
-      "sigungu": "금정구",
+      "sigungu": "부산진구 부곡동",
       "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 425,
-      "propertyDamageText": "사무기기 등 425만 원 소실",
-      "summary": "부산 금정구의 한 인쇄소에서 전기히터 과열로 추정되는 불이 나 4명이 대피하고 32분 만에 꺼졌습니다.",
-      "newsUrl": "https://idsn.co.kr/news/view/1065580827403033",
-      "newsSource": "매일안전신문",
-      "newsTitle": "부산 금정구 인쇄소 화재로 4명 대피…을숙도대교 인근 화물차에서도 불 - 매일안전신문",
+      "propertyDamageText": "소방 추산 400여만 원 상당의 재산피해 발생",
+      "summary": "부산의 한 인쇄소에서 전기히터 요인으로 추정되는 화재가 발생하여 30여 분 만에 꺼졌으며 4명이 대피했습니다.",
+      "newsUrl": "https://news.knn.co.kr/news/article/196242",
+      "newsSource": "부산경남대표방송 KNN 뉴스",
+      "newsTitle": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fUVZaMzljdUcwOXpmTW9yZ09Zajd6Qmg3R2lNS01zQXFyMi1SUnh1bURJLVJlcG9jSFlNNmNaeERxdlc3c0k1bTV6bjQ3NWF2R1dQMnBJVG9pellIbzZCaS1WV1FzU2ZGREZLbGdST0t3Z3ppVHc?oc=5",
+          "source": "LG헬로비전",
+          "title": "부산 인쇄공장 화재…\"전기히터 켜둔 채 퇴근\" | - LG헬로비전"
+        },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
           "source": "연합뉴스TV",
           "title": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV"
-        },
-        {
-          "url": "https://news.knn.co.kr/news/article/196242",
-          "source": "부산경남대표방송 KNN 뉴스",
-          "title": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스"
         }
       ]
     },
@@ -697,9 +666,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_27",
-      "sourceIdx": 27,
-      "title": "태안군 소원면 단독주택 화재",
+      "id": "fire_20261224_006",
+      "sourceIdx": 28,
+      "title": "태안군 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
       "ignitionTime": "2026-12-24T09:25:00+09:00",
@@ -708,8 +677,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 일부 및 화목보일러 소실 (약 400만원)",
-      "summary": "태안군 한 단독주택의 화목보일러실에서 불이 나 70대 부부가 대피하였으며 인명피해는 없었습니다.",
+      "propertyDamageText": "소방서 추산 약 400만 원",
+      "summary": "태안군 소원면의 한 단독주택 화목보일러실에서 불이 나 주택 일부와 보일러 등이 소실되었으며 70대 부부가 긴급 대피하여 인명피해는 없었습니다.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -814,9 +783,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_09",
-      "sourceIdx": 9,
-      "title": "영월군 삼옥리 건물 화재",
+      "id": "fire_20261224_004",
+      "sourceIdx": 20,
+      "title": "영월군 영월읍 건물 화재",
       "sido": "강원특별자치도",
       "sigungu": "영월군 영월읍",
       "ignitionTime": "2026-12-24T14:44:00+09:00",
@@ -825,8 +794,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "영월군 삼옥리의 한 건물 2층에서 불이 나 소방당국이 진화 작업을 벌였습니다.",
+      "propertyDamageText": "건물 2층 일부 소실",
+      "summary": "영월군 영월읍 삼옥리의 한 건물 2층에서 불이 나 소방당국이 출동하여 큰 불길을 잡고 잔불 정리를 진행 중입니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261224500531",
       "newsSource": "강원일보",
       "newsTitle": "영월 삼옥리 건물서 화재…소방당국 진화 중 - 강원일보",
@@ -834,9 +803,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_28",
-      "sourceIdx": 28,
-      "title": "광명시 안양천로 SUV 화재",
+      "id": "fire_20261224_007",
+      "sourceIdx": 30,
+      "title": "광명시 안양천로 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
       "ignitionTime": "2026-12-23T06:50:00+09:00",
@@ -846,7 +815,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "SUV 차량 1대 전소",
-      "summary": "광명시 안양천로를 달리던 SUV 차량에서 불이 나 차량이 전소되었으나 운전자가 대피하여 인명피해는 없었습니다.",
+      "summary": "광명시 철산동 안양천로를 달리던 SUV 차량에 불이 나 차량이 전소되었으며 운전자가 대피하여 다친 사람은 없습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/MYH20261224052748LLA",
       "newsSource": "연합뉴스TV",
       "newsTitle": "경기 광명 안양천로 달리던 차량 화재…인명피해 없어 - 연합뉴스TV",
@@ -856,6 +825,32 @@
           "url": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
           "source": "MBC 뉴스",
           "title": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261224_003",
+      "sourceIdx": 17,
+      "title": "사상구 베어링 가공공장 화재",
+      "sido": "부산광역시",
+      "sigungu": "사상구",
+      "ignitionTime": "2026-12-24T10:20:00+09:00",
+      "ignitionDate": "2026-12-24",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 300,
+      "propertyDamageText": "소방서 추산 300만 원",
+      "summary": "사상구의 한 베어링 가공공장에서 전기히터 과열로 추정되는 불이 나 1시간 만에 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612241735450m2",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "부산 사상구 공장서 전기히터 과열 추정 화재…인명 피해 없어 - 연합뉴스TV",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/amp/view/AKR20261224152400051",
+          "source": "연합뉴스",
+          "title": "부산 사상구 공장서 전기히터 과열 추정 불…인명 피해 없어 - 연합뉴스"
         }
       ]
     }
