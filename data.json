@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 07:29",
+  "updatedAt": "2026-12-25 08:30",
   "incidents": [
     {
       "id": "오산_빌라_화재",
@@ -302,8 +302,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-gumi",
-      "sourceIdx": 49,
+      "id": "fire-2026-12-24-gumi-1",
+      "sourceIdx": 53,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -314,7 +314,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동 한 공원 쓰레기장에서 불이 나 32분 만에 진화되었습니다.",
+      "summary": "경북 구미시 인의동의 한 공원 쓰레기장에서 불이 나 32분 만에 꺼졌으며 인명피해는 발생하지 않았다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -476,8 +476,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-24-buyeo",
-      "sourceIdx": 8,
+      "id": "fire-2026-12-24-buyeo-1",
+      "sourceIdx": 9,
       "title": "부여군 구룡면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 구룡면",
@@ -488,7 +488,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 일부 소실",
-      "summary": "충남 부여군 단독주택에서 화재가 발생해 80대 남성 1명이 숨졌습니다.",
+      "summary": "충남 부여군 구룡면의 한 단독주택에서 불이 나 80대 남성이 심정지 상태로 병원에 옮겨졌으나 숨졌다.",
       "newsUrl": "https://www.munhwa.com/article/11641216",
       "newsSource": "문화일보",
       "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
@@ -502,8 +502,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-yeongwol",
-      "sourceIdx": 17,
+      "id": "fire-2026-12-24-yeongwol-1",
+      "sourceIdx": 18,
       "title": "영월군 영월읍 건물 화재",
       "sido": "강원특별자치도",
       "sigungu": "영월군 영월읍",
@@ -514,7 +514,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "건물 일부 소실",
-      "summary": "강원 영월군 영월읍의 한 건물 2층에서 불이 나 소방당국에 의해 진화되었습니다.",
+      "summary": "강원 영월군 영월읍의 한 건물 2층에서 불이 나 소방당국이 진화 작업을 벌였다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261224500531",
       "newsSource": "강원일보",
       "newsTitle": "영월 삼옥리 건물서 화재…소방당국 진화 중 - 강원일보",
@@ -574,9 +574,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-dangjin",
-      "sourceIdx": 0,
-      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
+      "id": "fire-2026-12-24-dangjin-1",
+      "sourceIdx": 3,
+      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -584,29 +584,29 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 1동 전소 및 폐기물 소실",
-      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조업체 창고에서 불이 나 4시간여 만에 꺼졌으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
+      "propertyDamageManwon": 4700,
+      "propertyDamageText": "소방서 추산 4,700만 원, 창고 1동 전소",
+      "summary": "충남 당진시 송악읍의 한 폐비닐 재활용시설 창고에서 불이 나 창고 1동이 전소되고 4,700여만 원의 재산피해가 발생했으나 인명피해는 없었다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
+      "newsSource": "뉴시스",
+      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909268&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "충남 당진 우드펠릿 제조 업체서 불…인명피해 없어"
+          "url": "https://www.yna.co.kr/view/AKR20261224169451063",
+          "source": "연합뉴스",
+          "title": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261224_0003923810",
-          "source": "뉴시스",
-          "title": "당진 송악읍 폐비닐 적재장서 불…2시간 만에 초진"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
+          "source": "연합뉴스TV",
+          "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
         }
       ]
     },
     {
-      "id": "fire-2026-12-24-anseong",
-      "sourceIdx": 37,
+      "id": "fire-2026-12-24-anseong-1",
+      "sourceIdx": 40,
       "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
@@ -617,7 +617,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 전소",
-      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 불이 나 40분 만에 진화되었습니다.",
+      "summary": "경기도 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 불이 나 1명이 부상을 입고 병원으로 옮겨졌다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
