@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 12:41",
+  "updatedAt": "2026-12-25 13:45",
   "incidents": [
     {
       "id": "fire-2026-12-22-pocheon-factory",
@@ -481,9 +481,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-dangjin-wood",
-      "sourceIdx": 0,
-      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
+      "id": "fire_20261224_dangjin",
+      "sourceIdx": 6,
+      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -492,17 +492,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 및 폐비닐 150t 전소, 소방서 추산 4700여만원",
-      "summary": "충남 당진시 송악읍의 한 우드펠릿 제조업체 창고에서 불이 나 4시간여 만에 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
+      "propertyDamageText": "소방서 추산 4700여만원",
+      "summary": "충청남도 당진시 송악읍의 한 폐비닐 재활용시설 창고에서 불이 나 폐비닐 150t 등이 타며 창고 1동이 전소되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
+      "newsSource": "뉴시스",
+      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261225_0003923853",
-          "source": "뉴시스",
-          "title": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소"
+          "url": "https://www.yna.co.kr/view/AKR20261224169451063",
+          "source": "연합뉴스",
+          "title": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
@@ -543,10 +543,10 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-buan-storage",
-      "sourceIdx": 3,
+      "id": "fire_20261224_buan",
+      "sourceIdx": 4,
       "title": "부안군 계화면 벼 건조 창고 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "부안군 계화면",
       "ignitionTime": "2026-12-24T19:25:00+09:00",
       "ignitionDate": "2026-12-24",
@@ -554,8 +554,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 전체(399㎡) 및 벼 70여t, 지게차 등 소실, 3억2000여만원 재산피해",
-      "summary": "전북 부안군 계화면의 벼 건조 창고에서 화재가 발생해 2시간 40여 분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "소방서 추산 3억2000여만원",
+      "summary": "전라북도 부안군 계화면의 벼 건조 창고에서 불이 나 공장 건물과 벼, 지게차 등이 타며 3억 2천여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -563,10 +563,10 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-24-익산-플라스틱",
-      "sourceIdx": 4,
+      "id": "fire_20261224_익산",
+      "sourceIdx": 5,
       "title": "익산시 함라면 플라스틱 제조공장 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "익산시 함라면",
       "ignitionTime": "2026-12-24T20:10:00+09:00",
       "ignitionDate": "2026-12-24",
@@ -574,11 +574,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "공장 일부(80㎡) 및 내부 기기 소실, 4300여만원 재산피해",
-      "summary": "전북 익산시 함라면의 플라스틱 제조 공장에서 불이 나 1시간 35분 만에 꺼졌으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "소방서 추산 4300여만원",
+      "summary": "전라북도 익산시 함라면의 플라스틱 제조 공장에서 불이 나 공장 일부와 내부 기기가 타며 4300여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261225_jangheung",
+      "sourceIdx": 3,
+      "title": "장흥군 장흥읍 주택 화재",
+      "sido": "전라남도",
+      "sigungu": "장흥군 장흥읍",
+      "ignitionTime": "2026-12-25T12:30:00+09:00",
+      "ignitionDate": "2026-12-25",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 3,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "전라남도 장흥군 장흥읍의 한 주택에서 불이 나 10대 3명이 심정지 상태로 병원에 이송되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923984",
+      "newsSource": "뉴시스",
+      "newsTitle": "장흥서 주택 화재, 진화중…남매 추정 10대 3명 '심정지'",
       "timeVerified": true,
       "relatedNews": []
     }
