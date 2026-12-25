@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-25 23:38",
+  "updatedAt": "2026-12-26 00:34",
   "incidents": [
-    {
-      "id": "fire_20261223_06",
-      "sourceIdx": 20,
-      "title": "칠곡군 경부고속도로 화물차 화재",
-      "sido": "경상북도",
-      "sigungu": "칠곡군",
-      "ignitionTime": "2026-12-23T00:00:00+09:00",
-      "ignitionDate": "2026-12-23",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 3,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "화물차 화재 및 도로 차로 통제",
-      "summary": "경북 칠곡군 경부고속도로 서울 방향 칠곡물류IC 인근에서 화물차 화재가 발생하여 출근길 해당 구간의 일부 차로가 통제되고 정체가 빚어졌다.",
-      "newsUrl": "https://www.etoday.co.kr/news/view/2664270",
-      "newsSource": "이투데이",
-      "newsTitle": "[속보] 경부고속도로 칠곡물류IC 인근 화물차 화재 발생 - 이투데이",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261223_0003920352",
-          "source": "뉴시스",
-          "title": "칠곡 경부고속도로 양방향서 화재·추돌…차량정체 극심 - 뉴시스"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261223020151053",
-          "source": "연합뉴스",
-          "title": "칠곡 경부고속도로서 추돌·화재 사고 잇달아…양방향 일부 차단(종합) - 연합뉴스"
-        }
-      ]
-    },
     {
       "id": "fire_20261223_05",
       "sourceIdx": 24,
@@ -518,7 +487,7 @@
       ]
     },
     {
-      "id": "fire-20261224-buan",
+      "id": "fire_20261224_buan",
       "sourceIdx": 33,
       "title": "부안군 벼 건조 창고 화재",
       "sido": "전북특별자치도",
@@ -529,8 +498,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 399㎡ 및 벼 70t, 지게차, 트럭, 건조기 등 소실 (소방서 추산 3억2000여만 원)",
-      "summary": "전북특별자치도 부안군 계화면의 한 벼 건조 창고에서 불이 나 공장 건물과 내부 시설 등이 타 3억여 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "공장 건물 전체 및 벼 70여t, 지게차 등 소실 (3억 2000여만 원)",
+      "summary": "전북 부안군 계화면의 벼 건조 창고에서 불이 나 3억 2000여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -538,7 +507,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261224-iksan",
+      "id": "fire_20261224_익산",
       "sourceIdx": 34,
       "title": "익산시 플라스틱 제조공장 화재",
       "sido": "전북특별자치도",
@@ -549,8 +518,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "공장 일부 80㎡ 및 내부 기기 소실 (소방서 추산 4300여만 원)",
-      "summary": "전북특별자치도 익산시 함라면의 플라스틱 제조 공장에서 불이 나 1시간 35분 만에 진화되었습니다.",
+      "propertyDamageText": "공장 일부 및 내부 기기 소실 (4300여만 원)",
+      "summary": "전북 익산시 함라면의 플라스틱 제조 공장에서 화재가 발생해 4300여만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
