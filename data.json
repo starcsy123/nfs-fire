@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 03:33",
+  "updatedAt": "2026-12-26 04:37",
   "incidents": [
     {
       "id": "fire_20261224_25",
@@ -167,9 +167,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_taean_house",
-      "sourceIdx": 104,
-      "title": "충청남도 태안군 단독주택 화재",
+      "id": "fire_20261223_taean",
+      "sourceIdx": 102,
+      "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
       "ignitionTime": "2026-12-23T10:23:00+09:00",
@@ -178,17 +178,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 64㎡ 소실",
-      "summary": "태안군 소원면 단독주택 화목보일러실에서 화재가 발생해 400만 원의 재산피해 발생.",
+      "propertyDamageText": "주택 일부 및 화목보일러 소실",
+      "summary": "충남 태안군 소원면의 단독주택 화목보일러실에서 불이 나 400만 원의 재산 피해가 발생했다.",
       "newsUrl": "https://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "http://www.fpn119.co.kr/261364",
-          "source": "소방방재신문",
-          "title": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문"
+          "url": "https://www.newspim.com/news/view/20261224000694",
+          "source": "뉴스핌",
+          "title": "태안 화재 진압에 힘 보탠 대전소방관들...현장서 꽃핀 '동료애' - 뉴스핌"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261224106100063",
+          "source": "연합뉴스",
+          "title": "교육 왔다 화재 현장으로…대전소방, 태안 해상낚시터 진화 도와 - 연합뉴스"
         }
       ]
     },
@@ -281,8 +286,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 화재 발생",
-      "summary": "충남 부여군 구룡면의 한 단독주택에서 화재가 발생해 80대 남성이 숨지고 아내는 대피함.",
+      "propertyDamageText": "단독주택 화재",
+      "summary": "충남 부여군의 단독주택에서 화재가 발생해 80대 남성이 숨졌다.",
       "newsUrl": "https://www.munhwa.com/article/11641216",
       "newsSource": "문화일보",
       "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
@@ -317,8 +322,8 @@
     },
     {
       "id": "fire_20261223_gwangmyeong",
-      "sourceIdx": 100,
-      "title": "경기도 광명시 차량 화재",
+      "sourceIdx": 97,
+      "title": "광명시 철산동 SUV 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
       "ignitionTime": "2026-12-23T06:50:00+09:00",
@@ -328,7 +333,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "광명시 철산동 안양천로를 달리던 SUV 차량에서 화재가 발생해 차량이 전소됨.",
+      "summary": "경기 광명시 철산동 안양천로 인근에서 SUV 차량에 불이 나 전소되었다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스",
@@ -369,7 +374,7 @@
     },
     {
       "id": "fire_20261224_dangjin",
-      "sourceIdx": 102,
+      "sourceIdx": 103,
       "title": "당진시 송악읍 폐비닐 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
@@ -379,8 +384,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소 및 재산피해 4,700여만 원",
-      "summary": "충남 당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 폐비닐 150t을 태우고 4시간여 만에 진화됨.",
+      "propertyDamageText": "창고 1동 전소 및 폐비닐 150t 소실",
+      "summary": "충남 당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 창고 1동과 폐비닐이 타서 4,700여만 원의 재산 피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
       "newsSource": "뉴시스",
       "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
@@ -392,14 +397,14 @@
           "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261224169400063",
-          "source": "연합뉴스",
-          "title": "당진 우드펠릿 제조 업체서 불…\"화재 진압중\" - 연합뉴스"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003084_36918.html",
+          "source": "MBC 뉴스",
+          "title": "충남 당진 폐기물 창고서 불‥다친 사람 없어 - MBC 뉴스"
         }
       ]
     },
     {
-      "id": "fire_20261224_anseong",
+      "id": "fire_20261223_anseong",
       "sourceIdx": 96,
       "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
@@ -410,8 +415,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재 전소",
-      "summary": "경기 안성시 경부고속도로 서울방향 안성휴게소 인근을 달리던 승용차가 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 구조됨.",
+      "propertyDamageText": "승용차 화재",
+      "summary": "경기 안성시 경부고속도로 서울방향 안성휴게소 인근에서 승용차가 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입었다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
@@ -430,7 +435,7 @@
       ]
     },
     {
-      "id": "fire_20261224_buan",
+      "id": "fire-20261224-02",
       "sourceIdx": 33,
       "title": "부안군 벼 건조 창고 화재",
       "sido": "전북특별자치도",
@@ -441,8 +446,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 전체(399㎡) 및 내부에 있던 벼 70여t, 지게차, 트럭, 건조기 등 소실",
-      "summary": "전북 부안군 계화면의 벼 건조 창고에서 불이 나 2시간 40여 분 만에 진화되었으며 3억 2000여만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "공장 건물 전체(399㎡) 및 내부에 있던 벼 70여t, 지게차, 트럭, 건조기 등 소실 (소방서 추산 3억 2000여만 원)",
+      "summary": "전북 부안군 계화면의 벼 건조 창고에서 불이 나 2시간 40여 분 만에 진화되었으며 3억여 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -450,7 +455,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_iksan",
+      "id": "fire-20261224-03",
       "sourceIdx": 34,
       "title": "익산시 플라스틱 제조공장 화재",
       "sido": "전북특별자치도",
@@ -461,8 +466,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "공장 일부(80㎡) 및 내부 기기 소실",
-      "summary": "전북 익산시 함라면의 플라스틱 제조 공장에서 불이 나 1시간 35분 만에 진화되었으며 4300여만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "공장 일부(80㎡) 및 내부 기기 소실 (소방서 추산 4300여만 원)",
+      "summary": "전북 익산시 함라면의 플라스틱 제조 공장에서 불이 나 1시간 35분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
