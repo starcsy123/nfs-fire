@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 04:37",
+  "updatedAt": "2026-12-26 05:28",
   "incidents": [
     {
       "id": "fire_20261224_25",
@@ -167,8 +167,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_taean",
-      "sourceIdx": 102,
+      "id": "FIRE-2026-12-24-02",
+      "sourceIdx": 101,
       "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
@@ -179,8 +179,8 @@
       "injuries": 0,
       "propertyDamageManwon": 400,
       "propertyDamageText": "주택 일부 및 화목보일러 소실",
-      "summary": "충남 태안군 소원면의 단독주택 화목보일러실에서 불이 나 400만 원의 재산 피해가 발생했다.",
-      "newsUrl": "https://www.fpn119.co.kr/261364",
+      "summary": "충청남도 태안군 소원면의 단독주택 화목보일러실에서 불이 나 거주하던 70대 부부는 대피하여 인명피해는 없었고 소방서 추산 400만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
       "timeVerified": true,
@@ -373,9 +373,9 @@
       ]
     },
     {
-      "id": "fire_20261224_dangjin",
+      "id": "FIRE-2026-12-24-01",
       "sourceIdx": 103,
-      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
+      "title": "당진시 송악읍 폐기물 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -385,7 +385,7 @@
       "injuries": 0,
       "propertyDamageManwon": 4700,
       "propertyDamageText": "창고 1동 전소 및 폐비닐 150t 소실",
-      "summary": "충남 당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 창고 1동과 폐비닐이 타서 4,700여만 원의 재산 피해가 발생했다.",
+      "summary": "충청남도 당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 4시간여 만에 진화되었으며, 인명피해는 없으나 창고와 폐비닐이 소실되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
       "newsSource": "뉴시스",
       "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
@@ -435,7 +435,7 @@
       ]
     },
     {
-      "id": "fire-20261224-02",
+      "id": "fire-20261224-buan",
       "sourceIdx": 33,
       "title": "부안군 벼 건조 창고 화재",
       "sido": "전북특별자치도",
@@ -446,8 +446,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 전체(399㎡) 및 내부에 있던 벼 70여t, 지게차, 트럭, 건조기 등 소실 (소방서 추산 3억 2000여만 원)",
-      "summary": "전북 부안군 계화면의 벼 건조 창고에서 불이 나 2시간 40여 분 만에 진화되었으며 3억여 원의 재산피해가 발생함.",
+      "propertyDamageText": "공장 건물 399㎡ 및 벼 70여t, 지게차, 트럭, 건조기 소실",
+      "summary": "전북 부안군 계화면의 한 벼 건조 창고에서 불이 나 3억 2000여만 원의 재산피해가 발생했으나 인명피해는 없었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -475,8 +475,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261225_jangheung",
-      "sourceIdx": 65,
+      "id": "FIRE-2026-12-25-02",
+      "sourceIdx": 63,
       "title": "장흥군 장흥읍 주택 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 장흥읍",
@@ -487,7 +487,7 @@
       "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 내부 전소",
-      "summary": "전남 장흥군 장흥읍의 한 주택에서 불이 나 집 안에 있던 어린이 3남매가 숨지는 참변이 발생함.",
+      "summary": "전라남도 장흥군 장흥읍의 단독주택에서 불이 나 집 안에 있던 어린 세 남매가 화장실에서 심정지 상태로 발견되어 병원으로 옮겨졌으나 숨졌습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261225044200054",
       "newsSource": "연합뉴스",
       "newsTitle": "장흥 주택 화재 일가족, 지자체 지원받던 장애인 가정 - 연합뉴스",
