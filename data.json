@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 13:45",
+  "updatedAt": "2026-12-25 14:44",
   "incidents": [
     {
       "id": "fire-2026-12-22-pocheon-factory",
@@ -209,8 +209,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-구미-쓰레기장",
-      "sourceIdx": 46,
+      "id": "fire_20261223_56",
+      "sourceIdx": 56,
       "title": "구미시 인의동 공원 쓰레기장 화재",
       "sido": "경상북도",
       "sigungu": "구미시 인의동",
@@ -220,8 +220,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재활용 쓰레기 수거장 일부 및 배선함 소실",
-      "summary": "경북 구미시 인의동의 공원 쓰레기장에서 불이 나 32분 만에 진화되었습니다.",
+      "propertyDamageText": "재활용 쓰레기 수거장 및 배선함 소실",
+      "summary": "구미시 인의동의 한 공원 쓰레기장에서 불이 나 30여 분 만에 꺼졌다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/880775",
       "newsSource": "대구MBC",
       "newsTitle": "구미 인의동 공원 쓰레기장 화재…32분 만에 꺼져 - 대구MBC",
@@ -235,19 +235,19 @@
       ]
     },
     {
-      "id": "fire_20261224_01",
-      "sourceIdx": 64,
-      "title": "부산시 부곡동 인쇄소 화재",
+      "id": "fire_20261223_busan",
+      "sourceIdx": 75,
+      "title": "부산시 인쇄소 화재",
       "sido": "부산광역시",
-      "sigungu": "금정구 부곡동",
+      "sigungu": "부곡동",
       "ignitionTime": "2026-12-23T21:00:00+09:00",
       "ignitionDate": "2026-12-23",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 736,
-      "propertyDamageText": "사무실 내부 등이 불에 타 소방 추산 400여만 원 재산피해",
-      "summary": "부산시 금정구 부곡동 인쇄소에서 전기히터 부근으로 추정되는 화재가 발생해 30여 분 만에 꺼졌으며 4명이 대피함.",
+      "propertyDamageText": "사무실 내부 등이 불에 타 소방 추산 400여만 원 상당의 재산피해 발생",
+      "summary": "부산의 한 인쇄소에서 전기히터 부주의로 추정되는 화재가 발생해 4명이 대피하고 소방추산 400여만 원의 재산피해가 났다.",
       "newsUrl": "https://news.knn.co.kr/news/article/196242",
       "newsSource": "부산경남대표방송 KNN 뉴스",
       "newsTitle": "부산 인쇄소 화재,4명 대피 - 부산경남대표방송 KNN 뉴스",
@@ -383,9 +383,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-24-부여-주택",
-      "sourceIdx": 9,
-      "title": "부여군 구룡면 단독주택 화재",
+      "id": "fire_20261224_22",
+      "sourceIdx": 22,
+      "title": "부여군 구룡면 주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 구룡면",
       "ignitionTime": "2026-12-24T08:22:00+09:00",
@@ -394,8 +394,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 화재로 80대 남성 1명 사망",
-      "summary": "충남 부여군 구룡면의 한 단독주택에서 불이 나 80대 남성 1명이 숨졌습니다.",
+      "propertyDamageText": "주택 일부 소실 및 인명피해 발생",
+      "summary": "충남 부여군의 한 단독주택에서 불이 나 80대 남성이 숨지고 아내는 대피했다.",
       "newsUrl": "https://www.munhwa.com/article/11641216",
       "newsSource": "문화일보",
       "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
@@ -409,19 +409,19 @@
       ]
     },
     {
-      "id": "fire-2026-12-24-영월-건물",
-      "sourceIdx": 15,
+      "id": "fire_20261224_24",
+      "sourceIdx": 24,
       "title": "영월군 영월읍 건물 화재",
       "sido": "강원특별자치도",
-      "sigungu": "영월군 영월읍",
+      "sigungu": "영월군 영월읍 삼옥리",
       "ignitionTime": "2026-12-24T14:44:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 2층 일부 소실",
-      "summary": "강원 영월군 영월읍의 한 건물 2층에서 불이 나 소방당국에 의해 진화되었습니다.",
+      "propertyDamageText": "건물 일부 소실",
+      "summary": "영월군 영월읍 삼옥리의 한 건물 2층에서 불이 나 소방당국이 진화 작업을 벌였다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261224500531",
       "newsSource": "강원일보",
       "newsTitle": "영월 삼옥리 건물서 화재…소방당국 진화 중 - 강원일보",
@@ -481,9 +481,9 @@
       ]
     },
     {
-      "id": "fire_20261224_dangjin",
-      "sourceIdx": 6,
-      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
+      "id": "fire_20261224_01",
+      "sourceIdx": 1,
+      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -492,17 +492,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "소방서 추산 4700여만원",
-      "summary": "충청남도 당진시 송악읍의 한 폐비닐 재활용시설 창고에서 불이 나 폐비닐 150t 등이 타며 창고 1동이 전소되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
-      "newsSource": "뉴시스",
-      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소",
+      "propertyDamageText": "창고 1동 전소 및 폐비닐 150t 소실",
+      "summary": "충남 당진의 한 우드펠릿 제조업체 및 폐비닐 재활용 창고에서 불이 나 창고 1동이 전소되고 4700여만 원의 재산피해가 발생했다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261224169451063",
-          "source": "연합뉴스",
-          "title": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)"
+          "url": "https://www.newsis.com/view/NISX20261225_0003923853",
+          "source": "뉴시스",
+          "title": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소"
         },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
@@ -512,8 +512,8 @@
       ]
     },
     {
-      "id": "fire_20261224_anseong_car",
-      "sourceIdx": 38,
+      "id": "fire_20261223_41",
+      "sourceIdx": 41,
       "title": "안성시 경부고속도로 승용차 화재",
       "sido": "경기도",
       "sigungu": "안성시",
@@ -523,8 +523,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 전소 및 운전자 부상",
-      "summary": "경기 안성시 경부고속도로 안성휴게소 인근에서 승용차가 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 병원으로 옮겨졌습니다.",
+      "propertyDamageText": "승용차 화재 및 부상자 발생",
+      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 병원으로 이송됐다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
@@ -543,10 +543,10 @@
       ]
     },
     {
-      "id": "fire_20261224_buan",
-      "sourceIdx": 4,
+      "id": "fire_20261224_06",
+      "sourceIdx": 6,
       "title": "부안군 계화면 벼 건조 창고 화재",
-      "sido": "전라북도",
+      "sido": "전북특별자치도",
       "sigungu": "부안군 계화면",
       "ignitionTime": "2026-12-24T19:25:00+09:00",
       "ignitionDate": "2026-12-24",
@@ -554,8 +554,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "소방서 추산 3억2000여만원",
-      "summary": "전라북도 부안군 계화면의 벼 건조 창고에서 불이 나 공장 건물과 벼, 지게차 등이 타며 3억 2천여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "공장 건물 전체 및 벼 70여t, 지게차 등 소실",
+      "summary": "부안군 계화면의 한 벼 건조 창고에서 불이 나 건물 전체와 적재된 벼, 장비 등이 불에 타 3억 2000여만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -563,10 +563,10 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_익산",
-      "sourceIdx": 5,
+      "id": "fire_20261224_07",
+      "sourceIdx": 7,
       "title": "익산시 함라면 플라스틱 제조공장 화재",
-      "sido": "전라북도",
+      "sido": "전북특별자치도",
       "sigungu": "익산시 함라면",
       "ignitionTime": "2026-12-24T20:10:00+09:00",
       "ignitionDate": "2026-12-24",
@@ -574,8 +574,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "소방서 추산 4300여만원",
-      "summary": "전라북도 익산시 함라면의 플라스틱 제조 공장에서 불이 나 공장 일부와 내부 기기가 타며 4300여만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "공장 일부 및 내부 기기 소실",
+      "summary": "익산시 함라면의 플라스틱 제조 공장에서 불이 나 공장 일부와 내부 기기가 불에 타 4300여만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
@@ -583,24 +583,35 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261225_jangheung",
-      "sourceIdx": 3,
+      "id": "fire_20261225_00",
+      "sourceIdx": 0,
       "title": "장흥군 장흥읍 주택 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 장흥읍",
       "ignitionTime": "2026-12-25T12:30:00+09:00",
       "ignitionDate": "2026-12-25",
       "timeNote": "",
-      "deaths": 0,
+      "deaths": 3,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "전라남도 장흥군 장흥읍의 한 주택에서 불이 나 10대 3명이 심정지 상태로 병원에 이송되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923984",
-      "newsSource": "뉴시스",
-      "newsTitle": "장흥서 주택 화재, 진화중…남매 추정 10대 3명 '심정지'",
+      "propertyDamageText": "주택 내부 전소 및 화재 피해 발생",
+      "summary": "성탄절 낮 장흥군의 한 단층 주택에서 불이 나 집에 있던 초등학생 삼남매가 숨지는 안타까운 사고가 발생했다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261225034151054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합)",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261225_0003924000",
+          "source": "뉴시스",
+          "title": "크리스마스 비극, 장흥서 주택 화재…초등생 3남매 사망"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261225/135266297/1",
+          "source": "동아일보",
+          "title": "성탄의 비극…장흥 주택 화재로 초등생 3남매 끝내 숨져"
+        }
+      ]
     }
   ]
 }
