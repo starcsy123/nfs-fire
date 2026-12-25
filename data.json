@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 17:49",
+  "updatedAt": "2026-12-25 18:39",
   "incidents": [
     {
       "id": "fire_20261223_06",
@@ -255,8 +255,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_074",
-      "sourceIdx": 74,
+      "id": "fire_20261224_taean",
+      "sourceIdx": 83,
       "title": "충청남도 태안군 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
@@ -266,8 +266,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "400만원",
-      "summary": "태안군 소원면 단독주택에서 화목보일러 과열로 추정되는 화재가 발생하여 주택 일부가 소실됨.",
+      "propertyDamageText": "주택 64㎡ 및 화목보일러 소실",
+      "summary": "태안군 소원면의 단독주택에서 화목보일러 과열로 추정되는 화재가 발생함.",
       "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
@@ -352,9 +352,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_buyeo",
-      "sourceIdx": 42,
-      "title": "부여군 구룡면 주택 화재",
+      "id": "fire-2026-12-24-buyeo",
+      "sourceIdx": 53,
+      "title": "충청남도 부여군 구룡면 주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 구룡면",
       "ignitionTime": "2026-12-24T08:22:00+09:00",
@@ -363,8 +363,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 화재로 80대 남성 사망",
-      "summary": "충청남도 부여군 구룡면의 한 단독주택에서 불이 나 80대 남성이 사망함.",
+      "propertyDamageText": "주택 화재로 인한 80대 남성 사망",
+      "summary": "충남 부여군 구룡면의 단독주택에서 불이 나 80대 남성이 심정지 상태로 병원에 옮겨졌으나 숨짐.",
       "newsUrl": "https://www.munhwa.com/article/11641216",
       "newsSource": "문화일보",
       "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
@@ -398,8 +398,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_067",
-      "sourceIdx": 71,
+      "id": "fire_20261223_gwangmyeong",
+      "sourceIdx": 81,
       "title": "경기도 광명시 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
@@ -409,8 +409,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "광명시 철산동 안양천로를 달리던 SUV 차량에서 화재가 발생하여 차량이 전소됨.",
+      "propertyDamageText": "SUV 차량 1대 전소",
+      "summary": "광명시 철산동 안양천로를 주행하던 SUV 차량에서 화재가 발생하여 차량이 전소됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스",
@@ -424,9 +424,9 @@
       ]
     },
     {
-      "id": "fire_20261224_061",
-      "sourceIdx": 61,
-      "title": "부산 사상구 공장 화재",
+      "id": "fire_20261224_busan_factory",
+      "sourceIdx": 90,
+      "title": "부산광역시 사상구 공장 화재",
       "sido": "부산광역시",
       "sigungu": "사상구",
       "ignitionTime": "2026-12-24T10:19:00+09:00",
@@ -435,8 +435,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "300만원",
-      "summary": "부산 사상구의 한 베어링 가공공장에서 전기히터 과열로 추정되는 화재가 발생하여 1시간 만에 진화됨.",
+      "propertyDamageText": "공장 내부 일부 소실",
+      "summary": "사상구의 베어링 가공공장에서 전기히터 과열로 추정되는 화재가 발생함.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612241735450m2",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 사상구 공장서 전기히터 과열 추정 화재…인명 피해 없어 - 연합뉴스TV",
@@ -451,8 +451,8 @@
     },
     {
       "id": "fire_20261224_dangjin",
-      "sourceIdx": 7,
-      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
+      "sourceIdx": 70,
+      "title": "충청남도 당진시 폐비닐 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -461,39 +461,39 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소 및 소방서 추산 4700여만 원 피해",
-      "summary": "충청남도 당진시 송악읍의 우드펠릿 제조업체 및 재활용시설 창고에서 불이 나 창고 1동이 전소됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261224169451063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "당진 우드펠릿 제조업체서 불…창고 1동 전소(종합)",
+      "propertyDamageText": "창고 1동 전소 및 폐비닐 150톤 소실",
+      "summary": "당진시 송악읍의 폐비닐 재활용시설 창고에서 화재가 발생하여 창고 1동이 전소됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
+      "newsSource": "뉴시스",
+      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261225_0003923853",
-          "source": "뉴시스",
-          "title": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
+          "source": "연합뉴스TV",
+          "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
         },
         {
-          "url": "https://news.jtbc.co.kr/article/NB12334753",
-          "source": "JTBC",
-          "title": "크리스마스 이브에 우드펠릿 제조 업체 불…\"화재 진압중\" - JTBC"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003084_36918.html",
+          "source": "MBC 뉴스",
+          "title": "충남 당진 폐기물 창고서 불‥다친 사람 없어 - MBC 뉴스"
         }
       ]
     },
     {
-      "id": "fire_20261223_41",
-      "sourceIdx": 41,
-      "title": "안성시 경부고속도로 승용차 화재",
+      "id": "fire_20261223_anseong",
+      "sourceIdx": 79,
+      "title": "경기도 안성시 차량 화재",
       "sido": "경기도",
-      "sigungu": "안성시",
+      "sigungu": "안성시 경부고속도로",
       "ignitionTime": "2026-12-24T03:00:00+09:00",
       "ignitionDate": "2026-12-24",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 화재 및 부상자 발생",
-      "summary": "경부고속도로 서울방향 안성휴게소 인근에서 승용차가 갓길 가드레일을 들이받고 화재가 발생해 운전자가 부상을 입고 병원으로 이송됐다.",
+      "propertyDamageText": "승용차 전소",
+      "summary": "경부고속도로 안성휴게소 인근에서 승용차가 가드레일을 들이받고 화재가 발생하여 운전자가 부상을 입음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002804_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "안성휴게소 인근 차량 화재‥시민이 운전자 구조 - MBC 뉴스",
@@ -512,9 +512,9 @@
       ]
     },
     {
-      "id": "fire_20261224_buan",
-      "sourceIdx": 19,
-      "title": "부안군 계화면 벼 건조 창고 화재",
+      "id": "fire-2026-12-24-buan",
+      "sourceIdx": 24,
+      "title": "전북특별자치도 부안군 계화면 벼 건조 창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "부안군 계화면",
       "ignitionTime": "2026-12-24T19:25:00+09:00",
@@ -523,8 +523,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 전체 및 내부 시설 소실, 3억 2000여만 원 피해",
-      "summary": "전북특별자치도 부안군 계화면의 벼 건조 창고에서 불이 나 3억 2000여만 원의 재산피해 발생.",
+      "propertyDamageText": "공장 건물 399㎡, 벼 70t, 지게차, 트럭, 건조기 등 소실 (3억 2000여만 원)",
+      "summary": "전북 부안군 계화면의 벼 건조 창고에서 불이 나 건물 전체와 벼 70여t, 차량 및 건조기 등이 타 소방서 추산 3억 2,000여만 원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -532,9 +532,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_iksan",
-      "sourceIdx": 20,
-      "title": "익산시 함라면 플라스틱 제조공장 화재",
+      "id": "fire-2026-12-24-iksan",
+      "sourceIdx": 25,
+      "title": "전북특별자치도 익산시 함라면 플라스틱 제조공장 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 함라면",
       "ignitionTime": "2026-12-24T20:10:00+09:00",
@@ -543,8 +543,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "공장 일부 및 내부 기기 소실, 4300여만 원 피해",
-      "summary": "전북특별자치도 익산시 함라면의 플라스틱 제조 공장에서 불이 나 4300여만 원의 재산피해 발생.",
+      "propertyDamageText": "공장 일부(80㎡) 및 내부 기기 소실 (4300여만 원)",
+      "summary": "전북 익산시 함라면 플라스틱 제조 공장에서 불이 나 공장 일부와 내부 기기가 타 4,300여만 원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
@@ -583,33 +583,33 @@
       ]
     },
     {
-      "id": "fire_20261225_songpa",
-      "sourceIdx": 0,
-      "title": "송파구 삼전동 다세대주택 화재",
+      "id": "fire-2026-12-25-songpa",
+      "sourceIdx": 2,
+      "title": "서울특별시 송파구 삼전동 다세대주택 화재",
       "sido": "서울특별시",
       "sigungu": "송파구 삼전동",
       "ignitionTime": "2026-12-25T16:26:00+09:00",
       "ignitionDate": "2026-12-25",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 2,
+      "injuries": 7,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "다세대주택 일부 소실 및 2명 병원 이송",
-      "summary": "서울특별시 송파구 삼전동의 한 다세대주택에서 불이 나 2명이 병원으로 이송되고 주민들이 대피함.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261225051000530",
+      "propertyDamageText": "건물 1세대 전소, 2세대 일부 소실, 차량 8대 소실",
+      "summary": "서울 송파구 삼전동 7층짜리 다세대주택 1층 필로티 주차장에서 불이 나 7명이 부상을 입고 병원으로 이송되었으며 주민 20여 명이 대피함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261225050451004",
       "newsSource": "연합뉴스",
-      "newsTitle": "한준호 행안장관, 송파구 다세대주택 화재에 \"인명구조 총력\"",
+      "newsTitle": "송파구 빌라화재로 2명 연기흡입·20여명 옥상 대피(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261225050700004",
-          "source": "연합뉴스",
-          "title": "[속보] 송파 빌라 화재로 2명 병원 이송…주민 20여명 옥상 대피"
+          "url": "https://www.fnnews.com/news/202612251729214314",
+          "source": "파이낸셜뉴스",
+          "title": "성탄절 서울 송파구 다세대주택서 화재…소방 대응 1단계 발령 - 파이낸셜뉴스"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261225050600001",
-          "source": "연합뉴스",
-          "title": "韓총리, 송파구 화재에 \"가용 소방력·장비 총동원\" 긴급지시"
+          "url": "https://www.newspim.com/news/view/20261225000112",
+          "source": "뉴스핌",
+          "title": "서울 송파구 삼정동 다세대주택 화재...\"다량의 연기 발생\" - 뉴스핌"
         }
       ]
     },
