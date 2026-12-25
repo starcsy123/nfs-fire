@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 21:35",
+  "updatedAt": "2026-12-25 22:45",
   "incidents": [
     {
       "id": "fire_20261223_06",
@@ -456,9 +456,9 @@
       ]
     },
     {
-      "id": "fire_20261224_dangjin",
-      "sourceIdx": 89,
-      "title": "당진시 폐비닐 재활용시설 화재",
+      "id": "fire_20261224_chungnam_dangjin",
+      "sourceIdx": 88,
+      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -467,8 +467,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소, 폐비닐 150t 소실",
-      "summary": "폐비닐 재활용시설 창고에서 화재가 발생하여 창고 1동이 전소됨.",
+      "propertyDamageText": "창고 1동(1229㎡) 및 폐비닐 150t 소실, 소방서 추산 4700여만 원",
+      "summary": "충남 당진시 송악읍 폐비닐 재활용시설 창고에서 불이 나 폐비닐 150t과 창고 1동이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
       "newsSource": "뉴시스",
       "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
@@ -518,8 +518,8 @@
       ]
     },
     {
-      "id": "fire_20261224_002",
-      "sourceIdx": 32,
+      "id": "fire_20261224_buan",
+      "sourceIdx": 33,
       "title": "부안군 벼 건조 창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "부안군 계화면",
@@ -529,8 +529,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 32000,
-      "propertyDamageText": "공장 건물 399㎡, 벼 70여t, 지게차, 트럭, 건조기 등 소실",
-      "summary": "부안군 계화면의 한 벼 건조 창고에서 불이 나 소방서 추산 3억 2000여만 원의 재산피해가 발생함.",
+      "propertyDamageText": "공장 건물 전체 및 내부 벼 70여t, 지게차, 트럭, 건조기 등 소실 (3억 2000여만 원)",
+      "summary": "부안군 계화면 벼 건조 창고에서 불이 나 3억 2000여만 원의 재산피해가 발생했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923916",
       "newsSource": "뉴시스",
       "newsTitle": "부안 계화면 벼 건조 창고 불…3억2000여만원 재산피해",
@@ -538,8 +538,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_003",
-      "sourceIdx": 33,
+      "id": "fire_20261224_iksan",
+      "sourceIdx": 34,
       "title": "익산시 플라스틱 제조공장 화재",
       "sido": "전북특별자치도",
       "sigungu": "익산시 함라면",
@@ -549,8 +549,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "공장 일부 80㎡ 및 내부 기기 소실",
-      "summary": "익산시 함라면의 플라스틱 제조 공장에서 불이 나 약 4300여만 원의 재산피해가 발생함.",
+      "propertyDamageText": "공장 일부 및 내부 기기 소실 (4300여만 원)",
+      "summary": "익산시 함라면 플라스틱 제조 공장에서 화재가 발생해 공장 일부와 내부 기기가 불에 타 4300여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923913",
       "newsSource": "뉴시스",
       "newsTitle": "익산 플라스틱 제조공장서 '화재'…4300여만원 재산피해",
@@ -636,6 +636,26 @@
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612240940500NV",
       "newsSource": "연합뉴스TV",
       "newsTitle": "\"전기히터 켜두고 퇴근\" 부산 인쇄소 화재…인명피해 없어 - 연합뉴스TV",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261225_gwangju",
+      "sourceIdx": 0,
+      "title": "광주광역시 서구 빌라 및 북구 아파트 화재",
+      "sido": "광주광역시",
+      "sigungu": "서구 양동 / 북구 삼각동",
+      "ignitionTime": "2026-12-25T20:52:00+09:00",
+      "ignitionDate": "2026-12-25",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "인명피해 없음, 재산피해 조사 중",
+      "summary": "성탄절 광주 서구 빌라와 북구 아파트에서 각각 불이 났으나 인명피해 없이 진화됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261225064300054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어",
       "timeVerified": true,
       "relatedNews": []
     }
