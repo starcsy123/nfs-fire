@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 01:34",
+  "updatedAt": "2026-12-26 02:29",
   "incidents": [
     {
       "id": "fire_20261224_25",
@@ -167,9 +167,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261223_taean",
-      "sourceIdx": 103,
-      "title": "태안군 소원면 단독주택 화재",
+      "id": "fire_20261224_taean_house",
+      "sourceIdx": 104,
+      "title": "충청남도 태안군 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
       "ignitionTime": "2026-12-23T10:23:00+09:00",
@@ -178,15 +178,15 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 일부(64㎡) 및 화목보일러 소실 (재산피해 약 400만원)",
-      "summary": "충남 태안군 단독주택에서 화목보일러로 인한 화재가 발생해 40여 분 만에 진화되었습니다.",
-      "newsUrl": "http://www.fpn119.co.kr/261364",
+      "propertyDamageText": "주택 64㎡ 소실",
+      "summary": "태안군 소원면 단독주택 화목보일러실에서 화재가 발생해 400만 원의 재산피해 발생.",
+      "newsUrl": "https://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.fpn119.co.kr/261364",
+          "url": "http://www.fpn119.co.kr/261364",
           "source": "소방방재신문",
           "title": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문"
         }
@@ -317,8 +317,8 @@
     },
     {
       "id": "fire_20261223_gwangmyeong",
-      "sourceIdx": 99,
-      "title": "광명시 차량 화재",
+      "sourceIdx": 100,
+      "title": "경기도 광명시 차량 화재",
       "sido": "경기도",
       "sigungu": "광명시 철산동",
       "ignitionTime": "2026-12-23T06:50:00+09:00",
@@ -328,7 +328,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "차량 전소",
-      "summary": "안양천로를 달리던 SUV 차량에서 화재가 발생하여 차량이 전소됨.",
+      "summary": "광명시 철산동 안양천로를 달리던 SUV 차량에서 화재가 발생해 차량이 전소됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10002750_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "광명 안양천로 SUV 화재‥차량 전소 - MBC 뉴스",
@@ -343,8 +343,8 @@
     },
     {
       "id": "fire_20261224_busan_factory",
-      "sourceIdx": 90,
-      "title": "사상구 공장 화재",
+      "sourceIdx": 88,
+      "title": "부산광역시 사상구 공장 화재",
       "sido": "부산광역시",
       "sigungu": "사상구",
       "ignitionTime": "2026-12-24T10:19:00+09:00",
@@ -353,8 +353,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "재산피해 300만 원",
-      "summary": "베어링 가공공장에서 전기히터 과열로 화재가 발생함.",
+      "propertyDamageText": "공장 내부 일부 소실",
+      "summary": "사상구 베어링 가공공장에서 전기히터 과열로 추정되는 화재가 발생해 300만 원의 재산피해 발생.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR202612241735450m2",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 사상구 공장서 전기히터 과열 추정 화재…인명 피해 없어 - 연합뉴스TV",
@@ -369,8 +369,8 @@
     },
     {
       "id": "fire_20261224_dangjin",
-      "sourceIdx": 102,
-      "title": "당진시 송악읍 재활용시설 화재",
+      "sourceIdx": 105,
+      "title": "충청남도 당진시 폐기물 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -379,8 +379,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소 및 폐비닐 150t 소실 (재산피해 약 4700만원)",
-      "summary": "충남 당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 4시간여 만에 꺼졌습니다.",
+      "propertyDamageText": "창고 1동 전소, 폐비닐 150톤 소실",
+      "summary": "당진시 송악읍 폐비닐 재활용시설 창고에서 화재가 발생해 창고 1동이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
       "newsSource": "뉴시스",
       "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
@@ -392,9 +392,9 @@
           "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261224169400063",
-          "source": "연합뉴스",
-          "title": "당진 우드펠릿 제조 업체서 불…\"화재 진압중\" - 연합뉴스"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003084_36918.html",
+          "source": "MBC 뉴스",
+          "title": "충남 당진 폐기물 창고서 불‥다친 사람 없어 - MBC 뉴스"
         }
       ]
     },
@@ -552,22 +552,42 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261225_gwangju_buk",
-      "sourceIdx": 0,
-      "title": "광주광역시 서구·북구 빌라 및 아파트 화재",
+      "id": "fire_20261225_gwangju_villa",
+      "sourceIdx": 61,
+      "title": "광주광역시 서구 빌라 화재",
       "sido": "광주광역시",
-      "sigungu": "서구, 북구",
+      "sigungu": "서구 양동",
       "ignitionTime": "2026-12-25T20:52:00+09:00",
       "ignitionDate": "2026-12-25",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 미상",
-      "summary": "성탄절 광주 서구 빌라와 북구 아파트에서 각각 화재가 발생했으나 인명피해 없이 진화됨.",
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "광주 서구 양동의 한 빌라 2층에서 화재가 발생했으나 인명피해 없이 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261225064300054",
       "newsSource": "연합뉴스",
-      "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어",
+      "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어 - 연합뉴스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_20261225_gwangju_apt",
+      "sourceIdx": 61,
+      "title": "광주광역시 북구 아파트 화재",
+      "sido": "광주광역시",
+      "sigungu": "북구 삼각동",
+      "ignitionTime": "2026-12-25T20:52:00+09:00",
+      "ignitionDate": "2026-12-25",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "광주 북구 삼각동 아파트 19층에서 화재가 발생했으나 스프링클러 작동으로 인명피해 없이 진화됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261225064300054",
+      "newsSource": "연합뉴스",
+      "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": []
     }
