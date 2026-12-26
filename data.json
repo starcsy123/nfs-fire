@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-26 22:37",
+  "updatedAt": "2026-12-26 23:24",
   "incidents": [
-    {
-      "id": "fire_20261223_jangheung_01",
-      "sourceIdx": 30,
-      "title": "장흥군 맛김·김부각 제조공장 화재",
-      "sido": "전라남도",
-      "sigungu": "장흥군 안양면",
-      "ignitionTime": "2026-12-23T23:22:00+09:00",
-      "ignitionDate": "2026-12-23",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 일부 및 설비 소실",
-      "summary": "전남 장흥군 안양면의 한 맛김·김부각 제조공장에서 심야 화재가 발생해 3시간 11분 만에 진화되었으나 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://www.pressian.com/pages/articles/2026122414341353320",
-      "newsSource": "프레시안",
-      "newsTitle": "장흥 맛김·김부각 제조공장 심야 화재…3시간 11분 만에 진화 - 프레시안",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261224_0003922191",
-          "source": "뉴시스",
-          "title": "장흥 식품가공공장 '화재', 인명피해 없어…설비 등 불타 - 뉴시스"
-        }
-      ]
-    },
     {
       "id": "fire-2026-12-23-gumi",
       "sourceIdx": 105,
@@ -203,9 +177,9 @@
       ]
     },
     {
-      "id": "fire_20261224_02",
-      "sourceIdx": 89,
-      "title": "당진시 송악읍 우드펠릿 제조업체 화재",
+      "id": "fire_20261226_08",
+      "sourceIdx": 99,
+      "title": "당진시 송악읍 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -214,22 +188,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소 (약 4,700만 원)",
-      "summary": "충남 당진시 우드펠릿 제조 및 폐비닐 재활용시설에서 불이 나 창고 1동이 전소됨.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV",
+      "propertyDamageText": "창고 1동 전소 및 폐비닐 150t 소실 (4,700만 원)",
+      "summary": "당진시 송악읍의 폐비닐 재활용시설 창고에서 불이 나 4시간여 만에 완전히 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
+      "newsSource": "뉴시스",
+      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
+          "source": "연합뉴스TV",
+          "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
+        },
         {
           "url": "https://www.yna.co.kr/view/AKR20261224169400063",
           "source": "연합뉴스",
           "title": "당진 우드펠릿 제조 업체서 불…\"화재 진압중\" - 연합뉴스"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261225_0003923853",
-          "source": "뉴시스",
-          "title": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스"
         }
       ]
     },
@@ -285,10 +259,10 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261226_013",
-      "sourceIdx": 28,
-      "title": "익산시 창고 화재",
-      "sido": "전북특별자치도",
+      "id": "fire-2026-12-26-016",
+      "sourceIdx": 29,
+      "title": "익산시 춘포면 창고 화재",
+      "sido": "전라북도",
       "sigungu": "익산시 춘포면",
       "ignitionTime": "2026-12-24T20:10:00+09:00",
       "ignitionDate": "2026-12-24",
@@ -296,8 +270,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4300,
-      "propertyDamageText": "자원순환시설 창고 소실 (약 1800만 원)",
-      "summary": "전북 익산시 춘포면 자원순환시설 내 창고에서 불이 나 창고가 소실되었으나 인명피해는 없습니다.",
+      "propertyDamageText": "창고 소실 (1,800만 원)",
+      "summary": "익산시 춘포면의 자원순환시설 내 직원 휴게실로 쓰이는 창고에서 불이 나 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924191",
       "newsSource": "뉴시스",
       "newsTitle": "성탄절 전북 익산·정읍서 화재…인명피해 없어",
@@ -311,9 +285,9 @@
       ]
     },
     {
-      "id": "fire_20261225_001",
+      "id": "fire-2026-12-26-002",
       "sourceIdx": 1,
-      "title": "장흥군 주택 화재",
+      "title": "장흥군 장흥읍 단층 주택 화재",
       "sido": "전라남도",
       "sigungu": "장흥군 장흥읍",
       "ignitionTime": "2026-12-25T12:30:00+09:00",
@@ -322,8 +296,8 @@
       "deaths": 3,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 전소 및 내부 소실",
-      "summary": "전남 장흥군 단층 주택에서 화재가 발생해 부모가 외출한 사이 집에 있던 어린이 삼남매가 사망했습니다.",
+      "propertyDamageText": "주택 전소",
+      "summary": "성탄절 낮 장흥군 장흥읍의 한 단층 주택에서 불이 나 집에 있던 어린이 삼남매가 숨짐.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226047000054",
       "newsSource": "연합뉴스",
       "newsTitle": "장흥군, 성탄절 화재로 삼남매 잃은 부모 생계·주거 지원",
@@ -373,7 +347,7 @@
       ]
     },
     {
-      "id": "fire_20261225_002",
+      "id": "fire-2026-12-26-011",
       "sourceIdx": 13,
       "title": "광주시 서구 빌라 화재",
       "sido": "광주광역시",
@@ -385,7 +359,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "빌라 부엌 일부 소실",
-      "summary": "광주 서구 양동 3층짜리 빌라 2층에서 불이 났으나 인명피해 없이 진화되었습니다.",
+      "summary": "서구 양동의 한 빌라 2층에서 불이 났으나 인명피해 없이 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261225064300054",
       "newsSource": "연합뉴스",
       "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어",
@@ -393,7 +367,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261225_003",
+      "id": "fire-2026-12-26-012",
       "sourceIdx": 13,
       "title": "광주시 북구 아파트 화재",
       "sido": "광주광역시",
@@ -405,7 +379,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "아파트 방 일부 소실",
-      "summary": "광주 북구 삼각동 아파트 19층에서 불이 나 스프링클러가 작동하며 진화되었고 인명피해는 없습니다.",
+      "summary": "북구 삼각동의 한 아파트 19층에서 불이 나 스프링클러가 작동하며 인명피해 없이 꺼짐.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261225064300054",
       "newsSource": "연합뉴스",
       "newsTitle": "성탄절 광주 빌라·아파트서 화재…인명피해 없어",
@@ -413,9 +387,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261226_02",
-      "sourceIdx": 65,
-      "title": "전주시 우아동 카페 화재",
+      "id": "fire_20261226_03",
+      "sourceIdx": 67,
+      "title": "전주시 덕진구 카페 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 덕진구 우아동",
       "ignitionTime": "2026-12-26T01:51:00+09:00",
@@ -424,8 +398,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2800,
-      "propertyDamageText": "카페 내부 155㎡ 및 집기류 소실 (2,800만 원)",
-      "summary": "전주시 덕진구 우아동 3층 건물 카페에서 불이 나 40여 분 만에 꺼지고 소방서 추산 2,800만 원의 재산피해 발생.",
+      "propertyDamageText": "카페 내부 155㎡ 및 커피머신 등 소실 (2,800만 원)",
+      "summary": "전주시 덕진구 우아동의 3층 건물 카페에서 불이 나 40여 분 만에 진화되었으며 소방서 추산 2,800만 원의 재산피해 발생.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261226091314ZSS",
       "newsSource": "연합뉴스TV",
       "newsTitle": "전주 카페 화재 40분만 진화…내부 155㎡ 불타 2,800만 원 피해 - 연합뉴스TV",
@@ -444,10 +418,10 @@
       ]
     },
     {
-      "id": "fire_20261226_012",
-      "sourceIdx": 28,
-      "title": "정읍시 공장 화재",
-      "sido": "전북특별자치도",
+      "id": "fire-2026-12-26-015",
+      "sourceIdx": 29,
+      "title": "정읍시 북면 공장 화재",
+      "sido": "전라북도",
       "sigungu": "정읍시 북면",
       "ignitionTime": "2026-12-25T07:26:00+09:00",
       "ignitionDate": "2026-12-25",
@@ -455,8 +429,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2600,
-      "propertyDamageText": "공장 건물 및 원자재 소실 (약 2600만 원)",
-      "summary": "전북 정읍시 북면 가구조립·포장 공장에서 불이 나 건물과 원자재가 탔으나 인명피해는 없습니다.",
+      "propertyDamageText": "공장 건물 및 내부 원자재 소실 (2,600만 원)",
+      "summary": "정읍시 북면의 가구조립·포장 공장에서 불이 나 건물과 원자재 등이 탐.",
       "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924191",
       "newsSource": "뉴시스",
       "newsTitle": "성탄절 전북 익산·정읍서 화재…인명피해 없어",
@@ -464,9 +438,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261226_006",
-      "sourceIdx": 7,
-      "title": "기장군 농막 화재",
+      "id": "fire_20261226_09",
+      "sourceIdx": 100,
+      "title": "기장군 장안읍 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 장안읍",
       "ignitionTime": "2026-12-26T04:25:00+09:00",
@@ -475,29 +449,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2355,
-      "propertyDamageText": "농막, 인근 창고 및 차량 소실 (약 2300만 원)",
-      "summary": "부산 기장군 장안읍 비닐하우스 농막에서 불이 나 인근 창고와 주차된 차량으로 번졌으나 인명피해 없이 진화되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261226030400051",
-      "newsSource": "연합뉴스",
-      "newsTitle": "부산 기장군 농막서 화재…창고와 차량 피해",
+      "propertyDamageText": "농막, 창고, 차량 1대 소실 (2,300만 원)",
+      "summary": "부산 기장군 장안읍의 농막에서 시작된 불이 인근 창고와 차량으로 번져 50분 만에 꺼짐.",
+      "newsUrl": "https://bs.nocutnews.co.kr/news/6627334",
+      "newsSource": "부산노컷",
+      "newsTitle": "부산 기장군 농막 화재…창고로 번져 재산피해 2천만 원 - 부산노컷",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261226_0003924277",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924418",
           "source": "뉴시스",
-          "title": "부산 기장군 농막 불…인근 창고·차량으로 번져(종합)"
+          "title": "기장 농막 화재, 인근 야산 번져…1시간여만에 진화 - 뉴시스"
         },
         {
-          "url": "https://bs.nocutnews.co.kr/news/6627334",
-          "source": "부산노컷",
-          "title": "부산 기장군 농막 화재…창고로 번져 재산피해 2천만 원 - 부산노컷"
+          "url": "https://www.yna.co.kr/view/AKR20261226030400051",
+          "source": "연합뉴스",
+          "title": "부산 기장군 농막서 화재…창고와 차량 피해"
         }
       ]
     },
     {
       "id": "fire_20261226_01",
-      "sourceIdx": 60,
-      "title": "시흥시 미산동 고무공장 화재",
+      "sourceIdx": 61,
+      "title": "시흥시 미산동 부품공장 화재",
       "sido": "경기도",
       "sigungu": "시흥시 미산동",
       "ignitionTime": "2026-12-26T08:20:00+09:00",
@@ -506,8 +480,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "고무·알루미늄 부품 공장 일부 소실",
-      "summary": "시흥시 미산동 고무 및 알루미늄 부품 공장에서 불이 나 4시간 20분 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "공장 건물 일부 피해",
+      "summary": "시흥시 미산동의 한 고무 및 알루미늄 부품 공장에서 불이 나 4시간 20분 만에 진화되었으며 인명피해는 없었음.",
       "newsUrl": "https://www.ytn.co.kr/_cs/_ln_0103_202612261557067839_005.html",
       "newsSource": "YTN",
       "newsTitle": "시흥 고무공장 화재 완진...부산에서는 강풍 피해 - YTN",
@@ -519,9 +493,9 @@
           "title": "시흥 부품 생산공장 화재…4시간20분만에 완진(종합) - 뉴시스"
         },
         {
-          "url": "https://www.newspim.com/news/view/20261226000012",
-          "source": "뉴스핌",
-          "title": "경기 시흥 부품공장서 화재…소방 대응 1단계 발령 - 뉴스핌"
+          "url": "https://www.yna.co.kr/view/AKR20261226019000061",
+          "source": "연합뉴스",
+          "title": "시흥 부품공장서 불…대응 1단계 진화 중"
         }
       ]
     },
@@ -552,9 +526,9 @@
       ]
     },
     {
-      "id": "fire_20261226_007",
+      "id": "fire-2026-12-26-008",
       "sourceIdx": 8,
-      "title": "경산시 도로 승용차 화재",
+      "title": "경산시 임당동 승용차 화재",
       "sido": "경상북도",
       "sigungu": "경산시 임당동",
       "ignitionTime": "2026-12-26T10:36:00+09:00",
@@ -563,8 +537,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "승용차 전소",
-      "summary": "경북 경산시 임당동 도로를 달리던 BMW 승용차 엔진룸에서 불이 나 차량이 전소되었으며 인명피해는 없습니다.",
+      "propertyDamageText": "차량 전소",
+      "summary": "경산시 임당동 도로를 달리던 BMW 승용차 엔진룸에서 불이 나 차량이 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226030100053",
       "newsSource": "연합뉴스",
       "newsTitle": "경산 도로서 달리던 승용차 불…차량 전소",
@@ -583,9 +557,9 @@
       ]
     },
     {
-      "id": "fire_20261226_005",
-      "sourceIdx": 5,
-      "title": "포항시 세탁소 화재",
+      "id": "fire_20261226_10",
+      "sourceIdx": 105,
+      "title": "포항시 북구 세탁소 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 장성동",
       "ignitionTime": "2026-12-26T07:54:00+09:00",
@@ -594,28 +568,28 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 및 세탁기계 전소",
-      "summary": "경북 포항시 북구 장성동 세탁소에서 불이 나 건물과 세탁기계, 세탁물 등이 탔으나 인명피해는 없습니다.",
+      "propertyDamageText": "건물 1동(약 165㎡) 전소 및 세탁기계·세탁물 소실",
+      "summary": "포항시 북구 장성동의 세탁소에서 불이 나 건물과 세탁기계 등을 태우고 약 2시간 50분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226032100053",
       "newsSource": "연합뉴스",
-      "newsTitle": "포항 세탁소서 화재…건물·세탁기계 등 타",
+      "newsTitle": "포항 세탁소서 화재…건물·세탁기계 등 타 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.kbmaeil.com/article/20261226500085",
+          "source": "경북매일",
+          "title": "포항 장성동 세탁소 화재…50평 전소, 인명피해 없어 - 경북매일"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261226_0003924325",
           "source": "뉴시스",
           "title": "포항 세탁소서 불…건물 1동 전소"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910415&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "포항 세탁소서 화재…건물·세탁기계 등 전소"
         }
       ]
     },
     {
       "id": "fire_20261225_03",
-      "sourceIdx": 76,
+      "sourceIdx": 79,
       "title": "상주시 모서면 농가 창고 화재",
       "sido": "경상북도",
       "sigungu": "상주시 모서면",
@@ -626,7 +600,7 @@
       "injuries": 0,
       "propertyDamageManwon": 5300,
       "propertyDamageText": "창고 2동 및 화물차 소실 (5,300만 원)",
-      "summary": "경북 상주시 농가 창고에서 불이 나 창고와 화물차 등을 태우고 3시간 45분 만에 진화됨.",
+      "summary": "상주시 모서면의 농가 창고에서 불이 나 창고 2동과 화물차 등을 태우고 3시간 45분 만에 꺼짐.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881065",
       "newsSource": "대구MBC",
       "newsTitle": "경북 상주 농가 창고 화재···3시간여 만에 꺼져 - 대구MBC",
@@ -660,9 +634,9 @@
       ]
     },
     {
-      "id": "fire_20261226_004",
+      "id": "fire-2026-12-26-005",
       "sourceIdx": 3,
-      "title": "포천시 이불공장 화재",
+      "title": "포천시 가산면 이불공장 화재",
       "sido": "경기도",
       "sigungu": "포천시 가산면",
       "ignitionTime": "2026-12-26T11:07:00+09:00",
@@ -671,8 +645,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 일부 소실",
-      "summary": "경기 포천시 가산면의 미운영 중인 이불공장에서 불이 나 50여 분 만에 진화되었으며 인명피해는 없습니다.",
+      "propertyDamageText": "공장 건물 일부 피해",
+      "summary": "포천시 가산면의 미운영 중인 이불공장에서 불이 나 50여 분 만에 꺼짐.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226035100060",
       "newsSource": "연합뉴스",
       "newsTitle": "포천 미운영 이불공장에 불…인명 피해 없어",
@@ -743,9 +717,9 @@
       ]
     },
     {
-      "id": "fire_20261226_011",
-      "sourceIdx": 19,
-      "title": "안동시 시내버스 화재",
+      "id": "fire-2026-12-26-014",
+      "sourceIdx": 20,
+      "title": "안동시 정하동 시내버스 화재",
       "sido": "경상북도",
       "sigungu": "안동시 정하동",
       "ignitionTime": "2026-12-26T12:21:00+09:00",
@@ -754,8 +728,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "시내버스 전소",
-      "summary": "경북 안동시 정하동에서 수리를 위해 이동하던 시내버스 타이어 부근에서 불이 나 버스가 전소되었으나 인명피해는 없습니다.",
+      "propertyDamageText": "버스 전소",
+      "summary": "안동시 정하동에서 수리를 위해 이동하던 시내버스 조수석 뒤 타이어 쪽에서 불이 나 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924406",
       "newsSource": "뉴시스",
       "newsTitle": "경북 안동서 시내버스 전소…인명 피해 없어",
@@ -769,9 +743,9 @@
       ]
     },
     {
-      "id": "fire_20261226_010",
-      "sourceIdx": 17,
-      "title": "기장군 농막 및 야산 화재",
+      "id": "fire-2026-12-26-013",
+      "sourceIdx": 18,
+      "title": "기장군 철마면 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 철마면",
       "ignitionTime": "2026-12-26T13:57:00+09:00",
@@ -780,8 +754,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 150,
-      "propertyDamageText": "농막 및 인근 야산 소실 (약 150만 원)",
-      "summary": "부산 기장군 철마면 농장 농막에서 불이 시작되어 인근 야산으로 번졌으나 인명피해 없이 진화되었습니다.",
+      "propertyDamageText": "농막 및 야산 0.06㏊ 소실 (150만 원)",
+      "summary": "기장군 철마면의 한 농장 농막에서 불이 시작되어 인근 야산으로 번졌으나 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924418",
       "newsSource": "뉴시스",
       "newsTitle": "기장 농막 화재, 인근 야산 번져…1시간여만에 진화",
@@ -789,33 +763,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-26-sihung-apartment",
-      "sourceIdx": 66,
+      "id": "fire_20261226_siheung_apt",
+      "sourceIdx": 126,
       "title": "시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
-      "ignitionTime": "2026-12-26T19:02:00+09:00",
+      "ignitionTime": "2026-12-26T08:25:00+09:00",
       "ignitionDate": "2026-12-26",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "아파트 내부 소실 및 주민 대피",
-      "summary": "시흥시 신천동 한 아파트 6층에서 발생한 화재로 10대 여고생 1명이 사망하고 주민들이 대피함.",
+      "summary": "경기도 시흥시 신천동의 한 아파트 6층에서 불이 나 40여 분 만에 진화되었으나 홀로 있던 여고생이 숨졌다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12243392",
       "newsSource": "매일경제",
       "newsTitle": "‘펑’ 여러차례 폭발음…경기 시흥서 아파트 화재로 여고생 1명 사망",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HUUw3QXBPZlBJSXBiWnJCSmpKNndFRDBmb1Bfb2YxcFpsT2hNTEZMWkZvV3dGSnRGb25raVd0NTJMUE9mQVh5ZEpJT3E0bFd6bE5oX1E0OGl1TWvSAWBBVV95cUxQUGZGamlwQks1ek1KczE3bEh0R3hVVWk0T2tRWDBkUTJhWUVydVFCRXl6LUs4dkdmdkZRQ0VqZVlXUFU1ajBzQXBXOUlxU2VGX0tWWmpBZ3hnLXhDWFlzUFM?oc=5",
-          "source": "연합뉴스",
-          "title": "경기 시흥서 아파트 화재…여고생 1명 사망 - 연합뉴스"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KLVNiaE93SlpPNFEwOURnVWU1ZWtfNkpsN05LZVBFOVh5a3pScnlsTy1IaFhFamV1dENvbnF3bmZNS0l6VVp1eDFnakozT3l0eTJZVEpJa290YWs?oc=5",
           "source": "KBS 뉴스",
           "title": "경기도 시흥서 아파트 화재…주민 1명 심정지·50여 명 대피 - KBS 뉴스"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pd2VkRUczd201RHppQko1NjJXVVgwOTFxSzdqQ2ZLeEllR29SYkZDN1BKaGZGTDNpWXV1bU8xeXFGSlk5bkRFZW9fVWpDQXlpSXl3eDdXS2p3ZG94c1VuSVdYUWNIVTdzNXc?oc=5",
+          "source": "OBC 뉴스",
+          "title": "시흥 아파트 6층 화재…홀로 있던 여고생 사망 - OBC 뉴스"
         }
       ]
     }
