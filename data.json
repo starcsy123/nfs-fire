@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 10:48",
+  "updatedAt": "2026-12-26 11:37",
   "incidents": [
     {
       "id": "fire_20261223_jangheung_01",
@@ -486,8 +486,8 @@
     {
       "id": "fire_20261226_0151_jeonju",
       "sourceIdx": 2,
-      "title": "전주시 덕진구 카페 화재",
-      "sido": "전라북도",
+      "title": "전주시 덕진구 우아동 카페 화재",
+      "sido": "전북특별자치도",
       "sigungu": "전주시 덕진구 우아동",
       "ignitionTime": "2026-12-26T01:51:00+09:00",
       "ignitionDate": "2026-12-26",
@@ -495,8 +495,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2800,
-      "propertyDamageText": "카페 내부 155㎡ 및 집기류 소실 (소방서 추산 2,800만 원)",
-      "summary": "전북 전주시 덕진구 우아동의 한 3층 건물 카페에서 불이 나 40여 분 만에 진화되었으며 2,800만 원 상당의 재산 피해가 발생했다.",
+      "propertyDamageText": "2,800만 원 상당",
+      "summary": "전북 전주시 덕진구 우아동의 한 3층짜리 건물 3층 카페에서 불이 나 40분 만에 진화되었으며 인명피해는 없고 2천800만 원 상당의 재산 피해가 발생함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226015900055",
       "newsSource": "연합뉴스",
       "newsTitle": "새벽 전주 카페서 불…2천800만원 피해",
@@ -536,8 +536,8 @@
     },
     {
       "id": "fire_20261226_0425_gijang",
-      "sourceIdx": 21,
-      "title": "기장군 장안읍 비닐하우스 농막 화재",
+      "sourceIdx": 16,
+      "title": "부산 기장군 장안읍 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 장안읍",
       "ignitionTime": "2026-12-26T04:25:00+09:00",
@@ -546,17 +546,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2355,
-      "propertyDamageText": "비닐하우스 농막 및 인접 주택 창고, 차량 2~1대 소실 (약 2,355만 원)",
-      "summary": "부산 기장군 장안읍의 한 비닐하우스 농막에서 불이 시작되어 인접한 창고와 차량 등으로 번진 후 50여 분 만에 진화됐다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924183",
+      "propertyDamageText": "2,300만 원 상당",
+      "summary": "부산 기장군 장안읍의 한 비닐하우스 농막에서 불이 시작되어 인근 주택 창고와 주차 차량 등으로 번져 약 50분 만에 진화되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924277",
       "newsSource": "뉴시스",
-      "newsTitle": "부산 기장군 비닐하우스 농막 불…주차 차량 2대도 피해",
+      "newsTitle": "부산 기장군 농막 불…인근 창고·차량으로 번져(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
           "url": "https://www.donga.com/news/Society/article/all/20261226/135268841/1",
           "source": "동아일보",
           "title": "부산 기장군 농막서 불…인접 차량 1대·창고 전소"
+        },
+        {
+          "url": "https://www.newsis.com/view/NISX20261226_0003924183",
+          "source": "뉴시스",
+          "title": "부산 기장군 비닐하우스 농막 불…주차 차량 2대도 피해"
         }
       ]
     },
@@ -590,6 +595,26 @@
           "title": "시흥 미산동 공장 화재…대응 1단계 발령 - news.sbs.co.kr"
         }
       ]
+    },
+    {
+      "id": "fire_20261226_0414_hwaseong",
+      "sourceIdx": 15,
+      "title": "화성시 향남읍 상가주택 화재",
+      "sido": "경기도",
+      "sigungu": "화성시 향남읍",
+      "ignitionTime": "2026-12-26T04:14:00+09:00",
+      "ignitionDate": "2026-12-26",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "조사 중",
+      "summary": "경기도 화성시 향남읍의 한 상가주택 1층에서 불이 나 13명이 자력으로 대피하였으며 인명피해는 발생하지 않음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924278",
+      "newsSource": "뉴시스",
+      "newsTitle": "화성 상가주택서 새벽에 불…13명 대피",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
