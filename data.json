@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 16:45",
+  "updatedAt": "2026-12-26 17:33",
   "incidents": [
     {
       "id": "fire_20261223_jangheung_01",
@@ -182,9 +182,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_098",
-      "sourceIdx": 98,
-      "title": "부여군 구룡면 단독주택 화재",
+      "id": "fire-2026-12-24-buyeo-house",
+      "sourceIdx": 93,
+      "title": "부여군 구룡면 주택 화재",
       "sido": "충청남도",
       "sigungu": "부여군 구룡면",
       "ignitionTime": "2026-12-24T08:22:00+09:00",
@@ -193,8 +193,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 화재로 인한 인명피해",
-      "summary": "충청남도 부여군 구룡면의 단독주택에서 불이 나 80대 남성이 숨지고 아내는 스스로 대피함.",
+      "propertyDamageText": "단독주택 일부 및 80대 남성 사망",
+      "summary": "충남 부여군 구룡면의 한 단독주택에서 화재가 발생해 80대 남성이 심정지 상태로 병원에 옮겨졌으나 숨졌습니다.",
       "newsUrl": "https://www.munhwa.com/article/11641216",
       "newsSource": "문화일보",
       "newsTitle": "충남서 주택 화재로 남성 사망…아내는 스스로 대피 - 문화일보",
@@ -254,9 +254,9 @@
       ]
     },
     {
-      "id": "fire_2026_09",
-      "sourceIdx": 105,
-      "title": "당진시 송악읍 폐비닐 재활용시설 화재",
+      "id": "fire-2026-12-24-dangjin-recycling",
+      "sourceIdx": 90,
+      "title": "당진시 송악읍 재활용시설 화재",
       "sido": "충청남도",
       "sigungu": "당진시 송악읍",
       "ignitionTime": "2026-12-24T19:06:00+09:00",
@@ -265,17 +265,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4700,
-      "propertyDamageText": "창고 1동 전소 및 폐비닐 소실 (4,700만 원)",
-      "summary": "충남 당진시 송악읍의 폐비닐 재활용시설에서 불이 나 창고 1동이 전소되고 4시간여 만에 완전히 진화되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261225_0003923853",
-      "newsSource": "뉴시스",
-      "newsTitle": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스",
+      "propertyDamageText": "창고 1동 및 폐비닐 150t 소실 (소방서 추산 4,700만 원)",
+      "summary": "충남 당진시 송악읍의 한 폐비닐 재활용시설(우드펠릿 제조업체) 창고에서 불이 나 창고 1동과 적재된 폐비닐 등을 태우고 4시간여 만에 진화되었습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261225081338EHF",
-          "source": "연합뉴스TV",
-          "title": "당진 우드펠릿 제조업체 화재…창고 1동 전소 - 연합뉴스TV"
+          "url": "https://www.newsis.com/view/NISX20261225_0003923853",
+          "source": "뉴시스",
+          "title": "당진 재활용시설 화재…폐비닐 150t 적재 창고 1동 전소 - 뉴시스"
         },
         {
           "url": "https://www.yna.co.kr/view/AKR20261224169400063",
@@ -484,9 +484,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_069",
-      "sourceIdx": 69,
-      "title": "전주시 우아동 카페 화재",
+      "id": "fire-2026-12-26-jeonju-cafe",
+      "sourceIdx": 65,
+      "title": "전주시 덕진구 카페 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 덕진구 우아동",
       "ignitionTime": "2026-12-26T01:51:00+09:00",
@@ -495,8 +495,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2800,
-      "propertyDamageText": "카페 내부 155㎡ 및 집기류 소실, 소방서 추산 2,800만 원 피해",
-      "summary": "전북 전주시 덕진구 우아동의 3층짜리 건물 카페에서 불이 나 40분 만에 진화됨.",
+      "propertyDamageText": "카페 내부 155㎡ 및 집기류 소실 (소방서 추산 2,800만 원)",
+      "summary": "전북 전주시 덕진구 우아동의 3층짜리 건물 3층 카페에서 불이 나 내부 155㎡ 등이 타 2,800만 원의 재산피해가 발생했습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261226091314ZSS",
       "newsSource": "연합뉴스TV",
       "newsTitle": "전주 카페 화재 40분만 진화…내부 155㎡ 불타 2,800만 원 피해 - 연합뉴스TV",
@@ -535,8 +535,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_060",
-      "sourceIdx": 60,
+      "id": "fire-2026-12-26-gijang-nongmak",
+      "sourceIdx": 66,
       "title": "기장군 장안읍 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 장안읍",
@@ -546,8 +546,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2355,
-      "propertyDamageText": "농막, 창고, 차량 1대 전소, 소방서 추산 2300만 원 피해",
-      "summary": "부산 기장군 장안읍의 한 농막에서 불이 시작되어 인근 창고와 차량으로 번진 후 50여 분 만에 진화됨.",
+      "propertyDamageText": "농막, 인근 창고 및 차량 1대 소실 (소방서 추산 2,300만 원)",
+      "summary": "부산 기장군 장안읍의 한 농막에서 불이 시작되어 인근 창고와 차량으로 번졌으나 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261226030400051",
       "newsSource": "연합뉴스",
       "newsTitle": "부산 기장군 농막서 화재…창고와 차량 피해 - 연합뉴스",
@@ -559,9 +559,9 @@
           "title": "부산 기장군 농막 화재…창고로 번져 재산피해 2천만 원 - 부산노컷"
         },
         {
-          "url": "https://www.newsis.com/view/NISX20261226_0003924277",
+          "url": "https://www.newsis.com/view/NISX20261226_0003924418",
           "source": "뉴시스",
-          "title": "부산 기장군 농막 불…인근 창고·차량으로 번져(종합)"
+          "title": "기장 농막 화재, 인근 야산 번져…1시간여만에 진화"
         }
       ]
     },
@@ -617,8 +617,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_088",
-      "sourceIdx": 88,
+      "id": "fire-2026-12-26-gyeongsan-bmw",
+      "sourceIdx": 85,
       "title": "경산시 임당동 승용차 화재",
       "sido": "경상북도",
       "sigungu": "경산시 임당동",
@@ -628,8 +628,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "경상북도 경산시 임당동 도로를 달리던 BMW 승용차 엔진룸에서 불이 나 차량이 전소됨.",
+      "propertyDamageText": "BMW 승용차 전소",
+      "summary": "경북 경산시 임당동 도로를 달리던 BMW 승용차 엔진룸에서 불이 나 차량이 전소되었으나 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.kbmaeil.com/article/20261226500077",
       "newsSource": "경북매일",
       "newsTitle": "경산서 달리던 BMW 승용차 화재…차량 전소 - 경북매일",
@@ -648,8 +648,8 @@
       ]
     },
     {
-      "id": "fire_2026_107",
-      "sourceIdx": 107,
+      "id": "fire-2026-12-26-pohang-laundry",
+      "sourceIdx": 103,
       "title": "포항시 북구 장성동 세탁소 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 장성동",
@@ -659,8 +659,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "경량철골조 건물 약 165㎡ 전소 및 세탁기계 소실",
-      "summary": "경상북도 포항시 북구 장성동의 세탁소에서 불이 나 2시간 48분 만에 완전히 진화됨.",
+      "propertyDamageText": "경량철골조 건물 1동(약 165㎡) 전소 및 세탁기계·물품 소실",
+      "summary": "경북 포항시 북구 장성동의 한 세탁소에서 불이 나 2시간 48분 만에 완전히 꺼졌으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.kbmaeil.com/article/20261226500085",
       "newsSource": "경북매일",
       "newsTitle": "포항 장성동 세탁소 화재…50평 전소, 인명피해 없어 - 경북매일",
@@ -679,8 +679,8 @@
       ]
     },
     {
-      "id": "fire_2026_082",
-      "sourceIdx": 82,
+      "id": "fire-2026-12-25-sangju-warehouse",
+      "sourceIdx": 77,
       "title": "상주시 모서면 농가 창고 화재",
       "sido": "경상북도",
       "sigungu": "상주시 모서면",
@@ -690,8 +690,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 5300,
-      "propertyDamageText": "창고 2동 및 화물차 소실, 소방서 추산 5,300만 원 피해",
-      "summary": "경상북도 상주시 모서면의 농가 창고에서 불이 나 창고 2동과 화물차를 태우고 3시간 45분 만에 진화됨.",
+      "propertyDamageText": "창고 2동 및 화물차 소실 (소방서 추산 5,300만 원)",
+      "summary": "경북 상주시 모서면의 한 농가 창고에서 불이 나 창고 2동과 화물차 등을 태우고 3시간 45분 만에 꺼졌습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881065",
       "newsSource": "대구MBC",
       "newsTitle": "경북 상주 농가 창고 화재···3시간여 만에 꺼져 - 대구MBC",
@@ -699,8 +699,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261224_taean",
-      "sourceIdx": 104,
+      "id": "fire-2026-12-23-taean-house",
+      "sourceIdx": 94,
       "title": "태안군 소원면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "태안군 소원면",
@@ -710,13 +710,19 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 400,
-      "propertyDamageText": "주택 소실 및 화목보일러 소실, 소방서 추산 약 400만 원",
-      "summary": "충남 태안군 소원면의 한 단독주택에서 화목보일러 발화로 추정되는 불이 나 70대 부부가 대피하고 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.fpn119.co.kr/261364",
+      "propertyDamageText": "주택 1동 64㎡ 및 화목보일러 소실 (소방서 추산 약 400만 원)",
+      "summary": "충남 태안군 소원면의 단독주택 화목보일러실에서 불이 나 주택 일부가 소실되었으나 70대 부부가 대피하여 인명피해는 없었습니다.",
+      "newsUrl": "http://www.fpn119.co.kr/261364",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.fpn119.co.kr/261364",
+          "source": "소방방재신문",
+          "title": "충남 태안군 단독주택 화재… 70대 부부 대피, 인명피해 없어 - 소방방재신문"
+        }
+      ]
     },
     {
       "id": "20261226-포천시-이불공장화재",
