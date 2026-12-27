@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 12:40",
+  "updatedAt": "2026-12-27 13:40",
   "incidents": [
     {
       "id": "fire_20261224_03",
@@ -263,8 +263,8 @@
       ]
     },
     {
-      "id": "fire_20261226_siheung_factory",
-      "sourceIdx": 63,
+      "id": "FIRE-20261226-065-2",
+      "sourceIdx": 65,
       "title": "시흥시 부품 공장 화재",
       "sido": "경기도",
       "sigungu": "시흥시",
@@ -275,7 +275,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 건물 일부 소실",
-      "summary": "경기도 시흥의 고무와 알루미늄 부품 생산 공장에서 불이 나 소방당국이 대응 1단계를 발령하고 4시간여 만에 진화했다.",
+      "summary": "경기도 시흥의 고무·알루미늄 부품 공장에서 불이 나 소방당국이 대응 1단계를 발령하고 4시간여 만에 진화했습니다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003311_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "어린 자녀 태우고 만취운전‥달리던 차량 화재 - MBC 뉴스",
@@ -320,9 +320,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-26-gyeongsan-car",
-      "sourceIdx": 73,
-      "title": "경산시 승용차 화재",
+      "id": "FIRE-20261226-065-1",
+      "sourceIdx": 65,
+      "title": "경산시 도로 승용차 화재",
       "sido": "경상북도",
       "sigungu": "경산시",
       "ignitionTime": "2026-12-26T10:30:00+09:00",
@@ -331,8 +331,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "차량 전소",
-      "summary": "경북 경산시 도로를 달리던 승용차 엔진룸에서 불이 나 출동한 소방당국에 의해 진화됨.",
+      "propertyDamageText": "승용차 1대 전소",
+      "summary": "경북 경산의 한 도로를 달리던 승용차 엔진룸에서 불이 나 차량 1대가 전소되었습니다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003311_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "어린 자녀 태우고 만취운전‥달리던 차량 화재 - MBC 뉴스",
@@ -351,9 +351,9 @@
       ]
     },
     {
-      "id": "fire_20261226_pohang",
-      "sourceIdx": 22,
-      "title": "포항시 북구 흥해읍 카라반 화재",
+      "id": "fire-20261226-pohang-caravan",
+      "sourceIdx": 20,
+      "title": "포항시 북구 흥해읍 캠핑용 트레일러 화재",
       "sido": "경상북도",
       "sigungu": "포항시 북구 흥해읍",
       "ignitionTime": "2026-12-26T07:54:00+09:00",
@@ -362,17 +362,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4900,
-      "propertyDamageText": "소방서 추산 4900만 원",
-      "summary": "경상북도 포항시 북구 흥해읍 공원에 주차된 캠핑용 트레일러에서 불이 시작되어 인접 창고로 번진 뒤 1시간여 만에 꺼졌습니다.",
+      "propertyDamageText": "카라반 1대 전소 및 인접 창고 일부 소실",
+      "summary": "포항시 북구 흥해읍 공원에 주차된 캠핑용 트레일러에서 불이 나 인근 창고로 번진 후 1시간여 만에 꺼짐.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881099",
       "newsSource": "대구MBC",
       "newsTitle": "경북 포항 흥해읍서 캠핑용 트레일러 화재…창고 일부 소실 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newspim.com/news/view/20261227000025",
-          "source": "뉴스핌",
-          "title": "포항서 주차 카라반 화재 1시간여만에 진화...인명피해 없어 - 뉴스핌"
+          "url": "https://www.kbmaeil.com/article/20261227500297",
+          "source": "경북매일",
+          "title": "포항 흥해읍 카라반 화재…1시간 5분 만에 완진 - 경북매일"
         },
         {
           "url": "https://www.imaeil.com/page/view/2026122709353467148",
@@ -485,9 +485,9 @@
       ]
     },
     {
-      "id": "fire_20261226_andong_bus",
-      "sourceIdx": 64,
-      "title": "안동시 정하동 도로 주행 중 시내버스 화재",
+      "id": "FIRE-20261226-066",
+      "sourceIdx": 66,
+      "title": "안동시 정하동 시내버스 화재",
       "sido": "경상북도",
       "sigungu": "안동시 정하동",
       "ignitionTime": "2026-12-26T12:21:00+09:00",
@@ -496,8 +496,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "버스 차량 전소",
-      "summary": "수리를 위해 이동하던 시내버스 오른쪽 뒤 타이어에서 발화하여 차량 전체로 번졌으나 운전자가 자력 대피해 인명피해는 없었다.",
+      "propertyDamageText": "시내버스 1대 전소",
+      "summary": "경북 안동시 정하동 도로를 주행하던 시내버스에서 불이 나 차량이 전소되었으며 운전자는 자력 대피했습니다.",
       "newsUrl": "https://www.kbmaeil.com/article/20261226500142",
       "newsSource": "경북매일",
       "newsTitle": "안동서 수리받으러 가던 시내버스 화재…차량 전소 - 경북매일",
@@ -536,8 +536,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261226_siheung_apartment",
-      "sourceIdx": 91,
+      "id": "FIRE-20261226-090",
+      "sourceIdx": 90,
       "title": "시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
@@ -547,8 +547,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 내부 소실 및 여고생 사망",
-      "summary": "경기도 시흥시 신천동의 한 아파트 6층에서 불이 나 집에 홀로 있던 여고생이 숨지고 주민들이 대피했다.",
+      "propertyDamageText": "아파트 내부 일부 소실",
+      "summary": "경기 시흥시 신천동의 한 아파트 6층에서 불이 나 40여 분 만에 진화되었으나 홀로 있던 여고생 1명이 숨졌습니다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12243392",
       "newsSource": "매일경제",
       "newsTitle": "‘펑’ 여러차례 폭발음…경기 시흥서 아파트 화재로 여고생 1명 사망",
@@ -704,8 +704,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261227_ansan",
-      "sourceIdx": 0,
+      "id": "fire-20261227-ansan-house",
+      "sourceIdx": 1,
       "title": "안산시 단원구 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안산시 단원구",
@@ -716,7 +716,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 건물 및 창고 전소",
-      "summary": "경기도 안산시 단원구의 한 2층짜리 단독주택 옆 창고에서 불이 나 건물과 창고가 전소되었으나 인명피해는 없었습니다.",
+      "summary": "안산시 단원구 단독주택 및 창고에서 불이 나 건물 전체가 타고 주민 4명이 자력 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227016200061",
       "newsSource": "연합뉴스",
       "newsTitle": "안산 단독주택서 불…4명 자력대피·건물 전소",
