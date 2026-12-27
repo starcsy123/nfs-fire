@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 11:38",
+  "updatedAt": "2026-12-27 12:40",
   "incidents": [
     {
       "id": "fire_20261224_03",
@@ -263,11 +263,11 @@
       ]
     },
     {
-      "id": "siheung-factory-20261226",
-      "sourceIdx": 37,
+      "id": "fire_20261226_siheung_factory",
+      "sourceIdx": 63,
       "title": "시흥시 부품 공장 화재",
       "sido": "경기도",
-      "sigungu": "시흥시 미산동",
+      "sigungu": "시흥시",
       "ignitionTime": "2026-12-26T08:20:00+09:00",
       "ignitionDate": "2026-12-26",
       "timeNote": "",
@@ -275,21 +275,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 건물 일부 소실",
-      "summary": "시흥시 미산동의 고무 및 알루미늄 부품 공장에서 불이 나 한때 대응 1단계를 발령하고 진화 작업을 벌였으나 인명피해는 없었습니다.",
-      "newsUrl": "https://www.ytn.co.kr/_cs/_ln_0103_202612261557067839_005.html",
-      "newsSource": "YTN",
-      "newsTitle": "시흥 고무공장 화재 완진...부산에서는 강풍 피해 - YTN",
+      "summary": "경기도 시흥의 고무와 알루미늄 부품 생산 공장에서 불이 나 소방당국이 대응 1단계를 발령하고 4시간여 만에 진화했다.",
+      "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003311_37004.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "어린 자녀 태우고 만취운전‥달리던 차량 화재 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.wikitree.co.kr/articles/1186601",
-          "source": "위키트리",
-          "title": "경기 시흥 아파트서 화재… 10대 여학생 숨지고 주민 50여 명 대피 - 위키트리"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpaUdqb1FqNkprMThoS1BQd1JDMXd2VFdReU8yY1dXSlE4cEN2SmxmYXFwbDluVXJUM01VT3JuQzQzRFFBZG92eDY3UnEyVzdXWldaMHkyLW9pR1hUYk9wSEVlenJySmp3?oc=5",
+          "source": "경인매일",
+          "title": "시흥 부품 제조공장서 화재...4시간20분 만에 완진 - 경인매일"
         },
         {
-          "url": "https://www.g-enews.com/article/Society/2026/12/202612261120223618112616b072_1",
-          "source": "글로벌이코노믹",
-          "title": "시흥 공장 화재에 대응 1단계 발령…인명피해 없어 - 글로벌이코노믹"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGcnJQV3V0RlQ1cThNWVVMS284ZS1pY1lOOGNCZUphUjJ3NUVrczdNV0lUTFJMeWFrX093NUtFX2ZJcDlVaEJDbGc5Smx2cy1IdmdRTEdsbDUyRS1jaXd0Z0Nha3haZl9XVzNXSG9R?oc=5",
+          "source": "OBS경인TV",
+          "title": "시흥 산업단지 내 고무공장 화재…한때 대응 1단계 - OBS경인TV"
         }
       ]
     },
@@ -351,33 +351,33 @@
       ]
     },
     {
-      "id": "pohang-laundry-20261226",
-      "sourceIdx": 8,
-      "title": "포항시 세탁소 화재",
+      "id": "fire_20261226_pohang",
+      "sourceIdx": 22,
+      "title": "포항시 북구 흥해읍 카라반 화재",
       "sido": "경상북도",
-      "sigungu": "포항시 북구 장성동",
+      "sigungu": "포항시 북구 흥해읍",
       "ignitionTime": "2026-12-26T07:54:00+09:00",
       "ignitionDate": "2026-12-26",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 1동 전소 및 세탁기계·물품 소실",
-      "summary": "포항시 북구 장성동의 한 세탁소에서 불이 나 건물 1동이 전소되었으며 인명피해는 발생하지 않았습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924325",
-      "newsSource": "뉴시스",
-      "newsTitle": "포항 세탁소서 불…건물 1동 전소",
+      "propertyDamageManwon": 4900,
+      "propertyDamageText": "소방서 추산 4900만 원",
+      "summary": "경상북도 포항시 북구 흥해읍 공원에 주차된 캠핑용 트레일러에서 불이 시작되어 인접 창고로 번진 뒤 1시간여 만에 꺼졌습니다.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/881099",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 포항 흥해읍서 캠핑용 트레일러 화재…창고 일부 소실 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261226032100053",
-          "source": "연합뉴스",
-          "title": "포항 세탁소서 화재…건물·세탁기계 등 타 - 연합뉴스"
+          "url": "https://www.newspim.com/news/view/20261227000025",
+          "source": "뉴스핌",
+          "title": "포항서 주차 카라반 화재 1시간여만에 진화...인명피해 없어 - 뉴스핌"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910415&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "포항 세탁소서 화재…건물·세탁기계 등 전소"
+          "url": "https://www.imaeil.com/page/view/2026122709353467148",
+          "source": "매일신문",
+          "title": "포항 흥해읍서 카라반 화재…인접 정미소 창고로 불 번져 - 매일신문"
         }
       ]
     },
@@ -485,9 +485,9 @@
       ]
     },
     {
-      "id": "fire-20261226-andong-bus",
-      "sourceIdx": 70,
-      "title": "안동시 정하동 도로 시내버스 화재",
+      "id": "fire_20261226_andong_bus",
+      "sourceIdx": 64,
+      "title": "안동시 정하동 도로 주행 중 시내버스 화재",
       "sido": "경상북도",
       "sigungu": "안동시 정하동",
       "ignitionTime": "2026-12-26T12:21:00+09:00",
@@ -496,8 +496,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "시내버스 1대 전소",
-      "summary": "26일 낮 12시 21분경 안동시 정하동 도로에서 수리를 위해 이동 중이던 시내버스 뒷바퀴에서 불이 나 차량 전체가 전소되었다.",
+      "propertyDamageText": "버스 차량 전소",
+      "summary": "수리를 위해 이동하던 시내버스 오른쪽 뒤 타이어에서 발화하여 차량 전체로 번졌으나 운전자가 자력 대피해 인명피해는 없었다.",
       "newsUrl": "https://www.kbmaeil.com/article/20261226500142",
       "newsSource": "경북매일",
       "newsTitle": "안동서 수리받으러 가던 시내버스 화재…차량 전소 - 경북매일",
@@ -516,9 +516,9 @@
       ]
     },
     {
-      "id": "gijang-farm-20261226",
-      "sourceIdx": 4,
-      "title": "기장군 농막 화재",
+      "id": "fire_20261226_gijang",
+      "sourceIdx": 3,
+      "title": "기장군 철마면 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 철마면",
       "ignitionTime": "2026-12-26T13:57:00+09:00",
@@ -527,8 +527,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 150,
-      "propertyDamageText": "소방산림 추산 150만원 상당",
-      "summary": "기장군 철마면의 한 농장 농막에서 불이 시작되어 인근 야산으로 번졌으나 1시간여 만에 진화되었습니다.",
+      "propertyDamageText": "소방 추산 150만 원",
+      "summary": "부산 기장군 철마면의 한 농장 농막에서 불이 나 인근 야산으로 번졌으나 1시간 20여 분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261226_0003924418",
       "newsSource": "뉴시스",
       "newsTitle": "기장 농막 화재, 인근 야산 번져…1시간여만에 진화",
@@ -536,8 +536,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261226-siheung-apt",
-      "sourceIdx": 90,
+      "id": "fire_20261226_siheung_apartment",
+      "sourceIdx": 91,
       "title": "시흥시 신천동 아파트 화재",
       "sido": "경기도",
       "sigungu": "시흥시 신천동",
@@ -547,8 +547,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 6층 세대 내부 소실",
-      "summary": "26일 오후 7시 2분경 시흥시 신천동의 한 아파트 6층에서 불이 나 집 안에 홀로 있던 여고생 1명이 숨졌다.",
+      "propertyDamageText": "아파트 내부 소실 및 여고생 사망",
+      "summary": "경기도 시흥시 신천동의 한 아파트 6층에서 불이 나 집에 홀로 있던 여고생이 숨지고 주민들이 대피했다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12243392",
       "newsSource": "매일경제",
       "newsTitle": "‘펑’ 여러차례 폭발음…경기 시흥서 아파트 화재로 여고생 1명 사망",
@@ -567,10 +567,10 @@
       ]
     },
     {
-      "id": "fire-20261226-jangsu-tunnel",
-      "sourceIdx": 68,
-      "title": "장수군 천천면 익산장수고속도로 터널 차량 화재",
-      "sido": "전북특별자치도",
+      "id": "fire_20261226_jangsu",
+      "sourceIdx": 61,
+      "title": "장수군 익산장수고속도로 방곡터널 차량 화재",
+      "sido": "전라북도",
       "sigungu": "장수군 천천면",
       "ignitionTime": "2026-12-26T16:00:00+09:00",
       "ignitionDate": "2026-12-26",
@@ -578,8 +578,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 570,
-      "propertyDamageText": "승용차 1대 및 터널 시설 일부 소실 (소방서 추산 570만 원)",
-      "summary": "26일 오후 4시경 장수군 천천면 익산장수고속도로 방곡터널을 지나던 승용차에서 불이 나 15분 만에 진화되었다.",
+      "propertyDamageText": "차량 및 터널 시설 일부 소실, 소방서 추산 570만 원",
+      "summary": "익산장수고속도로 상행선 방곡터널을 달리던 K5 차량에서 불이 나 15분 만에 진화되었으며 인명피해는 없었다.",
       "newsUrl": "https://www.jjan.kr/article/20261226500119",
       "newsSource": "전북일보 인터넷신문",
       "newsTitle": "익산장수고속도로 방곡터널서 차량 화재···570만 원 피해 - 전북일보 인터넷신문",
@@ -633,8 +633,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261226-cheonan-parking",
-      "sourceIdx": 69,
+      "id": "fire_20261226_cheonan",
+      "sourceIdx": 62,
       "title": "천안시 서북구 두정동 아파트 지하주차장 차량 화재",
       "sido": "충청남도",
       "sigungu": "천안시 서북구 두정동",
@@ -644,8 +644,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 4100,
-      "propertyDamageText": "승용차 1대 반소 및 인근 차량 2대 일부 소실 (소방서 추산 4,100만 원)",
-      "summary": "26일 오후 11시 54분경 천안시 서북구 두정동 아파트 지하주차장에 주차된 승용차에서 불이 나 차량 3대가 피해를 입었다.",
+      "propertyDamageText": "벤츠 승용차 반소 및 인근 차량 2대 일부 소실, 소방서 추산 4100만 원",
+      "summary": "충남 천안시 서북구 두정동의 한 아파트 지하주차장에서 벤츠 승용차 화재가 발생해 4100만 원의 재산피해를 내고 12분 만에 꺼졌다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261227_0003924532",
       "newsSource": "뉴시스",
       "newsTitle": "천안 아파트 지하주차장서 벤츠 차량 화재…4100만원 피해 - 뉴시스",
@@ -704,11 +704,11 @@
       "relatedNews": []
     },
     {
-      "id": "ansan-house-20261227",
+      "id": "fire_20261227_ansan",
       "sourceIdx": 0,
       "title": "안산시 단원구 단독주택 화재",
       "sido": "경기도",
-      "sigungu": "안산시 단원구 대부남동",
+      "sigungu": "안산시 단원구",
       "ignitionTime": "2026-12-27T07:40:00+09:00",
       "ignitionDate": "2026-12-27",
       "timeNote": "",
@@ -716,7 +716,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 건물 및 창고 전소",
-      "summary": "안산시 단원구의 2층 단독주택 옆 창고에서 불이 나 건물과 창고가 전소되었으나 인명피해는 없었습니다.",
+      "summary": "경기도 안산시 단원구의 한 2층짜리 단독주택 옆 창고에서 불이 나 건물과 창고가 전소되었으나 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227016200061",
       "newsSource": "연합뉴스",
       "newsTitle": "안산 단독주택서 불…4명 자력대피·건물 전소",
