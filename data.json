@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 05:29",
+  "updatedAt": "2026-12-29 06:30",
   "incidents": [
     {
       "id": "FIRE_20261226_61",
@@ -909,11 +909,11 @@
       ]
     },
     {
-      "id": "jeonnam-univ-engineering-fire-20261228",
+      "id": "fire_20261228_gwangju_chonnam_univ",
       "sourceIdx": 1,
-      "title": "광주북구 전남대학교 공과대학 화재",
-      "sido": "전라남도",
-      "sigungu": "광주 북구 용봉동",
+      "title": "광주시 전남대학교 공과대학 화재",
+      "sido": "광주광역시",
+      "sigungu": "북구 용봉동",
       "ignitionTime": "2026-12-28T16:52:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
@@ -921,7 +921,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "실험용 건조기 및 냉장고 등 도구 소실",
-      "summary": "전남대학교 공과대학 건물에서 불이 나 실험실 내부 도구 등을 태우고 23분 만에 완진됨.",
+      "summary": "전남대학교 공과대학 실험실에서 화재가 발생하여 실험 도구 등을 태우고 23분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228141351054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남대 공과대학 건물 화재, 인명피해 없이 완진(종합)",
@@ -971,10 +971,10 @@
       ]
     },
     {
-      "id": "namwon-seonkanwon-fire-20261228",
+      "id": "fire_20261228_namwon",
       "sourceIdx": 0,
       "title": "남원시 선거관리위원회 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "남원시",
       "ignitionTime": "2026-12-28T21:11:00+09:00",
       "ignitionDate": "2026-12-28",
@@ -982,8 +982,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 미상",
-      "summary": "전북 남원시선거관리위원회 2층 화장실에서 불이 나 20여 분 만에 진화되었으며 야간 근무자 1명이 대피함.",
+      "propertyDamageText": "피해 면적 및 규모 미상",
+      "summary": "전북 남원시선거관리위원회 2층 화장실에서 불이 나 야간 근무자 1명이 대피하고 20여 분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228171100055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원선관위서 불…야간 근무자 1명 대피",
