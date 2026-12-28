@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 22:55",
+  "updatedAt": "2026-12-28 23:45",
   "incidents": [
     {
       "id": "fire-2026-12-26-jeonju",
@@ -383,7 +383,7 @@
       "ignitionDate": "2026-12-26",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 1,
       "propertyDamageManwon": 4100,
       "propertyDamageText": "차량 1대 반소 및 주변 차량 2대 일부 소실 (4100만 원)",
       "summary": "천안시 서북구 아파트 지하주차장에서 승용차 화재가 발생해 차량 1대가 반소되고 4100만 원의 재산피해가 발생함.",
@@ -644,9 +644,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261227_009",
-      "sourceIdx": 9,
-      "title": "[경기도 용인시 처인구] 가구 공장 화재",
+      "id": "fire-2026-12-28-004",
+      "sourceIdx": 8,
+      "title": "용인시 처인구 가구공장 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구 포곡읍",
       "ignitionTime": "2026-12-27T09:40:00+09:00",
@@ -655,8 +655,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 공장 건물 1개동 전소 및 설비 소실",
-      "summary": "경기 용인시 처인구의 한 가구 공장에서 발생한 화재가 16시간여 만에 완전히 진화되었습니다.",
+      "propertyDamageText": "공장 및 전시실 전소, 설비 소실",
+      "summary": "용인시 처인구 포곡읍의 가구 공장에서 불이 나 16시간여 만에 완전히 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926050",
       "newsSource": "뉴시스",
       "newsTitle": "용인 가구 공장 화재, 16시간여 만에 완진…인명 피해 없어",
@@ -668,9 +668,9 @@
           "title": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261228016000061",
-          "source": "연합뉴스",
-          "title": "용인 가구공장 불, 5시간 만에 초진…인명피해 없어 - 연합뉴스"
+          "url": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
+          "source": "동아일보",
+          "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
         }
       ]
     },
@@ -799,6 +799,11 @@
           "url": "https://www.newsis.com/view/NISX20261228_0003925281",
           "source": "뉴시스",
           "title": "경주·청도 주택서 불…70대 등 2명 중상"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
+          "source": "동아일보",
+          "title": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보"
         }
       ]
     },
@@ -925,7 +930,7 @@
       "title": "경주시 양남면 주택 화재",
       "sido": "경상북도",
       "sigungu": "경주시 양남면",
-      "ignitionTime": "2026-12-28T07:58:00+09:00",
+      "ignitionTime": "2026-12-28T03:25:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
@@ -937,7 +942,13 @@
       "newsSource": "뉴스핌",
       "newsTitle": "경주 상계리 주택서 화재...인명피해 없어 - 뉴스핌",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
+          "source": "동아일보",
+          "title": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보"
+        }
+      ]
     },
     {
       "id": "fire-20261228-002",
@@ -960,9 +971,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261228_011",
-      "sourceIdx": 11,
-      "title": "[강원특별자치도 강릉시] 연곡면 공장 화재",
+      "id": "fire-2026-12-28-005",
+      "sourceIdx": 10,
+      "title": "강릉시 공장 화재",
       "sido": "강원특별자치도",
       "sigungu": "강릉시 연곡면",
       "ignitionTime": "2026-12-28T08:35:00+09:00",
@@ -971,8 +982,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1900,
-      "propertyDamageText": "창고 1동 전소 및 1,900여만 원 피해",
-      "summary": "강원 강릉시 연곡면의 한 공장에서 불이 나 창고 1동을 태우고 40여 분 만에 진화되었습니다.",
+      "propertyDamageText": "소방서 추산 1900여 만원",
+      "summary": "강릉시 연곡면의 한 공장에서 불이 나 창고 1동이 전소되고 1900여 만원의 재산피해 발생.",
       "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926459",
       "newsSource": "뉴시스",
       "newsTitle": "강릉 공장서 화재…인명피해 없어",
@@ -986,9 +997,9 @@
       ]
     },
     {
-      "id": "fire-20261228-002",
-      "sourceIdx": 0,
-      "title": "[광주 북구] 전남대학교 공과대학 건물 화재",
+      "id": "fire-2026-12-28-002",
+      "sourceIdx": 1,
+      "title": "광주북구 전남대학교 공과대학 화재",
       "sido": "광주광역시",
       "sigungu": "북구 용봉동",
       "ignitionTime": "2026-12-28T16:52:00+09:00",
@@ -997,8 +1008,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "실험실 내부 건조기·냉장고 등 기구 소실",
-      "summary": "광주 북구 용봉동 전남대학교 공과대학 건물 실험실에서 불이 나 23분 만에 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "실험용 건조기·냉장고 등 도구 소실",
+      "summary": "전남대학교 공과대학 건물에서 불이 나 23분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228141351054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남대 공과대학 건물 화재, 인명피해 없이 완진(종합)",
@@ -1049,7 +1060,7 @@
     },
     {
       "id": "fire_20261225_jangheung",
-      "sourceIdx": 66,
+      "sourceIdx": 65,
       "title": "장흥군 주택 화재",
       "sido": "전라남도",
       "sigungu": "장흥군",
@@ -1059,29 +1070,29 @@
       "deaths": 3,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 전소 및 삼 남매 사망",
-      "summary": "성탄절인 25일 전라남도 장흥군 주택에서 발생한 화재로 세 남매가 숨지는 안타까운 사고가 발생했다.",
+      "propertyDamageText": "주택 전소 및 삼남매 사망",
+      "summary": "성탄절인 12월 25일 장흥군 주택에서 화재가 발생하여 삼남매가 사망함.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913179&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "성탄절 화재로 떠난 삼 남매 '마지막 배웅'",
       "timeVerified": false,
       "relatedNews": [
         {
+          "url": "https://www.hankookilbo.com/news/article/A2026122808460004098",
+          "source": "한국일보",
+          "title": "\"엄마 아빠 두고 어딜 가\"… 성탄절 화재 '장흥 삼남매' 눈물로 마지막 배웅 - 한국일보"
+        },
+        {
           "url": "https://www.ikbc.co.kr/article/view/kbc202612280041",
           "source": "KBC광주방송",
           "title": "장흥군, '삼남매 주택 화재' 피해 유가족 지원 총력 - KBC광주방송"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZV0xzU3pCczBlQU1sZDFpNExUWktuaE5CQW5IRGVVYmJUVDF3LWtCNUprZUtrSzJUQmdNcEtTY0pPRkNEeUh6OEJXUW52a0IyUmktUWpnRS1CUGNDckt4WG9nbTdEMUFsZHZraTNzMUVmQTNIVkE?oc=5",
-          "source": "YTN",
-          "title": "화재로 한꺼번에 떠난 세 남매...눈물 속 마지막 배웅 - YTN"
         }
       ]
     },
     {
-      "id": "fire_20261228_000",
+      "id": "fire-2026-12-28-001",
       "sourceIdx": 0,
-      "title": "[전북특별자치도 남원시] 남원시선거관리위원회 화재",
+      "title": "남원시선거관리위원회 화재",
       "sido": "전북특별자치도",
       "sigungu": "남원시",
       "ignitionTime": "2026-12-28T21:11:00+09:00",
@@ -1091,12 +1102,18 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재산피해 조사 중",
-      "summary": "전북 남원시선거관리위원회 2층 화장실에서 불이 나 20여 분 만에 진화되었으며 야간 근무자 1명이 대피했습니다.",
+      "summary": "남원시선거관리위원회 2층 화장실에서 불이 나 야간 근무자 1명이 대피하고 20여 분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228171100055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원선관위서 불…야간 근무자 1명 대피",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913404&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "남원시선관위서 불…야간 근무자 1명 대피"
+        }
+      ]
     }
   ]
 }
