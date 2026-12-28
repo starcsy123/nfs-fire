@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 14:55",
+  "updatedAt": "2026-12-28 16:02",
   "incidents": [
     {
       "id": "fire_2026_03",
@@ -715,9 +715,9 @@
       "relatedNews": []
     },
     {
-      "id": "yongin_furniture_factory_fire_20261227",
-      "sourceIdx": 1,
-      "title": "용인시 처인구 포곡읍 가구 공장 화재",
+      "id": "yongin_furniture_factory_20261227",
+      "sourceIdx": 2,
+      "title": "용인시 처인구 포곡읍 가구공장 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구 포곡읍",
       "ignitionTime": "2026-12-27T09:40:00+09:00",
@@ -726,8 +726,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장과 전시실 모두 소실 및 설비 일부 소실",
-      "summary": "용인시 처인구 포곡읍의 한 가구 공장에서 화재가 발생해 16시간여 만에 완전히 진화되었으며 인명피해는 발생하지 않음.",
+      "propertyDamageText": "2층 건물 1개동 전소 및 공장 설비 소실",
+      "summary": "용인시 처인구 포곡읍의 한 가구공장에서 불이 나 16시간여 만에 완전히 진화되었으며 인명피해는 없었음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926050",
       "newsSource": "뉴시스",
       "newsTitle": "용인 가구 공장 화재, 16시간여 만에 완진…인명 피해 없어",
@@ -746,9 +746,9 @@
       ]
     },
     {
-      "id": "sinan_amtae_house_fire_20261227",
-      "sourceIdx": 20,
-      "title": "신안군 암태면 주택 화재",
+      "id": "sinan_amtae_house_20261227",
+      "sourceIdx": 24,
+      "title": "신안군 암태면 목조주택 화재",
       "sido": "전라남도",
       "sigungu": "신안군 암태면",
       "ignitionTime": "2026-12-27T17:29:00+09:00",
@@ -758,7 +758,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조주택 및 컨테이너 전소",
-      "summary": "신안군 암태면의 한 단층 목조주택 보일러실에서 불이 나 주택과 컨테이너를 태우고 진화됨.",
+      "summary": "신안군 암태면의 단층 목조주택에서 불이 나 주택과 주거용 컨테이너를 태우고 1시간 51분 만에 꺼졌으며 거주민 3명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227062200054",
       "newsSource": "연합뉴스",
       "newsTitle": "신안서 목조주택 화재로 전소…거주민 3명 대피 - 연합뉴스",
@@ -817,8 +817,8 @@
       "relatedNews": []
     },
     {
-      "id": "uijeongbu_jangam_store_fire_20261228",
-      "sourceIdx": 6,
+      "id": "uijeongbu_store_20261228",
+      "sourceIdx": 4,
       "title": "의정부시 장암동 상가 화재",
       "sido": "경기도",
       "sigungu": "의정부시 장암동",
@@ -828,22 +828,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 건물 일부 피해 및 검은 연기 발생",
-      "summary": "의정부시 장암동 인근 아파트 단지 인접 상가 건물에서 불이 나 소방당국이 대응 1단계를 발령하고 진화함.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261228092244F0t",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "경기 의정부 장암동 상가서 화재…1시간여 만에 큰 불길 잡아 - 연합뉴스TV",
+      "propertyDamageText": "건물 2개동 소실",
+      "summary": "의정부시 장암동의 한 상가 건물에서 화재가 발생해 소방당국이 대응 1단계를 발령하고 진화 작업을 벌여 1시간여 만에 큰불을 잡았음.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261228/135274519/1",
+      "newsSource": "동아일보",
+      "newsTitle": "의정부 상가 화재 1시간여만에 초진…인명피해 없어",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228092244F0t",
+          "source": "연합뉴스TV",
+          "title": "경기 의정부 장암동 상가서 화재…1시간여 만에 큰 불길 잡아 - 연합뉴스TV"
+        },
         {
           "url": "https://www.kyeonggi.com/article/20261228580021",
           "source": "경기일보",
           "title": "의정부 장암동 상가에 화재...대응 1단계 발령 - 경기일보"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261228022951060",
-          "source": "연합뉴스",
-          "title": "의정부 상가건물 화재…1시간 7분 만에 큰불 잡아(종합) - 연합뉴스"
         }
       ]
     },
@@ -960,8 +960,8 @@
       "relatedNews": []
     },
     {
-      "id": "songpa_samjeon_villa_fire_20261225",
-      "sourceIdx": 17,
+      "id": "songpa_jamsil_villa_20261225",
+      "sourceIdx": 20,
       "title": "송파구 삼전동 다세대주택 화재",
       "sido": "서울특별시",
       "sigungu": "송파구 삼전동",
@@ -971,8 +971,8 @@
       "deaths": 0,
       "injuries": 7,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1세대 전소, 2세대 부분 소실 및 차량 8대 소실",
-      "summary": "서울 송파구 삼전동 7층 다세대주택에서 화재가 발생해 7명이 부상을 입고 인근 주민들이 대피함.",
+      "propertyDamageText": "1세대 전소, 2세대 부분 소실 및 주차장 차량 8대 소실",
+      "summary": "송파구 삼전동의 한 다세대주택에서 불이 나 7명이 부상을 입고 병원으로 이송되었으며 주민들이 대피함.",
       "newsUrl": "https://www.fpn119.co.kr/261455",
       "newsSource": "소방방재신문",
       "newsTitle": "송파소방서, 삼전동 다세대주택 화재 신속 진압 - 소방방재신문",
