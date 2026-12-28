@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 06:30",
+  "updatedAt": "2026-12-29 07:30",
   "incidents": [
     {
       "id": "FIRE_20261226_61",
@@ -357,9 +357,9 @@
       "relatedNews": []
     },
     {
-      "id": "ansan-danwon-house-fire-20261227",
-      "sourceIdx": 36,
-      "title": "안산시 단원구 단독주택 화재",
+      "id": "fire-20261227-004",
+      "sourceIdx": 31,
+      "title": "안산시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "안산시 단원구",
       "ignitionTime": "2026-12-27T07:40:00+09:00",
@@ -369,7 +369,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 건물 및 창고 전소",
-      "summary": "경기도 안산시 단원구 2층 단독주택에서 불이 나 창고와 주택이 전소되었으며 주민 4명이 자력 대피함.",
+      "summary": "안산시 단원구의 단독주택에서 화재가 발생해 주민 4명이 자력 대피하였으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227016200061",
       "newsSource": "연합뉴스",
       "newsTitle": "안산 단독주택서 불…4명 자력대피·건물 전소 - 연합뉴스",
@@ -408,9 +408,9 @@
       "relatedNews": []
     },
     {
-      "id": "cheongju-oksan-factory-fire-20261227",
-      "sourceIdx": 47,
-      "title": "청주시 흥덕구 옥산면 공장 화재",
+      "id": "fire-20261227-005",
+      "sourceIdx": 44,
+      "title": "청주시 미용기기 제조공장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 흥덕구 옥산면",
       "ignitionTime": "2026-12-27T13:23:00+09:00",
@@ -419,8 +419,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동(637㎡) 전소 및 인접 건물 외벽 일부 소실",
-      "summary": "충북 청주시 흥덕구 옥산면 화장품 제조공장에서 불이 나 1개 동을 태우고 1시간 19분 만에 꺼짐.",
+      "propertyDamageText": "공장 1개 동 전소 및 인접 건물 외벽 일부 소실",
+      "summary": "청주시 흥덕구 옥산면의 미용기기 제조공장에서 불이 나 1개 동이 전소되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261227163407Tol",
       "newsSource": "연합뉴스TV",
       "newsTitle": "청주 미용기기 제조공장 화재…1개 동 전소 - 연합뉴스TV",
@@ -556,9 +556,9 @@
       "relatedNews": []
     },
     {
-      "id": "yongin-cheoin-furniture-factory-fire-20261227",
-      "sourceIdx": 31,
-      "title": "용인시 처인구 가구공장 화재",
+      "id": "fire-20261227-001",
+      "sourceIdx": 27,
+      "title": "용인특례시 처인구 가구공장 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구 포곡읍",
       "ignitionTime": "2026-12-27T09:40:00+09:00",
@@ -567,8 +567,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 건물 1개 동 전소 및 공장 설비 소실",
-      "summary": "경기도 용인시 처인구 포곡읍 가구공장에서 불이 발생해 16시간여 만에 완전 진화됨.",
+      "propertyDamageText": "2층 건물 1개동 전소 및 공장 설비 소실",
+      "summary": "용인시 처인구의 한 가구공장에서 화재가 발생해 16시간여 만에 완진되었으며 인명피해는 없음.",
       "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
       "newsSource": "경기일보",
       "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
@@ -580,17 +580,17 @@
           "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
         },
         {
-          "url": "https://www.dailian.co.kr/news/view/1732495/%EA%B2%BD%EA%B8%B0-%EC%9A%A9%EC%9D%B8-2%EC%B8%B5%EC%A7%9C%EB%A6%AC-%EA%B0%80%EA%B5%AC%EA%B3%B5%EC%9E%A5-%ED%99%94%EC%9E%AC-%EC%B4%88-2026",
-          "source": "데일리안",
-          "title": "경기 용인 2층짜리 가구공장 화재 초진…한때 대응 1단계 - 데일리안"
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003484_37012.html",
+          "source": "MBC 뉴스",
+          "title": "용인 가구공장서 큰불‥건조한 날씨에 화재 잇따라 - MBC 뉴스"
         }
       ]
     },
     {
-      "id": "sinan-amtae-wooden-house-fire-20261227",
-      "sourceIdx": 33,
-      "title": "신안군 암태면 주택 화재",
-      "sido": "전라남도",
+      "id": "fire-20261227-003",
+      "sourceIdx": 29,
+      "title": "신안군 목조주택 화재",
+      "sido": "전남광주",
       "sigungu": "신안군 암태면",
       "ignitionTime": "2026-12-27T17:29:00+09:00",
       "ignitionDate": "2026-12-27",
@@ -599,21 +599,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "목조주택 및 컨테이너 전소",
-      "summary": "전남 신안군 암태면 단층 목조주택에서 불이 나 거주민 3명이 대피하고 주택과 컨테이너를 태운 뒤 완진됨.",
+      "summary": "신안군 암태면의 단층 목조주택에서 불이 나 거주민 3명이 대피하고 주택과 컨테이너가 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227062200054",
       "newsSource": "연합뉴스",
       "newsTitle": "신안서 목조주택 화재로 전소…거주민 3명 대피 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003484_37012.html",
+          "source": "MBC 뉴스",
+          "title": "용인 가구공장서 큰불‥건조한 날씨에 화재 잇따라 - MBC 뉴스"
+        },
+        {
           "url": "https://www.newsis.com/view/NISX20261227_0003924999",
           "source": "뉴시스",
           "title": "신안 주택 보일러실서 불…인명 피해 없어"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911548&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "신안 목조주택서 불…1시간 50분 만에 진화"
         }
       ]
     },
@@ -859,6 +859,11 @@
           "url": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
           "source": "동아일보",
           "title": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MejFReTY5bWxpV0MyZWNOS1I3S2Y0bWpXOW1XdXRQbmZ6V2NhaTJ0TWlOX3hNSVRSbFZaNmJnOW1UYXhHQV9jM3BWT2huTkpyQ0hRTU94STA0UQ?oc=5",
+          "source": "경주신문",
+          "title": "경주 양남면 주택 화재 - 경주신문"
         }
       ]
     },
@@ -883,9 +888,9 @@
       "relatedNews": []
     },
     {
-      "id": "gangneung-factory-fire-20261228",
-      "sourceIdx": 10,
-      "title": "강릉시 연곡면 공장 화재",
+      "id": "fire-20261228-006",
+      "sourceIdx": 20,
+      "title": "강릉시 공장 창고 화재",
       "sido": "강원특별자치도",
       "sigungu": "강릉시 연곡면",
       "ignitionTime": "2026-12-28T08:35:00+09:00",
@@ -894,23 +899,23 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1900,
-      "propertyDamageText": "공장 창고 1동 전소, 소방서 추산 1,900여만 원",
-      "summary": "강원 강릉시 연곡면 동덕리 공장에서 불이 나 창고 1동을 전소시키고 40여 분 만에 진화됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926459",
-      "newsSource": "뉴시스",
-      "newsTitle": "강릉 공장서 화재…인명피해 없어",
+      "propertyDamageText": "창고 1동 전소 및 적재물 소실 (약 1,900만 원)",
+      "summary": "강릉시 연곡면의 한 공장에서 불이 나 창고 1동이 전소되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261228501853",
+      "newsSource": "강원일보",
+      "newsTitle": "강릉 공장서 화재로 창고 1동 전소⋯40여분 만에 진화 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kwnews.co.kr/article/20261228501853",
-          "source": "강원일보",
-          "title": "강릉 공장서 화재로 창고 1동 전소⋯40여분 만에 진화 - 강원일보"
+          "url": "https://www.newsis.com/view/NISX20261228_0003926459",
+          "source": "뉴시스",
+          "title": "강릉 공장서 화재…인명피해 없어 - 뉴시스"
         }
       ]
     },
     {
-      "id": "fire_20261228_gwangju_chonnam_univ",
-      "sourceIdx": 1,
+      "id": "fire-20261228-002",
+      "sourceIdx": 2,
       "title": "광주시 전남대학교 공과대학 화재",
       "sido": "광주광역시",
       "sigungu": "북구 용봉동",
@@ -920,8 +925,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "실험용 건조기 및 냉장고 등 도구 소실",
-      "summary": "전남대학교 공과대학 실험실에서 화재가 발생하여 실험 도구 등을 태우고 23분 만에 진화됨.",
+      "propertyDamageText": "실험용 도구 및 내부 소실",
+      "summary": "전남대학교 공과대학 건물에서 불이 나 23분 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228141351054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남대 공과대학 건물 화재, 인명피해 없이 완진(종합)",
@@ -971,10 +976,10 @@
       ]
     },
     {
-      "id": "fire_20261228_namwon",
-      "sourceIdx": 0,
-      "title": "남원시 선거관리위원회 화재",
-      "sido": "전라북도",
+      "id": "fire-20261228-001",
+      "sourceIdx": 1,
+      "title": "남원시선거관리위원회 화재",
+      "sido": "전북특별자치도",
       "sigungu": "남원시",
       "ignitionTime": "2026-12-28T21:11:00+09:00",
       "ignitionDate": "2026-12-28",
@@ -982,8 +987,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 면적 및 규모 미상",
-      "summary": "전북 남원시선거관리위원회 2층 화장실에서 불이 나 야간 근무자 1명이 대피하고 20여 분 만에 진화됨.",
+      "propertyDamageText": "피해 내용 미상",
+      "summary": "남원시선거관리위원회 2층 화장실에서 불이 나 20여 분 만에 진화되었으며 야간 근무자 1명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228171100055",
       "newsSource": "연합뉴스",
       "newsTitle": "남원선관위서 불…야간 근무자 1명 대피",
@@ -997,11 +1002,11 @@
       ]
     },
     {
-      "id": "chungbuk-seosan-yeongdeok-car-fire-20261228",
-      "sourceIdx": 15,
-      "title": "청주시 서산영덕고속도로 차량 화재",
+      "id": "fire-20261228-004",
+      "sourceIdx": 11,
+      "title": "청주시 서산영덕고속도로 승용차 화재",
       "sido": "충청북도",
-      "sigungu": "청주시 서산영덕고속도로",
+      "sigungu": "청주시",
       "ignitionTime": "2026-12-28T20:15:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
@@ -1009,7 +1014,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 절반 소실",
-      "summary": "서산영덕고속도로 청주 시내 인근을 달리던 승용차에서 불이 나 30분 만에 진화되었으며 운전자가 대피해 인명피해 없음.",
+      "summary": "서산영덕고속도로를 달리던 승용차에서 불이 나 30분 만에 꺼졌으며 운전자가 대피해 인명피해는 없음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10003751_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충북 서산영덕고속도로서 차량 화재‥다친 사람 없어 - MBC 뉴스",
@@ -1041,6 +1046,106 @@
           "title": "부산 기장군 농막서 화재…창고와 차량 피해 - 연합뉴스"
         }
       ]
+    },
+    {
+      "id": "fire-20261229-001",
+      "sourceIdx": 0,
+      "title": "김해시 빌라 화재",
+      "sido": "경상남도",
+      "sigungu": "김해시",
+      "ignitionTime": "2026-12-29T04:26:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "내부 그을음 발생",
+      "summary": "김해시의 한 빌라에서 화재 신고가 접수되어 출동한 소방당국이 내부에서 숨진 70대 남성을 발견함.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261229013700052",
+      "newsSource": "연합뉴스",
+      "newsTitle": "\"타는 냄새\" 신고된 김해 빌라서 70대 남성 숨진 채 발견",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261229-001",
+      "sourceIdx": 157,
+      "title": "음성군 건축자재 제작 공장 화재",
+      "sido": "충청북도",
+      "sigungu": "음성군 생극면",
+      "ignitionTime": "2026-12-29T00:17:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 7300,
+      "propertyDamageText": "생산동 절반 소실, 소방서 추산 7300만 원 피해",
+      "summary": "충북 음성군 건축자재 제작 공장에서 불이 나 생산동 절반을 태우고 1시간 만에 꺼짐.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926771",
+      "newsSource": "뉴시스",
+      "newsTitle": "음성·옥천서 잇단 화재 7300만원 피해…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261229-002",
+      "sourceIdx": 157,
+      "title": "옥천군 축사 창고 화재",
+      "sido": "충청북도",
+      "sigungu": "옥천군 옥천읍",
+      "ignitionTime": "2026-12-29T00:17:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "창고 1개동 전소",
+      "summary": "충북 옥천군 축사 창고에서 불이 나 창고 1개동이 전소되었으나 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926771",
+      "newsSource": "뉴시스",
+      "newsTitle": "음성·옥천서 잇단 화재 7300만원 피해…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261228-005",
+      "sourceIdx": 160,
+      "title": "남동구 자동차 부품 공장 화재",
+      "sido": "인천광역시",
+      "sigungu": "남동구 고잔동",
+      "ignitionTime": "2026-12-28T02:30:00+09:00",
+      "ignitionDate": "2026-12-28",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "건물 벽면 및 천장 그을림",
+      "summary": "인천 남동구 자동차 부품 수리 공장에서 불이 나 40분 만에 꺼졌으며 인명피해는 없음.",
+      "newsUrl": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003484_37012.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "용인 가구공장서 큰불‥건조한 날씨에 화재 잇따라 - MBC 뉴스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-20261228-009",
+      "sourceIdx": 164,
+      "title": "상주시 내서면 주택 화재",
+      "sido": "경상북도",
+      "sigungu": "상주시 내서면",
+      "ignitionTime": "2026-12-28T03:25:00+09:00",
+      "ignitionDate": "2026-12-28",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "장판, 벽지 및 집기류 소실",
+      "summary": "경북 상주시 주택에서 화재가 발생해 70대 남성이 화상을 입고 병원 이송됨.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
+      "newsSource": "동아일보",
+      "newsTitle": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
