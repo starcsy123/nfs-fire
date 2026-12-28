@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 21:44",
+  "updatedAt": "2026-12-28 22:55",
   "incidents": [
     {
       "id": "fire-2026-12-26-jeonju",
@@ -496,9 +496,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261227-004",
+      "id": "fire_20261227_041",
       "sourceIdx": 41,
-      "title": "[청주시] 흥덕구 미용기기 제조공장 화재",
+      "title": "[충청북도 청주시 흥덕구] 옥산면 미용기기 제조공장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 흥덕구 옥산면",
       "ignitionTime": "2026-12-27T13:23:00+09:00",
@@ -507,8 +507,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동(637㎡) 전소 및 인접 건물 외벽 소실",
-      "summary": "충북 청주시 흥덕구 옥산면 미용기기 제조공장에서 불이 나 건물 1개 동이 전소되었으며 휴무일로 인명피해는 없었습니다.",
+      "propertyDamageText": "공장 1개 동 전소 및 인접 건물 외벽 일부 소실",
+      "summary": "충북 청주시 흥덕구 옥산면의 화장품·미용기기 제조공장에서 불이 나 건물 1개 동이 전소되었습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261227163407Tol",
       "newsSource": "연합뉴스TV",
       "newsTitle": "청주 미용기기 제조공장 화재…1개 동 전소 - 연합뉴스TV",
@@ -644,19 +644,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261227-001",
-      "sourceIdx": 7,
-      "title": "[용인시] 처인구 가구 공장 화재",
+      "id": "fire_20261227_009",
+      "sourceIdx": 9,
+      "title": "[경기도 용인시 처인구] 가구 공장 화재",
       "sido": "경기도",
-      "sigungu": "용인시 처인구 포곡읍 마성리",
+      "sigungu": "용인시 처인구 포곡읍",
       "ignitionTime": "2026-12-27T09:40:00+09:00",
       "ignitionDate": "2026-12-27",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 가구공장 건물 1개동 전소 및 설비 소실",
-      "summary": "경기 용인시 처인구 포곡읍 가구 공장에서 난 불이 16시간 30여 분 만에 완진되었으며 건물이 전소되었으나 인명피해는 없었습니다.",
+      "propertyDamageText": "2층 공장 건물 1개동 전소 및 설비 소실",
+      "summary": "경기 용인시 처인구의 한 가구 공장에서 발생한 화재가 16시간여 만에 완전히 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926050",
       "newsSource": "뉴시스",
       "newsTitle": "용인 가구 공장 화재, 16시간여 만에 완진…인명 피해 없어",
@@ -668,9 +668,9 @@
           "title": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
-          "source": "동아일보",
-          "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
+          "url": "https://www.yna.co.kr/view/AKR20261228016000061",
+          "source": "연합뉴스",
+          "title": "용인 가구공장 불, 5시간 만에 초진…인명피해 없어 - 연합뉴스"
         }
       ]
     },
@@ -960,19 +960,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261228-003",
-      "sourceIdx": 9,
-      "title": "[강릉시] 연곡면 공장 창고 화재",
+      "id": "fire_20261228_011",
+      "sourceIdx": 11,
+      "title": "[강원특별자치도 강릉시] 연곡면 공장 화재",
       "sido": "강원특별자치도",
-      "sigungu": "강릉시 연곡면 동덕리",
+      "sigungu": "강릉시 연곡면",
       "ignitionTime": "2026-12-28T08:35:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1900,
-      "propertyDamageText": "공장 창고 1동 전소 및 적재물 소실",
-      "summary": "강원 강릉시 연곡면의 한 공장에서 전기적 요인으로 추정되는 불이 나 창고 1동을 모두 태우고 40여 분 만에 진화되었습니다.",
+      "propertyDamageText": "창고 1동 전소 및 1,900여만 원 피해",
+      "summary": "강원 강릉시 연곡면의 한 공장에서 불이 나 창고 1동을 태우고 40여 분 만에 진화되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261228_0003926459",
       "newsSource": "뉴시스",
       "newsTitle": "강릉 공장서 화재…인명피해 없어",
@@ -1077,6 +1077,26 @@
           "title": "화재로 한꺼번에 떠난 세 남매...눈물 속 마지막 배웅 - YTN"
         }
       ]
+    },
+    {
+      "id": "fire_20261228_000",
+      "sourceIdx": 0,
+      "title": "[전북특별자치도 남원시] 남원시선거관리위원회 화재",
+      "sido": "전북특별자치도",
+      "sigungu": "남원시",
+      "ignitionTime": "2026-12-28T21:11:00+09:00",
+      "ignitionDate": "2026-12-28",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "전북 남원시선거관리위원회 2층 화장실에서 불이 나 20여 분 만에 진화되었으며 야간 근무자 1명이 대피했습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261228171100055",
+      "newsSource": "연합뉴스",
+      "newsTitle": "남원선관위서 불…야간 근무자 1명 대피",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
