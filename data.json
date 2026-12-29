@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 19:42",
+  "updatedAt": "2026-12-29 20:39",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -90,8 +90,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-27-cheongju",
-      "sourceIdx": 46,
+      "id": "fire_20261227_002",
+      "sourceIdx": 34,
       "title": "청주시 미용기기 제조공장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 흥덕구 옥산면",
@@ -101,8 +101,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동 전소 및 인접 건물 외벽 일부 소실",
-      "summary": "충북 청주시 흥덕구 옥산면의 미용기기 제조공장에서 불이 나 1개 동이 타고 1시간여 만에 진화되었다.",
+      "propertyDamageText": "1개 동 전소",
+      "summary": "제조공장 1개 동이 전소됨. 인명피해 없음.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261227163407Tol",
       "newsSource": "연합뉴스TV",
       "newsTitle": "청주 미용기기 제조공장 화재…1개 동 전소 - 연합뉴스TV",
@@ -218,9 +218,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261228_009",
-      "sourceIdx": 26,
-      "title": "용인시 처인구 가구공장 화재",
+      "id": "fire_20261228_002",
+      "sourceIdx": 18,
+      "title": "용인시 가구공장 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구 포곡읍",
       "ignitionTime": "2026-12-27T09:40:00+09:00",
@@ -229,8 +229,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동 전소",
-      "summary": "가구공장에서 발생한 화재가 16시간여 만에 완전히 진화되었으며 인명피해는 없었습니다.",
+      "propertyDamageText": "전소",
+      "summary": "가구공장 2층 건물 1개 동이 전소됨. 인명피해 없음.",
       "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
       "newsSource": "경기일보",
       "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
@@ -249,8 +249,8 @@
       ]
     },
     {
-      "id": "fire_20261227_008",
-      "sourceIdx": 24,
+      "id": "fire_20261227_001",
+      "sourceIdx": 15,
       "title": "신안군 목조주택 화재",
       "sido": "전라남도",
       "sigungu": "신안군 암태면",
@@ -260,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 및 컨테이너 전소",
-      "summary": "목조주택 인근 보일러실에서 시작된 불로 주택과 컨테이너가 전소되었으나 거주민이 대피해 인명피해는 없었습니다.",
+      "propertyDamageText": "전소",
+      "summary": "목조주택과 컨테이너가 전소되었으나 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227062200054",
       "newsSource": "연합뉴스",
       "newsTitle": "신안서 목조주택 화재로 전소…거주민 3명 대피 - 연합뉴스",
@@ -595,11 +595,11 @@
       ]
     },
     {
-      "id": "fire_20261228_010",
-      "sourceIdx": 41,
-      "title": "청주시 승용차 화재",
+      "id": "fire_20261228_003",
+      "sourceIdx": 32,
+      "title": "청주시 서산영덕고속도로 차량 화재",
       "sido": "충청북도",
-      "sigungu": "청주시",
+      "sigungu": "청주시 문의나들목 인근",
       "ignitionTime": "2026-12-28T20:15:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
@@ -607,7 +607,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 절반 소실",
-      "summary": "서산영덕고속도로를 달리던 승용차 엔진룸에서 불이 나 차량 절반이 탔으나 운전자가 대피해 다치지 않았습니다.",
+      "summary": "고속도로를 달리던 승용차에서 화재가 발생하여 차량 절반이 소실됨. 인명피해 없음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10003751_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충북 서산영덕고속도로서 차량 화재‥다친 사람 없어 - MBC 뉴스",
@@ -737,8 +737,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_007",
-      "sourceIdx": 23,
+      "id": "fire_20261229_004",
+      "sourceIdx": 16,
       "title": "고령군 단독주택 화재",
       "sido": "경상북도",
       "sigungu": "고령군 운수면",
@@ -748,8 +748,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3300,
-      "propertyDamageText": "소방서 추산 3300만원",
-      "summary": "단독주택 1층에서 불이 나 가재도구 등이 소실되고 3300만원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "3300만원",
+      "summary": "단독주택에서 화재가 발생하여 주택 1동이 전소됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926953",
       "newsSource": "뉴시스",
       "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
