@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 20:39",
+  "updatedAt": "2026-12-29 21:43",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -306,9 +306,9 @@
       ]
     },
     {
-      "id": "fire_20261229_01",
-      "sourceIdx": 4,
-      "title": "의정부시 상가 건물 화재",
+      "id": "fire_20261229_003",
+      "sourceIdx": 5,
+      "title": "의정부시 의정부동 상가 건물 화재",
       "sido": "경기도",
       "sigungu": "의정부시 의정부동",
       "ignitionTime": "2026-12-28T07:56:00+09:00",
@@ -317,8 +317,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 14명 대피",
-      "summary": "경기도 의정부시의 한 상가 건물 3층에서 불이 나 20여 분 만에 꺼졌으며, 인명피해는 없었으나 14명이 대피하는 소동이 빚어졌습니다.",
+      "propertyDamageText": "상가 건물 일부 소실 및 14명 대피",
+      "summary": "의정부시 의정부동의 한 상가 건물 3층에서 불이 나 20여 분 만에 꺼졌으며, 인명피해는 없으나 14명이 대피하고 고립된 4명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
       "newsSource": "뉴시스",
       "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
@@ -737,9 +737,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_004",
-      "sourceIdx": 16,
-      "title": "고령군 단독주택 화재",
+      "id": "fire_20261229_005",
+      "sourceIdx": 23,
+      "title": "고령군 운수면 단독주택 화재",
       "sido": "경상북도",
       "sigungu": "고령군 운수면",
       "ignitionTime": "2026-12-29T02:05:00+09:00",
@@ -748,8 +748,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3300,
-      "propertyDamageText": "3300만원",
-      "summary": "단독주택에서 화재가 발생하여 주택 1동이 전소됨.",
+      "propertyDamageText": "주택 1층 1동 및 가재도구 소실, 소방 추산 3,300만 원 피해",
+      "summary": "고령군 운수면의 단독주택에서 불이 나 주택과 가재도구가 불에 타 3,300만 원의 재산 피해가 발생했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926953",
       "newsSource": "뉴시스",
       "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
@@ -845,6 +845,11 @@
           "url": "https://www.kwnews.co.kr/article/20261229500793",
           "source": "강원일보",
           "title": "영월 북면 단독주택서 화재…3시간여만에 진화 - 강원일보"
+        },
+        {
+          "url": "https://www.kwnews.co.kr/article/20261229501687",
+          "source": "강원일보",
+          "title": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보"
         }
       ]
     },
@@ -920,9 +925,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_002",
-      "sourceIdx": 3,
-      "title": "부산진구 다세대주택 화재",
+      "id": "fire_20261229_001",
+      "sourceIdx": 4,
+      "title": "부산진구 중앙시장 상가주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:05:00+09:00",
@@ -931,24 +936,44 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방 추산 628만원",
-      "summary": "다세대주택 3층에서 불이 나 거동이 불편한 60대 주민 1명이 숨지고 재산피해가 발생했습니다.",
+      "propertyDamageText": "주택 내부 전소 및 소방서 추산 620여만 원 재산 피해",
+      "summary": "부산진구 중앙시장 내 3층 상가주택에서 불이 나 파킨슨병으로 거동이 불편했던 60대 거주자 1명이 숨지고 주민 3명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928316",
       "newsSource": "뉴시스",
       "newsTitle": "부산 다세대주택 불…1명 사망",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.yna.co.kr/view/AKR20261229171200051",
+          "source": "연합뉴스",
+          "title": "부산서 상가주택 화재…거동 불편한 60대 숨져"
+        },
+        {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915118&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "부산 범천동 3층 다세대주택서 불…거동 불가 60대 1명 숨져"
-        },
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
-          "source": "연합뉴스TV",
-          "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
         }
       ]
+    },
+    {
+      "id": "fire_20261229_006",
+      "sourceIdx": 35,
+      "title": "삼척시 근덕면 단독주택 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "삼척시 근덕면",
+      "ignitionTime": "2026-12-29T11:31:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
+      "summary": "삼척시 근덕면의 단독주택에서 불이 나 2시간여 만에 진화되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
+      "newsSource": "강원일보",
+      "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
