@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 22:51",
+  "updatedAt": "2026-12-29 23:40",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -306,9 +306,9 @@
       ]
     },
     {
-      "id": "fire_20261229_003",
-      "sourceIdx": 5,
-      "title": "의정부시 의정부동 상가 건물 화재",
+      "id": "fire_20261229_004",
+      "sourceIdx": 6,
+      "title": "의정부시 상가 건물 화재",
       "sido": "경기도",
       "sigungu": "의정부시 의정부동",
       "ignitionTime": "2026-12-28T07:56:00+09:00",
@@ -317,8 +317,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 건물 일부 소실 및 14명 대피",
-      "summary": "의정부시 의정부동의 한 상가 건물 3층에서 불이 나 20여 분 만에 꺼졌으며, 인명피해는 없으나 14명이 대피하고 고립된 4명이 구조됨.",
+      "propertyDamageText": "건물 3층 일부 소실 및 대피 소동",
+      "summary": "경기 의정부시 의정부동의 한 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
       "newsSource": "뉴시스",
       "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
@@ -754,7 +754,18 @@
       "newsSource": "뉴시스",
       "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://dgmbc.com/NewsArticle/881456",
+          "source": "대구MBC",
+          "title": "경북 경산·고령 단독주택서 잇단 화재···인명피해 없어 - 대구MBC"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261229000046",
+          "source": "뉴스핌",
+          "title": "맹추위 속 밤새 경산·고령서 주택화재 잇따라...인명피해 없어 - 뉴스핌"
+        }
+      ]
     },
     {
       "id": "nf-2026-015",
@@ -957,7 +968,7 @@
     },
     {
       "id": "fire_20261229_006",
-      "sourceIdx": 35,
+      "sourceIdx": 36,
       "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
@@ -968,10 +979,36 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "강원 삼척시 근덕면의 한 단독주택에서 불이 나 2시간여 만에 꺼졌으며 인명피해는 없습니다.",
+      "summary": "강원 삼척시 근덕면 단독주택에서 불이 나 2시간여 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.kwnews.co.kr/article/20261229500793",
+          "source": "강원일보",
+          "title": "영월 북면 단독주택서 화재…3시간여만에 진화 - 강원일보"
+        }
+      ]
+    },
+    {
+      "id": "fire_20261229_003",
+      "sourceIdx": 4,
+      "title": "광주 서구 노래방 화재",
+      "sido": "광주광역시",
+      "sigungu": "서구 치평동",
+      "ignitionTime": "2026-12-29T21:45:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
+      "summary": "광주 서구 치평동의 5층짜리 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
+      "newsSource": "뉴시스",
+      "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
       "timeVerified": true,
       "relatedNews": []
     }
