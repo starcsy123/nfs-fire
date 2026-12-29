@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 01:39",
+  "updatedAt": "2026-12-30 02:37",
   "incidents": [
     {
       "id": "fire-2026-12-27-ansan",
@@ -249,9 +249,9 @@
       ]
     },
     {
-      "id": "fire_20261229_004",
-      "sourceIdx": 6,
-      "title": "의정부시 상가 건물 화재",
+      "id": "fire-2026-12-29-uijeongbu-01",
+      "sourceIdx": 7,
+      "title": "의정부시 상가건물 화재",
       "sido": "경기도",
       "sigungu": "의정부시 의정부동",
       "ignitionTime": "2026-12-28T07:56:00+09:00",
@@ -260,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 3층 일부 소실 및 대피 소동",
-      "summary": "경기 의정부시 의정부동의 한 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
+      "propertyDamageText": "인명피해 없음, 14명 대피",
+      "summary": "의정부시 의정부동의 한 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
       "newsSource": "뉴시스",
       "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
@@ -538,9 +538,9 @@
       ]
     },
     {
-      "id": "fire_20261228_01",
-      "sourceIdx": 39,
-      "title": "청주시 고속도로 차량 화재",
+      "id": "fire-2026-12-28-cheongju-01",
+      "sourceIdx": 40,
+      "title": "청주시 승용차 화재",
       "sido": "충청북도",
       "sigungu": "청주시 서산영덕고속도로",
       "ignitionTime": "2026-12-28T20:15:00+09:00",
@@ -550,7 +550,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 절반 소실",
-      "summary": "충북 청주시 서산영덕고속도로를 달리던 승용차에서 불이 나 차량 절반이 소실되었으나 운전자가 대피해 다친 사람은 없습니다.",
+      "summary": "서산영덕고속도로 청주 구간을 달리던 승용차 엔진룸에서 불이 나 30분 만에 꺼짐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10003751_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충북 서산영덕고속도로서 차량 화재‥다친 사람 없어 - MBC 뉴스",
@@ -910,7 +910,7 @@
       ]
     },
     {
-      "id": "fire_20261229_06",
+      "id": "fire-2026-12-29-samcheok-01",
       "sourceIdx": 36,
       "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
@@ -922,7 +922,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "단독주택에서 화재가 발생해 2시간여 만에 진화됨.",
+      "summary": "삼척시 근덕면의 단독주택에서 불이 나 주택 일부와 가재도구가 소실되었으나 인명피해는 없음.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
@@ -936,8 +936,8 @@
       ]
     },
     {
-      "id": "fire_20261229_02",
-      "sourceIdx": 4,
+      "id": "fire-2026-12-29-gwangju-01",
+      "sourceIdx": 5,
       "title": "광주 서구 노래방 화재",
       "sido": "광주광역시",
       "sigungu": "서구 치평동",
@@ -948,7 +948,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "건물 4층 노래방에서 화재가 발생해 5명이 대피했으나 인명피해는 없음.",
+      "summary": "광주 서구 치평동의 5층 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
@@ -956,8 +956,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_04",
-      "sourceIdx": 9,
+      "id": "fire-2026-12-30-hwaseong-01",
+      "sourceIdx": 10,
       "title": "화성시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "화성시 서신면",
@@ -967,8 +967,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "단독주택에서 화재가 발생해 70대 여성 1명이 화상을 입음.",
+      "propertyDamageText": "주택 일부 소실",
+      "summary": "화성시 서신면의 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 옮겨짐.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
