@@ -1,37 +1,6 @@
 {
-  "updatedAt": "2026-12-30 07:26",
+  "updatedAt": "2026-12-30 08:25",
   "incidents": [
-    {
-      "id": "fire-2026-12-27-ansan",
-      "sourceIdx": 36,
-      "title": "안산시 단독주택 화재",
-      "sido": "경기도",
-      "sigungu": "안산시 단원구",
-      "ignitionTime": "2026-12-27T07:40:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 및 창고 전소",
-      "summary": "경기 안산시 단원구의 2층 단독주택에서 불이 나 주택과 창고가 전소되었다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261227016200061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "안산 단독주택서 불…4명 자력대피·건물 전소 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kfm.co.kr/news/2026122775324",
-          "source": "AI경기방송",
-          "title": "안산 단원구 2층 단독주택서 화재…주민 4명 자력 대피, 건물·창고 전소 - AI경기방송"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261227_0003924606",
-          "source": "뉴시스",
-          "title": "안산 단독주택 화재…4명 대피"
-        }
-      ]
-    },
     {
       "id": "fire_20261227_003",
       "sourceIdx": 28,
@@ -62,26 +31,6 @@
           "title": "청주 옥산면 공장 화재로 건물 1동 전소…주민 안전문자 발송 - 매일안전신문"
         }
       ]
-    },
-    {
-      "id": "fire_20261227_006",
-      "sourceIdx": 16,
-      "title": "정읍시 태인면 고물상 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "정읍시 태인면",
-      "ignitionTime": "2026-12-27T07:58:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 1200,
-      "propertyDamageText": "폐오토바이 200대 등 소실 (소방서 추산 1200여만 원)",
-      "summary": "전북 정읍시 태인면의 한 고물상에서 쓰레기 소각 중 불이 옮겨붙어 50여 분 만에 진화됐다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261227_0003924834",
-      "newsSource": "뉴시스",
-      "newsTitle": "정읍 고물상에서 화재, 인명피해 없어…쓰레기 소각 중",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire-2026-12-27-yeongwol",
@@ -808,9 +757,9 @@
       ]
     },
     {
-      "id": "2026-12-29-yesan-godeok",
-      "sourceIdx": 19,
-      "title": "예산군 화학공장 화재",
+      "id": "fire_20261229_yesan",
+      "sourceIdx": 28,
+      "title": "예산군 화학물질 제조공장 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -819,11 +768,11 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 3명(사망 1, 중상 2)",
-      "summary": "예산군 고덕면의 화학물질 제조공장에서 폭발과 함께 화재가 발생하여 1명이 사망하고 2명이 중상을 입음.",
-      "newsUrl": "https://www.fpn119.co.kr/261529",
-      "newsSource": "소방방재신문",
-      "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
+      "propertyDamageText": "공장 내부 및 집기류 파손",
+      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입음.",
+      "newsUrl": "https://www.joongang.co.kr/article/25491605",
+      "newsSource": "중앙일보",
+      "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -832,9 +781,9 @@
           "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상 - 경향신문"
         },
         {
-          "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612291807531266_005.html",
-          "source": "YTN",
-          "title": "화학물질 제조공장 폭발 화재...1명 사망·2명 중상 - YTN"
+          "url": "https://www.hankookilbo.com/news/article/A2026122912130005945",
+          "source": "한국일보",
+          "title": "예산 화학공장서 화재··· 1명 사망, 2명 전신 화상 - 한국일보"
         }
       ]
     },
@@ -910,8 +859,8 @@
       ]
     },
     {
-      "id": "fire_20261229_08",
-      "sourceIdx": 36,
+      "id": "fire_20261229_samcheok",
+      "sourceIdx": 38,
       "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
@@ -922,7 +871,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "삼척시 근덕면의 단독주택에서 불이 나 2시간여 만에 꺼졌으며 인명피해는 없음.",
+      "summary": "강원 삼척시 근덕면의 단독주택에서 불이 나 주택 일부와 가재도구가 소실됨.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
@@ -956,8 +905,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-29-hwaseong-seosin",
-      "sourceIdx": 16,
+      "id": "fire_20261229_hwaseong",
+      "sourceIdx": 18,
       "title": "화성시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "화성시 서신면",
@@ -967,8 +916,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 1명(경상)",
-      "summary": "화성시 서신면의 단독주택에서 화재가 발생하여 70대 여성 1명이 화상을 입음.",
+      "propertyDamageText": "주택 일부 소실",
+      "summary": "경기 화성시 서신면의 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 이송됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
@@ -976,8 +925,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-29-yongsan-itaewon",
-      "sourceIdx": 9,
+      "id": "fire_20261229_yongsan",
+      "sourceIdx": 10,
       "title": "용산구 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "용산구 이태원동",
@@ -987,8 +936,8 @@
       "deaths": 1,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 베란다 및 내부 소실",
-      "summary": "용산구 이태원동의 아파트 1층에서 화재가 발생하여 60대 남성 1명이 사망하고 소방관 1명이 부상을 입음.",
+      "propertyDamageText": "1층 세대 베란다 및 내부 그을음",
+      "summary": "서울 용산구 이태원동의 아파트 1층 베란다에서 불이 나 60대 남성이 심정지 상태로 병원에 옮겨졌으나 숨지고 소방관 1명 부상.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915444&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "용산 아파트 화재…1명 심정지·소방관 부상",
@@ -1000,15 +949,15 @@
           "title": "서울 용산 아파트서 화재‥60대 남성 사망 - MBC 뉴스"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915379&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "서울 용산 아파트 화재…60대 남성 심정지 병원 이송"
+          "url": "https://www.munhwa.com/article/11642140",
+          "source": "문화일보",
+          "title": "간밤 서울 중랑·용산 주택서 화재… 1명 사망·1명 심정지 - 문화일보"
         }
       ]
     },
     {
-      "id": "2026-12-30-cheonan-dong-myeon",
-      "sourceIdx": 3,
+      "id": "fire_20261230_cheonan",
+      "sourceIdx": 4,
       "title": "천안시 오리알 부화장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 동남구 동면",
@@ -1018,17 +967,23 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 1동 전소 및 오리알 30만개 소실",
-      "summary": "천안시 동남구 동면의 오리알 부화장에서 화재가 발생하여 건물 1동과 오리알 30만개가 소실됨.",
+      "propertyDamageText": "건물 1동 전소, 오리알 30만 개 소실",
+      "summary": "충남 천안시 동남구 동면의 오리알 부화장에서 불이 나 건물 1동이 전소되고 오리알 30만 개가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928509",
       "newsSource": "뉴시스",
       "newsTitle": "천안 오리알 부화장 불…알 30만개 소실",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135288378/1",
+          "source": "동아일보",
+          "title": "천안 오리 부화장서 화재…오리알 30만 개 소실"
+        }
+      ]
     },
     {
-      "id": "2026-12-30-chungju-yeon-su",
-      "sourceIdx": 2,
+      "id": "fire_20261230_chungju",
+      "sourceIdx": 3,
       "title": "충주시 음식점 화재",
       "sido": "충청북도",
       "sigungu": "충주시 연수동",
@@ -1039,7 +994,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "집기류 소실",
-      "summary": "충주시 연수동의 한 음식점에서 화재가 발생하여 30여 분 만에 진화됨.",
+      "summary": "충북 충주시 연수동의 한 음식점에서 불이 나 집기류 등을 태우고 30여 분 만에 꺼짐.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928526",
       "newsSource": "뉴시스",
       "newsTitle": "충주 음식점 화재…인명피해 없어",
@@ -1064,7 +1019,13 @@
       "newsSource": "MBC 뉴스",
       "newsTitle": "서울 중랑구 망우동 주택서 불‥1명 사망 - MBC 뉴스",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261230_0003928597",
+          "source": "뉴시스",
+          "title": "간밤 서울 중랑구 주택서 불…60대 남성 1명 사망"
+        }
+      ]
     }
   ]
 }
