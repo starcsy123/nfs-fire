@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 16:03",
+  "updatedAt": "2026-12-29 17:45",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -306,33 +306,33 @@
       ]
     },
     {
-      "id": "nf-2026-012",
-      "sourceIdx": 12,
-      "title": "의정부시 상가 화재",
+      "id": "fire_20261229_01",
+      "sourceIdx": 4,
+      "title": "의정부시 상가 건물 화재",
       "sido": "경기도",
-      "sigungu": "의정부시 장암동",
+      "sigungu": "의정부시 의정부동",
       "ignitionTime": "2026-12-28T07:56:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 2개 동 소실",
-      "summary": "경기 의정부시 상가에서 불이 나 4시간여 만에 완전 진화됨.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261229/135280122/2",
-      "newsSource": "동아일보",
-      "newsTitle": "의정부 상가 화재… 인명 피해는 없어",
+      "propertyDamageText": "인명피해 없음, 14명 대피",
+      "summary": "경기도 의정부시의 한 상가 건물 3층에서 불이 나 20여 분 만에 꺼졌으며, 인명피해는 없었으나 14명이 대피하는 소동이 빚어졌습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
+      "newsSource": "뉴시스",
+      "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261229/135280122/2",
+          "source": "동아일보",
+          "title": "의정부 상가 화재… 인명 피해는 없어"
+        },
         {
           "url": "https://www.newspim.com/news/view/20261228000440",
           "source": "뉴스핌",
           "title": "의정부 장암동 상가 화재…대응 1단계 해제·인명피해 없어 - 뉴스핌"
-        },
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228092244F0t",
-          "source": "연합뉴스TV",
-          "title": "경기 의정부 장암동 상가서 화재…1시간여 만에 큰 불길 잡아 - 연합뉴스TV"
         }
       ]
     },
@@ -763,8 +763,8 @@
       ]
     },
     {
-      "id": "goryeong_house_fire_20261229",
-      "sourceIdx": 25,
+      "id": "fire_20261229_04",
+      "sourceIdx": 22,
       "title": "고령군 단독주택 화재",
       "sido": "경상북도",
       "sigungu": "고령군 운수면",
@@ -774,8 +774,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3300,
-      "propertyDamageText": "소방서 추산 3300만원",
-      "summary": "경북 고령군의 한 단독주택에서 불이 나 주택 1층과 가재도구가 소실되어 재산피해가 발생했다.",
+      "propertyDamageText": "주택 1층 1동 및 가재도구 소실",
+      "summary": "경북 고령군 운수면의 한 단독주택에서 불이 나 주택과 가재도구가 불에 타 3,300만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926953",
       "newsSource": "뉴시스",
       "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
@@ -926,19 +926,19 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-28-jongno",
-      "sourceIdx": 18,
+      "id": "fire_20261229_02",
+      "sourceIdx": 14,
       "title": "종로구 음식점 화재",
       "sido": "서울특별시",
       "sigungu": "종로구 관훈동",
-      "ignitionTime": "2026-12-29T11:00:00+09:00",
-      "ignitionDate": "2026-12-29",
+      "ignitionTime": "2026-12-28T12:52:00+09:00",
+      "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "내부 집기 및 외벽 일부 소실",
-      "summary": "서울 종로구 관훈동의 한 음식점에서 불이 나 신속히 진화되었으며 인명피해는 없다.",
+      "propertyDamageText": "음식점 내부 집기 및 외벽 일부 소실",
+      "summary": "서울 종로구 관훈동의 한 음식점에서 화재가 발생해 소방당국에 의해 신속히 진압되었으며 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261517",
       "newsSource": "소방방재신문",
       "newsTitle": "종로소방서, 관훈동 음식점 화재 신속 진압 - 소방방재신문",
