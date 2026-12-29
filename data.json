@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 12:54",
+  "updatedAt": "2026-12-29 14:43",
   "incidents": [
     {
       "id": "mokpo-house-20261226",
@@ -251,26 +251,6 @@
           "title": "청주 옥산면 공장 화재로 건물 1동 전소…주민 안전문자 발송 - 매일안전신문"
         }
       ]
-    },
-    {
-      "id": "fire_20261226_incheon_ganghwa_house",
-      "sourceIdx": 174,
-      "title": "인천시 강화군 단독주택 화재",
-      "sido": "인천광역시",
-      "sigungu": "강화군",
-      "ignitionTime": "2026-12-26T14:36:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 1동 및 창고 전소",
-      "summary": "인천 강화도 교동면의 단독주택 거실 전기장판에서 불이 나 주택과 창고가 전소되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261227_0003924559",
-      "newsSource": "뉴시스",
-      "newsTitle": "최강추위 몰아친 인천…전기장판·보일러 화재 잇따라",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261227_006",
@@ -566,66 +546,6 @@
       ]
     },
     {
-      "id": "fire_20261228_072_3",
-      "sourceIdx": 72,
-      "title": "강서구 명지동 화물차 화재",
-      "sido": "부산광역시",
-      "sigungu": "강서구 명지동",
-      "ignitionTime": "2026-12-26T13:57:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 311,
-      "propertyDamageText": "재산피해 310만 8000원",
-      "summary": "부산 강서구 명지동 을숙도대교 요금소 인근을 달리던 화물차 운전석에서 불이 나 310여만 원의 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.munhwa.com/article/11641422",
-      "newsSource": "문화일보",
-      "newsTitle": "택시 사고로 8명 부상·농막 화재 산불…성탄절 전후 나흘 부산 화재 6건에 3770만 원 피해, 강풍 사고도 잇따라 - 문화일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261228_072_4",
-      "sourceIdx": 72,
-      "title": "금정구 부곡동 인쇄소 화재",
-      "sido": "부산광역시",
-      "sigungu": "금정구 부곡동",
-      "ignitionTime": "2026-12-26T13:57:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 425,
-      "propertyDamageText": "사무실 내부 11㎡ 및 집기 소실 (425만 4000원)",
-      "summary": "부산 금정구 부곡동의 한 인쇄소에서 전기히터 과열로 추정되는 불이 나 사무실 내부를 태우고 진화되었습니다.",
-      "newsUrl": "https://www.munhwa.com/article/11641422",
-      "newsSource": "문화일보",
-      "newsTitle": "택시 사고로 8명 부상·농막 화재 산불…성탄절 전후 나흘 부산 화재 6건에 3770만 원 피해, 강풍 사고도 잇따라 - 문화일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261228_072_5",
-      "sourceIdx": 72,
-      "title": "사상구 괘법동 공장 화재",
-      "sido": "부산광역시",
-      "sigungu": "사상구 괘법동",
-      "ignitionTime": "2026-12-26T13:57:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 332,
-      "propertyDamageText": "2층 사무실 및 지붕 소실 (331만 8000원)",
-      "summary": "부산 사상구 괘법동의 베어링 가공 공장에서 등유 가열 중 부주의로 불이 나 2층 사무실과 지붕으로 번졌습니다.",
-      "newsUrl": "https://www.munhwa.com/article/11641422",
-      "newsSource": "문화일보",
-      "newsTitle": "택시 사고로 8명 부상·농막 화재 산불…성탄절 전후 나흘 부산 화재 6건에 3770만 원 피해, 강풍 사고도 잇따라 - 문화일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "songpa_jamsil_villa_20261225",
       "sourceIdx": 20,
       "title": "송파구 삼전동 다세대주택 화재",
@@ -845,32 +765,6 @@
       "newsTitle": "충북 서산영덕고속도로서 차량 화재‥다친 사람 없어 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "fire_20261226_01",
-      "sourceIdx": 60,
-      "title": "기장군 철마면 염소농장 농막 화재",
-      "sido": "부산광역시",
-      "sigungu": "기장군 철마면 고촌리",
-      "ignitionTime": "2026-12-26T13:57:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 2356,
-      "propertyDamageText": "150만 원",
-      "summary": "기장군 철마면 염소농장 농막에서 불이 나 1시간 22분 만에 꺼졌으며 150만 원의 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.munhwa.com/article/11641422",
-      "newsSource": "문화일보",
-      "newsTitle": "택시 사고로 8명 부상·농막 화재 산불…성탄절 전후 나흘 부산 화재 6건에 3770만 원 피해, 강풍 사고도 잇따라 - 문화일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261226030400051",
-          "source": "연합뉴스",
-          "title": "부산 기장군 농막서 화재…창고와 차량 피해 - 연합뉴스"
-        }
-      ]
     },
     {
       "id": "fire-2026-12-29-gimhae",
@@ -1146,20 +1040,20 @@
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261229_0003927399",
-          "source": "뉴시스",
-          "title": "예산 고덕면 화학공장서 폭발·화재…1명 사망·2명 부상"
-        },
-        {
           "url": "https://www.nocutnews.co.kr/news/6628372",
           "source": "노컷뉴스",
           "title": "충남 예산 화학물질 제조업체서 불…1명 사망·2명 부상"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202612291159001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상"
         }
       ]
     },
     {
-      "id": "fire-2026-12-29-wanju",
-      "sourceIdx": 3,
+      "id": "fire-2026-12-29-002",
+      "sourceIdx": 4,
       "title": "완주군 단독주택 화재",
       "sido": "전북특별자치도",
       "sigungu": "완주군",
@@ -1169,8 +1063,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 1200,
-      "propertyDamageText": "주택 일부 및 가재도구 소실",
-      "summary": "전북 완주군의 한 단독주택에서 불이 나 30여 분 만에 진화되었으며 인명피해는 없다.",
+      "propertyDamageText": "1200여만원",
+      "summary": "전북 완주군의 한 단독주택에서 불이 나 30분 만에 진화되었으며 소방서 추산 1200여만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003927482",
       "newsSource": "뉴시스",
       "newsTitle": "완주 한 단독주택서 화재…인명피해 없어",
