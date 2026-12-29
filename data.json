@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 06:30",
+  "updatedAt": "2026-12-30 07:26",
   "incidents": [
     {
       "id": "fire-2026-12-27-ansan",
@@ -249,8 +249,8 @@
       ]
     },
     {
-      "id": "fire_20261229_04",
-      "sourceIdx": 7,
+      "id": "2026-12-29-uijeongbu-uijeongbu-dong",
+      "sourceIdx": 6,
       "title": "의정부시 상가 건물 화재",
       "sido": "경기도",
       "sigungu": "의정부시 의정부동",
@@ -260,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 14명 대피",
-      "summary": "의정부시 의정부동의 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
+      "propertyDamageText": "인명피해 없음",
+      "summary": "의정부시 의정부동의 상가 건물 3층에서 화재가 발생하여 14명이 대피하고 4명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
       "newsSource": "뉴시스",
       "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
@@ -445,9 +445,9 @@
       ]
     },
     {
-      "id": "fire_20261228_001",
-      "sourceIdx": 18,
-      "title": "북구 용봉동 전남대학교 공과대학 화재",
+      "id": "2026-12-28-gwangju-buk-gu",
+      "sourceIdx": 21,
+      "title": "전남대학교 공과대학 화재",
       "sido": "광주광역시",
       "sigungu": "북구 용봉동",
       "ignitionTime": "2026-12-28T16:52:00+09:00",
@@ -456,8 +456,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "실험용 건조기 및 냉장고 등 도구 소실",
-      "summary": "전남대학교 공과대학 건물에서 전기적 요인으로 추정되는 불이 나서 20여 분 만에 꺼짐.",
+      "propertyDamageText": "실험용 건조기·냉장고 등 도구 소실",
+      "summary": "전남대학교 공과대학 건물에서 화재가 발생하여 실험 장비 등이 소실됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261228141351054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남대 공과대학 건물 화재, 인명피해 없이 완진(종합) - 연합뉴스",
@@ -476,19 +476,19 @@
       ]
     },
     {
-      "id": "fire_20261228_02",
+      "id": "2026-12-28-goryeong-daegaya",
       "sourceIdx": 28,
       "title": "고령군 돈사 화재",
       "sido": "경상북도",
-      "sigungu": "고령군 대가야읍 장기리",
+      "sigungu": "고령군 대가야읍",
       "ignitionTime": "2026-12-28T18:40:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 2개 동 전소 및 돼지 1,020마리 폐사",
-      "summary": "고령군 대가야읍의 돈사에서 불이 나 2개 동이 타고 돼지 1,020마리가 폐사함.",
+      "propertyDamageText": "돼지 1,020마리 폐사",
+      "summary": "고령군 대가야읍의 돈사에서 화재가 발생하여 돼지 1,020마리가 폐사함.",
       "newsUrl": "https://www.newspim.com/news/view/20261228001136",
       "newsSource": "뉴스핌",
       "newsTitle": "고령 장기리 돈사 화재...소방, 대응1단계 진화 중 - 뉴스핌",
@@ -808,9 +808,9 @@
       ]
     },
     {
-      "id": "yesan_chemical_plant_fire_20261229",
-      "sourceIdx": 6,
-      "title": "예산군 화학공장 폭발 및 화재",
+      "id": "2026-12-29-yesan-godeok",
+      "sourceIdx": 19,
+      "title": "예산군 화학공장 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -819,22 +819,22 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1명 사망 및 2명 부상, 건물 일부 소실",
-      "summary": "충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 화상을 입었다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003927648",
-      "newsSource": "뉴시스",
-      "newsTitle": "예산 화학공장서 폭발·화재…1명 사망·2명 부상(영상)",
+      "propertyDamageText": "인명피해 3명(사망 1, 중상 2)",
+      "summary": "예산군 고덕면의 화학물질 제조공장에서 폭발과 함께 화재가 발생하여 1명이 사망하고 2명이 중상을 입음.",
+      "newsUrl": "https://www.fpn119.co.kr/261529",
+      "newsSource": "소방방재신문",
+      "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.khan.co.kr/article/202612291159001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "url": "https://www.khan.co.kr/article/202612291159001",
           "source": "경향신문",
-          "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상"
+          "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상 - 경향신문"
         },
         {
-          "url": "https://www.nocutnews.co.kr/news/6628372",
-          "source": "노컷뉴스",
-          "title": "충남 예산 화학물질 제조업체서 불…1명 사망·2명 부상"
+          "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612291807531266_005.html",
+          "source": "YTN",
+          "title": "화학물질 제조공장 폭발 화재...1명 사망·2명 중상 - YTN"
         }
       ]
     },
@@ -936,8 +936,8 @@
       ]
     },
     {
-      "id": "fire_20261229_03",
-      "sourceIdx": 5,
+      "id": "2026-12-29-gwangju-chi-pyeong",
+      "sourceIdx": 4,
       "title": "광주 서구 노래방 화재",
       "sido": "광주광역시",
       "sigungu": "서구 치평동",
@@ -948,7 +948,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "광주 서구 치평동의 5층짜리 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
+      "summary": "광주 서구 치평동의 5층 건물 4층 노래방에서 화재가 발생하여 5명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
@@ -956,8 +956,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_06",
-      "sourceIdx": 17,
+      "id": "2026-12-29-hwaseong-seosin",
+      "sourceIdx": 16,
       "title": "화성시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "화성시 서신면",
@@ -967,8 +967,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실",
-      "summary": "화성시 서신면의 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 이송됨.",
+      "propertyDamageText": "인명피해 1명(경상)",
+      "summary": "화성시 서신면의 단독주택에서 화재가 발생하여 70대 여성 1명이 화상을 입음.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
@@ -976,7 +976,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_05",
+      "id": "2026-12-29-yongsan-itaewon",
       "sourceIdx": 9,
       "title": "용산구 아파트 화재",
       "sido": "서울특별시",
@@ -987,8 +987,8 @@
       "deaths": 1,
       "injuries": 3,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 세대 베란다 및 내부 그을음",
-      "summary": "용산구 이태원동의 5층 아파트 1층 베란다에서 불이 나 60대 남성이 심정지 상태로 발견되어 사망하고 소방관 1명을 포함해 부상자가 발생함.",
+      "propertyDamageText": "1층 베란다 및 내부 소실",
+      "summary": "용산구 이태원동의 아파트 1층에서 화재가 발생하여 60대 남성 1명이 사망하고 소방관 1명이 부상을 입음.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915444&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "용산 아파트 화재…1명 심정지·소방관 부상",
@@ -1007,7 +1007,7 @@
       ]
     },
     {
-      "id": "fire_20261230_01",
+      "id": "2026-12-30-cheonan-dong-myeon",
       "sourceIdx": 3,
       "title": "천안시 오리알 부화장 화재",
       "sido": "충청남도",
@@ -1018,11 +1018,51 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "부화장 1동 전소 및 오리알 30만 개 소실",
-      "summary": "천안시 동남구 동면의 오리알 부화장에서 불이 나 건물 1동이 전소되고 오리알 30만 개가 소실됨.",
+      "propertyDamageText": "건물 1동 전소 및 오리알 30만개 소실",
+      "summary": "천안시 동남구 동면의 오리알 부화장에서 화재가 발생하여 건물 1동과 오리알 30만개가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928509",
       "newsSource": "뉴시스",
       "newsTitle": "천안 오리알 부화장 불…알 30만개 소실",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "2026-12-30-chungju-yeon-su",
+      "sourceIdx": 2,
+      "title": "충주시 음식점 화재",
+      "sido": "충청북도",
+      "sigungu": "충주시 연수동",
+      "ignitionTime": "2026-12-30T05:44:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "집기류 소실",
+      "summary": "충주시 연수동의 한 음식점에서 화재가 발생하여 30여 분 만에 진화됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928526",
+      "newsSource": "뉴시스",
+      "newsTitle": "충주 음식점 화재…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "2026-12-30-jungnang-mangu",
+      "sourceIdx": 30,
+      "title": "중랑구 주택 화재",
+      "sido": "서울특별시",
+      "sigungu": "중랑구 망우동",
+      "ignitionTime": "2026-12-30T00:15:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 1,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "인명피해 1명(사망)",
+      "summary": "중랑구 망우동의 3층 주택 2층에서 화재가 발생하여 60대 추정 남성 1명이 사망함.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004076_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "서울 중랑구 망우동 주택서 불‥1명 사망 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": []
     }
