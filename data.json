@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 04:42",
+  "updatedAt": "2026-12-30 05:34",
   "incidents": [
     {
       "id": "fire-2026-12-27-ansan",
@@ -476,9 +476,9 @@
       ]
     },
     {
-      "id": "fire_20261228_002",
-      "sourceIdx": 22,
-      "title": "고령군 대가야읍 돈사 화재",
+      "id": "2026-12-29-07",
+      "sourceIdx": 28,
+      "title": "고령군 돈사 화재",
       "sido": "경상북도",
       "sigungu": "고령군 대가야읍",
       "ignitionTime": "2026-12-28T18:40:00+09:00",
@@ -487,8 +487,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 2개 동 소실 및 돼지 1,020마리 폐사",
-      "summary": "경북 고령군 돈사에서 불이 나 돈사 2개 동이 타고 돼지 1,020마리가 폐사함.",
+      "propertyDamageText": "돼지 1,020마리 폐사",
+      "summary": "돈사 4개 동 중 2개 동이 전소되고 돼지 1,020마리가 폐사함.",
       "newsUrl": "https://www.newspim.com/news/view/20261228001136",
       "newsSource": "뉴스핌",
       "newsTitle": "고령 장기리 돈사 화재...소방, 대응1단계 진화 중 - 뉴스핌",
@@ -538,11 +538,11 @@
       ]
     },
     {
-      "id": "fire_20261228_003",
-      "sourceIdx": 36,
-      "title": "청주시 서산영덕고속도로 차량 화재",
+      "id": "2026-12-29-09",
+      "sourceIdx": 44,
+      "title": "청주시 고속도로 차량 화재",
       "sido": "충청북도",
-      "sigungu": "청주시 (서산영덕고속도로)",
+      "sigungu": "청주시 문의나들목 인근",
       "ignitionTime": "2026-12-28T20:15:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
@@ -550,7 +550,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "승용차 절반 소실",
-      "summary": "충북 서산영덕고속도로를 달리던 승용차에서 불이 나 절반가량이 타 30분 만에 진화됨.",
+      "summary": "고속도로 주행 중 승용차 엔진룸에서 화재가 발생함.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10003751_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "충북 서산영덕고속도로서 차량 화재‥다친 사람 없어 - MBC 뉴스",
@@ -910,9 +910,9 @@
       ]
     },
     {
-      "id": "fire_20261229_006",
-      "sourceIdx": 32,
-      "title": "삼척시 근덕면 단독주택 화재",
+      "id": "2026-12-29-08",
+      "sourceIdx": 40,
+      "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
       "ignitionTime": "2026-12-29T11:31:00+09:00",
@@ -922,7 +922,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "강원 삼척시 단독주택에서 불이 나 2시간여 만에 진화됨.",
+      "summary": "단독주택에서 화재가 발생해 2시간여 만에 진화됨.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
@@ -936,9 +936,9 @@
       ]
     },
     {
-      "id": "fire_20261229_003",
-      "sourceIdx": 5,
-      "title": "광주 서구 치평동 노래방 화재",
+      "id": "2026-12-29-02",
+      "sourceIdx": 6,
+      "title": "광주 서구 노래방 화재",
       "sido": "광주광역시",
       "sigungu": "서구 치평동",
       "ignitionTime": "2026-12-29T21:45:00+09:00",
@@ -948,7 +948,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "광주 서구 치평동 5층 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
+      "summary": "5층 건물 4층 노래방에서 화재가 발생해 5명이 대피함.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
@@ -985,7 +985,7 @@
       "ignitionDate": "2026-12-29",
       "timeNote": "",
       "deaths": 1,
-      "injuries": 2,
+      "injuries": 3,
       "propertyDamageManwon": 0,
       "propertyDamageText": "아파트 세대 내부 소실",
       "summary": "서울 용산구 아파트 1층 베란다에서 불이 나 60대 남성 1명이 심정지 상태로 이송 후 사망하고 소방관 1명이 부상당함.",
