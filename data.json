@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 21:43",
+  "updatedAt": "2026-12-29 22:51",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -738,8 +738,8 @@
     },
     {
       "id": "fire_20261229_005",
-      "sourceIdx": 23,
-      "title": "고령군 운수면 단독주택 화재",
+      "sourceIdx": 24,
+      "title": "고령군 단독주택 화재",
       "sido": "경상북도",
       "sigungu": "고령군 운수면",
       "ignitionTime": "2026-12-29T02:05:00+09:00",
@@ -748,8 +748,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 3300,
-      "propertyDamageText": "주택 1층 1동 및 가재도구 소실, 소방 추산 3,300만 원 피해",
-      "summary": "고령군 운수면의 단독주택에서 불이 나 주택과 가재도구가 불에 타 3,300만 원의 재산 피해가 발생했으나 인명피해는 없음.",
+      "propertyDamageText": "소방서 추산 3,300만 원",
+      "summary": "경북 고령군 운수면의 한 단독주택에서 불이 나 1층 1동과 가재도구가 타 3,300만 원의 재산 피해가 발생했습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926953",
       "newsSource": "뉴시스",
       "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
@@ -958,7 +958,7 @@
     {
       "id": "fire_20261229_006",
       "sourceIdx": 35,
-      "title": "삼척시 근덕면 단독주택 화재",
+      "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
       "ignitionTime": "2026-12-29T11:31:00+09:00",
@@ -968,7 +968,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "삼척시 근덕면의 단독주택에서 불이 나 2시간여 만에 진화되었으며 인명피해는 없음.",
+      "summary": "강원 삼척시 근덕면의 한 단독주택에서 불이 나 2시간여 만에 꺼졌으며 인명피해는 없습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
