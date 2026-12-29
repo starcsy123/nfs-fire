@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 18:43",
+  "updatedAt": "2026-12-29 19:42",
   "incidents": [
     {
       "id": "fire_20261227_jangseong_hwangryong",
@@ -249,10 +249,10 @@
       ]
     },
     {
-      "id": "fire_20261227_sinan",
-      "sourceIdx": 25,
+      "id": "fire_20261227_008",
+      "sourceIdx": 24,
       "title": "신안군 목조주택 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라남도",
       "sigungu": "신안군 암태면",
       "ignitionTime": "2026-12-27T17:29:00+09:00",
       "ignitionDate": "2026-12-27",
@@ -260,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "목조주택 및 컨테이너 전소",
-      "summary": "신안군 암태면의 한 단층 목조주택에서 불이 나 주택과 컨테이너를 태우고 진화되었습니다.",
+      "propertyDamageText": "주택 및 컨테이너 전소",
+      "summary": "목조주택 인근 보일러실에서 시작된 불로 주택과 컨테이너가 전소되었으나 거주민이 대피해 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261227062200054",
       "newsSource": "연합뉴스",
       "newsTitle": "신안서 목조주택 화재로 전소…거주민 3명 대피 - 연합뉴스",
@@ -737,32 +737,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-26-siheung-apt",
-      "sourceIdx": 52,
-      "title": "시흥시 아파트 화재",
-      "sido": "경기도",
-      "sigungu": "시흥시 신천동",
-      "ignitionTime": "2026-12-26T19:02:00+09:00",
-      "ignitionDate": "2026-12-26",
-      "timeNote": "",
-      "deaths": 1,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "아파트 세대 내부 소실",
-      "summary": "경기 시흥시 신천동의 한 아파트에서 불이 나 10대 여고생 1명이 숨졌다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261226051400061",
-      "newsSource": "연합뉴스",
-      "newsTitle": "경기 시흥서 아파트 화재…여고생 1명 사망 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261227/135269772/2",
-          "source": "동아일보",
-          "title": "경기 시흥 아파트서 화재…10대 여고생 사망 - 동아일보"
-        }
-      ]
-    },
-    {
       "id": "fire_20261229_007",
       "sourceIdx": 23,
       "title": "고령군 단독주택 화재",
@@ -975,26 +949,6 @@
           "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
         }
       ]
-    },
-    {
-      "id": "fire_20261227_008",
-      "sourceIdx": 24,
-      "title": "신안군 목조주택 화재",
-      "sido": "전라남도",
-      "sigungu": "신안군 암태면",
-      "ignitionTime": "2026-12-27T17:29:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 및 컨테이너 전소",
-      "summary": "목조주택 인근 보일러실에서 시작된 불로 주택과 컨테이너가 전소되었으나 거주민이 대피해 인명피해는 없었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261227062200054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "신안서 목조주택 화재로 전소…거주민 3명 대피 - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": []
     }
   ]
 }
