@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 02:37",
+  "updatedAt": "2026-12-30 03:39",
   "incidents": [
     {
       "id": "fire-2026-12-27-ansan",
@@ -260,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 14명 대피",
-      "summary": "의정부시 의정부동의 한 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
+      "propertyDamageText": "인명피해 없음, 대피 소동 발생",
+      "summary": "의정부시 상가 건물 3층에서 불이 나 14명이 대피하고 고립된 4명이 구조됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
       "newsSource": "뉴시스",
       "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
@@ -911,7 +911,7 @@
     },
     {
       "id": "fire-2026-12-29-samcheok-01",
-      "sourceIdx": 36,
+      "sourceIdx": 38,
       "title": "삼척시 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
@@ -922,7 +922,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "삼척시 근덕면의 단독주택에서 불이 나 주택 일부와 가재도구가 소실되었으나 인명피해는 없음.",
+      "summary": "삼척시 근덕면 단독주택에서 불이 나 2시간 만에 진화되었으며 인명피해는 없음.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
@@ -936,7 +936,7 @@
       ]
     },
     {
-      "id": "fire-2026-12-29-gwangju-01",
+      "id": "fire-2026-12-29-gwangju-seogu-01",
       "sourceIdx": 5,
       "title": "광주 서구 노래방 화재",
       "sido": "광주광역시",
@@ -947,8 +947,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "광주 서구 치평동의 5층 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
+      "propertyDamageText": "노래방 내부 집기류 소실 및 그을음",
+      "summary": "광주 서구 치평동 상가 건물 4층 노래방에서 불이 나 5명이 대피했으나 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
@@ -956,8 +956,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-30-hwaseong-01",
-      "sourceIdx": 10,
+      "id": "fire-2026-12-29-hwaseong-01",
+      "sourceIdx": 11,
       "title": "화성시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "화성시 서신면",
@@ -968,10 +968,30 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 일부 소실",
-      "summary": "화성시 서신면의 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 옮겨짐.",
+      "summary": "화성시 서신면 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 이송됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-29-yongsan-01",
+      "sourceIdx": 8,
+      "title": "용산구 아파트 화재",
+      "sido": "서울특별시",
+      "sigungu": "용산구",
+      "ignitionTime": "2026-12-29T11:20:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 2,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "아파트 세대 일부 소실",
+      "summary": "용산구 아파트 1층 베란다에서 불이 나 60대 남성이 심정지 상태로 이송되고 소방대원 등 부상자 발생.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915379&plink=RSSLINK&cooper=RSSREADER",
+      "newsSource": "SBS",
+      "newsTitle": "서울 용산 아파트 화재…60대 남성 심정지 병원 이송",
       "timeVerified": true,
       "relatedNews": []
     }
