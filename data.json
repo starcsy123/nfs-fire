@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 09:36",
+  "updatedAt": "2026-12-30 10:52",
   "incidents": [
     {
       "id": "fire_2026_12_27_1323_cheongju",
@@ -108,37 +108,6 @@
       "newsTitle": "포항 호동서 25t 트레일러 화재…타이어 과열 추정 - 경북매일",
       "timeVerified": true,
       "relatedNews": []
-    },
-    {
-      "id": "fire_20261228_01",
-      "sourceIdx": 27,
-      "title": "용인시 처인구 가구공장 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 처인구 포곡읍 마성리",
-      "ignitionTime": "2026-12-27T09:40:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 건물 1개동 전소 및 공장 설비 소실",
-      "summary": "용인시 처인구 포곡읍의 가구공장에서 불이 나 16시간여 만에 완전히 진화되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
-      "newsSource": "경기일보",
-      "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
-          "source": "동아일보",
-          "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
-        },
-        {
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003484_37012.html",
-          "source": "MBC 뉴스",
-          "title": "용인 가구공장서 큰불‥건조한 날씨에 화재 잇따라 - MBC 뉴스"
-        }
-      ]
     },
     {
       "id": "fire_20261227_002",
@@ -660,9 +629,9 @@
       ]
     },
     {
-      "id": "nf-2026-015",
-      "sourceIdx": 15,
-      "title": "안동시 시내버스 화재",
+      "id": "fire_20261229_andong_bus",
+      "sourceIdx": 61,
+      "title": "안동시 정하동 시내버스 화재",
       "sido": "경상북도",
       "sigungu": "안동시 정하동",
       "ignitionTime": "2026-12-29T09:25:00+09:00",
@@ -671,8 +640,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "버스 1대 전소",
-      "summary": "경북 안동시에서 수리를 위해 이동하던 시내버스에 불이 나 전소됨.",
+      "propertyDamageText": "시내버스 1대 전소",
+      "summary": "수리를 위해 이동하던 시내버스에서 화재가 발생해 버스 1대가 전소되었으나 운전자가 자력 대피하여 인명피해는 없음.",
       "newsUrl": "https://www.fpn119.co.kr/261508",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 안동시서 주행 중이던 버스 화재… 인명피해 없어 - 소방방재신문",
@@ -757,9 +726,9 @@
       ]
     },
     {
-      "id": "fire_2026_12_29_1306_yesan",
-      "sourceIdx": 26,
-      "title": "예산군 고덕면 화학공장 폭발 화재",
+      "id": "fire-2026-1229-003",
+      "sourceIdx": 28,
+      "title": "예산군 화학공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -768,8 +737,8 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 일부 및 집기 소실, 3명의 사상자 발생",
-      "summary": "충남 예산군 고덕면의 화학물질 제조공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입었습니다.",
+      "propertyDamageText": "공장 동 일부 피해",
+      "summary": "예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입었다.",
       "newsUrl": "https://www.fpn119.co.kr/261529",
       "newsSource": "소방방재신문",
       "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
@@ -781,9 +750,9 @@
           "title": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보"
         },
         {
-          "url": "https://www.hankookilbo.com/news/article/A2026122912130005945",
-          "source": "한국일보",
-          "title": "예산 화학공장서 화재··· 1명 사망, 2명 전신 화상 - 한국일보"
+          "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612291807531266_005.html",
+          "source": "YTN",
+          "title": "화학물질 제조공장 폭발 화재...1명 사망·2명 중상 - YTN"
         }
       ]
     },
@@ -1050,7 +1019,75 @@
       "newsSource": "SBS",
       "newsTitle": "양주 노고산터널 인근서 4.5톤 트럭 불…출근길 정체",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.ytn.co.kr/_ln/0103_202612301025569183",
+          "source": "YTN",
+          "title": "경기 양주시 터널에서 화물차 화재...시민이 진화 도왔다 - YTN"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-1230-001",
+      "sourceIdx": 3,
+      "title": "청주시 상당구 아파트 신축 공사장 화재",
+      "sido": "충청북도",
+      "sigungu": "청주시 상당구",
+      "ignitionTime": "2026-12-30T09:57:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "청주시 상당구 아파트 신축 공사장에서 화재가 발생해 근로자 일부가 고립되고 소방당국이 진화 작업을 벌였다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929128",
+      "newsSource": "뉴시스",
+      "newsTitle": "청주 아파트 신축 공사장 불…근로자 4명 옥상 고립",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261230065300064",
+          "source": "연합뉴스",
+          "title": "청주 아파트 신축 공사 현장서 불…진화 중"
+        },
+        {
+          "url": "https://www.etoday.co.kr/news/view/2666794",
+          "source": "이투데이",
+          "title": "[속보] 청주 용암동 아파트 공사장 화재 발생 - 이투데이"
+        }
+      ]
+    },
+    {
+      "id": "fire-2026-1230-002",
+      "sourceIdx": 1,
+      "title": "대전 중구 근린생활시설 화재",
+      "sido": "대전광역시",
+      "sigungu": "중구 선화동",
+      "ignitionTime": "2026-12-30T09:30:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "대전 중구 선화동의 근린생활시설에서 불이 나 대응 1단계를 발령하고 진화 중이며, 인근 요양병원 환자 180명이 대피했다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261230061300063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261230_0003929057",
+          "source": "뉴시스",
+          "title": "대전 선화동 근린생활시설 불…대응 1단계·진화 중"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202612301018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "title": "대전 요양병원 바로 옆 중고제품 매장 화재, 환자 180명 긴급대피···소방당국 ‘대응 1단계’ 발령"
+        }
+      ]
     }
   ]
 }
