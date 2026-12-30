@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 04:42",
+  "updatedAt": "2026-12-31 05:34",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -147,7 +147,7 @@
       ]
     },
     {
-      "id": "fire-2026-12-28-goryeong-pig-farm",
+      "id": "2026-12-28-경북-고령-돈사",
       "sourceIdx": 47,
       "title": "경상북도 고령군 돈사 화재",
       "sido": "경상북도",
@@ -158,8 +158,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 2동 전소 및 돼지 1,020마리 폐사",
-      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 돈사 2동이 전소되고 돼지 1,020마리가 폐사했습니다.",
+      "propertyDamageText": "돼지 1,020마리 폐사",
+      "summary": "돈사에서 화재가 발생해 돈사 2동이 소실되고 돼지 1,020마리가 폐사함.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881374",
       "newsSource": "대구MBC",
       "newsTitle": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC",
@@ -516,7 +516,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-29-busan-villa",
+      "id": "2026-12-29-부산-부산진구-주택",
       "sourceIdx": 41,
       "title": "부산광역시 부산진구 다세대주택 화재",
       "sido": "부산광역시",
@@ -527,8 +527,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "주택 내부 집기류 소실 (약 628만 원)",
-      "summary": "부산 부산진구 범천동의 다세대주택 3층에서 불이 나 거동이 불편한 60대 남성이 숨지고 628만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "628만 원",
+      "summary": "다세대주택 3층에서 화재가 발생해 거동이 불편한 60대 남성 1명이 사망함.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
