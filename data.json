@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30 08:25",
+  "updatedAt": "2026-12-30 09:36",
   "incidents": [
     {
-      "id": "fire_20261227_003",
-      "sourceIdx": 28,
+      "id": "fire_2026_12_27_1323_cheongju",
+      "sourceIdx": 33,
       "title": "청주시 흥덕구 미용기기 제조공장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 흥덕구 옥산면",
@@ -13,8 +13,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동 전소 및 인접 건물 외벽 일부 소실",
-      "summary": "충북 청주시 미용기기 제조공장에서 불이 나 1개 동이 전소됨.",
+      "propertyDamageText": "공장 건물 1개 동 전소",
+      "summary": "충북 청주시 흥덕구 옥산면의 한 미용기기 제조공장에서 불이 나 건물 1개 동이 모두 탔습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261227163407Tol",
       "newsSource": "연합뉴스TV",
       "newsTitle": "청주 미용기기 제조공장 화재…1개 동 전소 - 연합뉴스TV",
@@ -757,9 +757,9 @@
       ]
     },
     {
-      "id": "fire_20261229_yesan",
-      "sourceIdx": 28,
-      "title": "예산군 화학물질 제조공장 화재",
+      "id": "fire_2026_12_29_1306_yesan",
+      "sourceIdx": 26,
+      "title": "예산군 고덕면 화학공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -768,17 +768,17 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 내부 및 집기류 파손",
-      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입음.",
-      "newsUrl": "https://www.joongang.co.kr/article/25491605",
-      "newsSource": "중앙일보",
-      "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
+      "propertyDamageText": "공장 건물 일부 및 집기 소실, 3명의 사상자 발생",
+      "summary": "충남 예산군 고덕면의 화학물질 제조공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입었습니다.",
+      "newsUrl": "https://www.fpn119.co.kr/261529",
+      "newsSource": "소방방재신문",
+      "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.khan.co.kr/article/202612291159001",
-          "source": "경향신문",
-          "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상 - 경향신문"
+          "url": "https://www.joongang.co.kr/article/25491605",
+          "source": "중앙일보",
+          "title": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보"
         },
         {
           "url": "https://www.hankookilbo.com/news/article/A2026122912130005945",
@@ -828,9 +828,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_01",
-      "sourceIdx": 6,
-      "title": "부산진구 상가주택 화재",
+      "id": "fire_2026_12_29_1105_busan",
+      "sourceIdx": 4,
+      "title": "부산진구 범천동 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:05:00+09:00",
@@ -839,17 +839,17 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방서 추산 620여만 원 재산 피해",
-      "summary": "부산진구 중앙시장의 3층짜리 상가주택 3층에서 불이 나 파킨슨병으로 거동이 불편한 60대 거주자가 숨지고 주민 3명이 대피함.",
+      "propertyDamageText": "주택 내부 전소 및 620만원 재산 피해",
+      "summary": "부산 부산진구 범천동의 다세대주택 3층에서 불이 나 거동이 불편한 60대 거주자가 숨졌습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928316",
       "newsSource": "뉴시스",
       "newsTitle": "부산 다세대주택 불…1명 사망",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261229171200051",
-          "source": "연합뉴스",
-          "title": "부산서 상가주택 화재…거동 불편한 60대 숨져"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
+          "source": "연합뉴스TV",
+          "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
         },
         {
           "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
@@ -859,9 +859,9 @@
       ]
     },
     {
-      "id": "fire_20261229_samcheok",
-      "sourceIdx": 38,
-      "title": "삼척시 단독주택 화재",
+      "id": "fire_2026_12_29_1131_samcheok",
+      "sourceIdx": 43,
+      "title": "삼척시 근덕면 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "삼척시 근덕면",
       "ignitionTime": "2026-12-29T11:31:00+09:00",
@@ -871,7 +871,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 40㎡ 및 가재도구 소실",
-      "summary": "강원 삼척시 근덕면의 단독주택에서 불이 나 주택 일부와 가재도구가 소실됨.",
+      "summary": "강원 삼척시 근덕면의 단독주택에서 불이 나 주택 일부와 가재도구가 소실되었습니다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20261229501687",
       "newsSource": "강원일보",
       "newsTitle": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보",
@@ -885,9 +885,9 @@
       ]
     },
     {
-      "id": "2026-12-29-gwangju-chi-pyeong",
-      "sourceIdx": 4,
-      "title": "광주 서구 노래방 화재",
+      "id": "fire_2026_12_29_2145_gwangju",
+      "sourceIdx": 3,
+      "title": "광주 서구 치평동 노래방 화재",
       "sido": "광주광역시",
       "sigungu": "서구 치평동",
       "ignitionTime": "2026-12-29T21:45:00+09:00",
@@ -897,7 +897,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "광주 서구 치평동의 5층 건물 4층 노래방에서 화재가 발생하여 5명이 대피함.",
+      "summary": "광주 서구 치평동의 5층짜리 건물 4층 노래방에서 불이 나 집기류 등을 태우고 45분 만에 꺼졌습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
@@ -925,9 +925,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_yongsan",
+      "id": "fire_2026_12_29_2320_yongsan",
       "sourceIdx": 10,
-      "title": "용산구 아파트 화재",
+      "title": "용산구 이태원동 아파트 화재",
       "sido": "서울특별시",
       "sigungu": "용산구 이태원동",
       "ignitionTime": "2026-12-29T11:20:00+09:00",
@@ -935,30 +935,30 @@
       "timeNote": "",
       "deaths": 1,
       "injuries": 3,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "1층 세대 베란다 및 내부 그을음",
-      "summary": "서울 용산구 이태원동의 아파트 1층 베란다에서 불이 나 60대 남성이 심정지 상태로 병원에 옮겨졌으나 숨지고 소방관 1명 부상.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915444&plink=RSSLINK&cooper=RSSREADER",
+      "propertyDamageManwon": 3200,
+      "propertyDamageText": "아파트 1층 세대 전소 및 3200만원 피해",
+      "summary": "서울 용산구 이태원동의 5층 아파트 1층에서 불이 나 60대 남성이 심정지 상태로 병원에 옮겨졌으나 숨지고 소방관 등 부상자가 발생했습니다.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915379&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
-      "newsTitle": "용산 아파트 화재…1명 심정지·소방관 부상",
+      "newsTitle": "서울 용산 아파트 화재…60대 남성 심정지 병원 이송",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261230_0003928663",
+          "source": "뉴시스",
+          "title": "간밤 서울 중랑·용산구서 불…60대 남성 2명 사망(종합)"
+        },
         {
           "url": "https://imnews.imbc.com/news/2026/society/article/10004050_36918.html",
           "source": "MBC 뉴스",
           "title": "서울 용산 아파트서 화재‥60대 남성 사망 - MBC 뉴스"
-        },
-        {
-          "url": "https://www.munhwa.com/article/11642140",
-          "source": "문화일보",
-          "title": "간밤 서울 중랑·용산 주택서 화재… 1명 사망·1명 심정지 - 문화일보"
         }
       ]
     },
     {
-      "id": "fire_20261230_cheonan",
-      "sourceIdx": 4,
-      "title": "천안시 오리알 부화장 화재",
+      "id": "fire_2026_12_30_0221_cheonan",
+      "sourceIdx": 6,
+      "title": "천안시 동남구 오리알 부화장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 동남구 동면",
       "ignitionTime": "2026-12-30T02:21:00+09:00",
@@ -967,8 +967,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 1동 전소, 오리알 30만 개 소실",
-      "summary": "충남 천안시 동남구 동면의 오리알 부화장에서 불이 나 건물 1동이 전소되고 오리알 30만 개가 소실됨.",
+      "propertyDamageText": "부화장 건물 1개 동 전소 및 오리알 30만 개 소실",
+      "summary": "충남 천안시 동남구 동면의 한 오리알 부화장에서 불이 나 건물 1개 동이 모두 타고 오리알 30만 개가 소실되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928509",
       "newsSource": "뉴시스",
       "newsTitle": "천안 오리알 부화장 불…알 30만개 소실",
@@ -982,9 +982,9 @@
       ]
     },
     {
-      "id": "fire_20261230_chungju",
-      "sourceIdx": 3,
-      "title": "충주시 음식점 화재",
+      "id": "fire_2026_12_30_0544_chungju",
+      "sourceIdx": 5,
+      "title": "충주시 연수동 음식점 화재",
       "sido": "충청북도",
       "sigungu": "충주시 연수동",
       "ignitionTime": "2026-12-30T05:44:00+09:00",
@@ -993,8 +993,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "집기류 소실",
-      "summary": "충북 충주시 연수동의 한 음식점에서 불이 나 집기류 등을 태우고 30여 분 만에 꺼짐.",
+      "propertyDamageText": "음식점 집기류 소실",
+      "summary": "충북 충주시 연수동의 한 음식점에서 불이 나 집기류 등을 태우고 30여 분 만에 꺼졌습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928526",
       "newsSource": "뉴시스",
       "newsTitle": "충주 음식점 화재…인명피해 없어",
@@ -1024,8 +1024,33 @@
           "url": "https://www.newsis.com/view/NISX20261230_0003928597",
           "source": "뉴시스",
           "title": "간밤 서울 중랑구 주택서 불…60대 남성 1명 사망"
+        },
+        {
+          "url": "https://www.joongang.co.kr/article/25491958",
+          "source": "중앙일보",
+          "title": "서울 중랑·용산 화재로 60대 남성 2명 숨져, 소방관 부상 - 중앙일보"
         }
       ]
+    },
+    {
+      "id": "fire_2026_12_30_0730_yangju",
+      "sourceIdx": 8,
+      "title": "양주시 장흥면 트럭 화재",
+      "sido": "경기도",
+      "sigungu": "양주시 장흥면",
+      "ignitionTime": "2026-12-30T07:30:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "4.5톤 트럭 일부 소실 및 출근길 정체",
+      "summary": "경기 양주시 장흥면 수도권제1순환고속도로 노고산터널 인근을 달리던 4.5톤 트럭에 불이 나 25분 만에 꺼졌습니다.",
+      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915702&plink=RSSLINK&cooper=RSSREADER",
+      "newsSource": "SBS",
+      "newsTitle": "양주 노고산터널 인근서 4.5톤 트럭 불…출근길 정체",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
