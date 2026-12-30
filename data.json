@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:30",
+  "updatedAt": "2026-12-31 08:27",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -24,37 +24,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5naHJ5X2RrNUZlNFhWb093YWVpMGplZnJzcERkekhlSjJoREw1eTNlVmhqYS0ycUFGN3dtWVdacmMwd1JjY2d4aWdDMklTdFlkRm9KWWJEWjF5czdUN1o3OWVBM2dwRnl2NlhzUDBB?oc=5",
           "source": "위클리오늘",
           "title": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간 폐기물 만 29건 - 위클리오늘"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-uijeongbu-uijeongbu-dong",
-      "sourceIdx": 6,
-      "title": "의정부시 상가 건물 화재",
-      "sido": "경기도",
-      "sigungu": "의정부시 의정부동",
-      "ignitionTime": "2026-12-28T07:56:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음",
-      "summary": "의정부시 의정부동의 상가 건물 3층에서 화재가 발생하여 14명이 대피하고 4명이 구조됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928107",
-      "newsSource": "뉴시스",
-      "newsTitle": "의정부 상가 건물 3층서 화재…14명 대피 소동",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261229/135280122/2",
-          "source": "동아일보",
-          "title": "의정부 상가 화재… 인명 피해는 없어"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261228000440",
-          "source": "뉴스핌",
-          "title": "의정부 장암동 상가 화재…대응 1단계 해제·인명피해 없어 - 뉴스핌"
         }
       ]
     },
@@ -690,11 +659,11 @@
       ]
     },
     {
-      "id": "fire-2026-12-30-yangju-tunnel-truck",
-      "sourceIdx": 25,
-      "title": "경기도 양주시 노고산1터널 화물차 화재",
+      "id": "fire_20261230_07",
+      "sourceIdx": 34,
+      "title": "양주시 터널 화물차 화재",
       "sido": "경기도",
-      "sigungu": "양주시",
+      "sigungu": "양주시 노고산1터널",
       "ignitionTime": "2026-12-30T07:30:00+09:00",
       "ignitionDate": "2026-12-30",
       "timeNote": "",
@@ -702,7 +671,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "화물차 전소",
-      "summary": "경기도 양주시 노고산1터널을 달리던 화물차에서 불이 나 차량이 전소되고 운전자가 화상을 입었으며 출근길 정체가 빚어졌습니다.",
+      "summary": "경기 양주시 노고산1터널을 달리던 화물차에서 불이 나서 운전자가 손가락 화상을 입고 출근길 정체가 빚어졌습니다.",
       "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612310053294425",
       "newsSource": "YTN",
       "newsTitle": "터널 화물차 화재로 출근길 정체...안성 창고에서도 불 - YTN",
@@ -952,9 +921,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-30-sancheong-pigfarm",
+      "id": "fire_20261230_01",
       "sourceIdx": 0,
-      "title": "산청군 돼지농장 화재",
+      "title": "산청군 오부면 돼지농장 화재",
       "sido": "경상남도",
       "sigungu": "산청군 오부면",
       "ignitionTime": "2026-12-30T19:10:00+09:00",
@@ -963,8 +932,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 113400,
-      "propertyDamageText": "소방서 추산 11억3천400만원",
-      "summary": "경남 산청군 돼지농장에서 불이 나 돈사 3개 동이 타고 돼지 6,436마리가 폐사함.",
+      "propertyDamageText": "돈사 3개 동 및 돼지 6,436마리 폐사, 소방서 추산 11억 3,400만 원",
+      "summary": "경남 산청군 오부면의 한 돼지농장에서 불이 나 돈사 3개 동이 타고 돼지 6,436마리가 폐사했습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231010400052",
       "newsSource": "연합뉴스",
       "newsTitle": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계",
@@ -976,15 +945,15 @@
           "title": "경남 산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계"
         },
         {
-          "url": "https://stock.mk.co.kr/news/view/1226026",
-          "source": "매일경제 마켓",
-          "title": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계 - 매일경제 마켓"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231075452dd4",
+          "source": "연합뉴스TV",
+          "title": "산청 돼지농장 화재로 11억여 원 재산 피해…한때 대응 1단계 - 연합뉴스TV"
         }
       ]
     },
     {
-      "id": "2026-12-30-yangyang-house",
-      "sourceIdx": 2,
+      "id": "fire_20261230_04",
+      "sourceIdx": 3,
       "title": "양양군 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "양양군 양양읍",
@@ -994,8 +963,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2400,
-      "propertyDamageText": "소방서 추산 2,400여만 원",
-      "summary": "강원 양양군 단독주택에서 불이 나 주택 56.09㎡가 소실됨.",
+      "propertyDamageText": "주택 56.09㎡ 전소, 소방서 추산 2,400만 원",
+      "summary": "강원 양양군 양양읍 단독주택에서 불이 나 주택이 전소되었으나 인명피해는 발생하지 않았습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930397",
       "newsSource": "뉴시스",
       "newsTitle": "양양 단독주택서 화재…인명피해 없어",
@@ -1007,6 +976,26 @@
           "title": "강원 양양 주택 화재로 건물 전소‥다친 사람 없어 - MBC 뉴스"
         }
       ]
+    },
+    {
+      "id": "fire_20261230_03",
+      "sourceIdx": 2,
+      "title": "장흥군 수문항 양식장 관리선 화재",
+      "sido": "전라남도",
+      "sigungu": "장흥군 수문항",
+      "ignitionTime": "2026-12-31T02:54:00+09:00",
+      "ignitionDate": "2026-12-31",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "선체 일부 소실",
+      "summary": "전남 장흥군 수문항 인근에 정박 중이던 양식장 관리선에서 불이 나 선체 일부가 탔으나 인명피해는 없었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930406",
+      "newsSource": "뉴시스",
+      "newsTitle": "장흥 수문항 정박 9.77t급 관리선 불…인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
