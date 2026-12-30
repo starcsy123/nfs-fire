@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:42",
+  "updatedAt": "2026-12-30 12:43",
   "incidents": [
     {
       "id": "fire_2026_12_27_1323_cheongju",
@@ -55,37 +55,6 @@
           "url": "https://www.kwnews.co.kr/article/20261227500968",
           "source": "강원일보",
           "title": "영월 북면 공장 컨테이너서 화재 - 강원일보"
-        }
-      ]
-    },
-    {
-      "id": "yongin_suji_apartment_20261227",
-      "sourceIdx": 17,
-      "title": "용인시 수지구 아파트 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 수지구 죽전동",
-      "ignitionTime": "2026-12-27T12:05:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "세대 내부 일부 소실",
-      "summary": "경기도 용인시 수지구 죽전동의 한 아파트 9층에서 불이 나 80대 주민이 심정지 상태로 구조되고 소방대원 1명이 경상을 입음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261227_0003924931",
-      "newsSource": "뉴시스",
-      "newsTitle": "용인 아파트서 화재…80대 심정지 상태 구조",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.khan.co.kr/article/202612271813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "용인 아파트 9층서 불···80대 주민 심정지 이송·소방관도 경상"
-        },
-        {
-          "url": "https://www.munhwa.com/article/11641482",
-          "source": "문화일보",
-          "title": "용인 수지 아파트서 화재…80대 주민, 심정지로 이송 - 문화일보"
         }
       ]
     },
@@ -394,28 +363,28 @@
       ]
     },
     {
-      "id": "2026-12-28-goryeong-daegaya",
-      "sourceIdx": 28,
-      "title": "고령군 돈사 화재",
+      "id": "fire-20261228-goryeong-01",
+      "sourceIdx": 70,
+      "title": "고령군 대가야읍 돈사 화재",
       "sido": "경상북도",
       "sigungu": "고령군 대가야읍",
-      "ignitionTime": "2026-12-28T18:40:00+09:00",
+      "ignitionTime": "2026-12-28T06:40:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돼지 1,020마리 폐사",
-      "summary": "고령군 대가야읍의 돈사에서 화재가 발생하여 돼지 1,020마리가 폐사함.",
-      "newsUrl": "https://www.newspim.com/news/view/20261228001136",
-      "newsSource": "뉴스핌",
-      "newsTitle": "고령 장기리 돈사 화재...소방, 대응1단계 진화 중 - 뉴스핌",
+      "propertyDamageText": "돈사 2동 소실 및 돼지 1,020마리 폐사",
+      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 돈사 2동이 타고 돼지 1,020마리가 폐사했습니다.",
+      "newsUrl": "https://dgmbc.com/NewsArticle/881374",
+      "newsSource": "대구MBC",
+      "newsTitle": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://dgmbc.com/NewsArticle/881374",
-          "source": "대구MBC",
-          "title": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC"
+          "url": "https://www.newspim.com/news/view/20261228001136",
+          "source": "뉴스핌",
+          "title": "고령 장기리 돈사 화재...소방, 대응1단계 진화 중 - 뉴스핌"
         },
         {
           "url": "https://www.fpn119.co.kr/261505",
@@ -732,9 +701,9 @@
       ]
     },
     {
-      "id": "fire-2026-1229-003",
-      "sourceIdx": 28,
-      "title": "예산군 화학공장 폭발 화재",
+      "id": "fire-2026-12-30-yesan-factory",
+      "sourceIdx": 36,
+      "title": "예산군 화학물질 제조공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -743,22 +712,22 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 동 일부 피해",
-      "summary": "예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입었다.",
-      "newsUrl": "https://www.fpn119.co.kr/261529",
-      "newsSource": "소방방재신문",
-      "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
+      "propertyDamageText": "공장 건물 일부 및 집기 소실",
+      "summary": "충남 예산군의 화학물질 제조공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입음.",
+      "newsUrl": "https://www.joongang.co.kr/article/25491605",
+      "newsSource": "중앙일보",
+      "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.joongang.co.kr/article/25491605",
-          "source": "중앙일보",
-          "title": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보"
-        },
         {
           "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612291807531266_005.html",
           "source": "YTN",
           "title": "화학물질 제조공장 폭발 화재...1명 사망·2명 중상 - YTN"
+        },
+        {
+          "url": "https://www.fpn119.co.kr/261529",
+          "source": "소방방재신문",
+          "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문"
         }
       ]
     },
@@ -803,9 +772,9 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE-2026-062",
-      "sourceIdx": 62,
-      "title": "부산 부산진구 상가주택 화재",
+      "id": "fire-20261229-busan-01",
+      "sourceIdx": 60,
+      "title": "부산시 부산진구 상가주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:05:00+09:00",
@@ -814,22 +783,22 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "세대 내부 전소 및 재산피해 약 628만 원",
-      "summary": "부산 부산진구 중앙시장 내 3층 상가주택에서 불이 나 거동이 불편한 60대 거주자가 숨지고 20여 분 만에 꺼짐.",
-      "newsUrl": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
-      "newsSource": "서울신문",
-      "newsTitle": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문",
+      "propertyDamageText": "세대 내부 및 집기류 소실 (약 628만 원)",
+      "summary": "부산 부산진구 범천동의 3층짜리 상가주택 3층에서 불이 나 거동이 불편한 60대 남성이 숨지고 628만 원 상당의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
+      "newsSource": "연합뉴스TV",
+      "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261229171200051",
-          "source": "연합뉴스",
-          "title": "부산서 상가주택 화재…거동 불편한 60대 숨져 - 연합뉴스"
+          "url": "http://www.inews24.com/view/9993177",
+          "source": "아이뉴스24",
+          "title": "부산 다세대주택서 화재…60대 남성 숨져 - 아이뉴스24"
         },
         {
-          "url": "https://news.tf.co.kr/read/national/2406808.htm",
-          "source": "더팩트",
-          "title": "부산 상가주택 화재…거동 불가 60대 숨진 채 발견 - 더팩트"
+          "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
+          "source": "서울신문",
+          "title": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문"
         }
       ]
     },
@@ -880,8 +849,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_hwaseong",
-      "sourceIdx": 18,
+      "id": "fire-2026-12-30-hwaseong-house",
+      "sourceIdx": 51,
       "title": "화성시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "화성시 서신면",
@@ -892,7 +861,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "주택 일부 소실",
-      "summary": "경기 화성시 서신면의 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 이송됨.",
+      "summary": "경기 화성시 단독주택에서 불이 나 70대 여성 주민이 화상을 입어 병원으로 이송됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
@@ -931,9 +900,9 @@
       ]
     },
     {
-      "id": "fire_2026_12_30_0221_cheonan",
-      "sourceIdx": 6,
-      "title": "천안시 동남구 오리알 부화장 화재",
+      "id": "fire-2026-12-30-cheonan-incubator",
+      "sourceIdx": 16,
+      "title": "천안시 동남구 오리 부화장 화재",
       "sido": "충청남도",
       "sigungu": "천안시 동남구 동면",
       "ignitionTime": "2026-12-30T02:21:00+09:00",
@@ -942,17 +911,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "부화장 건물 1개 동 전소 및 오리알 30만 개 소실",
-      "summary": "충남 천안시 동남구 동면의 한 오리알 부화장에서 불이 나 건물 1개 동이 모두 타고 오리알 30만 개가 소실되었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003928509",
-      "newsSource": "뉴시스",
-      "newsTitle": "천안 오리알 부화장 불…알 30만개 소실",
+      "propertyDamageText": "부화장 1개 동 전소, 오리알 30만 개 소실",
+      "summary": "천안시 동남구의 오리 부화장에서 불이 나 건물 1개 동이 전소되고 오리알 30만 개가 소실됨.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261230/135288378/1",
+      "newsSource": "동아일보",
+      "newsTitle": "천안 오리 부화장서 화재…오리알 30만 개 소실",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261230/135288378/1",
-          "source": "동아일보",
-          "title": "천안 오리 부화장서 화재…오리알 30만 개 소실"
+          "url": "https://www.newsis.com/view/NISX20261230_0003928509",
+          "source": "뉴시스",
+          "title": "천안 오리알 부화장 불…알 30만개 소실"
         }
       ]
     },
@@ -977,8 +946,8 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-30-jungnang-mangu",
-      "sourceIdx": 30,
+      "id": "fire-2026-12-30-jungnang-house",
+      "sourceIdx": 33,
       "title": "중랑구 주택 화재",
       "sido": "서울특별시",
       "sigungu": "중랑구 망우동",
@@ -989,21 +958,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명피해 1명(사망)",
-      "summary": "중랑구 망우동의 3층 주택 2층에서 화재가 발생하여 60대 추정 남성 1명이 사망함.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004076_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "서울 중랑구 망우동 주택서 불‥1명 사망 - MBC 뉴스",
+      "summary": "서울 중랑구 망우동 3층 주택 2층에서 불이 나 60대 추정 남성 1명이 숨진 채 발견됨.",
+      "newsUrl": "https://www.munhwa.com/article/11642140",
+      "newsSource": "문화일보",
+      "newsTitle": "간밤 서울 중랑·용산 주택서 화재… 1명 사망·1명 심정지 - 문화일보",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004076_36918.html",
+          "source": "MBC 뉴스",
+          "title": "서울 중랑구 망우동 주택서 불‥1명 사망 - MBC 뉴스"
+        },
         {
           "url": "https://www.newsis.com/view/NISX20261230_0003928597",
           "source": "뉴시스",
           "title": "간밤 서울 중랑구 주택서 불…60대 남성 1명 사망"
-        },
-        {
-          "url": "https://www.joongang.co.kr/article/25491958",
-          "source": "중앙일보",
-          "title": "서울 중랑·용산 화재로 60대 남성 2명 숨져, 소방관 부상 - 중앙일보"
         }
       ]
     },
@@ -1039,28 +1008,28 @@
       ]
     },
     {
-      "id": "fire-20261230-001",
-      "sourceIdx": 4,
-      "title": "청주시 상당구 아파트 신축 공사장 화재",
+      "id": "fire-2026-12-30-cheongju-apartment",
+      "sourceIdx": 3,
+      "title": "청주시 상당구 아파트 신축 공사현장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 상당구 용암동",
-      "ignitionTime": "2026-12-30T09:57:00+09:00",
+      "ignitionTime": "2026-12-30T09:53:00+09:00",
       "ignitionDate": "2026-12-30",
       "timeNote": "",
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "청주시 상당구 용암동 아파트 신축 공사장 지하 주차장에서 불이 나 근로자 2명이 연기를 흡입해 병원으로 이송되고 옥상 등에 고립된 근로자 구조 작업이 진행됨.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929258",
-      "newsSource": "뉴시스",
-      "newsTitle": "청주 아파트 공사장 불…고립 근로자 13명 중 5명 구조(종합)",
+      "propertyDamageText": "피해 조사 중",
+      "summary": "청주시 상당구 아파트 신축 공사현장 지하 주차장에서 불이 나 작업자 등 15명이 고립됐다 구조되었으며 2명이 연기를 흡입해 병원으로 이송됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261230065300064",
+      "newsSource": "연합뉴스",
+      "newsTitle": "청주 아파트 신축 공사 현장서 불…진화 중",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261230065300064",
-          "source": "연합뉴스",
-          "title": "청주 아파트 신축 공사 현장서 불…진화 중"
+          "url": "https://www.newsis.com/view/NISX20261230_0003929293",
+          "source": "뉴시스",
+          "title": "청주 아파트 공사현장 화재 '15명 구조·탈출'…인명 검색 지속(종합2보)"
         },
         {
           "url": "https://www.etoday.co.kr/news/view/2666794",
@@ -1070,9 +1039,9 @@
       ]
     },
     {
-      "id": "fire-20261230-002",
-      "sourceIdx": 2,
-      "title": "대전 중구 근린생활시설 화재",
+      "id": "fire-2026-12-30-daejeon-store",
+      "sourceIdx": 4,
+      "title": "대전시 중구 중고제품 매장 화재",
       "sido": "대전광역시",
       "sigungu": "중구 선화동",
       "ignitionTime": "2026-12-30T09:30:00+09:00",
@@ -1081,8 +1050,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "피해 규모 조사 중",
-      "summary": "대전 중구 선화동 중고제품 매장 건물에서 불이 나 소방 대응 1단계를 발령하고 진화 작업을 벌였으며, 인근 요양병원 환자 180명이 긴급 대피함.",
+      "propertyDamageText": "피해 조사 중",
+      "summary": "대전시 중구 선화동의 한 중고가전제품 매장 건물에서 불이 나 인근 요양병원 환자 180명이 긴급 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230061300063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
@@ -1094,11 +1063,31 @@
           "title": "건물 휘감은 연기…대전 선화동 화재로 대응 1단계(영상)"
         },
         {
-          "url": "https://www.khan.co.kr/article/202612301018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "source": "경향신문",
-          "title": "대전 요양병원 바로 옆 중고제품 매장 화재, 환자 180명 긴급대피···소방당국 ‘대응 1단계’ 발령"
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135290143/1",
+          "source": "동아일보",
+          "title": "요양병원 옆 중고가전매장서 불 ‘아찔’…환자 180명 피신"
         }
       ]
+    },
+    {
+      "id": "fire-2026-12-30-gokseong-recycle",
+      "sourceIdx": 11,
+      "title": "곡성군 쓰레기 분리수거장 화재",
+      "sido": "전라남도",
+      "sigungu": "곡성군",
+      "ignitionTime": "2026-12-29T18:11:00+09:00",
+      "ignitionDate": "2026-12-29",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 562,
+      "propertyDamageText": "562만원",
+      "summary": "전남 곡성군의 쓰레기 분리수거장 가설건축물에서 불이 나 1시간 34분 만에 꺼졌으며 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929049",
+      "newsSource": "뉴시스",
+      "newsTitle": "곡성 쓰레기 분리수거장서 불…인명 피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
