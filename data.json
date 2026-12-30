@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 23:43",
+  "updatedAt": "2026-12-31 00:39",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -607,8 +607,8 @@
       "relatedNews": []
     },
     {
-      "id": "부산_다세대주택_화재",
-      "sourceIdx": 31,
+      "id": "fire_20261230_07",
+      "sourceIdx": 44,
       "title": "부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
@@ -618,8 +618,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "628만 원",
-      "summary": "다세대주택 3층에서 화재가 발생해 거동이 불편한 60대 남성 1명이 사망함.",
+      "propertyDamageText": "주택 내부 집기류 소실 (소방당국 추산 628만 원)",
+      "summary": "부산 부산진구 다세대주택 3층에서 불이 나 거동이 불편한 60대 남성 1명이 숨지고 집기류를 태워 20분 만에 진화됨.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
@@ -843,9 +843,9 @@
       ]
     },
     {
-      "id": "FIRE-20261230-006",
-      "sourceIdx": 38,
-      "title": "청주시 상당구 아파트 신축공사 현장 화재",
+      "id": "fire_20261230_06",
+      "sourceIdx": 37,
+      "title": "청주시 아파트 신축공사장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 상당구 용암동",
       "ignitionTime": "2026-12-30T09:50:00+09:00",
@@ -854,8 +854,8 @@
       "deaths": 0,
       "injuries": 15,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "지하주차장 보관 건축 자재 연소 및 건물 내부 연기 확산",
-      "summary": "충북 청주시 상당구 용암동의 아파트 신축 현장 지하 주차장에서 불이 나 고립됐던 작업자 등 13명이 연기를 마셔 병원으로 옮겨졌다.",
+      "propertyDamageText": "지하주차장 및 건축자재 소실",
+      "summary": "청주시 상당구 아파트 신축 공사장 지하주차장에서 불이 나 연기가 확산되면서 작업자 15명이 고립되었다가 구조되었으며 이 중 13명이 연기 흡입 등으로 병원 이송됨.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004158_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "청주 아파트 신축 현장 화재‥고립 작업자 15명 모두 위치 확인 - MBC 뉴스",
@@ -997,7 +997,7 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE-20261230-001",
+      "id": "fire_20261230_02",
       "sourceIdx": 0,
       "title": "대전 서구 초등학교 급식실 화재",
       "sido": "대전광역시",
@@ -1008,29 +1008,29 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "급식실 기름 솥 발화 및 1명 화상",
-      "summary": "대전 서구 관저동의 한 초등학교 급식실에서 음식 조리 중 불이 나 조리사 1명이 화상을 입고 학생 및 교직원 260명이 대피했다.",
+      "propertyDamageText": "급식실 내부 일부 소실",
+      "summary": "대전 서구의 한 초등학교 급식실 조리 중 기름 솥에서 불이 나 조리사 1명이 1도 화상을 입고 학생 및 교직원 260명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230156400063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 초등학교 급식실서 불…조리사 1명 화상·260명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kcilbo.com/articles/2026123096058",
-          "source": "경충일보",
-          "title": "대전시교육청, 초등학교 급식실 화재에 긴급 대응…교육시설 안전관리 강화 - 경충일보"
-        },
-        {
           "url": "https://www.newspim.com/news/view/20261230001139",
           "source": "뉴스핌",
           "title": "대전서 초등학교 급식실 화재…학생 260명 대피·1명 화상 - 뉴스핌"
+        },
+        {
+          "url": "https://www.kcilbo.com/articles/2026123096058",
+          "source": "경충일보",
+          "title": "대전시교육청, 초등학교 급식실 화재에 긴급 대응…교육시설 안전관리 강화 - 경충일보"
         }
       ]
     },
     {
-      "id": "FIRE-20261230-002",
+      "id": "fire_20261230_03",
       "sourceIdx": 2,
-      "title": "해남군 산이면 농로 폭발 화재",
+      "title": "해남군 주택 인근 농로 화재",
       "sido": "전라남도",
       "sigungu": "해남군 산이면",
       "ignitionTime": "2026-12-30T15:06:00+09:00",
@@ -1039,8 +1039,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "우레탄 폐용기 폭발로 인한 화재 및 2명 화상",
-      "summary": "전남 해남군 산이면의 주택 인근 농로에서 쓰레기를 태우던 중 가연성 폐용기가 폭발하며 불이 나 2명이 화상을 입고 병원으로 이송됐다.",
+      "propertyDamageText": "경미한 재산피해",
+      "summary": "전남 해남군 주택 인근 농로에서 쓰레기 소각 중 우레탄 스프레이통이 폭발해 불이 나며 2명이 화상 등 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003930222",
       "newsSource": "뉴시스",
       "newsTitle": "해남서 쓰레기 소각중 가연성폐용기 폭발…2명 부상",
@@ -1054,9 +1054,9 @@
       ]
     },
     {
-      "id": "FIRE-20261230-004",
+      "id": "fire_20261230_04",
       "sourceIdx": 4,
-      "title": "여주시 연양동 단독주택 화재",
+      "title": "여주시 단독주택 화재",
       "sido": "경기도",
       "sigungu": "여주시 연양동",
       "ignitionTime": "2026-12-30T21:00:00+09:00",
@@ -1065,8 +1065,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 연소 피해",
-      "summary": "경기 여주시 연양동의 한 단독주택에서 불이 나 37분 만에 진화되었으며 집 안에 있던 거주자 4명이 대피했다.",
+      "propertyDamageText": "단독주택 일부 피해",
+      "summary": "경기도 여주시 단독주택에서 불이 나 37분 만에 꺼졌으며 거주자 4명이 대피하여 인명피해는 없음.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917246&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어",
