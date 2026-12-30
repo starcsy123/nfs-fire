@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 17:50",
+  "updatedAt": "2026-12-30 18:41",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -607,8 +607,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_부산진구_상가주택",
-      "sourceIdx": 56,
+      "id": "2026-12-30-부산-상가주택",
+      "sourceIdx": 50,
       "title": "부산 부산진구 상가주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
@@ -618,22 +618,22 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방 추산 628만 원 피해",
-      "summary": "부산 부산진구 중앙시장 내 3층 상가주택 3층에서 불이 나 거동이 불편한 60대 남성이 숨짐.",
-      "newsUrl": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
-      "newsSource": "서울신문",
-      "newsTitle": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문",
+      "propertyDamageText": "620만 원",
+      "summary": "상가주택 3층에서 화재가 발생해 거동이 불편한 60대 남성 1명이 사망함.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
+      "newsSource": "동아일보",
+      "newsTitle": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
-          "source": "동아일보",
-          "title": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보"
-        },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
           "source": "연합뉴스TV",
           "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
+        },
+        {
+          "url": "http://www.inews24.com/view/9993177",
+          "source": "아이뉴스24",
+          "title": "부산 다세대주택서 화재…60대 남성 숨져 - 아이뉴스24"
         }
       ]
     },
@@ -977,9 +977,9 @@
       ]
     },
     {
-      "id": "fire_20261230_여수시_어선",
+      "id": "2026-12-30-여수-어선",
       "sourceIdx": 4,
-      "title": "여수시 남산동 어항단지 어선 화재",
+      "title": "여수 어항단지 어선 화재",
       "sido": "전라남도",
       "sigungu": "여수시 남산동",
       "ignitionTime": "2026-12-30T13:25:00+09:00",
@@ -988,8 +988,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 내부 일부 소실 및 그을림",
-      "summary": "전남 여수시 남산동 어항단지에 정박 중인 멸치잡이 어선에서 불이 나 26분 만에 꺼짐.",
+      "propertyDamageText": "선박 내부 소실",
+      "summary": "어항단지에 정박 중인 멸치잡이 어선에서 화재가 발생해 선박 내부가 소실됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929537",
       "newsSource": "뉴시스",
       "newsTitle": "여수 어항단지서 멸치잡이 어선 불…인명피해 없어",
@@ -1019,6 +1019,11 @@
           "url": "https://www.newspim.com/news/view/20261230001139",
           "source": "뉴스핌",
           "title": "대전서 초등학교 급식실 화재…학생 260명 대피·1명 화상 - 뉴스핌"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261230001158",
+          "source": "뉴스핌",
+          "title": "오석진 대전교육감, 초교 화재에 현장 직행…재발 방지 대책 주문 - 뉴스핌"
         }
       ]
     }
