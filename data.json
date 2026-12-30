@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 00:39",
+  "updatedAt": "2026-12-31 01:37",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -536,9 +536,9 @@
       ]
     },
     {
-      "id": "FIRE-20261229-002",
-      "sourceIdx": 27,
-      "title": "예산군 고덕면 화학공장 폭발 화재",
+      "id": "2026-12-29-Yesan-Chemical-Plant-Explosion",
+      "sourceIdx": 22,
+      "title": "예산군 화학물질 제조공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -547,22 +547,22 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "화학물질 제조공장 폭발 및 건물 연소",
-      "summary": "충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발을 동반한 화재가 발생해 1명이 숨지고 2명이 중상을 입었다.",
+      "propertyDamageText": "연면적 3744㎡ 규모 공장 5개 동 중 일부 피해",
+      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입음.",
       "newsUrl": "https://www.joongang.co.kr/article/25491605",
       "newsSource": "중앙일보",
       "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261229/135282703/1",
-          "source": "동아일보",
-          "title": "예산 화학물질 공장 폭발로 화재…1명 사망·2명 중상 - 동아일보"
-        },
-        {
           "url": "http://www.fpn119.co.kr/261529",
           "source": "소방방재신문",
           "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261229/135282703/1",
+          "source": "동아일보",
+          "title": "예산 화학물질 공장 폭발로 화재…1명 사망·2명 중상 - 동아일보"
         }
       ]
     },
@@ -925,9 +925,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_006",
-      "sourceIdx": 12,
-      "title": "북구 고물상 화재",
+      "id": "2026-12-30-Gwangju-Junghung-Scrap-Fire",
+      "sourceIdx": 52,
+      "title": "광주시 운정동 고물상 화재",
       "sido": "광주광역시",
       "sigungu": "북구 운정동",
       "ignitionTime": "2026-12-30T11:41:00+09:00",
@@ -937,7 +937,7 @@
       "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "폐기물 소실",
-      "summary": "광주 북구 운정동의 한 고물상에서 불이 나 자체 진화하던 직원 1명이 화상을 입었습니다.",
+      "summary": "광주 북구 운정동 한 고물상에서 불이 나 자체 진화하던 직원이 화상을 입고 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230099800054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남광주 고물상서 화재…불 끄던 직원 다쳐 - 연합뉴스",
