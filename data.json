@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 20:34",
+  "updatedAt": "2026-12-30 21:40",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -198,9 +198,9 @@
       ]
     },
     {
-      "id": "fire_20261228_0640_goryeong",
-      "sourceIdx": 58,
-      "title": "[고령군] 돈사 화재",
+      "id": "fire-20261228-003",
+      "sourceIdx": 51,
+      "title": "[고령군] 대가야읍 돈사 화재",
       "sido": "경상북도",
       "sigungu": "고령군 대가야읍",
       "ignitionTime": "2026-12-28T06:40:00+09:00",
@@ -210,7 +210,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "돈사 2동 전소 및 돼지 1,020마리 폐사",
-      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 대응 1단계 발령 후 1시간 20분 만에 진화되었으나 돈사 2동이 타고 돼지 1,020마리가 폐사했습니다.",
+      "summary": "경북 고령군 대가야읍의 돈사에서 불이 나 대응 1단계 발령 후 1시간 20분 만에 진화되었으나 돈사 2동이 타고 돼지 1,020마리가 폐사함.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881374",
       "newsSource": "대구MBC",
       "newsTitle": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC",
@@ -536,19 +536,19 @@
       ]
     },
     {
-      "id": "fire_20261230_007",
-      "sourceIdx": 29,
-      "title": "예산군 화학물질 제조공장 화재",
+      "id": "fire-20261229-002",
+      "sourceIdx": 27,
+      "title": "[예산군] 화학물질 제조공장 폭발 화재",
       "sido": "충청남도",
-      "sigungu": "예산군 고덕면",
+      "sigungu": "예산군 고덕면 오추리",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
       "ignitionDate": "2026-12-29",
       "timeNote": "",
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 동 일부 및 시설 소실",
-      "summary": "충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발과 함께 불이 나 근로자 1명이 숨지고 2명이 전신 화상을 입었습니다.",
+      "propertyDamageText": "공장동 일부 소실 및 반응기 등 설비 피해",
+      "summary": "충남 예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 작업자 1명이 사망하고 2명이 전신 화상을 입는 중상을 입음.",
       "newsUrl": "https://www.joongang.co.kr/article/25491605",
       "newsSource": "중앙일보",
       "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
@@ -843,9 +843,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-30-cheongju-01",
-      "sourceIdx": 5,
-      "title": "청주시 상당구 아파트 신축공사현장 화재",
+      "id": "fire-20261230-005",
+      "sourceIdx": 38,
+      "title": "[청주 상당구] 아파트 신축 공사현장 지하주차장 화재",
       "sido": "충청북도",
       "sigungu": "청주시 상당구 용암동",
       "ignitionTime": "2026-12-30T09:53:00+09:00",
@@ -854,22 +854,22 @@
       "deaths": 0,
       "injuries": 15,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "지하주차장 외벽 그을림 및 내장재 소실",
-      "summary": "충북 청주시 상당구 용암동 아파트 신축 공사 현장 지하 주차장에서 불이 나 작업자 등 16명이 고립됐다가 구조 또는 자력 대피했으며 3명이 부상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929501",
-      "newsSource": "뉴시스",
-      "newsTitle": "청주 아파트 공사현장 화재 '완진'…16명 전원 구조·탈출(종합3보)",
+      "propertyDamageText": "지하주차장 보관 자재 소실 및 건물 내부 연기 피해",
+      "summary": "충북 청주시 상당구 용암동의 아파트 신축 공사현장 지하 1층 주차장에서 불이 나 옥상 등에 고립되었던 작업자 16명이 구조·탈출하였으며 13명이 연기 흡입으로 병원에 이송됨.",
+      "newsUrl": "https://www.yna.co.kr/view/MYH20261230009600038",
+      "newsSource": "연합뉴스",
+      "newsTitle": "청주 아파트 공사장서 화재…고립 작업자 16명 구조 - 연합뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916378&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "청주 아파트 공사현장 불…13명 구조·2명 자력 탈출"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004158_36918.html",
+          "source": "MBC 뉴스",
+          "title": "청주 아파트 신축 현장 화재‥고립 작업자 15명 모두 위치 확인 - MBC 뉴스"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261230065300064",
-          "source": "연합뉴스",
-          "title": "청주 아파트 신축 공사 현장서 불…진화 중"
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/30/2026123050182.html",
+          "source": "뉴데일리 충청세종",
+          "title": "청주 아파트 공사장 화재에 신용한 지사 \"인명 수색·구조 최우선으로\" - 뉴데일리 충청세종"
         }
       ]
     },
@@ -951,8 +951,8 @@
       ]
     },
     {
-      "id": "fire_20261227_2138_yongin",
-      "sourceIdx": 40,
+      "id": "fire-20261227-001",
+      "sourceIdx": 32,
       "title": "[용인시 처인구] 가구공장 화재",
       "sido": "경기도",
       "sigungu": "용인시 처인구 포곡읍 마성리",
@@ -962,8 +962,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 가구공장 건물 1개동(1,064㎡) 전소 및 설비 일체 소실",
-      "summary": "경기 용인시 처인구 포곡읍의 가구공장에서 불이 나 대응 1단계가 발령되었으며, 건물 1개동이 전소된 뒤 약 16시간 30분 만에 완전히 진화되었습니다.",
+      "propertyDamageText": "2층 규모 철근콘크리트 구조 공장 건물 1개동 전소 및 공장 설비 일체 소실",
+      "summary": "경기 용인시 처인구 포곡읍 마성리의 한 가구공장에서 불이 나 대응 1단계가 발령되었으며, 건물 1개동과 설비가 전소되고 16시간여 만에 완진됨.",
       "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
       "newsSource": "경기일보",
       "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
@@ -997,9 +997,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_001",
+      "id": "fire-20261230-001",
       "sourceIdx": 0,
-      "title": "서구 초등학교 급식실 화재",
+      "title": "[대전 서구] 초등학교 급식실 화재",
       "sido": "대전광역시",
       "sigungu": "서구 관저동",
       "ignitionTime": "2026-12-30T12:10:00+09:00",
@@ -1008,29 +1008,29 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "급식실 내부 및 기름솥 소실",
-      "summary": "대전 서구 관저동의 한 초등학교 급식실에서 조리 중 기름솥에서 불이 나 1명이 화상을 입고 260명이 대피했습니다.",
+      "propertyDamageText": "급식실 일부 소실",
+      "summary": "대전 서구 관저동의 한 초등학교 급식실에서 조리 중 기름 솥 발화로 추정되는 불이 나 조리사 1명이 화상을 입고 학생과 교직원 260명이 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230156400063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 초등학교 급식실서 불…조리사 1명 화상·260명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.kcilbo.com/articles/2026123096058",
+          "source": "경충일보",
+          "title": "대전시교육청, 초등학교 급식실 화재에 긴급 대응…교육시설 안전관리 강화 - 경충일보"
+        },
+        {
           "url": "https://www.newspim.com/news/view/20261230001158",
           "source": "뉴스핌",
           "title": "오석진 대전교육감, 초교 화재에 현장 직행…재발 방지 대책 주문 - 뉴스핌"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261230001139",
-          "source": "뉴스핌",
-          "title": "대전서 초등학교 급식실 화재…학생 260명 대피·1명 화상 - 뉴스핌"
         }
       ]
     },
     {
-      "id": "fire_20261230_002",
+      "id": "fire-20261230-002",
       "sourceIdx": 2,
-      "title": "해남군 주택 농로 폐용기 폭발 화재",
+      "title": "[해남군] 주택 인근 농로 폐용기 폭발 화재",
       "sido": "전라남도",
       "sigungu": "해남군 산이면",
       "ignitionTime": "2026-12-30T15:06:00+09:00",
@@ -1039,8 +1039,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 미상",
-      "summary": "전남 해남군 주택 주변 농로에서 우레탄이 담긴 폐용기가 폭발하며 불이 나 2명이 부상을 입었습니다.",
+      "propertyDamageText": "폐용기 및 가연성 자재 소실",
+      "summary": "전남 해남군 산이면의 한 주택 인근 농로에서 쓰레기를 태우던 중 우레탄 폐용기가 폭발하며 불이 나 주민 2명이 부상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003930222",
       "newsSource": "뉴시스",
       "newsTitle": "해남서 쓰레기 소각중 가연성폐용기 폭발…2명 부상",
