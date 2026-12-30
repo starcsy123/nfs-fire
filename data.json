@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 15:50",
+  "updatedAt": "2026-12-30 16:58",
   "incidents": [
     {
       "id": "fire_20261227_pohang_hodong",
@@ -106,37 +106,6 @@
           "url": "https://www.newspim.com/news/view/20261228000440",
           "source": "뉴스핌",
           "title": "의정부 장암동 상가 화재…대응 1단계 해제·인명피해 없어 - 뉴스핌"
-        }
-      ]
-    },
-    {
-      "id": "cheongdo_unmun_nongmak_fire_20261228",
-      "sourceIdx": 21,
-      "title": "청도군 운문면 농막 화재",
-      "sido": "경상북도",
-      "sigungu": "청도군 운문면",
-      "ignitionTime": "2026-12-27T16:10:00+09:00",
-      "ignitionDate": "2026-12-27",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 2,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "농막 집기류 소실",
-      "summary": "청도군 운문면 농막에서 LPG 가스 부주의로 추정되는 화재가 발생해 60~70대 남성 2명이 화상을 입음.",
-      "newsUrl": "https://www.newspim.com/news/view/20261228000023",
-      "newsSource": "뉴스핌",
-      "newsTitle": "청도 농막서 화재 30여분만에 진화...2명 부상 - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261228_0003925281",
-          "source": "뉴시스",
-          "title": "경주·청도 주택서 불…70대 등 2명 중상"
-        },
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
-          "source": "동아일보",
-          "title": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보"
         }
       ]
     },
@@ -258,7 +227,7 @@
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 1,
       "propertyDamageManwon": 0,
       "propertyDamageText": "실험용 건조기·냉장고 등 도구 소실",
       "summary": "전남대학교 공과대학 건물에서 화재가 발생하여 실험 장비 등이 소실됨.",
@@ -280,9 +249,9 @@
       ]
     },
     {
-      "id": "fire-20261228-goryeong-01",
-      "sourceIdx": 70,
-      "title": "고령군 대가야읍 돈사 화재",
+      "id": "fire_20261228_0640_goryeong",
+      "sourceIdx": 58,
+      "title": "[고령군] 돈사 화재",
       "sido": "경상북도",
       "sigungu": "고령군 대가야읍",
       "ignitionTime": "2026-12-28T06:40:00+09:00",
@@ -291,8 +260,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 2동 소실 및 돼지 1,020마리 폐사",
-      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 돈사 2동이 타고 돼지 1,020마리가 폐사했습니다.",
+      "propertyDamageText": "돈사 2동 전소 및 돼지 1,020마리 폐사",
+      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 대응 1단계 발령 후 1시간 20분 만에 진화되었으나 돈사 2동이 타고 돼지 1,020마리가 폐사했습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881374",
       "newsSource": "대구MBC",
       "newsTitle": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC",
@@ -618,19 +587,19 @@
       ]
     },
     {
-      "id": "fire_20261230_007",
-      "sourceIdx": 36,
-      "title": "예산군 화학공장 폭발 화재",
+      "id": "fire_20261229_1046_yesan",
+      "sourceIdx": 33,
+      "title": "[예산군] 화학공장 화재",
       "sido": "충청남도",
-      "sigungu": "예산군 고덕면",
+      "sigungu": "예산군 고덕면 오추리",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
       "ignitionDate": "2026-12-29",
       "timeNote": "",
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 및 내부 설비 파손",
-      "summary": "충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입었습니다.",
+      "propertyDamageText": "공장 동 일부 폭발 및 소실",
+      "summary": "충남 예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 근로자 1명이 사망하고 2명이 전신 화상 등 중상을 입었습니다.",
       "newsUrl": "https://www.joongang.co.kr/article/25491605",
       "newsSource": "중앙일보",
       "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
@@ -689,33 +658,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261229-busan-01",
-      "sourceIdx": 60,
-      "title": "부산진구 상가주택 화재",
+      "id": "fire_20261229_1105_busan_busanjin",
+      "sourceIdx": 50,
+      "title": "[부산 부산진구] 상가주택 화재",
       "sido": "부산광역시",
-      "sigungu": "부산진구 중앙시장",
+      "sigungu": "부산진구 범천동 중앙시장",
       "ignitionTime": "2026-12-29T11:05:00+09:00",
       "ignitionDate": "2026-12-29",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방서 추산 620여만 원 재산피해 및 3층 가구 전소",
-      "summary": "부산진구 중앙시장 내 3층 상가주택 3층에서 불이 나 거동이 불편한 60대 남성이 숨지고, 거주자 3명이 대피함.",
-      "newsUrl": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
-      "newsSource": "서울신문",
-      "newsTitle": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문",
+      "propertyDamageText": "주택 내부 소실 (소방 추산 약 620만 원)",
+      "summary": "부산 부산진구 중앙시장 내 3층 상가주택 3층 세대에서 불이 나 파킨슨병을 앓던 거동 불편 60대 남성 1명이 숨졌습니다.",
+      "newsUrl": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
+      "newsSource": "동아일보",
+      "newsTitle": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261229171200051",
-          "source": "연합뉴스",
-          "title": "부산서 상가주택 화재…거동 불편한 60대 숨져 - 연합뉴스"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
+          "source": "연합뉴스TV",
+          "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
         },
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
-          "source": "동아일보",
-          "title": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보"
+          "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
+          "source": "서울신문",
+          "title": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문"
         }
       ]
     },
@@ -1033,45 +1002,45 @@
       ]
     },
     {
-      "id": "fire_20261230_008",
-      "sourceIdx": 42,
-      "title": "용인시 가구공장 화재",
+      "id": "fire_20261227_2138_yongin",
+      "sourceIdx": 40,
+      "title": "[용인시 처인구] 가구공장 화재",
       "sido": "경기도",
-      "sigungu": "용인시 처인구 포곡읍",
+      "sigungu": "용인시 처인구 포곡읍 마성리",
       "ignitionTime": "2026-12-28T02:30:00+09:00",
       "ignitionDate": "2026-12-28",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 건물 1개동 전소 및 공장 설비 소실",
-      "summary": "경기 용인시 처인구 포곡읍의 한 가구 공장에서 불이 나 16시간여 만에 완전히 진화되었으며 인명피해는 없었습니다.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
-      "newsSource": "동아일보",
-      "newsTitle": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보",
+      "propertyDamageText": "2층 가구공장 건물 1개동(1,064㎡) 전소 및 설비 일체 소실",
+      "summary": "경기 용인시 처인구 포곡읍의 가구공장에서 불이 나 대응 1단계가 발령되었으며, 건물 1개동이 전소된 뒤 약 16시간 30분 만에 완전히 진화되었습니다.",
+      "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
+      "newsSource": "경기일보",
+      "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kyeonggi.com/article/20261228580209",
-          "source": "경기일보",
-          "title": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보"
+          "url": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
+          "source": "동아일보",
+          "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
         }
       ]
     },
     {
-      "id": "fire_20261230_002",
+      "id": "fire_20261230_1325_yeosu",
       "sourceIdx": 1,
-      "title": "여수시 남산동 어항단지 어선 화재",
+      "title": "[여수시] 멸치잡이 어선 화재",
       "sido": "전라남도",
-      "sigungu": "여수시 남산동",
+      "sigungu": "여수시 남산동 어항단지",
       "ignitionTime": "2026-12-30T13:25:00+09:00",
       "ignitionDate": "2026-12-30",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 내부 소실 및 그을음",
-      "summary": "전남 여수시 남산동 어항단지에 정박 중인 멸치잡이 어선에서 불이 나 26분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "선박 내부 일부 소실 및 그을음",
+      "summary": "여수시 남산동 어항단지에 정박 중이던 9.77톤 멸치잡이 어선에서 불이 나 26분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929537",
       "newsSource": "뉴시스",
       "newsTitle": "여수 어항단지서 멸치잡이 어선 불…인명피해 없어",
