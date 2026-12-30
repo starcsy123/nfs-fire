@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 02:34",
+  "updatedAt": "2026-12-31 03:37",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -90,37 +90,6 @@
       ]
     },
     {
-      "id": "gyeongju_yangnam_house_fire_20261227",
-      "sourceIdx": 45,
-      "title": "경주시 양남면 주택 화재",
-      "sido": "경상북도",
-      "sigungu": "경주시 양남면",
-      "ignitionTime": "2026-12-28T03:25:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "샌드위치 패널 주택 1동 반소",
-      "summary": "경주시 양남면 상계리 주택에서 불이 나 1시간 10여 분 만에 진화됨.",
-      "newsUrl": "https://www.newspim.com/news/view/20261228000027",
-      "newsSource": "뉴스핌",
-      "newsTitle": "경주 상계리 주택서 화재...인명피해 없어 - 뉴스핌",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
-          "source": "동아일보",
-          "title": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MejFReTY5bWxpV0MyZWNOS1I3S2Y0bWpXOW1XdXRQbmZ6V2NhaTJ0TWlOX3hNSVRSbFZaNmJnOW1UYXhHQV9jM3BWT2huTkpyQ0hRTU94STA0UQ?oc=5",
-          "source": "경주신문",
-          "title": "경주 양남면 주택 화재 - 경주신문"
-        }
-      ]
-    },
-    {
       "id": "fire-20261228-002",
       "sourceIdx": 5,
       "title": "경기도 부천시 오정구 가건물 화재",
@@ -198,8 +167,8 @@
       ]
     },
     {
-      "id": "고령_돈사_화재",
-      "sourceIdx": 36,
+      "id": "fire_20261228_goryeong_pig farm",
+      "sourceIdx": 46,
       "title": "고령군 돈사 화재",
       "sido": "경상북도",
       "sigungu": "고령군 대가야읍",
@@ -209,8 +178,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "돼지 1,020마리 폐사",
-      "summary": "돈사 4동 중 2동이 전소되어 돼지 1,020마리가 폐사함.",
+      "propertyDamageText": "돈사 2동 소실 및 돼지 1,020마리 폐사",
+      "summary": "경북 고령군 대가야읍의 한 돈사에서 불이 나 대응 1단계 발령 후 1시간 20분 만에 진화되었으나 돈사 2동이 타고 돼지 1,020마리가 폐사했다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/881374",
       "newsSource": "대구MBC",
       "newsTitle": "경북 고령 돈사 화재···돼지 1,020마리 폐사 - 대구MBC",
@@ -362,26 +331,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261228-009",
-      "sourceIdx": 164,
-      "title": "상주시 내서면 주택 화재",
-      "sido": "경상북도",
-      "sigungu": "상주시 내서면",
-      "ignitionTime": "2026-12-28T03:25:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "장판, 벽지 및 집기류 소실",
-      "summary": "경북 상주시 주택에서 화재가 발생해 70대 남성이 화상을 입고 병원 이송됨.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261228/135273988/1",
-      "newsSource": "동아일보",
-      "newsTitle": "상주·경주·청도서 주택 화재 잇따라…3명 부상 - 동아일보",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire_20261229_005",
       "sourceIdx": 24,
       "title": "고령군 단독주택 화재",
@@ -516,8 +465,8 @@
       ]
     },
     {
-      "id": "fire-2026-12-29-yesan-01",
-      "sourceIdx": 27,
+      "id": "fire_20261229_yesan_factory",
+      "sourceIdx": 29,
       "title": "예산군 화학공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
@@ -527,17 +476,17 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 1개 동 및 시설 소실",
-      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 전신 화상 등 중상을 입었습니다.",
-      "newsUrl": "https://www.joongang.co.kr/article/25491605",
-      "newsSource": "중앙일보",
-      "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
+      "propertyDamageText": "화학물질 제조공장 1개 동 폭발 및 소실",
+      "summary": "충남 예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 근로자 1명이 숨지고 2명이 전신 화상 등 중상을 입었다.",
+      "newsUrl": "http://www.fpn119.co.kr/261529",
+      "newsSource": "소방방재신문",
+      "newsTitle": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "http://www.fpn119.co.kr/261529",
-          "source": "소방방재신문",
-          "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문"
+          "url": "https://www.joongang.co.kr/article/25491605",
+          "source": "중앙일보",
+          "title": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보"
         },
         {
           "url": "https://www.donga.com/news/Society/article/all/20261229/135282703/1",
@@ -587,9 +536,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-12-29-busan-01",
-      "sourceIdx": 41,
-      "title": "부산진구 다세대주택 화재",
+      "id": "fire_20261229_busan_busanjingu_house",
+      "sourceIdx": 40,
+      "title": "부산 부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:00:00+09:00",
@@ -598,8 +547,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방당국 추산 628만 원 피해",
-      "summary": "부산 부산진구 범천동의 3층 다세대주택에서 불이 나 거동이 불편한 60대 남성 1명이 숨졌습니다.",
+      "propertyDamageText": "주택 3층 내부 및 집기류 소실 (소방 추산 628만 원)",
+      "summary": "부산 부산진구 범천동의 3층짜리 다세대주택 3층에서 불이 나 거동이 불편했던 60대 남성 1명이 숨지고 약 628만 원의 재산 피해가 발생했다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
@@ -951,7 +900,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_02",
+      "id": "fire_20261230_daejeon_seogu_school",
       "sourceIdx": 0,
       "title": "대전 서구 초등학교 급식실 화재",
       "sido": "대전광역시",
@@ -962,8 +911,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "급식실 내부 일부 소실",
-      "summary": "대전 서구의 한 초등학교 급식실 조리 중 기름 솥에서 불이 나 조리사 1명이 1도 화상을 입고 학생 및 교직원 260명이 대피함.",
+      "propertyDamageText": "급식실 조리용 기름 솥 발화 및 일부 소실",
+      "summary": "대전 서구 관저동의 한 초등학교 급식실에서 조리 중 기름 솥에 불이 나 조리사 1명이 화상을 입고 260여 명이 대피했다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230156400063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 초등학교 급식실서 불…조리사 1명 화상·260명 대피",
@@ -982,9 +931,9 @@
       ]
     },
     {
-      "id": "fire_20261230_03",
+      "id": "fire_20261230_haenam_trash",
       "sourceIdx": 2,
-      "title": "해남군 주택 인근 농로 화재",
+      "title": "해남군 농로 쓰레기 소각 화재",
       "sido": "전라남도",
       "sigungu": "해남군 산이면",
       "ignitionTime": "2026-12-30T15:06:00+09:00",
@@ -993,8 +942,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "경미한 재산피해",
-      "summary": "전남 해남군 주택 인근 농로에서 쓰레기 소각 중 우레탄 스프레이통이 폭발해 불이 나며 2명이 화상 등 부상을 입음.",
+      "propertyDamageText": "쓰레기 소각 중 가연성 우레탄 폐용기 폭발",
+      "summary": "전남 해남군 산이면의 농로에서 쓰레기를 소각하던 중 가연성 용기가 폭발해 불길이 일면서 40대와 80대 여성 2명이 화상을 입었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261230_0003930222",
       "newsSource": "뉴시스",
       "newsTitle": "해남서 쓰레기 소각중 가연성폐용기 폭발…2명 부상",
@@ -1008,7 +957,7 @@
       ]
     },
     {
-      "id": "fire_20261230_04",
+      "id": "fire_20261230_yeoju_house",
       "sourceIdx": 4,
       "title": "여주시 단독주택 화재",
       "sido": "경기도",
@@ -1019,13 +968,19 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단독주택 일부 피해",
-      "summary": "경기도 여주시 단독주택에서 불이 나 37분 만에 꺼졌으며 거주자 4명이 대피하여 인명피해는 없음.",
+      "propertyDamageText": "단독주택 연소 피해",
+      "summary": "경기도 여주시 연양동의 한 단독주택에서 불이 나 거주자 4명이 무사히 대피했고, 출동한 소방대에 의해 37분 만에 진화됐다.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917246&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.ytn.co.kr/_ln/0103_202612302241144381",
+          "source": "YTN",
+          "title": "경기 여주 단독주택 화재...주민 4명 대피 - YTN"
+        }
+      ]
     },
     {
       "id": "fire-2026-12-30-anseong-02",
