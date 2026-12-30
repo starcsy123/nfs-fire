@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 10:52",
+  "updatedAt": "2026-12-30 11:42",
   "incidents": [
     {
       "id": "fire_2026_12_27_1323_cheongju",
@@ -675,9 +675,9 @@
       ]
     },
     {
-      "id": "nf-2026-017",
-      "sourceIdx": 17,
-      "title": "기장군 농막 화재",
+      "id": "FIRE-2026-061",
+      "sourceIdx": 61,
+      "title": "부산 기장군 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 철마면",
       "ignitionTime": "2026-12-29T09:55:00+09:00",
@@ -686,13 +686,19 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 150,
-      "propertyDamageText": "150만원 재산피해",
-      "summary": "부산 기장군 야산 농막에서 불이 나 비닐하우스와 산림 일부가 소실됨.",
-      "newsUrl": "http://www.fpn119.co.kr/261512",
+      "propertyDamageText": "비닐하우스 1동 전소, 냉장고 및 집기류 소실, 산림 200여 평 소실",
+      "summary": "부산 기장군 철마면 야산 농막에서 불이 나 비닐하우스와 산림 일부를 태우고 1시간 20여 분 만에 진화됨.",
+      "newsUrl": "https://www.fpn119.co.kr/261512",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 기장군 야산서 농막 화재… 비닐하우스ㆍ산림 소실 - 소방방재신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "http://www.fpn119.co.kr/261512",
+          "source": "소방방재신문",
+          "title": "부산 기장군 야산서 농막 화재… 비닐하우스ㆍ산림 소실 - 소방방재신문"
+        }
+      ]
     },
     {
       "id": "nf-2026-034",
@@ -797,9 +803,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_12_29_1105_busan",
-      "sourceIdx": 4,
-      "title": "부산진구 범천동 다세대주택 화재",
+      "id": "FIRE-2026-062",
+      "sourceIdx": 62,
+      "title": "부산 부산진구 상가주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:05:00+09:00",
@@ -808,22 +814,22 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "주택 내부 전소 및 620만원 재산 피해",
-      "summary": "부산 부산진구 범천동의 다세대주택 3층에서 불이 나 거동이 불편한 60대 거주자가 숨졌습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928316",
-      "newsSource": "뉴시스",
-      "newsTitle": "부산 다세대주택 불…1명 사망",
+      "propertyDamageText": "세대 내부 전소 및 재산피해 약 628만 원",
+      "summary": "부산 부산진구 중앙시장 내 3층 상가주택에서 불이 나 거동이 불편한 60대 거주자가 숨지고 20여 분 만에 꺼짐.",
+      "newsUrl": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
+      "newsSource": "서울신문",
+      "newsTitle": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
-          "source": "연합뉴스TV",
-          "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
+          "url": "https://www.yna.co.kr/view/AKR20261229171200051",
+          "source": "연합뉴스",
+          "title": "부산서 상가주택 화재…거동 불편한 60대 숨져 - 연합뉴스"
         },
         {
-          "url": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500236",
-          "source": "서울신문",
-          "title": "부산 중앙시장 상가주택서 화재…거동 불편 60대 사망 - 서울신문"
+          "url": "https://news.tf.co.kr/read/national/2406808.htm",
+          "source": "더팩트",
+          "title": "부산 상가주택 화재…거동 불가 60대 숨진 채 발견 - 더팩트"
         }
       ]
     },
@@ -1002,9 +1008,9 @@
       ]
     },
     {
-      "id": "fire_2026_12_30_0730_yangju",
-      "sourceIdx": 8,
-      "title": "양주시 장흥면 트럭 화재",
+      "id": "fire-20261230-005",
+      "sourceIdx": 13,
+      "title": "양주시 수도권제1순환고속도로 화물차 화재",
       "sido": "경기도",
       "sigungu": "양주시 장흥면",
       "ignitionTime": "2026-12-30T07:30:00+09:00",
@@ -1013,13 +1019,18 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "4.5톤 트럭 일부 소실 및 출근길 정체",
-      "summary": "경기 양주시 장흥면 수도권제1순환고속도로 노고산터널 인근을 달리던 4.5톤 트럭에 불이 나 25분 만에 꺼졌습니다.",
+      "propertyDamageText": "차량 일부 소실",
+      "summary": "수도권제1순환고속도로 노고산터널 인근을 달리던 4.5톤 트럭에 불이 나 25분 만에 꺼졌으며 인명피해는 없었으나 출근길 정체가 빚어짐.",
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915702&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "양주 노고산터널 인근서 4.5톤 트럭 불…출근길 정체",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612301025569183_005.html",
+          "source": "YTN",
+          "title": "경기 양주시 터널에서 화물차 화재...시민이 진화 도왔다 - YTN"
+        },
         {
           "url": "https://www.ytn.co.kr/_ln/0103_202612301025569183",
           "source": "YTN",
@@ -1028,22 +1039,22 @@
       ]
     },
     {
-      "id": "fire-2026-1230-001",
-      "sourceIdx": 3,
+      "id": "fire-20261230-001",
+      "sourceIdx": 4,
       "title": "청주시 상당구 아파트 신축 공사장 화재",
       "sido": "충청북도",
-      "sigungu": "청주시 상당구",
+      "sigungu": "청주시 상당구 용암동",
       "ignitionTime": "2026-12-30T09:57:00+09:00",
       "ignitionDate": "2026-12-30",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 0,
+      "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "청주시 상당구 아파트 신축 공사장에서 화재가 발생해 근로자 일부가 고립되고 소방당국이 진화 작업을 벌였다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929128",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "청주시 상당구 용암동 아파트 신축 공사장 지하 주차장에서 불이 나 근로자 2명이 연기를 흡입해 병원으로 이송되고 옥상 등에 고립된 근로자 구조 작업이 진행됨.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929258",
       "newsSource": "뉴시스",
-      "newsTitle": "청주 아파트 신축 공사장 불…근로자 4명 옥상 고립",
+      "newsTitle": "청주 아파트 공사장 불…고립 근로자 13명 중 5명 구조(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -1059,8 +1070,8 @@
       ]
     },
     {
-      "id": "fire-2026-1230-002",
-      "sourceIdx": 1,
+      "id": "fire-20261230-002",
+      "sourceIdx": 2,
       "title": "대전 중구 근린생활시설 화재",
       "sido": "대전광역시",
       "sigungu": "중구 선화동",
@@ -1070,17 +1081,17 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "대전 중구 선화동의 근린생활시설에서 불이 나 대응 1단계를 발령하고 진화 중이며, 인근 요양병원 환자 180명이 대피했다.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "대전 중구 선화동 중고제품 매장 건물에서 불이 나 소방 대응 1단계를 발령하고 진화 작업을 벌였으며, 인근 요양병원 환자 180명이 긴급 대피함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230061300063",
       "newsSource": "연합뉴스",
       "newsTitle": "대전 중구 건물 화재 진화 중…인근 요양병원 환자 180명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20261230_0003929057",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929237",
           "source": "뉴시스",
-          "title": "대전 선화동 근린생활시설 불…대응 1단계·진화 중"
+          "title": "건물 휘감은 연기…대전 선화동 화재로 대응 1단계(영상)"
         },
         {
           "url": "https://www.khan.co.kr/article/202612301018001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
