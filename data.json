@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 01:37",
+  "updatedAt": "2026-12-31 02:34",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -362,26 +362,6 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261228-005",
-      "sourceIdx": 160,
-      "title": "남동구 자동차 부품 공장 화재",
-      "sido": "인천광역시",
-      "sigungu": "남동구 고잔동",
-      "ignitionTime": "2026-12-28T02:30:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 벽면 및 천장 그을림",
-      "summary": "인천 남동구 자동차 부품 수리 공장에서 불이 나 40분 만에 꺼졌으며 인명피해는 없음.",
-      "newsUrl": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003484_37012.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "용인 가구공장서 큰불‥건조한 날씨에 화재 잇따라 - MBC 뉴스",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
       "id": "fire-20261228-009",
       "sourceIdx": 164,
       "title": "상주시 내서면 주택 화재",
@@ -536,9 +516,9 @@
       ]
     },
     {
-      "id": "2026-12-29-Yesan-Chemical-Plant-Explosion",
-      "sourceIdx": 22,
-      "title": "예산군 화학물질 제조공장 폭발 화재",
+      "id": "fire-2026-12-29-yesan-01",
+      "sourceIdx": 27,
+      "title": "예산군 화학공장 폭발 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -547,8 +527,8 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "연면적 3744㎡ 규모 공장 5개 동 중 일부 피해",
-      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 중상을 입음.",
+      "propertyDamageText": "공장 1개 동 및 시설 소실",
+      "summary": "충남 예산군 고덕면 화학물질 제조 공장에서 폭발과 함께 불이 나 1명이 숨지고 2명이 전신 화상 등 중상을 입었습니다.",
       "newsUrl": "https://www.joongang.co.kr/article/25491605",
       "newsSource": "중앙일보",
       "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
@@ -607,8 +587,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_07",
-      "sourceIdx": 44,
+      "id": "fire-2026-12-29-busan-01",
+      "sourceIdx": 41,
       "title": "부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
@@ -618,8 +598,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "주택 내부 집기류 소실 (소방당국 추산 628만 원)",
-      "summary": "부산 부산진구 다세대주택 3층에서 불이 나 거동이 불편한 60대 남성 1명이 숨지고 집기류를 태워 20분 만에 진화됨.",
+      "propertyDamageText": "소방당국 추산 628만 원 피해",
+      "summary": "부산 부산진구 범천동의 3층 다세대주택에서 불이 나 거동이 불편한 60대 남성 1명이 숨졌습니다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
       "newsSource": "연합뉴스TV",
       "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
@@ -812,22 +792,22 @@
       ]
     },
     {
-      "id": "FIRE-20261230-005",
-      "sourceIdx": 20,
-      "title": "양주시 노고산1터널 화물차 화재",
+      "id": "fire-2026-12-30-yangju-anseong-01",
+      "sourceIdx": 26,
+      "title": "양주시 터널 화물차 화재",
       "sido": "경기도",
-      "sigungu": "양주시 수도권제1순환고속도로",
+      "sigungu": "양주시 노고산1터널",
       "ignitionTime": "2026-12-30T07:30:00+09:00",
       "ignitionDate": "2026-12-30",
       "timeNote": "",
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "4.5톤 화물차 바퀴 부분 발화 피해",
-      "summary": "경기 양주시 수도권제1순환고속도로 노고산1터널을 달리던 화물차에서 불이 나 운전자가 손가락 화상을 입고 도로 통제가 이뤄졌다.",
-      "newsUrl": "https://www.ytn.co.kr/_cs/_ln_0103_202612301450311648_005.html",
+      "propertyDamageText": "화물차 전소",
+      "summary": "경기 양주시 노고산1터널을 달리던 화물차에서 불이 나 차량을 모두 태우고 1시간 만에 꺼졌으며 운전자가 화상을 입었습니다.",
+      "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612310053294425",
       "newsSource": "YTN",
-      "newsTitle": "경기 양주시 터널에서 화물차 화재...시민이 진화 도왔다 - YTN",
+      "newsTitle": "터널 화물차 화재로 출근길 정체...안성 창고에서도 불 - YTN",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -836,9 +816,9 @@
           "title": "양주 노고산터널 인근서 4.5톤 트럭 불…출근길 정체"
         },
         {
-          "url": "https://www.ytn.co.kr/_ln/0103_202612301341109144",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612301450311648_005.html",
           "source": "YTN",
-          "title": "청주 아파트 공사장 화재 완진...한때 작업자 15명 고립 - YTN"
+          "title": "경기 양주시 터널에서 화물차 화재...시민이 진화 도왔다 - YTN"
         }
       ]
     },
@@ -951,32 +931,6 @@
       ]
     },
     {
-      "id": "fire-20261227-001",
-      "sourceIdx": 32,
-      "title": "[용인시 처인구] 가구공장 화재",
-      "sido": "경기도",
-      "sigungu": "용인시 처인구 포곡읍 마성리",
-      "ignitionTime": "2026-12-28T02:30:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 규모 철근콘크리트 구조 공장 건물 1개동 전소 및 공장 설비 일체 소실",
-      "summary": "경기 용인시 처인구 포곡읍 마성리의 한 가구공장에서 불이 나 대응 1단계가 발령되었으며, 건물 1개동과 설비가 전소되고 16시간여 만에 완진됨.",
-      "newsUrl": "https://www.kyeonggi.com/article/20261228580209",
-      "newsSource": "경기일보",
-      "newsTitle": "용인 처인구 가구공장 화재 16시간여 만에 완진 - 경기일보",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.donga.com/news/Society/article/all/20261228/135273863/1",
-          "source": "동아일보",
-          "title": "용인 가구 공장 화재…4시간 50여 분 만에 큰불 잡아 - 동아일보"
-        }
-      ]
-    },
-    {
       "id": "2026-12-30-여수-어선",
       "sourceIdx": 4,
       "title": "여수 어항단지 어선 화재",
@@ -1070,6 +1024,26 @@
       "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917246&plink=RSSLINK&cooper=RSSREADER",
       "newsSource": "SBS",
       "newsTitle": "경기 여주 단독주택서 불…거주자 4명 대피·인명피해 없어",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire-2026-12-30-anseong-02",
+      "sourceIdx": 26,
+      "title": "안성시 농기계 창고 화재",
+      "sido": "경기도",
+      "sigungu": "안성시 미양면",
+      "ignitionTime": "2026-12-30T07:30:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "피해 규모 미상",
+      "summary": "경기 안성시 미양면의 농기계 보관 창고에서 건조기 전선 단락으로 추정되는 불이 나 20여 분 만에 꺼졌으며 인명피해는 없습니다.",
+      "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612310053294425",
+      "newsSource": "YTN",
+      "newsTitle": "터널 화물차 화재로 출근길 정체...안성 창고에서도 불 - YTN",
       "timeVerified": true,
       "relatedNews": []
     }
