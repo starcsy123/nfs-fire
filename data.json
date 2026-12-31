@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:52",
+  "updatedAt": "2026-12-31 17:00",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -24,37 +24,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5naHJ5X2RrNUZlNFhWb093YWVpMGplZnJzcERkekhlSjJoREw1eTNlVmhqYS0ycUFGN3dtWVdacmMwd1JjY2d4aWdDMklTdFlkRm9KWWJEWjF5czdUN1o3OWVBM2dwRnl2NlhzUDBB?oc=5",
           "source": "위클리오늘",
           "title": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간 폐기물 만 29건 - 위클리오늘"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-gwangju-buk-gu",
-      "sourceIdx": 21,
-      "title": "전남대학교 공과대학 화재",
-      "sido": "광주광역시",
-      "sigungu": "북구 용봉동",
-      "ignitionTime": "2026-12-28T16:52:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "실험용 건조기·냉장고 등 도구 소실",
-      "summary": "전남대학교 공과대학 건물에서 화재가 발생하여 실험 장비 등이 소실됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261228141351054",
-      "newsSource": "연합뉴스",
-      "newsTitle": "전남대 공과대학 건물 화재, 인명피해 없이 완진(종합) - 연합뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612281740233Nv",
-          "source": "연합뉴스TV",
-          "title": "전남대 공과대학 건물 화재 20여분 만에 완진…인명피해 없어 - 연합뉴스TV"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261228_0003926450",
-          "source": "뉴시스",
-          "title": "전남대 공대 건물서 불…소방 진화 중"
         }
       ]
     },
@@ -1066,24 +1035,29 @@
       ]
     },
     {
-      "id": "fire_20261231_seosan",
-      "sourceIdx": 5,
-      "title": "서산시 수석동 폐공업사 도장공장 화재",
+      "id": "seosan-20261231-01",
+      "sourceIdx": 0,
+      "title": "서산시 자동차 공업사 도장실 화재",
       "sido": "충청남도",
-      "sigungu": "서산시 수석동",
+      "sigungu": "서산시 석림동",
       "ignitionTime": "2026-12-31T13:41:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "서산시 수석동 폐자동차공업사 도장공장에서 불이 나 37분 만에 진화되었으며 인명피해는 없었다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931343",
-      "newsSource": "뉴시스",
-      "newsTitle": "서산 수석동 폐공업사 도장공장서 불…37분 만에 진화",
+      "propertyDamageText": "조사 중",
+      "summary": "서산시 석림동의 한 자동차 공업사 도장실 철거 작업 중 불이 나 37분 만에 진화되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261231125900063",
+      "newsSource": "연합뉴스",
+      "newsTitle": "서산 자동차 공업사서 도장실 철거 중 불…37분 만에 진화",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261231_0003931343",
+          "source": "뉴시스",
+          "title": "서산 수석동 폐공업사 도장공장서 불…37분 만에 진화"
+        },
         {
           "url": "https://www.ajunews.com/view/20261231140902771",
           "source": "아주경제",
@@ -1159,6 +1133,57 @@
       "newsUrl": "http://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "gwangju-gg-20261231-01",
+      "sourceIdx": 5,
+      "title": "광주시 가구 제조공장 화재",
+      "sido": "경기도",
+      "sigungu": "광주시 초월읍",
+      "ignitionTime": "2026-12-31T15:16:00+09:00",
+      "ignitionDate": "2026-12-31",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "조사 중",
+      "summary": "경기도 광주시 초월읍의 한 가구 제조 공장에서 불이 나 소방당국이 대응 1단계를 발령하고 진화 작업을 벌였으며 관계자 1명이 경상을 입었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931607",
+      "newsSource": "뉴시스",
+      "newsTitle": "경기광주 가구 제조공장 화재, 대응 1단계…1명 경상",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918581&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "경기 광주 목제품 제조공장서 불…대응 1단계 발령"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBVzI5Yl9kZ2VfdGNIamoxQlU1aFdoaV84dFVUbG8xRTdnNXFpYUlzbXhYU1ZRdGtyS1JzSHFqMjhpZHZhSG1UeFRYWlNoTGhJMGNSOVFxT19iQWJFUmpFLXBHR25td2hlMkMybEt4MA?oc=5",
+          "source": "YTN",
+          "title": "[속보] 경기 광주 가구공장 화재...\"연소 확대 우려\" - YTN"
+        }
+      ]
+    },
+    {
+      "id": "bucheon-20261231-01",
+      "sourceIdx": 6,
+      "title": "부천시 빌라 화재",
+      "sido": "경기도",
+      "sigungu": "부천시 소사구 송내동",
+      "ignitionTime": "2026-12-31T12:35:00+09:00",
+      "ignitionDate": "2026-12-31",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "조사 중",
+      "summary": "부천시 소사구 송내동의 한 빌라 2층에서 불이 나 주민 5명이 대피하고 28분 만에 진화되었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931605",
+      "newsSource": "뉴시스",
+      "newsTitle": "부천 송내동 빌라서 불…주민 5명 대피",
       "timeVerified": true,
       "relatedNews": []
     }
