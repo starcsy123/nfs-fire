@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 23:44",
+  "updatedAt": "2027-01-01 00:39",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -57,57 +57,6 @@
           "title": "김해 빌라서 화재…70대 숨진 채 발견 - 경남도민일보"
         }
       ]
-    },
-    {
-      "id": "fire-2026-12-29-eumseong",
-      "sourceIdx": 8,
-      "title": "음성군 건축자재 제조공장 화재",
-      "sido": "충청북도",
-      "sigungu": "음성군",
-      "ignitionTime": "2026-12-29T00:17:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 7300,
-      "propertyDamageText": "생산동 절반 소실",
-      "summary": "충북 음성군의 건축자재 제조 공장에서 불이 나 생산동 절반을 태우고 1시간 만에 꺼졌다.",
-      "newsUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913667&plink=RSSLINK&cooper=RSSREADER",
-      "newsSource": "SBS",
-      "newsTitle": "음성 건축자재 제조 공장 화재…7천300만 원 재산피해",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261229011400064",
-          "source": "연합뉴스",
-          "title": "음성 건축자재 제조 공장서 불…7천300만원 재산피해 - 연합뉴스"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261229_0003926771",
-          "source": "뉴시스",
-          "title": "음성·옥천서 잇단 화재 7300만원 피해…인명피해 없어"
-        }
-      ]
-    },
-    {
-      "id": "fire-20261229-002",
-      "sourceIdx": 157,
-      "title": "옥천군 축사 창고 화재",
-      "sido": "충청북도",
-      "sigungu": "옥천군 옥천읍",
-      "ignitionTime": "2026-12-29T00:17:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 1개동 전소",
-      "summary": "충북 옥천군 축사 창고에서 불이 나 창고 1개동이 전소되었으나 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926771",
-      "newsSource": "뉴시스",
-      "newsTitle": "음성·옥천서 잇단 화재 7300만원 피해…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "fire_20261229_005",
@@ -300,33 +249,33 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261229_01",
-      "sourceIdx": 60,
-      "title": "부산진구 다세대주택 화재",
+      "id": "fire_20261229_busan",
+      "sourceIdx": 28,
+      "title": "부산광역시 부산진구 범천동 다세대주택 화재",
       "sido": "부산광역시",
-      "sigungu": "부산진구",
+      "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:00:00+09:00",
       "ignitionDate": "2026-12-29",
       "timeNote": "",
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방 추산 약 620만 원의 재산 피해",
-      "summary": "부산진구의 한 다세대주택에서 불이 나 거동이 불편한 60대 남성이 숨지고 재산피해가 발생함.",
-      "newsUrl": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
-      "newsSource": "동아일보",
-      "newsTitle": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보",
+      "propertyDamageText": "발화 세대 소실 약 600만원",
+      "summary": "부산광역시 부산진구 범천동의 한 3층짜리 다세대주택에서 불이 나 60대 거주자 1명이 사망하고 약 600만 원의 재산피해가 발생했습니다.",
+      "newsUrl": "https://www.fpn119.co.kr/261610",
+      "newsSource": "소방방재신문",
+      "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.fpn119.co.kr/261610",
-          "source": "소방방재신문",
-          "title": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문"
-        },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
           "source": "연합뉴스TV",
           "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
+          "source": "동아일보",
+          "title": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보"
         }
       ]
     },
@@ -567,9 +516,9 @@
       ]
     },
     {
-      "id": "fire_20261230_008",
-      "sourceIdx": 23,
-      "title": "대전 중구 중고가전 매장 화재",
+      "id": "fire_20261230_daejeon",
+      "sourceIdx": 26,
+      "title": "대전광역시 중구 선화동 중고가전 매장 화재",
       "sido": "대전광역시",
       "sigungu": "중구 선화동",
       "ignitionTime": "2026-12-30T09:30:00+09:00",
@@ -578,22 +527,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "상가 건물 내부 가전제품 및 시설 소실",
-      "summary": "대전 중구 선화동의 중고가전 매장에서 대형 화재가 발생해 대응 1단계를 발령하고 진화했으며 인근 요양병원 환자 180명이 긴급 대피했습니다.",
+      "propertyDamageText": "중고가전 매장 건물 및 가전제품 소실",
+      "summary": "대전광역시 중구 선화동의 한 4층짜리 중고가전 매장에서 불이 나 인명피해는 없었으나 인접 요양병원 환자 180명이 긴급 대피했습니다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004306_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "대전 도심 대형 화재‥요양병원 180명 긴급 대피 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.sisamagazine.co.kr/article/1000000002118",
-          "source": "시사매거진",
-          "title": "대전 선화동 상가 화재·대응 1단계…요양병원 환자 180명 대피 - 시사매거진"
-        },
-        {
           "url": "https://www.khan.co.kr/article/202612301018001",
           "source": "경향신문",
           "title": "대전 요양병원 바로 옆 중고제품 매장 화재, 환자 180명 긴급대피···소방당국 ‘대응 1단계’ 발령 - 경향신문"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261230000344",
+          "source": "뉴스핌",
+          "title": "[속보] 대전 선화동서 큰 불·대응 1단계...요양병원 180명 긴급대피 - 뉴스핌"
         }
       ]
     },
@@ -958,9 +907,9 @@
       ]
     },
     {
-      "id": "fire-2026-1231-seosan",
+      "id": "fire_20261231_seosan",
       "sourceIdx": 2,
-      "title": "서산시 석림동 자동차 공업사 화재",
+      "title": "충청남도 서산시 석림동 자동차 공업사 화재",
       "sido": "충청남도",
       "sigungu": "서산시 석림동",
       "ignitionTime": "2026-12-31T13:41:00+09:00",
@@ -969,8 +918,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "도장실 철거 현장 일부 소실",
-      "summary": "충남 서산시 석림동의 한 자동차 공업사 도장실 철거 작업 중 불이 나 37분 만에 완전히 진화되었으며 인명피해는 발생하지 않았습니다.",
+      "propertyDamageText": "공업사 도장실 내부 소실",
+      "summary": "충청남도 서산시 석림동의 한 자동차 공업사 도장실에서 철거 작업 중 불이 나 37분 만에 진화되었으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125900063",
       "newsSource": "연합뉴스",
       "newsTitle": "서산 자동차 공업사서 도장실 철거 중 불…37분 만에 진화",
@@ -1040,9 +989,9 @@
       ]
     },
     {
-      "id": "fire-2026-1231-chilgok",
-      "sourceIdx": 22,
-      "title": "칠곡군 약목면 주차 차량 화재",
+      "id": "fire_20261231_chilgok_car",
+      "sourceIdx": 18,
+      "title": "경상북도 칠곡군 약목면 주차 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -1051,8 +1000,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "승용차 전소 (약 500만 원)",
-      "summary": "경상북도 칠곡군 약목면에 주차되어 있던 승용차에서 불이 나 26분 만에 진화되었으며, 차주 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "propertyDamageText": "승용차 전소 500만원",
+      "summary": "경상북도 칠곡군 약목면에 주차되어 있던 승용차에서 불이 나 차량이 전소되고 차주 1명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "http://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -1060,9 +1009,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-1231-gwangju",
-      "sourceIdx": 6,
-      "title": "광주시 초월읍 가구 제조공장 화재",
+      "id": "fire_20261231_gwangju",
+      "sourceIdx": 0,
+      "title": "경기도 광주시 초월읍 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
@@ -1071,17 +1020,17 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "경기도 광주시 초월읍의 한 가구 제조 공장에서 불이 나 2시간 40여 분 만에 큰불이 잡혔으며, 자체 진화를 시도하던 관계자 등 2명이 경상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931872",
-      "newsSource": "뉴시스",
-      "newsTitle": "경기 광주 가구 공장 화재, 2시간50분 만 초진…2명 경상(종합)",
+      "propertyDamageText": "공장 2개 동 전소 및 인접 건물 일부 소실",
+      "summary": "경기도 광주시 초월읍의 한 가구 제조공장에서 불이 나 2시간 40여 분 만에 큰불이 잡혔으며, 자체 진화를 시도하던 관계자 등 2명이 경상을 입었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.yna.co.kr/view/AKR20261231125551061",
-          "source": "연합뉴스",
-          "title": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)"
+          "url": "https://www.newsis.com/view/NISX20261231_0003931872",
+          "source": "뉴시스",
+          "title": "경기 광주 가구 공장 화재, 2시간50분 만 초진…2명 경상(종합)"
         },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918581&plink=RSSLINK&cooper=RSSREADER",
@@ -1111,9 +1060,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-1231-boseong",
+      "id": "fire_20261231_boseong",
       "sourceIdx": 5,
-      "title": "보성군 단층 주택 화재",
+      "title": "전라남도 보성군 단층 주택 화재",
       "sido": "전라남도",
       "sigungu": "보성군",
       "ignitionTime": "2026-12-31T17:52:00+09:00",
@@ -1122,8 +1071,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "단층 주택 일부 소실",
-      "summary": "전남 보성군의 한 단층 주택에서 불이 나 31분 만에 꺼졌고, 거주자 2명이 화상 및 연기 흡입으로 병원으로 이송되었습니다.",
+      "propertyDamageText": "주택 내부 소실",
+      "summary": "전라남도 보성군의 한 단층 주택에서 불이 나 거주자 2명이 화상 및 연기 흡입으로 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931944",
       "newsSource": "뉴시스",
       "newsTitle": "보성 단층 주택서 불…2명 병원 이송",
@@ -1131,9 +1080,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-1231-gwangju-villa",
+      "id": "fire_20261231_gwangju_villa",
       "sourceIdx": 4,
-      "title": "광주 서구 빌라 화재",
+      "title": "광주광역시 서구 빌라 화재",
       "sido": "광주광역시",
       "sigungu": "서구",
       "ignitionTime": "2026-12-31T21:56:00+09:00",
@@ -1142,8 +1091,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "빌라 세대 내부 소실",
-      "summary": "광주 서구의 한 3층 규모 빌라 1층 세대에서 불이 나 16분 만에 꺼졌으며, 거주자 1명이 연기를 흡입해 병원으로 이송되었습니다.",
+      "propertyDamageText": "세대 내부 소실",
+      "summary": "광주광역시 서구의 한 빌라 1층 세대에서 불이 나 거주자 1명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003932007",
       "newsSource": "뉴시스",
       "newsTitle": "전남광주 서구 한 빌라서 불…거주자 1명 연기 흡입",
