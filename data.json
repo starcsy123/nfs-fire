@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 20:38",
+  "updatedAt": "2026-12-31 21:42",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -24,37 +24,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5naHJ5X2RrNUZlNFhWb093YWVpMGplZnJzcERkekhlSjJoREw1eTNlVmhqYS0ycUFGN3dtWVdacmMwd1JjY2d4aWdDMklTdFlkRm9KWWJEWjF5czdUN1o3OWVBM2dwRnl2NlhzUDBB?oc=5",
           "source": "위클리오늘",
           "title": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간 폐기물 만 29건 - 위클리오늘"
-        }
-      ]
-    },
-    {
-      "id": "nf-2026-003",
-      "sourceIdx": 3,
-      "title": "남원시선거관리위원회 건물 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "남원시 향교동",
-      "ignitionTime": "2026-12-28T21:11:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 310,
-      "propertyDamageText": "310여만원 재산피해",
-      "summary": "전북 남원시 선거관리위원회 건물에서 불이 나 20여 분 만에 꺼짐.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20261228171100055",
-      "newsSource": "연합뉴스",
-      "newsTitle": "남원선관위서 불…야간 근무자 1명 대피",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20261229_0003927079",
-          "source": "뉴시스",
-          "title": "남원선관위 건물서 불…인명피해 없어"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913404&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "남원시선관위서 불…야간 근무자 1명 대피"
         }
       ]
     },
@@ -1091,9 +1060,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-2026-1231-gwangju",
+      "id": "fire_20261231_gwangju_factory",
       "sourceIdx": 0,
-      "title": "광주시 초월읍 가구 제조공장 화재",
+      "title": "경기도 광주시 초월읍 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
@@ -1103,7 +1072,7 @@
       "injuries": 2,
       "propertyDamageManwon": 0,
       "propertyDamageText": "철골조 공장 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "경기도 광주시 초월읍의 한 가구 제조공장에서 불이 나 2시간 40여 분 만에 큰 불길이 잡혔으며, 자체 진화를 시도하던 관계자 등 2명이 경상을 입었습니다.",
+      "summary": "경기 광주시 초월읍의 한 가구 제조공장에서 불이 나 2시간 40여 분 만에 큰 불길이 잡혔으며, 자체 진화를 시도하던 관계자 등 2명이 경상을 입었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
       "newsSource": "연합뉴스",
       "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
