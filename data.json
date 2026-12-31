@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 04:37",
+  "updatedAt": "2027-01-01 05:29",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -79,9 +79,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-26-busan-gijang",
+      "id": "fire_20261226_busan_gijang",
       "sourceIdx": 60,
-      "title": "부산 기장군 야산 농막 화재",
+      "title": "부산 기장군 농막 화재",
       "sido": "부산광역시",
       "sigungu": "기장군 철마면",
       "ignitionTime": "2026-12-29T09:55:00+09:00",
@@ -90,8 +90,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 150,
-      "propertyDamageText": "비닐하우스 1동 전소 및 냉장고 등 집기류 소실, 재산피해 약 150만 원, 산림 200여 평 소실",
-      "summary": "부산 기장군 철마면 야산 농막에서 화재가 발생해 1시간 20여 분 만에 진화됨.",
+      "propertyDamageText": "비닐하우스 1동 전소, 냉장고 및 집기류 소실, 산림 200여 평 소실",
+      "summary": "야산 농막에서 발생한 화재로 비닐하우스와 산림 일부가 소실됨.",
       "newsUrl": "https://www.fpn119.co.kr/261512",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 기장군 야산서 농막 화재… 비닐하우스ㆍ산림 소실 - 소방방재신문",
@@ -136,29 +136,9 @@
       ]
     },
     {
-      "id": "wanju_house_fire_20261229",
-      "sourceIdx": 7,
-      "title": "완주군 단독주택 화재",
-      "sido": "전북특별자치도",
-      "sigungu": "완주군",
-      "ignitionTime": "2026-12-29T05:00:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 1200,
-      "propertyDamageText": "소방서 추산 1200만원",
-      "summary": "전북 완주군의 한 단독주택에서 불이 나 30여 분 만에 진화되었으며 재산피해가 발생했다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003927482",
-      "newsSource": "뉴시스",
-      "newsTitle": "완주 한 단독주택서 화재…인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "busanjingu_villa_fire_20261229",
+      "id": "fire_20261229_28",
       "sourceIdx": 28,
-      "title": "부산 부산진구 다세대주택 화재",
+      "title": "부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:00:00+09:00",
@@ -167,8 +147,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "발화 세대 소실 및 재산피해 약 600만원",
-      "summary": "부산 부산진구 범천동의 한 다세대주택 3층에서 불이 나 거주자 1명이 사망하고 재산피해가 발생했습니다.",
+      "propertyDamageText": "세대 소실 (약 600만 원)",
+      "summary": "부산진구 다세대주택 3층에서 불이 나 60대 거주자 1명이 사망하고 약 600만 원의 재산피해가 발생함.",
       "newsUrl": "https://www.fpn119.co.kr/261610",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
@@ -782,14 +762,14 @@
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919066&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "새해 첫날부터 양양서 산불…인명피해 없어"
+        },
+        {
           "url": "https://www.yna.co.kr/view/AKR20270101004200062",
           "source": "연합뉴스",
           "title": "양양 현남면 야산서 산불…진화 중"
-        },
-        {
-          "url": "https://www.yna.co.kr/view/AKR20261231058700062",
-          "source": "연합뉴스",
-          "title": "양양 야산서 산불…10여분 만에 주불 진화"
         }
       ]
     },
@@ -913,9 +893,9 @@
       ]
     },
     {
-      "id": "chilgok_car_fire_20261230",
+      "id": "fire_20261231_29",
       "sourceIdx": 29,
-      "title": "칠곡군 약목면 주차 차량 화재",
+      "title": "칠곡군 약목면 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -924,8 +904,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "승용차 전소 및 재산피해 약 500만원",
-      "summary": "경북 칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 부상을 입고 병원으로 이송되었습니다.",
+      "propertyDamageText": "승용차 전소 (약 500만 원)",
+      "summary": "칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입하고 차량이 전소됨.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -939,7 +919,7 @@
       ]
     },
     {
-      "id": "gwangju_furniture_factory_20261231",
+      "id": "fire_20261231_02",
       "sourceIdx": 2,
       "title": "광주시 초월읍 가구 제조공장 화재",
       "sido": "경기도",
@@ -951,7 +931,7 @@
       "injuries": 2,
       "propertyDamageManwon": 0,
       "propertyDamageText": "공장 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "경기도 광주시 초월읍 가구 제조공장에서 화재가 발생해 2명의 부상자가 발생하고 건물 2개 동이 전소되었습니다.",
+      "summary": "광주시 초월읍 가구 제조공장에서 불이 나 2명의 경상자가 발생하고 공장 2개 동이 전소됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
       "newsSource": "연합뉴스",
       "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
@@ -963,9 +943,9 @@
           "title": "경기 광주 가구 공장 화재, 2시간50분 만 초진…2명 경상(종합)"
         },
         {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918581&plink=RSSLINK&cooper=RSSREADER",
-          "source": "SBS",
-          "title": "경기 광주 목제품 제조공장서 불…대응 1단계 발령"
+          "url": "https://www.fnnews.com/news/202612311920457759",
+          "source": "파이낸셜뉴스",
+          "title": "경기 광주 가구공장 화재…건물 2개 동 전소, 60대 경상(종합) - 파이낸셜뉴스"
         }
       ]
     },
