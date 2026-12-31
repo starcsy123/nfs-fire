@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 01:39",
+  "updatedAt": "2027-01-01 02:38",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -55,37 +55,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5dXRTRUdhVDdTUHI1NkdwZkFYeDhqdHhOMnFxU3BGdHFDd2UzZWtXNnhhSnpjanM0Z2ZMN0M3bWpwX3dnclBkeDlJY29ua2VNNm9iQ1hzd0dwalBuVDVscGo4ZmJyWFRGMkE?oc=5",
           "source": "경남도민일보",
           "title": "김해 빌라서 화재…70대 숨진 채 발견 - 경남도민일보"
-        }
-      ]
-    },
-    {
-      "id": "fire_20261229_005",
-      "sourceIdx": 24,
-      "title": "고령군 단독주택 화재",
-      "sido": "경상북도",
-      "sigungu": "고령군 운수면",
-      "ignitionTime": "2026-12-29T02:05:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 3300,
-      "propertyDamageText": "소방서 추산 3,300만 원",
-      "summary": "경북 고령군 운수면의 한 단독주택에서 불이 나 1층 1동과 가재도구가 타 3,300만 원의 재산 피해가 발생했습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003926953",
-      "newsSource": "뉴시스",
-      "newsTitle": "고령 단독주택서 화재, 1시간 30여분 만에 진화 - 뉴시스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://dgmbc.com/NewsArticle/881456",
-          "source": "대구MBC",
-          "title": "경북 경산·고령 단독주택서 잇단 화재···인명피해 없어 - 대구MBC"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261229000046",
-          "source": "뉴스핌",
-          "title": "맹추위 속 밤새 경산·고령서 주택화재 잇따라...인명피해 없어 - 뉴스핌"
         }
       ]
     },
@@ -167,37 +136,6 @@
       ]
     },
     {
-      "id": "nf-2026-034",
-      "sourceIdx": 34,
-      "title": "영월군 주택 화재",
-      "sido": "강원특별자치도",
-      "sigungu": "영월군 북면",
-      "ignitionTime": "2026-12-29T02:09:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 5000,
-      "propertyDamageText": "5000만원 재산피해",
-      "summary": "강원 영월군 주택에서 불이 나 30대 남성 1명이 화상을 입고 병원 이송됨.",
-      "newsUrl": "https://m.nocutnews.co.kr/news/amp/6628228",
-      "newsSource": "노컷뉴스",
-      "newsTitle": "영월 주택 화재, 30대 남성 대피 중 2도 화상 - 노컷뉴스",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "https://www.kwnews.co.kr/article/20261229500793",
-          "source": "강원일보",
-          "title": "영월 북면 단독주택서 화재…3시간여만에 진화 - 강원일보"
-        },
-        {
-          "url": "https://www.kwnews.co.kr/article/20261229501687",
-          "source": "강원일보",
-          "title": "삼척·영월 단독주택서 불⋯인명피해 없어 - 강원일보"
-        }
-      ]
-    },
-    {
       "id": "FIRE-20261229-YESAN",
       "sourceIdx": 30,
       "title": "예산군 화학공장 화재",
@@ -249,9 +187,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire-20261229-001",
-      "sourceIdx": 27,
-      "title": "부산 부산진구 범천동 다세대주택 화재",
+      "id": "fire_20261231_busanjin",
+      "sourceIdx": 26,
+      "title": "부산광역시 부산진구 범천동 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:00:00+09:00",
@@ -260,8 +198,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "발화 세대 및 집기류 소실 (재산피해 약 628만 원)",
-      "summary": "부산 부산진구 범천동의 다세대주택 3층 세대에서 불이 나 거동이 불편하던 60대 거주자 1명이 숨졌다.",
+      "propertyDamageText": "발화 세대 소실 및 집기류 소실 (약 600만원)",
+      "summary": "부산광역시 부산진구 범천동의 다세대주택에서 불이 나 60대 거주자 1명이 사망하고 재산피해가 발생했습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261610",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
@@ -516,9 +454,9 @@
       ]
     },
     {
-      "id": "fire-20261230-003",
+      "id": "fire_20261230_daejeon",
       "sourceIdx": 25,
-      "title": "대전 중구 선화동 중고가전 매장 화재",
+      "title": "대전광역시 중구 선화동 중고제품 매장 화재",
       "sido": "대전광역시",
       "sigungu": "중구 선화동",
       "ignitionTime": "2026-12-30T09:30:00+09:00",
@@ -527,8 +465,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "4층 건물 중고가전 매장 및 내부 가전제품 전소",
-      "summary": "대전 중구 선화동의 중고 가전제품 매장에서 대형 화재가 발생해 소방 대응 1단계가 발령되었으며, 인접 요양병원 환자 180명이 긴급 대피했다.",
+      "propertyDamageText": "매장 내부 가전제품 소실 (인근 요양병원 대피)",
+      "summary": "대전광역시 중구 선화동의 한 중고가전 매장에서 불이 나 인근 요양병원 입원 환자 180명이 긴급 대피하였습니다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004306_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "대전 도심 대형 화재‥요양병원 180명 긴급 대피 - MBC 뉴스",
@@ -955,7 +893,13 @@
       "newsSource": "소방방재신문",
       "newsTitle": "경북 포항시 음식점 창고 화재… 2동 전소 - 소방방재신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.fpn119.co.kr/261637",
+          "source": "소방방재신문",
+          "title": "경북 포항시 음식점 창고 화재… 2동 전소 - 소방방재신문"
+        }
+      ]
     },
     {
       "id": "fire_20261230_001",
@@ -989,9 +933,9 @@
       ]
     },
     {
-      "id": "fire-20261230-001",
-      "sourceIdx": 17,
-      "title": "칠곡군 약목면 승용차 화재",
+      "id": "fire_20261231_chilgok_car",
+      "sourceIdx": 15,
+      "title": "경상북도 칠곡군 약목면 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -1000,18 +944,24 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "승용차 1대 전소 (재산피해 약 500만 원)",
-      "summary": "경북 칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입하고 차량이 전소되었다.",
-      "newsUrl": "http://www.fpn119.co.kr/261638",
+      "propertyDamageText": "승용차 전소 (500만원)",
+      "summary": "경상북도 칠곡군 약목면에 주차된 승용차에서 화재가 발생해 차주 1명이 부상을 입고 차량이 전소되었습니다.",
+      "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "http://www.fpn119.co.kr/261638",
+          "source": "소방방재신문",
+          "title": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문"
+        }
+      ]
     },
     {
-      "id": "fire-20261231-001",
+      "id": "fire_20261231_gwangju",
       "sourceIdx": 0,
-      "title": "광주시 초월읍 가구 제조공장 화재",
+      "title": "경기도 광주시 초월읍 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
@@ -1020,8 +970,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "가구 공장 건물 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "경기 광주시 초월읍의 가구 제조 공장에서 불이 나 공장 건물 2개 동이 전소되고 2명이 경상을 입었다.",
+      "propertyDamageText": "공장 건물 2개 동 전소 및 인접 건물 일부 소실",
+      "summary": "경기도 광주시 초월읍의 한 가구 제조 공장에서 불이 나 2명의 부상자가 발생하고 건물 2개 동이 전소되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
       "newsSource": "연합뉴스",
       "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
