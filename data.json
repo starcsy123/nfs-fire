@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 14:44",
+  "updatedAt": "2026-12-31 15:52",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "id": "fire_20261229_andong_bus",
+      "id": "fire_20261229_01",
       "sourceIdx": 61,
       "title": "안동시 정하동 시내버스 화재",
       "sido": "경상북도",
@@ -235,7 +235,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "시내버스 1대 전소",
-      "summary": "수리를 위해 이동하던 시내버스에서 화재가 발생해 버스 1대가 전소되었으나 운전자가 자력 대피하여 인명피해는 없음.",
+      "summary": "경북 안동시 정하동에서 수리를 위해 이동하던 시내버스에서 불이 나 버스 1대가 전소되었으나 운전자가 자력 대피하여 인명피해는 없었음.",
       "newsUrl": "https://www.fpn119.co.kr/261508",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 안동시서 주행 중이던 버스 화재… 인명피해 없어 - 소방방재신문",
@@ -849,9 +849,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_003",
-      "sourceIdx": 15,
-      "title": "산청군 돼지농장 화재",
+      "id": "fire_20261230_sancheong",
+      "sourceIdx": 14,
+      "title": "산청군 오부면 돼지농장 화재",
       "sido": "경상남도",
       "sigungu": "산청군 오부면",
       "ignitionTime": "2026-12-30T19:10:00+09:00",
@@ -860,29 +860,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 113400,
-      "propertyDamageText": "11억 3천 4백만 원",
-      "summary": "산청군 오부면의 돼지농장에서 화재가 발생하여 돼지 6,400여 마리가 폐사하고 11억여 원의 재산 피해가 발생함.",
+      "propertyDamageText": "돼지 6,400여 마리 폐사, 소방 추산 11억 3천여만 원",
+      "summary": "산청군 오부면의 한 돼지농장에서 불이 나 돼지 6,400여 마리가 폐사하고 11억여 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261231075452dd4",
       "newsSource": "연합뉴스TV",
       "newsTitle": "산청 돼지농장 화재로 11억여 원 재산 피해…한때 대응 1단계 - 연합뉴스TV",
       "timeVerified": true,
       "relatedNews": [
         {
+          "url": "https://www.newspim.com/news/view/20261231000147",
+          "source": "뉴스핌",
+          "title": "산청군 오부면 돈사 화재…소방당국 2시20여분 만에 초진 - 뉴스핌"
+        },
+        {
           "url": "https://www.yna.co.kr/view/AKR20261231010400052",
           "source": "연합뉴스",
           "title": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계 - 연합뉴스"
-        },
-        {
-          "url": "https://www.newsis.com/view/NISX20261231_0003930680",
-          "source": "뉴시스",
-          "title": "산청 돼지농장 화재…외국인근로자 7명 대피 - 뉴시스"
         }
       ]
     },
     {
-      "id": "FIRE-20261230-YANGYANG",
-      "sourceIdx": 10,
-      "title": "양양군 단독주택 화재",
+      "id": "fire_20261230_yangyang",
+      "sourceIdx": 37,
+      "title": "양양군 양양읍 주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "양양군 양양읍",
       "ignitionTime": "2026-12-30T19:48:00+09:00",
@@ -891,8 +891,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2400,
-      "propertyDamageText": "단독주택 56.09㎡ 전소, 소방 추산 2400만 원 재산피해",
-      "summary": "강원 양양군 양양읍 구교리의 한 단독주택에서 불이 나 건물 한 채가 전소되고 소방서 추산 2400만 원의 재산피해가 발생했다.",
+      "propertyDamageText": "주택 56.09㎡ 소실, 소방서 추산 2,400여만 원",
+      "summary": "양양군 양양읍 구교리의 한 단독주택에서 불이 나 건물이 전소되었으나 다친 사람은 없었다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004354_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "강원 양양 주택 화재로 건물 전소‥다친 사람 없어 - MBC 뉴스",
@@ -906,11 +906,11 @@
       ]
     },
     {
-      "id": "fire_20261231_005",
-      "sourceIdx": 12,
+      "id": "fire_20261231_jangheung",
+      "sourceIdx": 15,
       "title": "장흥군 수문항 정박 어선 화재",
       "sido": "전라남도",
-      "sigungu": "장흥군 안양면",
+      "sigungu": "장흥군 안양면 수문항",
       "ignitionTime": "2026-12-31T02:54:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
@@ -918,7 +918,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "선체 일부 손상",
-      "summary": "전남 장흥군 수문항 인근 해상에 정박 중이던 어선에서 불이 나 해경과 소방당국에 의해 진화되었으며 인명피해는 없었습니다.",
+      "summary": "장흥군 수문항 인근 해상에 정박 중이던 어선에서 불이 나 선체 일부가 손상되었으나 승선원이 없어 인명피해는 없었다.",
       "newsUrl": "https://www.newspim.com/news/view/20261231000441",
       "newsSource": "뉴스핌",
       "newsTitle": "장흥 수문항 정박 어선 화재…인명피해 없어 - 뉴스핌",
@@ -958,9 +958,9 @@
       ]
     },
     {
-      "id": "fire_20261230_002",
-      "sourceIdx": 12,
-      "title": "예천군 양계장 화재",
+      "id": "fire_20261230_yecheon",
+      "sourceIdx": 11,
+      "title": "예천군 풍양면 양계장 화재",
       "sido": "경상북도",
       "sigungu": "예천군 풍양면",
       "ignitionTime": "2026-12-30T12:41:00+09:00",
@@ -969,8 +969,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 155000,
-      "propertyDamageText": "15억 5천만 원",
-      "summary": "예천군 풍양면의 양계장에서 화재가 발생하여 닭 4만여 마리가 폐사하고 15억 5천만 원의 재산 피해가 발생함.",
+      "propertyDamageText": "양계장 건물 1동 전소, 닭 4만여 마리 폐사, 소방서 추산 15억 5000만 원",
+      "summary": "예천군 풍양면 한 양계장에서 화재가 발생해 닭 4만여 마리가 폐사하고 15억여 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
       "newsSource": "동아일보",
       "newsTitle": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
@@ -989,9 +989,9 @@
       ]
     },
     {
-      "id": "fire_20261230_006",
+      "id": "fire_20261230_seosan_house",
       "sourceIdx": 53,
-      "title": "서산시 단독주택 화재",
+      "title": "서산시 성연면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
       "ignitionTime": "2026-12-30T20:37:00+09:00",
@@ -1000,8 +1000,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 21931,
-      "propertyDamageText": "2억 1천 9백여만 원",
-      "summary": "서산시 성연면의 단독주택에서 화재가 발생하여 주택 1동과 창고 1동이 전소됨.",
+      "propertyDamageText": "주택 99.73㎡ 및 창고 40㎡ 전소, 현금·귀금속 포함 소방서 추산 2억 1931만여 원",
+      "summary": "서산시 성연면의 한 단독주택에서 화재가 발생해 주택과 창고가 소실되고 2억여 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930750",
       "newsSource": "뉴시스",
       "newsTitle": "서산 다독주택서 화재, 재산피해 2억 추산 - 뉴시스",
@@ -1066,9 +1066,9 @@
       ]
     },
     {
-      "id": "fire_20261231_002",
-      "sourceIdx": 6,
-      "title": "서산시 폐공업사 도장공장 화재",
+      "id": "fire_20261231_seosan",
+      "sourceIdx": 5,
+      "title": "서산시 수석동 폐공업사 도장공장 화재",
       "sido": "충청남도",
       "sigungu": "서산시 수석동",
       "ignitionTime": "2026-12-31T13:41:00+09:00",
@@ -1078,27 +1078,33 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "재산피해 조사 중",
-      "summary": "서산시 수석동의 폐자동차공업사 도장공장에서 화재가 발생하여 37분 만에 진화됨.",
+      "summary": "서산시 수석동 폐자동차공업사 도장공장에서 불이 나 37분 만에 진화되었으며 인명피해는 없었다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931343",
       "newsSource": "뉴시스",
       "newsTitle": "서산 수석동 폐공업사 도장공장서 불…37분 만에 진화",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.ajunews.com/view/20261231140902771",
+          "source": "아주경제",
+          "title": "[속보] 서산 수석동서 화재 발생…\"접근 자제\" - 아주경제"
+        }
+      ]
     },
     {
-      "id": "fire_20261231_004",
-      "sourceIdx": 37,
-      "title": "포항시 음식점 창고 화재",
+      "id": "fire_20261231_pohang",
+      "sourceIdx": 33,
+      "title": "포항시 오천읍 음식점 창고 화재",
       "sido": "경상북도",
-      "sigungu": "포항시 오천읍",
+      "sigungu": "포항시 남구 오천읍",
       "ignitionTime": "2026-12-31T14:02:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "냉동창고 및 일반창고 각 1동 전소",
-      "summary": "포항시 오천읍의 음식점 창고에서 화재가 발생하여 창고 2동이 전소됨.",
+      "propertyDamageManwon": 3000,
+      "propertyDamageText": "냉동창고 및 일반창고 각 1동 전소, 음식점 일부 그을림, 소방서 추산 3,000만 원",
+      "summary": "포항시 오천읍의 한 음식점 창고에서 불이 나 창고 2동이 전소되고 소방서 추산 3,000만 원의 재산피해가 발생했다.",
       "newsUrl": "http://www.fpn119.co.kr/261637",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 포항시 음식점 창고 화재… 2동 전소 - 소방방재신문",
@@ -1106,9 +1112,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_001",
+      "id": "fire_20261230_jinan",
       "sourceIdx": 0,
-      "title": "진안군 저온 창고 화재",
+      "title": "진안군 용담면 저온 창고 화재",
       "sido": "전북특별자치도",
       "sigungu": "진안군 용담면",
       "ignitionTime": "2026-12-30T12:05:00+09:00",
@@ -1116,9 +1122,9 @@
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "진안군 용담면의 저온 창고에서 화재가 발생했으나 의용소방대의 신속한 초기 대응으로 확산을 막음.",
+      "propertyDamageManwon": 406,
+      "propertyDamageText": "저온창고 10㎡ 전소 및 식료품 소실, 소방서 추산 약 406만 원",
+      "summary": "진안군 용담면 저온 창고에서 불이 나 의용소방대의 신속한 초기 진압으로 확산이 막혔으며 인명피해는 없었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231095200055",
       "newsSource": "연합뉴스",
       "newsTitle": "소방관서 없는 농촌 창고 불…의용소방대 신속 대처로 확산 막아",
@@ -1135,6 +1141,26 @@
           "title": "소방서도 없는 농촌 창고서 '화륵'…확산 막은 건"
         }
       ]
+    },
+    {
+      "id": "fire_20261230_chilgok",
+      "sourceIdx": 19,
+      "title": "칠곡군 약목면 주차 차량 화재",
+      "sido": "경상북도",
+      "sigungu": "칠곡군 약목면",
+      "ignitionTime": "2026-12-31T14:07:00+09:00",
+      "ignitionDate": "2026-12-31",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 500,
+      "propertyDamageText": "발화 차량 전소, 소방서 추산 500만 원",
+      "summary": "칠곡군 약목면에 주차된 승용차에서 화재가 발생해 차주 1명이 연기를 흡입해 병원으로 이송되었다.",
+      "newsUrl": "http://www.fpn119.co.kr/261638",
+      "newsSource": "소방방재신문",
+      "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
+      "timeVerified": true,
+      "relatedNews": []
     }
   ]
 }
