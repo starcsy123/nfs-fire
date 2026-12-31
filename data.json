@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 17:00",
+  "updatedAt": "2026-12-31 18:43",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -352,8 +352,8 @@
     },
     {
       "id": "fire_20261229_001",
-      "sourceIdx": 25,
-      "title": "부산시 다세대주택 화재",
+      "sourceIdx": 35,
+      "title": "부산 부산진구 범천동 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-29T11:00:00+09:00",
@@ -362,8 +362,8 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "600만 원",
-      "summary": "부산진구 범천동의 다세대주택에서 화재가 발생하여 60대 남성 1명이 사망함.",
+      "propertyDamageText": "주택 내부 소실",
+      "summary": "다세대주택 3층에서 화재가 발생하여 60대 거주자 1명이 사망함.",
       "newsUrl": "https://www.fpn119.co.kr/261610",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
@@ -901,32 +901,6 @@
       ]
     },
     {
-      "id": "fire-20261228-001",
-      "sourceIdx": 67,
-      "title": "고령군 대가야읍 돈사 화재",
-      "sido": "경상북도",
-      "sigungu": "고령군 대가야읍",
-      "ignitionTime": "2026-12-28T18:40:00+09:00",
-      "ignitionDate": "2026-12-28",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "돈사 2개 동 전소 및 돼지 1020마리 폐사",
-      "summary": "경북 고령군 대가야읍의 한 돈사에서 화재가 발생해 돈사 2개 동이 불타고 돼지 1020마리가 폐사함.",
-      "newsUrl": "https://www.kbmaeil.com/article/20261228500737",
-      "newsSource": "경북매일",
-      "newsTitle": "고령 돈사서 화재…소방 대응 1단계 발령 - 경북매일",
-      "timeVerified": true,
-      "relatedNews": [
-        {
-          "url": "http://www.fpn119.co.kr/261505",
-          "source": "소방방재신문",
-          "title": "경북 고령군 돈사 화재… 돼지 1천마리 폐사 - 소방방재신문"
-        }
-      ]
-    },
-    {
       "id": "fire_20261230_yecheon",
       "sourceIdx": 11,
       "title": "예천군 풍양면 양계장 화재",
@@ -958,8 +932,8 @@
       ]
     },
     {
-      "id": "fire_20261230_seosan_house",
-      "sourceIdx": 53,
+      "id": "fire_20261230_005",
+      "sourceIdx": 55,
       "title": "서산시 성연면 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
@@ -969,8 +943,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 21931,
-      "propertyDamageText": "주택 99.73㎡ 및 창고 40㎡ 전소, 현금·귀금속 포함 소방서 추산 2억 1931만여 원",
-      "summary": "서산시 성연면의 한 단독주택에서 화재가 발생해 주택과 창고가 소실되고 2억여 원의 재산피해가 발생했다.",
+      "propertyDamageText": "주택 1동 및 창고 1동 전소, 귀중품 소실",
+      "summary": "단독주택에서 화재가 발생하여 6시간 25분 만에 진화됨.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930750",
       "newsSource": "뉴시스",
       "newsTitle": "서산 다독주택서 화재, 재산피해 2억 추산 - 뉴시스",
@@ -1035,19 +1009,19 @@
       ]
     },
     {
-      "id": "seosan-20261231-01",
-      "sourceIdx": 0,
-      "title": "서산시 자동차 공업사 도장실 화재",
+      "id": "fire_20261231_003",
+      "sourceIdx": 2,
+      "title": "서산시 수석동 자동차 공업사 화재",
       "sido": "충청남도",
-      "sigungu": "서산시 석림동",
+      "sigungu": "서산시 수석동",
       "ignitionTime": "2026-12-31T13:41:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "조사 중",
-      "summary": "서산시 석림동의 한 자동차 공업사 도장실 철거 작업 중 불이 나 37분 만에 진화되었습니다.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "자동차 공업사 도장실 철거 작업 중 화재가 발생하여 37분 만에 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125900063",
       "newsSource": "연합뉴스",
       "newsTitle": "서산 자동차 공업사서 도장실 철거 중 불…37분 만에 진화",
@@ -1086,10 +1060,10 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_jinan",
-      "sourceIdx": 0,
-      "title": "진안군 용담면 저온 창고 화재",
-      "sido": "전북특별자치도",
+      "id": "fire_20261230_001",
+      "sourceIdx": 4,
+      "title": "진안군 용담면 저온창고 화재",
+      "sido": "전라북도",
       "sigungu": "진안군 용담면",
       "ignitionTime": "2026-12-30T12:05:00+09:00",
       "ignitionDate": "2026-12-30",
@@ -1097,8 +1071,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 406,
-      "propertyDamageText": "저온창고 10㎡ 전소 및 식료품 소실, 소방서 추산 약 406만 원",
-      "summary": "진안군 용담면 저온 창고에서 불이 나 의용소방대의 신속한 초기 진압으로 확산이 막혔으며 인명피해는 없었다.",
+      "propertyDamageText": "저온창고 10㎡ 전소 및 내부 식료품 소실",
+      "summary": "저온창고에서 화재가 발생하였으나 의용소방대의 신속한 초기 대응으로 확산을 막음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231095200055",
       "newsSource": "연합뉴스",
       "newsTitle": "소방관서 없는 농촌 창고 불…의용소방대 신속 대처로 확산 막아",
@@ -1137,40 +1111,40 @@
       "relatedNews": []
     },
     {
-      "id": "gwangju-gg-20261231-01",
-      "sourceIdx": 5,
-      "title": "광주시 가구 제조공장 화재",
+      "id": "fire_20261231_001",
+      "sourceIdx": 0,
+      "title": "광주시 초월읍 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
-      "injuries": 1,
+      "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "조사 중",
-      "summary": "경기도 광주시 초월읍의 한 가구 제조 공장에서 불이 나 소방당국이 대응 1단계를 발령하고 진화 작업을 벌였으며 관계자 1명이 경상을 입었습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931607",
-      "newsSource": "뉴시스",
-      "newsTitle": "경기광주 가구 제조공장 화재, 대응 1단계…1명 경상",
+      "propertyDamageText": "공장 2개 동 전소 및 인접 건물 일부 소실",
+      "summary": "가구 제조공장에서 화재가 발생하여 2시간 40여 분 만에 초진되었으며, 관계자 2명이 경상을 입음.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
+      "newsSource": "연합뉴스",
+      "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261231_0003931872",
+          "source": "뉴시스",
+          "title": "경기 광주 가구 공장 화재, 2시간50분 만 초진…2명 경상(종합)"
+        },
         {
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918581&plink=RSSLINK&cooper=RSSREADER",
           "source": "SBS",
           "title": "경기 광주 목제품 제조공장서 불…대응 1단계 발령"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBVzI5Yl9kZ2VfdGNIamoxQlU1aFdoaV84dFVUbG8xRTdnNXFpYUlzbXhYU1ZRdGtyS1JzSHFqMjhpZHZhSG1UeFRYWlNoTGhJMGNSOVFxT19iQWJFUmpFLXBHR25td2hlMkMybEt4MA?oc=5",
-          "source": "YTN",
-          "title": "[속보] 경기 광주 가구공장 화재...\"연소 확대 우려\" - YTN"
         }
       ]
     },
     {
-      "id": "bucheon-20261231-01",
-      "sourceIdx": 6,
-      "title": "부천시 빌라 화재",
+      "id": "fire_20261231_004",
+      "sourceIdx": 11,
+      "title": "부천시 송내동 빌라 화재",
       "sido": "경기도",
       "sigungu": "부천시 소사구 송내동",
       "ignitionTime": "2026-12-31T12:35:00+09:00",
@@ -1179,8 +1153,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "조사 중",
-      "summary": "부천시 소사구 송내동의 한 빌라 2층에서 불이 나 주민 5명이 대피하고 28분 만에 진화되었습니다.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "빌라 2층에서 화재가 발생하여 주민 5명이 대피하였으며 인명피해는 없음.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003931605",
       "newsSource": "뉴시스",
       "newsTitle": "부천 송내동 빌라서 불…주민 5명 대피",
