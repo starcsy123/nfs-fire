@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 11:41",
+  "updatedAt": "2026-12-31 12:42",
   "incidents": [
     {
       "id": "nf-2026-014",
@@ -331,9 +331,9 @@
       ]
     },
     {
-      "id": "fire-2026-12-29-yesan-chemical-plant",
-      "sourceIdx": 24,
-      "title": "충청남도 예산군 화학물질 제조 공장 화재",
+      "id": "FIRE-20261229-YESAN",
+      "sourceIdx": 30,
+      "title": "예산군 화학공장 화재",
       "sido": "충청남도",
       "sigungu": "예산군 고덕면",
       "ignitionTime": "2026-12-29T10:46:00+09:00",
@@ -342,22 +342,22 @@
       "deaths": 1,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 동 일부 및 시설 소실",
-      "summary": "충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발과 함께 불이 나 근로자 1명이 사망하고 2명이 전신 화상을 입었습니다.",
+      "propertyDamageText": "화학물질 제조공장 폭발 및 소실, 1명 사망·2명 중상",
+      "summary": "충남 예산군 고덕면의 화학물질 제조 공장에서 폭발과 함께 불이 나 근로자 1명이 숨지고 2명이 전신 화상 등 중상을 입었다.",
       "newsUrl": "https://www.joongang.co.kr/article/25491605",
       "newsSource": "중앙일보",
       "newsTitle": "[속보]예산 화학 공장서 폭발 후 화재…1명 사망, 2명 부상 - 중앙일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.donga.com/news/Society/article/all/20261229/135282703/1",
-          "source": "동아일보",
-          "title": "예산 화학물질 공장 폭발로 화재…1명 사망·2명 중상 - 동아일보"
-        },
-        {
           "url": "http://www.fpn119.co.kr/261529",
           "source": "소방방재신문",
           "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상 - 소방방재신문"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261229/135282703/1",
+          "source": "동아일보",
+          "title": "예산 화학물질 공장 폭발로 화재…1명 사망·2명 중상 - 동아일보"
         }
       ]
     },
@@ -402,8 +402,8 @@
       "relatedNews": []
     },
     {
-      "id": "부산진구_다세대주택_화재",
-      "sourceIdx": 51,
+      "id": "FIRE-20261229-BUSANJIN",
+      "sourceIdx": 17,
       "title": "부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
@@ -413,22 +413,22 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 628,
-      "propertyDamageText": "소방서 추산 628만 원",
-      "summary": "부산 부산진구 다세대주택에서 불이 나 거동이 불편한 60대 남성 1명이 숨짐.",
-      "newsUrl": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
-      "newsSource": "연합뉴스TV",
-      "newsTitle": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV",
+      "propertyDamageText": "발화 세대 소실, 소방 추산 약 628만 원 재산피해",
+      "summary": "부산 부산진구 범천동의 한 3층 규모 다세대주택 3층에서 불이 나 거동이 불편한 60대 거주자 1명이 숨지고 약 628만 원의 재산피해가 발생했다.",
+      "newsUrl": "https://www.fpn119.co.kr/261610",
+      "newsSource": "소방방재신문",
+      "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261229181449MHh",
+          "source": "연합뉴스TV",
+          "title": "부산 다세대주택 3층서 화재…60대 남성 1명 숨져 - 연합뉴스TV"
+        },
         {
           "url": "https://www.donga.com/news/Society/article/all/20261229/135287342/2",
           "source": "동아일보",
           "title": "부산 다세대 주택서 화재…거동 불편 60대 숨져 - 동아일보"
-        },
-        {
-          "url": "http://www.inews24.com/view/9993177",
-          "source": "아이뉴스24",
-          "title": "부산 다세대주택서 화재…60대 남성 숨져 - 아이뉴스24"
         }
       ]
     },
@@ -669,8 +669,8 @@
       ]
     },
     {
-      "id": "fire_20261230_daejeon",
-      "sourceIdx": 22,
+      "id": "FIRE-20261230-DAEJEON-JUNGGU",
+      "sourceIdx": 20,
       "title": "대전 중구 중고가전 매장 화재",
       "sido": "대전광역시",
       "sigungu": "중구 선화동",
@@ -680,8 +680,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "중고가전 매장 및 가전제품 소실",
-      "summary": "대전 도심의 4층 상가건물 1층 중고가전 매장에서 불이 나 인근 요양병원 환자 180명이 긴급 대피했으며 인명피해는 없음.",
+      "propertyDamageText": "4층 매장 내부 및 다량의 가전제품 소실, 인접 요양병원 환자 180명 대피",
+      "summary": "대전 중구 선화동의 4층짜리 중고가전 매장에서 대형 화재가 발생해 대응 1단계가 발령되었으며, 인접 요양병원 환자 180명이 긴급 대피했다.",
       "newsUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004306_37004.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "대전 도심 대형 화재‥요양병원 180명 긴급 대피 - MBC 뉴스",
@@ -693,9 +693,9 @@
           "title": "대전 선화동 상가 화재·대응 1단계…요양병원 환자 180명 대피 - 시사매거진"
         },
         {
-          "url": "https://www.newspim.com/news/view/20261230000547",
-          "source": "뉴스핌",
-          "title": "검은 연기 치솟는 대전 선화동 화재 현장 - 뉴스핌"
+          "url": "https://www.khan.co.kr/article/202612301018001",
+          "source": "경향신문",
+          "title": "대전 요양병원 바로 옆 중고제품 매장 화재, 환자 180명 긴급대피···소방당국 ‘대응 1단계’ 발령 - 경향신문"
         }
       ]
     },
@@ -720,9 +720,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-30-Gwangju-Junghung-Scrap-Fire",
-      "sourceIdx": 52,
-      "title": "광주시 운정동 고물상 화재",
+      "id": "FIRE-20261230-GWANGJU",
+      "sourceIdx": 56,
+      "title": "광주 북구 고물상 화재",
       "sido": "광주광역시",
       "sigungu": "북구 운정동",
       "ignitionTime": "2026-12-30T11:41:00+09:00",
@@ -731,8 +731,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "폐기물 소실",
-      "summary": "광주 북구 운정동 한 고물상에서 불이 나 자체 진화하던 직원이 화상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "고물상 폐기물 소실, 초기 진화 시도 직원 1명 화상",
+      "summary": "광주 북구 운정동의 한 고물상에서 불이 나 자체 진화를 시도하던 직원 1명이 가벼운 화상을 입었다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261230099800054",
       "newsSource": "연합뉴스",
       "newsTitle": "전남광주 고물상서 화재…불 끄던 직원 다쳐 - 연합뉴스",
@@ -766,9 +766,9 @@
       "relatedNews": []
     },
     {
-      "id": "대전시_초등학교급식실_화재",
-      "sourceIdx": 30,
-      "title": "대전시 초등학교 급식실 화재",
+      "id": "FIRE-20261230-DAEJEON-SEO GU",
+      "sourceIdx": 50,
+      "title": "대전 서구 초등학교 급식실 화재",
       "sido": "대전광역시",
       "sigungu": "서구 관저동",
       "ignitionTime": "2026-12-30T12:10:00+09:00",
@@ -777,8 +777,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "급식실 일부 소실",
-      "summary": "대전 서구 초등학교 급식실 조리 중 기름솥에서 불이 나 학생 등 260명이 대피하고 1명이 화상을 입음.",
+      "propertyDamageText": "급식실 조리 중 기름솥 발화, 조리원 1명 화상",
+      "summary": "대전 서구 관저동의 한 초등학교 급식실에서 조리 중 불이 나 50대 조리원 1명이 얼굴에 화상을 입고 학생 등 260명이 대피했다.",
       "newsUrl": "https://www.newspim.com/news/view/20261230001139",
       "newsSource": "뉴스핌",
       "newsTitle": "대전서 초등학교 급식실 화재…학생 260명 대피·1명 화상 - 뉴스핌",
@@ -869,9 +869,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261230_sancheong",
-      "sourceIdx": 17,
-      "title": "산청군 오부면 돼지농장 화재",
+      "id": "FIRE-20261230-SANCHEONG",
+      "sourceIdx": 13,
+      "title": "산청군 돼지농장 화재",
       "sido": "경상남도",
       "sigungu": "산청군 오부면",
       "ignitionTime": "2026-12-30T19:10:00+09:00",
@@ -880,8 +880,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 113400,
-      "propertyDamageText": "돈사 3개 동 전소 및 돼지 6,436마리 폐사, 소방서 추산 11억 3,400만 원",
-      "summary": "경남 산청군 오부면의 한 돼지농장에서 불이 나 돈사 3개 동이 타고 돼지 6,436마리가 폐사하였으며, 외국인 근로자들은 자력 대피함.",
+      "propertyDamageText": "돈사 3개 동 전소, 돼지 6436마리 폐사 등 소방 추산 11억 3400만 원 재산피해",
+      "summary": "경남 산청군 오부면의 한 돼지농장에서 대응 1단계가 발령되는 불이 나 돈사 3개 동이 타고 돼지 6436마리가 폐사해 11억 3400만 원의 재산피해가 났다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231010400052",
       "newsSource": "연합뉴스",
       "newsTitle": "산청 돈사 화재로 돼지 6천436마리 폐사…한때 대응 1단계 - 연합뉴스",
@@ -900,8 +900,8 @@
       ]
     },
     {
-      "id": "yangyang-house-fire-20261230",
-      "sourceIdx": 15,
+      "id": "FIRE-20261230-YANGYANG",
+      "sourceIdx": 10,
       "title": "양양군 단독주택 화재",
       "sido": "강원특별자치도",
       "sigungu": "양양군 양양읍",
@@ -911,8 +911,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2400,
-      "propertyDamageText": "2400여만 원",
-      "summary": "양양군 양양읍 주택에서 불이 나 건물이 모두 탔으나 인명피해는 없음.",
+      "propertyDamageText": "단독주택 56.09㎡ 전소, 소방 추산 2400만 원 재산피해",
+      "summary": "강원 양양군 양양읍 구교리의 한 단독주택에서 불이 나 건물 한 채가 전소되고 소방서 추산 2400만 원의 재산피해가 발생했다.",
       "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004354_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "강원 양양 주택 화재로 건물 전소‥다친 사람 없어 - MBC 뉴스",
@@ -926,24 +926,30 @@
       ]
     },
     {
-      "id": "fire_20261231_jangheung",
-      "sourceIdx": 7,
-      "title": "장흥군 수문항 양식장 관리선 화재",
+      "id": "FIRE-20261231-JANGHEUNG",
+      "sourceIdx": 9,
+      "title": "장흥군 정박 어선 화재",
       "sido": "전라남도",
-      "sigungu": "장흥군 안양면 수문항",
+      "sigungu": "장흥군 안양면",
       "ignitionTime": "2026-12-31T02:54:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선체 일부 소실",
-      "summary": "전남 장흥군 수문항 인근에 정박 중이던 9.77t급 양식장 관리선에서 불이 나 해경에 의해 3시간여 만에 꺼졌으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930406",
-      "newsSource": "뉴시스",
-      "newsTitle": "장흥 수문항 정박 9.77t급 관리선 불…인명피해 없어",
+      "propertyDamageText": "9.77t급 양식장 관리선 선체 일부 손상",
+      "summary": "전남 장흥군 수문항 인근 해상에 정박 중이던 9.77t급 어선에서 불이 나 해경과 소방당국에 의해 2시간 56분 만에 완진됐다.",
+      "newsUrl": "https://www.newspim.com/news/view/20261231000441",
+      "newsSource": "뉴스핌",
+      "newsTitle": "장흥 수문항 정박 어선 화재…인명피해 없어 - 뉴스핌",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.newsis.com/view/NISX20261231_0003930406",
+          "source": "뉴시스",
+          "title": "장흥 수문항 정박 9.77t급 관리선 불…인명피해 없어"
+        }
+      ]
     },
     {
       "id": "fire_20261228_001",
@@ -972,9 +978,9 @@
       ]
     },
     {
-      "id": "fire_20261230_yecheon",
-      "sourceIdx": 5,
-      "title": "예천군 풍양면 양계장 화재",
+      "id": "FIRE-20261230-YECHEON",
+      "sourceIdx": 4,
+      "title": "예천군 양계장 화재",
       "sido": "경상북도",
       "sigungu": "예천군 풍양면",
       "ignitionTime": "2026-12-30T12:41:00+09:00",
@@ -983,8 +989,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 155000,
-      "propertyDamageText": "계사 1동 전소 및 닭 4만여 마리 폐사, 소방서 추산 15억 5000만 원",
-      "summary": "경북 예천군 풍양면의 한 양계장에서 화재가 발생해 계사 1동이 전소되고 닭 4만여 마리가 폐사하여 15억 원이 넘는 재산피해가 발생함.",
+      "propertyDamageText": "계사 1동 전소, 닭 4만여 마리 폐사 등 소방 추산 15억 5000만 원 재산피해",
+      "summary": "경북 예천군 풍양면의 한 양계장에서 원인을 알 수 없는 불이 나 계사 1동이 전소되고 닭 4만여 마리가 폐사하여 15억 5000만 원의 재산피해가 났다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930696",
       "newsSource": "뉴시스",
       "newsTitle": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
@@ -998,9 +1004,9 @@
       ]
     },
     {
-      "id": "fire_20261230_seosan",
-      "sourceIdx": 4,
-      "title": "서산시 성연면 단독주택 화재",
+      "id": "FIRE-20261230-SEOSAN",
+      "sourceIdx": 3,
+      "title": "서산시 단독주택 화재",
       "sido": "충청남도",
       "sigungu": "서산시 성연면",
       "ignitionTime": "2026-12-30T20:37:00+09:00",
@@ -1009,8 +1015,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 21931,
-      "propertyDamageText": "주택 1동 및 창고 1동 전소, 귀중품 소실 등 소방서 추산 2억 1931만여 원",
-      "summary": "충남 서산시 성연면의 한 단독주택에서 불이 나서 6시간 25분 만에 진화되었으며, 인명피해는 없으나 2억여 원의 재산피해가 발생함.",
+      "propertyDamageText": "주택 1동 및 창고 1동 전소, 현금·귀금속 등 소방 추산 2억 1931만 원 재산피해",
+      "summary": "충남 서산시 성연면 고남리의 한 단독주택에서 불이 나 주택과 창고가 모두 타고 소방서 추산 2억 1931만 원의 재산피해가 발생했다.",
       "newsUrl": "https://www.newsis.com/view/NISX20261231_0003930750",
       "newsSource": "뉴시스",
       "newsTitle": "서산 단독주택서 화재, 재산피해 2억 추산",
