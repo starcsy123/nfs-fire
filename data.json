@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:47",
+  "updatedAt": "2027-01-01 13:50",
   "incidents": [
     {
       "id": "fire_2026_12_29_2145_gwangju",
@@ -521,9 +521,9 @@
       ]
     },
     {
-      "id": "2027-01-01-yangyang-mountain",
-      "sourceIdx": 8,
-      "title": "양양군 현남면 야산 산불",
+      "id": "yangyang_mountain_fire_20270101",
+      "sourceIdx": 9,
+      "title": "양양군 야산 화재",
       "sido": "강원특별자치도",
       "sigungu": "양양군 현남면",
       "ignitionTime": "2026-12-31T09:40:00+09:00",
@@ -533,7 +533,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "야산에서 불이 나 산림 0.9㏊를 태우고 1시간 10여 분 만에 주불이 진화됨.",
+      "summary": "양양군 현남면 한 야산에서 불이 나 사유림 일부를 태우고 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -697,9 +697,9 @@
       ]
     },
     {
-      "id": "2026-12-31-gwangju-factory",
-      "sourceIdx": 10,
-      "title": "광주시 초월읍 가구 제조공장 화재",
+      "id": "gwangju_factory_fire_20261231",
+      "sourceIdx": 11,
+      "title": "광주시 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
@@ -708,8 +708,8 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "가구 제조공장에서 불이 나 대응 1단계를 발령하고 진화 작업이 진행되었으며 1명이 경상을 입음.",
+      "propertyDamageText": "공장 건물 2개 동 전소",
+      "summary": "광주시 초월읍의 가구 제조공장에서 불이 나 자체 진화를 시도하던 관계자가 부상을 입고 공장 건물이 전소되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20261231125551061",
       "newsSource": "연합뉴스",
       "newsTitle": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)",
@@ -788,9 +788,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2027_0062",
-      "sourceIdx": 62,
-      "title": "춘천시 후평동 아파트 복도 화재",
+      "id": "fire_20270101_chuncheon",
+      "sourceIdx": 85,
+      "title": "강원특별자치도 춘천시 아파트 복도 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 후평동",
       "ignitionTime": "2027-01-01T00:36:00+09:00",
@@ -799,8 +799,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "전동 휠체어 1대 소실, 복도 70㎡ 그을음 등 300만원",
-      "summary": "새해 첫날 춘천시 후평동 한 아파트 복도에서 전동 휠체어 충전 중 화재가 발생해 4명이 경상을 입고 29명이 대피했습니다.",
+      "propertyDamageText": "전동 휠체어 1대 소실 및 복도 그을음, 소방서 추산 300만 원",
+      "summary": "새해 첫날 춘천시 후평동의 한 아파트 복도에서 충전 중이던 전동 휠체어에서 불이 나 주민 4명이 연기를 마셔 병원으로 이송되고 29명이 대피함.",
       "newsUrl": "https://www.mk.co.kr/news/society/12247616",
       "newsSource": "매일경제",
       "newsTitle": "새해 첫날 춘천 한 아파트 복도서 화재…29명 대피·4명 경상",
@@ -812,29 +812,29 @@
           "title": "새해 첫날 춘천 한 아파트 복도서 불…29명 대피·4명 경상"
         },
         {
-          "url": "https://www.kwnews.co.kr/article/20270101500041",
-          "source": "강원일보",
-          "title": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고 - 강원일보"
+          "url": "https://www.newsis.com/view/NISX20270101_0003932258",
+          "source": "뉴시스",
+          "title": "충전 중 전동휠체어에 불…춘천 아파트 주민 29명 대피"
         }
       ]
     },
     {
-      "id": "2027-01-01-jeju-hallym",
+      "id": "jeju_hallim_ship_fire_20270101",
       "sourceIdx": 0,
       "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 한림읍 한림항",
+      "sigungu": "제주시 한림읍",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
       "ignitionDate": "2027-01-01",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "인명피해 없음, 어선 2척 화재",
-      "summary": "제주시 한림항에 정박 중이던 어선에서 불이 나 인근 선박으로 번졌으며 소방 대응 1단계가 발령됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20270101034451056",
+      "propertyDamageText": "어선 2척 피해",
+      "summary": "새해 첫날 제주시 한림항에 정박 중이던 어선에서 불이 나 인근 선박으로 번졌으며 인명피해는 발생하지 않았습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20270101034452056",
       "newsSource": "연합뉴스",
-      "newsTitle": "[3보] 제주 한림항 어선 2척 화재…\"인명 피해 확인 안 돼\"",
+      "newsTitle": "제주 한림항 어선 2척 화재 막바지 진압 중…인명피해 없어(종합)",
       "timeVerified": true,
       "relatedNews": [
         {
@@ -843,16 +843,16 @@
           "title": "'강풍' 제주 한림항 어선 2척 화재…인명피해 없어(종합)"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20270101034400056",
+          "url": "https://www.yna.co.kr/view/AKR20270101034451056",
           "source": "연합뉴스",
-          "title": "[2보] 제주 한림항 어선 2척 화재…대응 1단계 발령"
+          "title": "[3보] 제주 한림항 어선 2척 화재…\"인명 피해 확인 안 돼\""
         }
       ]
     },
     {
-      "id": "2026-12-31-gyeongsan-warehouse",
-      "sourceIdx": 24,
-      "title": "경산시 자인면 창고 화재",
+      "id": "gyeongsan_warehouse_fire_20261231",
+      "sourceIdx": 28,
+      "title": "경산시 창고 화재",
       "sido": "경상북도",
       "sigungu": "경산시 자인면",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -861,8 +861,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 43㎡ 소실",
-      "summary": "섬유업체 창고에서 불이 나 36분 만에 꺼졌으며 인명피해는 없음.",
+      "propertyDamageText": "창고 일부 및 집기류 소실",
+      "summary": "경산시 자인면의 섬유업체 창고에서 불이 나 건물 일부가 소실되었습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -870,9 +870,9 @@
       "relatedNews": []
     },
     {
-      "id": "2026-12-31-andong-warehouse",
-      "sourceIdx": 24,
-      "title": "안동시 풍산읍 농산물보관창고 화재",
+      "id": "andong_warehouse_fire_20261231",
+      "sourceIdx": 28,
+      "title": "안동시 창고 화재",
       "sido": "경상북도",
       "sigungu": "안동시 풍산읍",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -881,11 +881,31 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 일부 43㎡ 소실",
-      "summary": "농산물 보관 창고에서 등유 난방기 요인으로 추정되는 불이 나 44분 만에 진화됨.",
+      "propertyDamageText": "창고 일부 소실",
+      "summary": "안동시 풍산읍의 농산물 보관 창고에서 등유 난방기 부근으로 추정되는 불이 나 창고 일부가 탔습니다.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "yeosu_store_fire_20270101",
+      "sourceIdx": 13,
+      "title": "여수시 상가건물 화재",
+      "sido": "전라남도",
+      "sigungu": "여수시",
+      "ignitionTime": "2027-01-01T01:43:00+09:00",
+      "ignitionDate": "2027-01-01",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 2671,
+      "propertyDamageText": "소방서 추산 2천671만원",
+      "summary": "여수시의 한 상가건물 2층 생활공간에서 전기난로로 인한 불이 나 재산피해가 발생했으나 인명피해는 없었습니다.",
+      "newsUrl": "https://www.newsis.com/view/NISX20270101_0003932306",
+      "newsSource": "뉴시스",
+      "newsTitle": "새벽 여수 상가건물서 전기난로 추정 불…인명피해 없어",
       "timeVerified": true,
       "relatedNews": []
     }
