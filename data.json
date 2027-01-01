@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 00:40",
+  "updatedAt": "2027-01-02 01:37",
   "incidents": [
     {
       "id": "fire-20261230-005",
@@ -430,7 +430,7 @@
       ]
     },
     {
-      "id": "fire_2027_0101_yangyang",
+      "id": "2027-01-01-yangyang-mountain",
       "sourceIdx": 14,
       "title": "양양군 현남면 야산 산불",
       "sido": "강원특별자치도",
@@ -441,8 +441,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "사유림 0.9㏊ 소실",
-      "summary": "양양군 현남면 야산에서 불이 나 사유림 약 0.9㏊를 태우고 진화됨.",
+      "propertyDamageText": "사유림 약 0.9㏊ 소실",
+      "summary": "양양군 야산에서 산불이 발생해 소방당국이 투입되어 진화 완료함.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -580,9 +580,9 @@
       ]
     },
     {
-      "id": "FIRE-20261230-002",
-      "sourceIdx": 73,
-      "title": "칠곡군 약목면 차량 화재",
+      "id": "fire-2026-12-30-chilgok",
+      "sourceIdx": 72,
+      "title": "칠곡군 주차 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -591,8 +591,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "승용차 전소 (소방서 추산 500만 원)",
-      "summary": "경북 칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입해 병원으로 이송되고 차량이 전소되었다.",
+      "propertyDamageText": "차량 전소, 500만 원 상당",
+      "summary": "경북 칠곡군 약목면의 주차된 승용차에서 불이 나서 차주 1명이 연기를 흡입해 병원으로 이송되었고 차량이 전소됐다.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -611,8 +611,8 @@
       ]
     },
     {
-      "id": "fire_20261231_01",
-      "sourceIdx": 62,
+      "id": "fire-2026-12-31-gwangju",
+      "sourceIdx": 60,
       "title": "광주시 가구 제조공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 선동리",
@@ -622,22 +622,22 @@
       "deaths": 0,
       "injuries": 2,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소 및 인접 건물 일부 소실",
-      "summary": "가구 제조공장에서 화재가 발생해 직원 1명이 부상을 입고 대응 1단계가 발령됨.",
-      "newsUrl": "https://www.ytn.co.kr/_ln/0103_202612311631083219",
+      "propertyDamageText": "건물 2개 동 전소",
+      "summary": "경기도 광주시 가구 제조공장에서 불이 나 직원 1명이 부상을 입고 대피했으며, 대응 1단계를 발령해 진화 작업이 이루어졌다.",
+      "newsUrl": "https://www.ytn.co.kr/_cs/_ln_0103_202612311840202524_005.html",
       "newsSource": "YTN",
-      "newsTitle": "경기 광주 선동리 가구공장 화재...대응 1단계 발령 - YTN",
+      "newsTitle": "경기 광주 선동리 가구공장 화재...2시간 40분 만에 초진 - YTN",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.kyeonggi.com/article/20261231580210",
-          "source": "경기일보",
-          "title": "경기 광주 가구 제조공장에서 화재…소방 대응 1단계 발령 - 경기일보"
+          "url": "https://www.kyeongin.com/article/1778058",
+          "source": "경인일보",
+          "title": "광주 목재품 제조 공장에서 화재…소방 진화작업 중 - 경인일보"
         },
         {
-          "url": "https://www.yna.co.kr/view/AKR20261231125551061",
-          "source": "연합뉴스",
-          "title": "경기 광주 가구 제조공장서 불…2시간 40여 분 만에 초진(종합)"
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004497_36918.html",
+          "source": "MBC 뉴스",
+          "title": "경기 광주 가구공장 화재로 1명 경상‥'대응 1단계' 발령 - MBC 뉴스"
         }
       ]
     },
@@ -702,9 +702,9 @@
       "relatedNews": []
     },
     {
-      "id": "FIRE-20270101-001",
-      "sourceIdx": 66,
-      "title": "춘천시 후평동 아파트 화재",
+      "id": "fire-2027-01-01-chuncheon",
+      "sourceIdx": 64,
+      "title": "춘천시 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 후평동",
       "ignitionTime": "2027-01-01T00:33:00+09:00",
@@ -713,8 +713,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "전동휠체어 1대 소실 및 복도 그을음",
-      "summary": "새해 첫날 춘천시 후평동의 한 아파트에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송되었다.",
+      "propertyDamageText": "전동휠체어 1대 전소 및 복도 그을음",
+      "summary": "강원도 춘천시 후평동 아파트에서 전기적 요인으로 추정되는 화재가 발생해 주민 4명이 연기를 흡입해 병원으로 이송되었다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20270101500041",
       "newsSource": "강원일보",
       "newsTitle": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고 - 강원일보",
@@ -733,8 +733,8 @@
       ]
     },
     {
-      "id": "fire_20270101_001",
-      "sourceIdx": 88,
+      "id": "fire-2027-01-01-jeju-hanlim",
+      "sourceIdx": 99,
       "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
@@ -744,29 +744,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 2척 소실",
-      "summary": "한림항에 정박 중인 어선 2척에서 화재가 발생하여 진화됨.",
+      "propertyDamageText": "어선 2척 피해",
+      "summary": "새해 첫날 제주시 한림항에 정박 중이던 어선에서 불이 나 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 완진되었으며 인명피해는 없었다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12247730",
       "newsSource": "매일경제",
       "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3X25tZlY1Q3Foei0tOWZEMkJSRGlsRklqRnNuT3VwaEFEV0pJblBjYzJtWnFxQkM2RW01REVnZnE0ZnF5ZVlNNlgzZVY0ZUU3NFRhU2dYQ2drdjlPZXdQZkY4aC1wUQ?oc=5",
-          "source": "KBS 뉴스",
-          "title": "제주 한림항 어선 화재, 4시간 반 만에 완진…인명피해 없어 - KBS 뉴스"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhRaVh0a1RGNXhiY211ZHAySGRDbGtGaHo0VlVobUxKSklUbDgyX0pVU3NtUG9jb2VYbkNDS3MzbnQ5UWV4WkRjRWpUaVlzNHFEcmY0eU9QRUp4MHcyYW1pSHVUdGN2dTAzSzBZb2dOUmM?oc=5",
+          "source": "헤드라인제주",
+          "title": "[1보] 제주시 한림항 내 어선 화재...소방, 대응 1단계 발령 - 헤드라인제주"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQVJrR3BRTlQ0T2Ruekd3c1NPYS1URGM5Q3RUS09Eb1FveVB4U0tqc2xRaUY2UWI3SGR1RHRjaXdrVkV3YzhBSTA3bkRRWlJUUW9sZjlGeWxQM0dGdHBNOTRFQW5HOW9jeEx2cQ?oc=5",
-          "source": "제주일보",
-          "title": "한림항 어선 화재 4시간 만에 진화...인명 피해 없어 - 제주일보"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vVE15aTR4c1JKbnR3MGdQM190QzZ5Zno5MVBmUFhOUXZhZGNabUQ4SG13OHJOeXUtc3YtamFqNWlQYmNFQ3Y5UXMzOEZBUEYxSGlMajNINF9zdlZjaFJpRDROUGw4UQ?oc=5",
+          "source": "KBS 뉴스",
+          "title": "새해 첫날 제주 한림항 어선 화재…상인·관광객도 ‘화들짝’ - KBS 뉴스"
         }
       ]
     },
     {
-      "id": "fire_2026_1231_gyeongsan",
-      "sourceIdx": 45,
-      "title": "경산시 자인면 창고 화재",
+      "id": "2026-12-31-gyeongsan-warehouse",
+      "sourceIdx": 53,
+      "title": "경산시 자인면 섬유업체 창고 화재",
       "sido": "경상북도",
       "sigungu": "경산시 자인면",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -775,8 +775,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 일부 및 집기류 소실",
-      "summary": "경산시 자인면 섬유업체 창고에서 불이 나 36분 만에 꺼짐.",
+      "propertyDamageText": "창고 일부 소실",
+      "summary": "경산시 섬유업체 창고에서 불이 나 36분 만에 진화됨.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -784,9 +784,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2026_1231_andong",
-      "sourceIdx": 45,
-      "title": "안동시 풍산읍 농산물 보관 창고 화재",
+      "id": "2026-12-31-andong-warehouse",
+      "sourceIdx": 53,
+      "title": "안동시 풍산읍 농산물 보관창고 화재",
       "sido": "경상북도",
       "sigungu": "안동시 풍산읍",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -796,7 +796,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "창고 일부 소실",
-      "summary": "안동시 풍산읍 농산물 보관 창고에서 등유 난방기 부주의로 추정되는 불이 나 44분 만에 진화됨.",
+      "summary": "안동시 농산물 보관 창고에서 등유 난방기 부근으로 추정되는 불이 나 44분 만에 진화됨.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -804,7 +804,7 @@
       "relatedNews": []
     },
     {
-      "id": "fire_2027_0101_yeosu",
+      "id": "2027-01-01-yeosu-store",
       "sourceIdx": 2,
       "title": "여수시 선원동 상가건물 화재",
       "sido": "전라남도",
@@ -815,8 +815,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2671,
-      "propertyDamageText": "2,671만원 상당",
-      "summary": "여수시 선원동의 4층 상가 건물 2층에서 전기난로 부주의로 추정되는 불이 나 54분 만에 꺼짐.",
+      "propertyDamageText": "2천671만원 상당",
+      "summary": "여수시 상가건물 2층 생활공간에서 전기난로로 인한 불이 나 54분 만에 꺼지고 관계자 3명이 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101046600054",
       "newsSource": "연합뉴스",
       "newsTitle": "새해 첫날 전남광주서 주택·상가 화재…인명피해 없어",
@@ -887,10 +887,10 @@
       ]
     },
     {
-      "id": "fire_2027_0101_gunsan",
+      "id": "2027-01-01-gunsan-store",
       "sourceIdx": 0,
       "title": "군산시 오식도동 상가 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "군산시 오식도동",
       "ignitionTime": "2027-01-01T16:52:00+09:00",
       "ignitionDate": "2027-01-01",
@@ -898,8 +898,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "군산시 오식도동의 한 상가에서 불이 나 건물 내 고립자 2명이 자력 탈출하고 1명이 구조됨.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "군산시 오식도동 상가에서 불이 나 건물 내 고립자 3명 중 2명은 자력 탈출하고 1명은 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061300055",
       "newsSource": "연합뉴스",
       "newsTitle": "군산 상가서 불…고립자 2명 자력 탈출·1명 구조",
@@ -913,10 +913,10 @@
       ]
     },
     {
-      "id": "fire_2027_0101_jeonju",
+      "id": "2027-01-01-jeonju-restaurant",
       "sourceIdx": 1,
       "title": "전주시 완산구 효자동 음식점 화재",
-      "sido": "전북특별자치도",
+      "sido": "전라북도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2027-01-01T12:29:00+09:00",
       "ignitionDate": "2027-01-01",
@@ -924,8 +924,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 1400,
-      "propertyDamageText": "1,400만원 상당",
-      "summary": "전주시 완산구 효자동의 한 음식점 주방 환기구에서 불이 나 3명이 부상을 입고 100여 명이 대피함.",
+      "propertyDamageText": "1천400만원 상당",
+      "summary": "전주시 완산구 음식점 주방 환기구에서 불이 나 직원 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061400055",
       "newsSource": "연합뉴스",
       "newsTitle": "전주 음식점서 불…100여명 대피·3명 병원 이송",
