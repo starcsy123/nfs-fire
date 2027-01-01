@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 17:04",
+  "updatedAt": "2027-01-01 18:43",
   "incidents": [
     {
       "id": "fire_2026_12_29_2145_gwangju",
@@ -18,26 +18,6 @@
       "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
       "newsSource": "뉴시스",
       "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
-    },
-    {
-      "id": "fire_20261230_009",
-      "sourceIdx": 49,
-      "title": "화성시 단독주택 화재",
-      "sido": "경기도",
-      "sigungu": "화성시 서신면",
-      "ignitionTime": "2026-12-29T18:30:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 1,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "주택 일부 소실",
-      "summary": "경기 화성시 서신면의 한 단독주택에서 불이 나 70대 여성 주민이 화상을 입고 병원으로 옮겨졌습니다.",
-      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004039_36918.html",
-      "newsSource": "MBC 뉴스",
-      "newsTitle": "경기 화성 단독주택서 화재‥1명 경상 - MBC 뉴스",
       "timeVerified": true,
       "relatedNews": []
     },
@@ -210,26 +190,6 @@
           "title": "[속보] 대전 선화동서 큰 불·대응 1단계...요양병원 180명 긴급대피 - 뉴스핌"
         }
       ]
-    },
-    {
-      "id": "fire-2026-12-30-gokseong-recycle",
-      "sourceIdx": 11,
-      "title": "곡성군 쓰레기 분리수거장 화재",
-      "sido": "전라남도",
-      "sigungu": "곡성군",
-      "ignitionTime": "2026-12-29T18:11:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 562,
-      "propertyDamageText": "562만원",
-      "summary": "전남 곡성군의 쓰레기 분리수거장 가설건축물에서 불이 나 1시간 34분 만에 꺼졌으며 인명피해는 없음.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261230_0003929049",
-      "newsSource": "뉴시스",
-      "newsTitle": "곡성 쓰레기 분리수거장서 불…인명 피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
     },
     {
       "id": "FIRE-20261230-GWANGJU",
@@ -523,7 +483,7 @@
     {
       "id": "fire_20270101_yangyang",
       "sourceIdx": 12,
-      "title": "양양군 현남면 야산 산불",
+      "title": "양양군 야산 산불",
       "sido": "강원특별자치도",
       "sigungu": "양양군 현남면",
       "ignitionTime": "2026-12-31T09:40:00+09:00",
@@ -533,7 +493,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "양양군 야산에서 산불이 발생해 사유림을 태우고 진화되었습니다.",
+      "summary": "새해 첫날 새벽 양양군의 한 야산에서 불이 나서 산림 약 0.9㏊를 태우고 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -824,9 +784,9 @@
       ]
     },
     {
-      "id": "fire_2027_094",
-      "sourceIdx": 94,
-      "title": "제주시 한림읍 어선 화재",
+      "id": "fire_20270101_jeju",
+      "sourceIdx": 1,
+      "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
@@ -836,21 +796,21 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "어선 2척 소실",
-      "summary": "제주시 한림항에 정박해 있던 어선에서 불이 시작되어 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 완진되었으며 인명피해는 없음.",
-      "newsUrl": "https://www.mk.co.kr/news/society/12247730",
-      "newsSource": "매일경제",
-      "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
+      "summary": "제주시 한림항에 정박 중이던 어선에서 발생한 불이 인근 어선으로 번져 강풍 속에서 4시간여 만에 진화되었습니다.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20270101034453056",
+      "newsSource": "연합뉴스",
+      "newsTitle": "제주 한림항 어선 2척 화재 4시간 만에 진화…인명피해 없어(종합2보)",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.mk.co.kr/news/society/12247730",
+          "source": "매일경제",
+          "title": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어"
+        },
         {
           "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101105440vOM",
           "source": "연합뉴스TV",
           "title": "[속보] 제주 한림항서 강풍 속 어선 2척 화재…대응 1단계 - 연합뉴스TV"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhRaVh0a1RGNXhiY211ZHAySGRDbGtGaHo0VlVobUxKSklUbDgyX0pVU3NtUG9jb2VYbkNDS3MzbnQ5UWV4WkRjRWpUaVlzNHFEcmY0eU9QRUp4MHcyYW1pSHVUdGN2dTAzSzBZb2dOUmM?oc=5",
-          "source": "헤드라인제주",
-          "title": "[1보] 제주시 한림항 내 어선 화재...소방, 대응 1단계 발령 - 헤드라인제주"
         }
       ]
     },
@@ -923,7 +883,7 @@
     {
       "id": "fire_20270101_muan",
       "sourceIdx": 0,
-      "title": "무안군 몽탄면 단독주택 화재",
+      "title": "무안군 단독주택 화재",
       "sido": "전라남도",
       "sigungu": "무안군 몽탄면",
       "ignitionTime": "2027-01-01T11:49:00+09:00",
@@ -933,12 +893,18 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "인명피해 없음",
-      "summary": "새해 첫날 무안군 단독주택에서 불이 나 약 2시간 만에 꺼졌으며 인명피해는 없었습니다.",
+      "summary": "새해 첫날 무안군의 한 단독주택에서 불이 나서 1시간 58분 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101046600054",
       "newsSource": "연합뉴스",
       "newsTitle": "새해 첫날 전남광주서 주택·상가 화재…인명피해 없어",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EOTBaTklONzFVZUJhNDhqU3J1RVAtZ3dJR19qZnc5WUVCUXJraHhhbm9YYTVYcTVaV3h3cFBxYjZlUEZ3QjlUNTRhV3gzUVlaMHk5VE8ySGZjNWvSAWBBVV95cUxQSFREblNDSWNqWFZZQTUyY2plY2dLemlKMEVaeFRXUkN1UVRLUXduUXpQNWNnYmR1QzJGdXUxUUJ3WW5kZ1RlSlUtOG5xRjR0Tk1fTFAwNXAwOE91RkNYQ2Y?oc=5",
+          "source": "연합뉴스",
+          "title": "새해 첫날 전남광주서 주택·상가 화재…인명피해 없어 - 연합뉴스"
+        }
+      ]
     },
     {
       "id": "fire_20261231_gwangju",
