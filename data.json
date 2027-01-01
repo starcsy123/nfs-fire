@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 02:30",
+  "updatedAt": "2027-01-02 03:32",
   "incidents": [
     {
       "id": "fire_2026_12_30_0544_chungju",
@@ -404,7 +404,7 @@
       ]
     },
     {
-      "id": "fire_20270101_yangyang_mountain",
+      "id": "fire_2027_0101_yangyang",
       "sourceIdx": 14,
       "title": "양양군 현남면 야산 산불",
       "sido": "강원특별자치도",
@@ -416,7 +416,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "양양군 현남면 한 야산에서 불이 나 사유림 약 0.9㏊를 태우고 진화됨.",
+      "summary": "강원 양양군 야산에서 불이 나 산림 0.9㏊를 태우고 3시간여 만에 완진됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -554,9 +554,9 @@
       ]
     },
     {
-      "id": "fire_20261231_chilgok",
-      "sourceIdx": 63,
-      "title": "경상북도 칠곡군 승용차 화재",
+      "id": "fire_20261230_002",
+      "sourceIdx": 62,
+      "title": "칠곡군 승용차 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -565,8 +565,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "500만원가량",
-      "summary": "경북 칠곡군 약목면 주차된 승용차에서 불이 나 26분 만에 진화되었으며 30대 남성 1명이 연기를 흡입해 병원 이송됨.",
+      "propertyDamageText": "차량 전소 및 500만원 재산피해",
+      "summary": "경상북도 칠곡군 약목면에 주차된 승용차에서 불이 나 차주가 연기를 흡입해 병원으로 이송되고 차량이 전소되었습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -707,9 +707,9 @@
       ]
     },
     {
-      "id": "fire_20270101_jeju",
-      "sourceIdx": 92,
-      "title": "제주특별자치도 제주시 한림항 어선 화재",
+      "id": "fire_20270101_001",
+      "sourceIdx": 90,
+      "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
@@ -718,29 +718,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 2척 피해",
-      "summary": "새해 첫날 제주시 한림항에 정박 중이던 어선에서 불이 시작되어 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 진화되었으며 인명피해는 없음.",
+      "propertyDamageText": "어선 2척 화재 피해",
+      "summary": "새해 첫날 제주 제주시 한림항에 정박 중이던 어선에서 불이 나 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 인명피해 없이 진화되었습니다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12247730",
       "newsSource": "매일경제",
       "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zQVJrR3BRTlQ0T2Ruekd3c1NPYS1URGM5Q3RUS09Eb1FveVB4U0tqc2xRaUY2UWI3SGR1RHRjaXdrVkV3YzhBSTA3bkRRWlJUUW9sZjlGeWxQM0dGdHBNOTRFQW5HOW9jeEx2cQ?oc=5",
-          "source": "제주일보",
-          "title": "한림항 어선 화재 4시간 만에 진화...인명 피해 없어 - 제주일보"
+          "url": "https://www.nocutnews.co.kr/news/6630113",
+          "source": "노컷뉴스",
+          "title": "제주 한림항서 어선 2척 화재…강풍 속 4시간여 만 완진"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LdnpZa2MxNmttdnhBSzhFM3NIalZHalZZa0pic3Q1LUZNWkY5UVJSa1NtVldhV0d3YUFEbVVwVWtCUXdVUDhYZTRzV2pLd2lQZVNFaXZJOE5jM0RfQTBlaWczWUFYSlkyWTJWS1B4RFM5MTQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhRaVh0a1RGNXhiY211ZHAySGRDbGtGaHo0VlVobUxKSklUbDgyX0pVU3NtUG9jb2VYbkNDS3MzbnQ5UWV4WkRjRWpUaVlzNHFEcmY0eU9QRUp4MHcyYW1pSHVUdGN2dTAzSzBZb2dOUmM?oc=5",
           "source": "헤드라인제주",
-          "title": "[종합] 제주 한림항 어선 2척 화재, 4시간 30여분만에 가까스로 진화 - 헤드라인제주"
+          "title": "[1보] 제주시 한림항 내 어선 화재...소방, 대응 1단계 발령 - 헤드라인제주"
         }
       ]
     },
     {
-      "id": "2026-12-31-gyeongsan-warehouse",
-      "sourceIdx": 53,
-      "title": "경산시 자인면 섬유업체 창고 화재",
+      "id": "fire_2026_1231_gyeongsan",
+      "sourceIdx": 46,
+      "title": "경산시 자인면 창고 화재",
       "sido": "경상북도",
       "sigungu": "경산시 자인면",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -750,7 +750,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "창고 일부 소실",
-      "summary": "경산시 섬유업체 창고에서 불이 나 36분 만에 진화됨.",
+      "summary": "경북 경산시의 한 섬유업체 창고에서 불이 나 36분 만에 진화됨.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -758,9 +758,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261231_gyeongsan_andong_warehouse",
-      "sourceIdx": 45,
-      "title": "안동시 풍산읍 농산물 보관창고 화재",
+      "id": "fire_2026_1231_andong",
+      "sourceIdx": 46,
+      "title": "안동시 풍산읍 농산물보관창고 화재",
       "sido": "경상북도",
       "sigungu": "안동시 풍산읍",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -770,7 +770,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "창고 일부 소실",
-      "summary": "안동시 풍산읍의 농산물 보관 창고에서 등유 난방기 부주의로 추정되는 화재가 발생해 진화됨.",
+      "summary": "경북 안동시 농산물 보관 창고에서 등유 난방기 부주의로 추정되는 화재가 발생해 44분 만에 꺼짐.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -887,10 +887,10 @@
       ]
     },
     {
-      "id": "fire_20270101_jeonju_restaurant",
+      "id": "fire_2027_0101_jeonju",
       "sourceIdx": 1,
       "title": "전주시 완산구 음식점 화재",
-      "sido": "전라북도",
+      "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2027-01-01T12:29:00+09:00",
       "ignitionDate": "2027-01-01",
@@ -898,8 +898,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 1400,
-      "propertyDamageText": "주방 내부 및 집기류 소실 등 1,400만원",
-      "summary": "전주시 완산구의 한 음식점 주방 환기구에서 불이 나 3명이 부상을 입고 100여 명이 대피함.",
+      "propertyDamageText": "1,400만원",
+      "summary": "전북 전주시 완산구의 한 음식점 주방 환기구에서 불이 나 직원 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061400055",
       "newsSource": "연합뉴스",
       "newsTitle": "전주 음식점서 불…100여명 대피·3명 병원 이송",
@@ -907,9 +907,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20270101_008",
-      "sourceIdx": 51,
-      "title": "부산 부산진구 다세대주택 화재",
+      "id": "fire_2026_1230_busan",
+      "sourceIdx": 42,
+      "title": "부산진구 범천동 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-31T09:42:00+09:00",
@@ -918,13 +918,50 @@
       "deaths": 1,
       "injuries": 0,
       "propertyDamageManwon": 600,
-      "propertyDamageText": "약 600만원",
-      "summary": "부산 부산진구 범천동 다세대주택에서 불이 나 1명이 사망하고 재산피해가 발생했습니다.",
-      "newsUrl": "https://www.fpn119.co.kr/261610",
+      "propertyDamageText": "600만원",
+      "summary": "부산 부산진구 다세대주택에서 불이 나서 1명이 사망하고 세대가 소실됨.",
+      "newsUrl": "http://www.fpn119.co.kr/261610",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
       "timeVerified": true,
-      "relatedNews": []
+      "relatedNews": [
+        {
+          "url": "https://www.fpn119.co.kr/261610",
+          "source": "소방방재신문",
+          "title": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문"
+        }
+      ]
+    },
+    {
+      "id": "fire_2026_1231_gwangju",
+      "sourceIdx": 47,
+      "title": "광주시 초월읍 가구제조공장 화재",
+      "sido": "경기도",
+      "sigungu": "광주시 초월읍",
+      "ignitionTime": "2026-12-30T15:30:00+09:00",
+      "ignitionDate": "2026-12-30",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 1,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "공장 건물 2개 동 전소",
+      "summary": "경기 광주시 가구 제조공장에서 불이 나 건물 2개 동이 전소되고 자체 진화 시도자 1명이 부상당함.",
+      "newsUrl": "https://imnews.imbc.com/news/2026/society/article/10004497_36918.html",
+      "newsSource": "MBC 뉴스",
+      "newsTitle": "경기 광주 가구공장 화재로 1명 경상‥'대응 1단계' 발령 - MBC 뉴스",
+      "timeVerified": true,
+      "relatedNews": [
+        {
+          "url": "https://www.fnnews.com/news/202612311920457759",
+          "source": "파이낸셜뉴스",
+          "title": "경기 광주 가구공장 화재…건물 2개 동 전소, 60대 경상(종합) - 파이낸셜뉴스"
+        },
+        {
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612311840202524_005.html",
+          "source": "YTN",
+          "title": "경기 광주 선동리 가구공장 화재...2시간 40분 만에 초진 - YTN"
+        }
+      ]
     }
   ]
 }
