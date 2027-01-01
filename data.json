@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2027-01-01 21:41",
+  "updatedAt": "2027-01-01 22:49",
   "incidents": [
-    {
-      "id": "fire_2026_12_29_2145_gwangju",
-      "sourceIdx": 3,
-      "title": "광주 서구 치평동 노래방 화재",
-      "sido": "광주광역시",
-      "sigungu": "서구 치평동",
-      "ignitionTime": "2026-12-29T21:45:00+09:00",
-      "ignitionDate": "2026-12-29",
-      "timeNote": "",
-      "deaths": 0,
-      "injuries": 0,
-      "propertyDamageManwon": 0,
-      "propertyDamageText": "노래방 내부 집기류 소실 및 5층 그을음",
-      "summary": "광주 서구 치평동의 5층짜리 건물 4층 노래방에서 불이 나 집기류 등을 태우고 45분 만에 꺼졌습니다.",
-      "newsUrl": "https://www.newsis.com/view/NISX20261229_0003928463",
-      "newsSource": "뉴시스",
-      "newsTitle": "광주 치평동 노래방서 불…5명 대피·인명피해 없어",
-      "timeVerified": true,
-      "relatedNews": []
-    },
     {
       "id": "fire-20261230-005",
       "sourceIdx": 18,
@@ -481,11 +461,11 @@
       ]
     },
     {
-      "id": "fire_20270101_yangyang",
+      "id": "fire_20270101_006",
       "sourceIdx": 14,
-      "title": "강원특별자치도 양양군 현남면 야산 산불",
+      "title": "양양군 현남면 야산 산불",
       "sido": "강원특별자치도",
-      "sigungu": "양양군 현남면 인구리",
+      "sigungu": "양양군 현남면",
       "ignitionTime": "2026-12-31T09:40:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
@@ -493,7 +473,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "양양군 현남면 야산에서 불이 나 사유림 약 0.9㏊를 태우고 진화됨.",
+      "summary": "강원 양양군 현남면 야산에서 산불이 발생해 사유림 약 0.9㏊를 태우고 3시간여 만에 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -631,9 +611,9 @@
       ]
     },
     {
-      "id": "fire_20261230_chilgok_car",
-      "sourceIdx": 71,
-      "title": "경상북도 칠곡군 승용차 화재",
+      "id": "FIRE-20261230-002",
+      "sourceIdx": 73,
+      "title": "칠곡군 약목면 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -642,8 +622,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "약 500만 원",
-      "summary": "칠곡군 약목면에 주차되어 있던 승용차에서 불이 나서 30대 차주가 연기를 흡입해 병원으로 이송되었고 차량이 전소되었습니다.",
+      "propertyDamageText": "승용차 전소 (소방서 추산 500만 원)",
+      "summary": "경북 칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입해 병원으로 이송되고 차량이 전소되었다.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -753,9 +733,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20270101_chuncheon",
-      "sourceIdx": 63,
-      "title": "강원특별자치도 춘천시 아파트 화재",
+      "id": "FIRE-20270101-001",
+      "sourceIdx": 66,
+      "title": "춘천시 후평동 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 후평동",
       "ignitionTime": "2027-01-01T00:33:00+09:00",
@@ -764,17 +744,17 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "약 300만 원",
-      "summary": "새해 첫날 춘천시 후평동의 아파트 복도에서 충전 중이던 전동휠체어에서 불이 나 주민 4명이 연기를 흡입해 병원으로 옮겨졌습니다.",
+      "propertyDamageText": "전동휠체어 1대 소실 및 복도 그을음",
+      "summary": "새해 첫날 춘천시 후평동의 한 아파트에서 불이 나 주민 4명이 연기를 흡입해 병원으로 이송되었다.",
       "newsUrl": "https://www.kwnews.co.kr/article/20270101500041",
       "newsSource": "강원일보",
       "newsTitle": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고 - 강원일보",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.ikbc.co.kr/article/view/kbc202701010001",
-          "source": "KBC광주방송",
-          "title": "새해 첫날 아파트서 불...4명 이송·29명 대피 - KBC광주방송"
+          "url": "https://www.mt.co.kr/society/2027/01/01/2027010119592179963",
+          "source": "머니투데이",
+          "title": "한파 속 산에서 자던 9세 아이 구조…새해 첫날 강원서 사고 속출 - 머니투데이"
         },
         {
           "url": "https://www.yna.co.kr/view/AKR20270101011900062",
@@ -784,33 +764,33 @@
       ]
     },
     {
-      "id": "fire_20270101_jeju_ship",
-      "sourceIdx": 92,
+      "id": "FIRE-20270101-002",
+      "sourceIdx": 98,
       "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 한림읍 한림항",
+      "sigungu": "제주시 한림읍",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
       "ignitionDate": "2027-01-01",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "정박 중인 어선 2척(32t, 31t) 소실",
-      "summary": "제주시 한림항에 정박 중이던 어선에서 발생한 불이 강풍으로 옆 어선에 옮겨붙어 어선 2척이 소실되었으나 인명피해는 없었다.",
+      "propertyDamageText": "어선 2척 화재 피해",
+      "summary": "새해 첫날 제주시 한림항에 정박 중이던 어선에서 불이 시작되어 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 진화되었다.",
       "newsUrl": "https://www.mk.co.kr/news/society/12247730",
       "newsSource": "매일경제",
       "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3X25tZlY1Q3Foei0tOWZEMkJSRGlsRklqRnNuT3VwaEFEV0pJblBjYzJtWnFxQkM2RW01REVnZnE0ZnF5ZVlNNlgzZVY0ZUU3NFRhU2dYQ2drdjlPZXdQZkY4aC1wUQ?oc=5",
-          "source": "KBS 뉴스",
-          "title": "제주 한림항 어선 화재, 4시간 반 만에 완진…인명피해 없어 - KBS 뉴스"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LdnpZa2MxNmttdnhBSzhFM3NIalZHalZZa0pic3Q1LUZNWkY5UVJSa1NtVldhV0d3YUFEbVVwVWtCUXdVUDhYZTRzV2pLd2lQZVNFaXZJOE5jM0RfQTBlaWczWUFYSlkyWTJWS1B4RFM5MTQ?oc=5",
           "source": "헤드라인제주",
           "title": "[종합] 제주 한림항 어선 2척 화재, 4시간 30여분만에 가까스로 진화 - 헤드라인제주"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3QjhHakg4eTEtdDgzRjFXeUhlajZXOTNoWXFjTkhyOGVpS3BncHpiWUFtNDRfZkoyN1VYSmt2Z2FTNTN6MVFBWXNaRWJ0ZXlUdnJVYmJmdzJUWWlhVUczdURqMmVXTTVDdDdvaTRNOUJfQVFGU0E?oc=5",
+          "source": "YTN",
+          "title": "강풍 속 제주 어선 화재...4시간 40여 분 만에 꺼져 - YTN"
         }
       ]
     },
@@ -938,7 +918,7 @@
       ]
     },
     {
-      "id": "fire_20270101_gunsan",
+      "id": "fire_20270101_001",
       "sourceIdx": 0,
       "title": "군산시 오식도동 상가 화재",
       "sido": "전북특별자치도",
@@ -949,8 +929,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "1일 오후 전북 군산시 오식도동 상가에서 불이 나 갇혀 있던 3명 중 2명은 자력 대피하고 1명은 구조되었습니다.",
+      "propertyDamageText": "피해 규모 조사 중",
+      "summary": "전북 군산시 오식도동의 한 상가에서 불이 나 건물 내부 고립자 중 2명은 자력 탈출하고 1명은 구조되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061300055",
       "newsSource": "연합뉴스",
       "newsTitle": "군산 상가서 불…고립자 2명 자력 탈출·1명 구조",
@@ -958,9 +938,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20270101_jeonju",
+      "id": "fire_20270101_002",
       "sourceIdx": 1,
-      "title": "전주시 완산구 효자동 음식점 화재",
+      "title": "전주시 완산구 음식점 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2027-01-01T12:29:00+09:00",
@@ -969,8 +949,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 1400,
-      "propertyDamageText": "주방 내부 및 집기류 소실 등 소방서 추산 1,400만 원",
-      "summary": "1일 낮 전주시 완산구 효자동 음식점 주방 환기구에서 불이 나 직원 3명이 연기를 흡입하고 100여 명이 대피했습니다.",
+      "propertyDamageText": "소방서 추산 1천400만원",
+      "summary": "전북 전주시 완산구 효자동 한 음식점 주방에서 불이 나 직원 3명이 연기를 흡입해 병원으로 이송되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061400055",
       "newsSource": "연합뉴스",
       "newsTitle": "전주 음식점서 불…100여명 대피·3명 병원 이송",
@@ -978,9 +958,9 @@
       "relatedNews": []
     },
     {
-      "id": "busan_busanjin_villa_fire_20261229",
-      "sourceIdx": 49,
-      "title": "부산진구 다세대주택 화재",
+      "id": "fire_20270101_008",
+      "sourceIdx": 51,
+      "title": "부산 부산진구 다세대주택 화재",
       "sido": "부산광역시",
       "sigungu": "부산진구 범천동",
       "ignitionTime": "2026-12-31T09:42:00+09:00",
@@ -990,7 +970,7 @@
       "injuries": 0,
       "propertyDamageManwon": 600,
       "propertyDamageText": "약 600만원",
-      "summary": "부산 부산진구 다세대주택에서 불이 나 거주자 1명이 사망하고 재산피해가 발생했습니다.",
+      "summary": "부산 부산진구 범천동 다세대주택에서 불이 나 1명이 사망하고 재산피해가 발생했습니다.",
       "newsUrl": "https://www.fpn119.co.kr/261610",
       "newsSource": "소방방재신문",
       "newsTitle": "부산 부산진구 다세대주택 화재… 1명 사망 - 소방방재신문",
