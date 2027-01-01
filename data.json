@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 19:40",
+  "updatedAt": "2027-01-01 20:36",
   "incidents": [
     {
       "id": "fire_2026_12_29_2145_gwangju",
@@ -481,11 +481,11 @@
       ]
     },
     {
-      "id": "yangyang_mountain_fire_20270101",
+      "id": "fire_20270101_yangyang",
       "sourceIdx": 14,
-      "title": "양양군 현남면 야산 산불",
+      "title": "강원특별자치도 양양군 현남면 야산 산불",
       "sido": "강원특별자치도",
-      "sigungu": "양양군 현남면",
+      "sigungu": "양양군 현남면 인구리",
       "ignitionTime": "2026-12-31T09:40:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
@@ -493,7 +493,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "강원 양양군 야산에서 산불이 발생해 사유림을 태우고 수 시간 만에 진화되었습니다.",
+      "summary": "양양군 현남면 야산에서 불이 나 사유림 약 0.9㏊를 태우고 진화됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -784,33 +784,33 @@
       ]
     },
     {
-      "id": "fire_20270101_jeju_hallim",
-      "sourceIdx": 98,
-      "title": "제주시 한림항 어선 화재",
+      "id": "fire_20270101_jeju_hanlim",
+      "sourceIdx": 3,
+      "title": "제주특별자치도 제주시 한림읍 한림항 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 한림읍",
+      "sigungu": "제주시 한림읍 한림항",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
       "ignitionDate": "2027-01-01",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 2척 피해",
-      "summary": "제주시 한림항에 정박해 있던 어선에서 불이 시작되어 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 진화되었고 인명피해는 없었습니다.",
-      "newsUrl": "https://www.mk.co.kr/news/society/12247730",
-      "newsSource": "매일경제",
-      "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
+      "propertyDamageText": "어선 2척 전소",
+      "summary": "제주시 한림항에 정박 중이던 어선에서 불이 나 인근 어선으로 번졌으나 승선자가 없어 인명피해 없이 진화됨.",
+      "newsUrl": "https://www.yna.co.kr/view/AKR20270101034453056",
+      "newsSource": "연합뉴스",
+      "newsTitle": "제주 한림항 어선 2척 화재 4시간 만에 진화…인명피해 없어(종합2보)",
       "timeVerified": true,
       "relatedNews": [
+        {
+          "url": "https://www.mk.co.kr/news/society/12247730",
+          "source": "매일경제",
+          "title": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhRaVh0a1RGNXhiY211ZHAySGRDbGtGaHo0VlVobUxKSklUbDgyX0pVU3NtUG9jb2VYbkNDS3MzbnQ5UWV4WkRjRWpUaVlzNHFEcmY0eU9QRUp4MHcyYW1pSHVUdGN2dTAzSzBZb2dOUmM?oc=5",
           "source": "헤드라인제주",
           "title": "[1보] 제주시 한림항 내 어선 화재...소방, 대응 1단계 발령 - 헤드라인제주"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HUmZJYkxKMFA5UnZ3MER4V2pnZVRIQmdxUV9VaVI4cEEwaFkxZGxJdk1IdjdwRzczbHdYMC02WUxtRnRMbzg0QVNEYUJBV1dHZVVOV0pDczRlSkUwNlRpREFfekNmejdQVFYtZjRVRnU0OTQzX2c?oc=5",
-          "source": "YTN",
-          "title": "제주서 초속 20m 강풍 속 어선 화재...인명피해 없어 - YTN"
         }
       ]
     },
@@ -855,9 +855,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20270101_01",
-      "sourceIdx": 0,
-      "title": "여수시 상가건물 화재",
+      "id": "fire_20270101_yeosu",
+      "sourceIdx": 2,
+      "title": "전라남도 여수시 선원동 상가건물 화재",
       "sido": "전라남도",
       "sigungu": "여수시 선원동",
       "ignitionTime": "2027-01-01T01:43:00+09:00",
@@ -866,8 +866,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 2671,
-      "propertyDamageText": "2층 상가 건물 일부 및 사무실 소실, 소방서 추산 2,671만 원 재산피해",
-      "summary": "여수시 선원동의 한 상가건물 2층에서 전기난로 부주의로 추정되는 불이 나 54분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "2,671만원 상당",
+      "summary": "여수시 선원동 4층 상가 건물 2층 생활공간에서 전기난로로 인한 화재가 발생해 3명이 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101046600054",
       "newsSource": "연합뉴스",
       "newsTitle": "새해 첫날 전남광주서 주택·상가 화재…인명피해 없어",
@@ -938,9 +938,9 @@
       ]
     },
     {
-      "id": "gunsan_store_fire_20270101",
+      "id": "fire_20270101_gunsan",
       "sourceIdx": 0,
-      "title": "군산시 오식도동 상가 화재",
+      "title": "전라북도 군산시 오식도동 상가 화재",
       "sido": "전북특별자치도",
       "sigungu": "군산시 오식도동",
       "ignitionTime": "2027-01-01T16:52:00+09:00",
@@ -950,7 +950,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "조사 중",
-      "summary": "전북 군산시 오식도동의 한 상가에서 불이 나 건물 내부 고립자 중 2명은 자력 탈출하고 1명은 구조되었습니다.",
+      "summary": "군산시 오식도동 상가에서 불이 나 건물 내 고립자 3명 중 2명은 자력 탈출하고 1명은 구조됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061300055",
       "newsSource": "연합뉴스",
       "newsTitle": "군산 상가서 불…고립자 2명 자력 탈출·1명 구조",
@@ -958,9 +958,9 @@
       "relatedNews": []
     },
     {
-      "id": "jeonju_restaurant_fire_20270101",
+      "id": "fire_20270101_jeonju",
       "sourceIdx": 1,
-      "title": "전주시 완산구 효자동 음식점 화재",
+      "title": "전라북도 전주시 완산구 효자동 음식점 화재",
       "sido": "전북특별자치도",
       "sigungu": "전주시 완산구 효자동",
       "ignitionTime": "2027-01-01T12:29:00+09:00",
@@ -970,7 +970,7 @@
       "injuries": 3,
       "propertyDamageManwon": 1400,
       "propertyDamageText": "1,400만원 상당",
-      "summary": "전북 전주시 완산구 효자동 음식점 주방에서 불이 나 직원 3명이 부상을 입고 병원으로 이송되었습니다.",
+      "summary": "전주시 완산구 효자동 한 음식점 주방 환기구에서 불이 나 직원 3명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061400055",
       "newsSource": "연합뉴스",
       "newsTitle": "전주 음식점서 불…100여명 대피·3명 병원 이송",
