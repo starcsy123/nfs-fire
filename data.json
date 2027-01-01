@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 15:54",
+  "updatedAt": "2027-01-01 17:04",
   "incidents": [
     {
       "id": "fire_2026_12_29_2145_gwangju",
@@ -521,9 +521,9 @@
       ]
     },
     {
-      "id": "2027-01-01-yangyang-mountain",
+      "id": "fire_20270101_yangyang",
       "sourceIdx": 12,
-      "title": "양양군 야산 산불",
+      "title": "양양군 현남면 야산 산불",
       "sido": "강원특별자치도",
       "sigungu": "양양군 현남면",
       "ignitionTime": "2026-12-31T09:40:00+09:00",
@@ -533,7 +533,7 @@
       "injuries": 0,
       "propertyDamageManwon": 0,
       "propertyDamageText": "사유림 약 0.9㏊ 소실",
-      "summary": "양양군 현남면 야산에서 불이 나 사유림 약 0.9㏊를 태우고 오전 시간대에 완진되었습니다.",
+      "summary": "양양군 야산에서 산불이 발생해 사유림을 태우고 진화되었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101004251062",
       "newsSource": "연합뉴스",
       "newsTitle": "양양 야산서 산불…1시간 10여분 만에 주불 진화(종합)",
@@ -671,9 +671,9 @@
       ]
     },
     {
-      "id": "fire_20261230_chilgok_car",
-      "sourceIdx": 70,
-      "title": "칠곡군 승용차 화재",
+      "id": "fire_2027_067",
+      "sourceIdx": 67,
+      "title": "칠곡군 약목면 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
       "ignitionTime": "2026-12-31T14:07:00+09:00",
@@ -682,8 +682,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "차량 전소",
-      "summary": "칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입해 병원으로 이송되고 차량이 전소됐다.",
+      "propertyDamageText": "승용차 전소, 500만 원",
+      "summary": "경북 칠곡군 약목면에 주차돼 있던 승용차에서 불이 나 차주인 30대 남성이 연기를 흡입해 병원으로 이송되고 차량이 전소됨.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -793,9 +793,9 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20270101_chuncheon",
-      "sourceIdx": 63,
-      "title": "춘천시 아파트 화재",
+      "id": "fire_2027_060",
+      "sourceIdx": 60,
+      "title": "춘천시 후평동 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 후평동",
       "ignitionTime": "2027-01-01T00:33:00+09:00",
@@ -804,8 +804,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "전동휠체어 1대 전소 및 복도 그을음",
-      "summary": "새해 첫날 춘천시 후평동의 한 아파트 복도에서 전동휠체어 충전 중 화재가 발생해 4명이 연기를 흡입하고 29명이 대피했다.",
+      "propertyDamageText": "전동휠체어 1대 소실 및 아파트 복도 70㎡ 그을음, 300만 원 상당",
+      "summary": "새해 첫날 춘천시 후평동의 한 아파트 복도에서 충전 중이던 전동휠체어에서 불이 나 4명이 연기를 흡입해 병원으로 이송되고 29명이 대피함.",
       "newsUrl": "https://www.kwnews.co.kr/article/20270101500041",
       "newsSource": "강원일보",
       "newsTitle": "춘천 아파트 화재 4명 연기 흡입⋯새해 첫날 강원 곳곳 사고 - 강원일보",
@@ -824,33 +824,33 @@
       ]
     },
     {
-      "id": "2027-01-01-jeju-hallim-ship",
-      "sourceIdx": 1,
-      "title": "제주시 한림항 어선 화재",
+      "id": "fire_2027_094",
+      "sourceIdx": 94,
+      "title": "제주시 한림읍 어선 화재",
       "sido": "제주특별자치도",
-      "sigungu": "제주시 한림읍 한림항",
+      "sigungu": "제주시 한림읍",
       "ignitionTime": "2027-01-01T09:54:00+09:00",
       "ignitionDate": "2027-01-01",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "선박 2척 소실",
-      "summary": "제주시 한림항에 정박 중이던 어선에서 불이 나 강풍을 타고 인근 어선으로 번졌으나 인명피해 없이 진화되었습니다.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20270101034453056",
-      "newsSource": "연합뉴스",
-      "newsTitle": "제주 한림항 어선 2척 화재 4시간 만에 진화…인명피해 없어(종합2보)",
+      "propertyDamageText": "어선 2척 소실",
+      "summary": "제주시 한림항에 정박해 있던 어선에서 불이 시작되어 강풍을 타고 인근 어선으로 번졌으나 4시간여 만에 완진되었으며 인명피해는 없음.",
+      "newsUrl": "https://www.mk.co.kr/news/society/12247730",
+      "newsSource": "매일경제",
+      "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
       "timeVerified": true,
       "relatedNews": [
         {
-          "url": "https://www.newsis.com/view/NISX20270101_0003932352",
-          "source": "뉴시스",
-          "title": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어(종합2보)"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20270101105440vOM",
+          "source": "연합뉴스TV",
+          "title": "[속보] 제주 한림항서 강풍 속 어선 2척 화재…대응 1단계 - 연합뉴스TV"
         },
         {
-          "url": "https://www.nocutnews.co.kr/news/6630086",
-          "source": "노컷뉴스",
-          "title": "제주 한림항서 어선 2척 화재…강풍 속 3시간여 만 초진"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoOVhRaVh0a1RGNXhiY211ZHAySGRDbGtGaHo0VlVobUxKSklUbDgyX0pVU3NtUG9jb2VYbkNDS3MzbnQ5UWV4WkRjRWpUaVlzNHFEcmY0eU9QRUp4MHcyYW1pSHVUdGN2dTAzSzBZb2dOUmM?oc=5",
+          "source": "헤드라인제주",
+          "title": "[1보] 제주시 한림항 내 어선 화재...소방, 대응 1단계 발령 - 헤드라인제주"
         }
       ]
     },
@@ -921,9 +921,9 @@
       ]
     },
     {
-      "id": "2027-01-01-muan-house",
+      "id": "fire_20270101_muan",
       "sourceIdx": 0,
-      "title": "무안군 단독주택 화재",
+      "title": "무안군 몽탄면 단독주택 화재",
       "sido": "전라남도",
       "sigungu": "무안군 몽탄면",
       "ignitionTime": "2027-01-01T11:49:00+09:00",
@@ -932,8 +932,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "재산피해 조사 중",
-      "summary": "새해 첫날 무안군 단독주택에서 불이 나 1시간 58분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "인명피해 없음",
+      "summary": "새해 첫날 무안군 단독주택에서 불이 나 약 2시간 만에 꺼졌으며 인명피해는 없었습니다.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101046600054",
       "newsSource": "연합뉴스",
       "newsTitle": "새해 첫날 전남광주서 주택·상가 화재…인명피해 없어",
