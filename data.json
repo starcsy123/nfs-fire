@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 15:37",
+  "updatedAt": "2027-01-02 16:44",
   "incidents": [
     {
       "id": "여주시_단독주택_화재",
@@ -256,8 +256,8 @@
       ]
     },
     {
-      "id": "fire_20261230_1737_chilgok",
-      "sourceIdx": 62,
+      "id": "fire_20261231_chilgok",
+      "sourceIdx": 67,
       "title": "칠곡군 약목면 차량 화재",
       "sido": "경상북도",
       "sigungu": "칠곡군 약목면",
@@ -267,8 +267,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 500,
-      "propertyDamageText": "차량 전소 500만원",
-      "summary": "칠곡군 약목면에 주차된 승용차에서 불이 나 차주 1명이 연기를 흡입해 병원으로 이송되고 차량이 전소됨.",
+      "propertyDamageText": "500만원가량",
+      "summary": "경북 칠곡군 약목면에 주차된 승용차에서 불이 나 차량이 전소되고 30대 남성 1명이 연기를 흡입해 병원으로 이송됨.",
       "newsUrl": "https://www.fpn119.co.kr/261638",
       "newsSource": "소방방재신문",
       "newsTitle": "경북 칠곡군서 주차된 차량 화재… 1명 병원 이송 - 소방방재신문",
@@ -353,8 +353,8 @@
       "relatedNews": []
     },
     {
-      "id": "fire_20261231_001",
-      "sourceIdx": 36,
+      "id": "fire_2027_0101_chuncheon",
+      "sourceIdx": 49,
       "title": "춘천시 후평동 아파트 화재",
       "sido": "강원특별자치도",
       "sigungu": "춘천시 후평동",
@@ -364,8 +364,8 @@
       "deaths": 0,
       "injuries": 4,
       "propertyDamageManwon": 300,
-      "propertyDamageText": "아파트 복도 및 전동휠체어 일부 소실, 300만 원 상당 피해",
-      "summary": "새해 첫날 강원 춘천시 아파트에서 불이 나 주민 29명이 대피하고 4명이 연기를 흡입해 병원으로 이송됨.",
+      "propertyDamageText": "복도 등 그을림, 소방서 추산 약 300만 원",
+      "summary": "강원 춘천시 아파트 3층에서 불이 나 주민 29명이 대피하고 4명이 부상을 입음.",
       "newsUrl": "https://imnews.imbc.com/news/2027/society/article/10004606_36918.html",
       "newsSource": "MBC 뉴스",
       "newsTitle": "새해 첫날 춘천 아파트 화재‥한밤중 29명 대피·4명 부상 - MBC 뉴스",
@@ -384,8 +384,8 @@
       ]
     },
     {
-      "id": "fire_20270101_077",
-      "sourceIdx": 77,
+      "id": "fire_20270101_jeju_h림",
+      "sourceIdx": 90,
       "title": "제주시 한림항 어선 화재",
       "sido": "제주특별자치도",
       "sigungu": "제주시 한림읍",
@@ -395,8 +395,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "어선 2척 화재 피해",
-      "summary": "제주시 한림항에 정박 중이던 어선에서 화재가 발생하여 인근 선박으로 번졌으나 4시간여 만에 진화되었습니다.",
+      "propertyDamageText": "어선 2척 피해",
+      "summary": "제주시 한림항에 정박 중이던 어선에서 불이 시작되어 강한 바람을 타고 인근 어선으로 번졌으나 4시간여 만에 진화됨.",
       "newsUrl": "https://www.mk.co.kr/news/society/12247730",
       "newsSource": "매일경제",
       "newsTitle": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
@@ -408,16 +408,16 @@
           "title": "제주 한림항 어선 화재...강풍 탓에 진화 애먹어 - YTN"
         },
         {
-          "url": "https://www.hankyung.com/article/2027010148697",
-          "source": "한국경제",
-          "title": "[속보] 제주 한림항서 어선 화재…진화 중 - 한국경제"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zWHM5Q1A0eXFzSDV1RUhxd3E3Vm83Wl92a1F4b3RoMzJYS2xBNDRRbG9MRzRmYUxZQzd5QUJYOW1yR2JiZzc1b2Z3MFlvbDlwOFZWUEtLMlpDZE1MTDBuSE02VlRpSnJv?oc=5",
+          "source": "공감신문",
+          "title": "한림항 어선 2척 화재 4시간 34분 만에 완진…닻 던져 표류 막았다 - 공감신문"
         }
       ]
     },
     {
       "id": "fire_2026_1231_gyeongsan",
-      "sourceIdx": 52,
-      "title": "경산시 섬유업체 창고 화재",
+      "sourceIdx": 58,
+      "title": "경산시 자인면 섬유업체 창고 화재",
       "sido": "경상북도",
       "sigungu": "경산시 자인면",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
@@ -426,8 +426,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 43㎡ 및 집기류 소실",
-      "summary": "경산시 자인면 섬유업체 창고에서 불이 나 36분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "샌드위치 패널 창고 83㎡ 중 43㎡ 및 집기류 소실",
+      "summary": "경북 경산시 섬유업체 창고에서 불이 나 36분 만에 꺼졌으며 인명피해는 없음.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -436,18 +436,18 @@
     },
     {
       "id": "fire_2026_1231_andong",
-      "sourceIdx": 52,
-      "title": "안동시 농산물 보관창고 화재",
+      "sourceIdx": 58,
+      "title": "안동시 풍산읍 농산물 보관 창고 화재",
       "sido": "경상북도",
-      "sigungu": "안동시 풍산읍 노리",
+      "sigungu": "안동시 풍산읍",
       "ignitionTime": "2026-12-31T12:53:00+09:00",
       "ignitionDate": "2026-12-31",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "창고 일부(43㎡) 소실",
-      "summary": "안동시 풍산읍 농산물 보관 창고 등유 난방기에서 불이 시작되어 44분 만에 꺼졌으며 인명피해는 없었습니다.",
+      "propertyDamageText": "창고 2개 동 중 일부 43㎡ 소실",
+      "summary": "경북 안동시 농산물 보관 창고에서 등유 난방기 부주의로 추정되는 불이 나 44분 만에 진화됨.",
       "newsUrl": "https://dgmbc.com/NewsArticle/882197",
       "newsSource": "대구MBC",
       "newsTitle": "경북 경산·안동서 잇따라 창고 화재…인명 피해 없어 - 대구MBC",
@@ -477,6 +477,11 @@
           "url": "https://www.newsis.com/view/NISX20270101_0003932306",
           "source": "뉴시스",
           "title": "새벽 여수 상가건물서 전기난로 추정 불…인명피해 없어"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/PYH20270101081400054",
+          "source": "연합뉴스",
+          "title": "상가 화재 현장으로 진입하는 소방대원들 - 연합뉴스"
         }
       ]
     },
@@ -574,7 +579,7 @@
       ]
     },
     {
-      "id": "fire_20270101_002",
+      "id": "fire_2027_0101_jeonju",
       "sourceIdx": 5,
       "title": "전주시 완산구 음식점 화재",
       "sido": "전북특별자치도",
@@ -585,8 +590,8 @@
       "deaths": 0,
       "injuries": 3,
       "propertyDamageManwon": 1400,
-      "propertyDamageText": "주방 내부 및 집기비품 소실, 1400만 원 상당 피해",
-      "summary": "전주 음식점 주방 환기구에서 불이 나 3명이 연기를 흡입해 병원으로 이송되고 100여 명이 대피함.",
+      "propertyDamageText": "주방 내부 및 집기비품 소실, 소방서 추산 1,400만 원",
+      "summary": "전북 전주시 음식점 주방 환기구에서 불이 나 직원 3명이 연기를 흡입하고 병원 이송됨.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270101061400055",
       "newsSource": "연합뉴스",
       "newsTitle": "전주 음식점서 불…100여명 대피·3명 병원 이송",
@@ -620,9 +625,9 @@
       ]
     },
     {
-      "id": "fire_20270102_004",
-      "sourceIdx": 3,
-      "title": "천안시 동남구 숙박시설 화재",
+      "id": "fire_20270102_cheonan",
+      "sourceIdx": 68,
+      "title": "천안시 동남구 북면 숙박업소 화재",
       "sido": "충청남도",
       "sigungu": "천안시 동남구 북면",
       "ignitionTime": "2027-01-02T03:09:00+09:00",
@@ -631,29 +636,29 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "숙박시설 내부 일부 소실",
-      "summary": "충남 천안시 숙박시설에서 불이 나 투숙객이 자력 대피하였으며 인명피해 없이 3시간여 만에 진화됨.",
-      "newsUrl": "https://www.yna.co.kr/view/AKR20270102007600063",
-      "newsSource": "연합뉴스",
-      "newsTitle": "충남 천안 숙박시설서 화재…인명피해 없어",
+      "propertyDamageText": "건물 전소",
+      "summary": "충남 천안시 동남구 북면의 한 숙박업소에서 불이 나 3시간여 만에 진화되었으며 투숙객이 대피해 인명피해는 없음.",
+      "newsUrl": "https://www.newsis.com/view/NISX20270102_0003932500",
+      "newsSource": "뉴시스",
+      "newsTitle": "충남 숙박업소·비닐하우스 화재…인명피해 없어 - 뉴시스",
       "timeVerified": true,
       "relatedNews": [
-        {
-          "url": "https://www.newsis.com/view/NISX20270102_0003932500",
-          "source": "뉴시스",
-          "title": "충남 숙박업소·비닐하우스 화재…인명피해 없어"
-        },
         {
           "url": "https://www.icj.kr/news/58875",
           "source": "천안신문",
           "title": "천안 북면 숙박시설서 이틀 만에 또 화재…1·2층 전소 > 뉴스 - 천안신문"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20270102007600063",
+          "source": "연합뉴스",
+          "title": "충남 천안 숙박시설서 화재…인명피해 없어"
         }
       ]
     },
     {
-      "id": "20261231-gwangju-furniture",
-      "sourceIdx": 46,
-      "title": "광주시 가구제조공장 화재",
+      "id": "fire_2026_1231_gwangju",
+      "sourceIdx": 51,
+      "title": "광주시 초월읍 가구 제조 공장 화재",
       "sido": "경기도",
       "sigungu": "광주시 초월읍",
       "ignitionTime": "2026-12-31T15:16:00+09:00",
@@ -662,8 +667,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "공장 건물 2개 동 전소, 1명 경상",
-      "summary": "광주시 초월읍 가구 제조 공장에서 불이 나 건물 2개 동이 전소되고 1명이 경상을 입음.",
+      "propertyDamageText": "철골조 공장 2동 전소",
+      "summary": "경기 광주시 가구 제조 공장에서 불이 나 공장 관계자 1명이 자체 진화 중 경상을 입고 공장 2동이 전소됨.",
       "newsUrl": "https://www.kyeongin.com/article/1778058",
       "newsSource": "경인일보",
       "newsTitle": "광주 목재품 제조 공장에서 화재…소방 진화작업 중 - 경인일보",
@@ -682,19 +687,19 @@
       ]
     },
     {
-      "id": "fire_20270102_003",
+      "id": "fire_2027_0102_incheon",
       "sourceIdx": 2,
-      "title": "인천시 영종구 복합리조트 화재",
+      "title": "인천 중구 복합리조트 화재",
       "sido": "인천광역시",
-      "sigungu": "영종구 운서동",
+      "sigungu": "중구 운서동",
       "ignitionTime": "2027-01-02T01:58:00+09:00",
       "ignitionDate": "2027-01-02",
       "timeNote": "",
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "외벽 30㎡ 그을림 및 분전함 등 일부 소실",
-      "summary": "인천 영종구 복합리조트 전시시설에서 전기적 요인으로 추정되는 불이 나 외벽 등이 탔으나 인명피해는 없음.",
+      "propertyDamageText": "건물 외벽 30㎡ 및 분전함 등 일부 소실",
+      "summary": "인천 영종도 복합리조트 내 전시시설에서 전기적 요인으로 추정되는 화재가 발생했으나 인명피해는 없음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270102011800065",
       "newsSource": "연합뉴스",
       "newsTitle": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
@@ -714,8 +719,8 @@
     },
     {
       "id": "fire_2026_1231_nonsan",
-      "sourceIdx": 17,
-      "title": "논산시 비닐하우스 화재",
+      "sourceIdx": 18,
+      "title": "논산시 은진면 비닐하우스 화재",
       "sido": "충청남도",
       "sigungu": "논산시 은진면",
       "ignitionTime": "2027-01-02T03:09:00+09:00",
@@ -724,8 +729,8 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 490,
-      "propertyDamageText": "490만 원",
-      "summary": "논산시 은진면 딸기하우스에서 전기적 요인으로 추정되는 불이 나 작업동 일부와 집기비품을 태우고 490만 원의 재산피해가 발생했습니다.",
+      "propertyDamageText": "작업동 210㎡ 중 27㎡ 및 집기비품 소실, 490만 원",
+      "summary": "충남 논산시 딸기하우스에서 전기적 요인으로 불이 나 작업동 일부가 타고 490만 원의 재산 피해가 발생함.",
       "newsUrl": "https://www.newsis.com/view/NISX20270102_0003932500",
       "newsSource": "뉴시스",
       "newsTitle": "충남 숙박업소·비닐하우스 화재…인명피해 없어",
@@ -764,8 +769,8 @@
       ]
     },
     {
-      "id": "fire_20270102_005",
-      "sourceIdx": 17,
+      "id": "fire_2027_0102_pyeongtaek",
+      "sourceIdx": 16,
       "title": "평택시 평택동 상가주택 화재",
       "sido": "경기도",
       "sigungu": "평택시 평택동",
@@ -775,8 +780,8 @@
       "deaths": 0,
       "injuries": 5,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "2층 유흥음식점 전소 및 인명피해 발생",
-      "summary": "경기 평택시 상가주택 2층 유흥음식점에서 불이 나 대피 과정에서 1명이 추락하고 4명이 연기를 흡입해 부상을 입음.",
+      "propertyDamageText": "2층 유흥음식점 전소",
+      "summary": "경기 평택시 3층 상가주택 2층 유흥음식점에서 불이 나 대피 중 1명이 추락해 중상을 입고 4명이 연기를 흡입함.",
       "newsUrl": "https://www.newsis.com/view/NISX20270102_0003932562",
       "newsSource": "뉴시스",
       "newsTitle": "평택 3층 건물서 새벽 화재 대피하던 40대 추락, 중상",
@@ -795,8 +800,8 @@
       ]
     },
     {
-      "id": "fire_20270101_004",
-      "sourceIdx": 16,
+      "id": "fire_2027_0101_seoul_dongdaemun",
+      "sourceIdx": 15,
       "title": "동대문구 전농동 주택 화재",
       "sido": "서울특별시",
       "sigungu": "동대문구 전농동",
@@ -806,8 +811,8 @@
       "deaths": 0,
       "injuries": 1,
       "propertyDamageManwon": 263,
-      "propertyDamageText": "매트리스, 에어컨, 석유난로 등 소실, 263만 원 상당 피해",
-      "summary": "서울 동대문구 주택에서 불이 나 1명이 중상을 입고 병원으로 이송됨.",
+      "propertyDamageText": "매트리스, 에어컨, 난로 등 소실, 소방서 추산 263만 원",
+      "summary": "서울 동대문구 주택에서 가연물 방치로 인한 화재가 발생해 1명이 중상을 입음.",
       "newsUrl": "https://www.newsis.com/view/NISX20270102_0003932592",
       "newsSource": "뉴시스",
       "newsTitle": "새해 첫날 서울 동대문구 주택서 화재…1명 중상",
@@ -867,7 +872,7 @@
       ]
     },
     {
-      "id": "fire_20270102_001",
+      "id": "fire_2027_0102_jongno",
       "sourceIdx": 0,
       "title": "종로구 관철동 복합건물 화재",
       "sido": "서울특별시",
@@ -878,17 +883,22 @@
       "deaths": 0,
       "injuries": 0,
       "propertyDamageManwon": 0,
-      "propertyDamageText": "건물 옥상 계단참 수건 및 옷가지 일부 소실",
-      "summary": "서울 종로구 관철동 복합건물에서 불이 나 39명이 대피했으나 인명피해는 발생하지 않음.",
+      "propertyDamageText": "계단참 수건 및 옷가지 일부 소실",
+      "summary": "서울 종로구 관철동 복합건물 10층 계단참에서 불이 나 39명이 대피했으나 인명피해는 없었음.",
       "newsUrl": "https://www.yna.co.kr/view/AKR20270102052200004",
       "newsSource": "연합뉴스",
-      "newsTitle": "서울 종로구 호스텔 입주 건물서 불…39명 대피",
+      "newsTitle": "서울 종로구 호텔 입주 건물서 불…39명 대피",
       "timeVerified": true,
       "relatedNews": [
         {
           "url": "https://www.newsis.com/view/NISX20270102_0003932687",
           "source": "뉴시스",
           "title": "서울 종로구 호텔 화재로 투숙객 39명 대피…인명피해 없어"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920340&plink=RSSLINK&cooper=RSSREADER",
+          "source": "SBS",
+          "title": "서울 종로구 호스텔 입주 건물서 불…39명 대피"
         }
       ]
     },
@@ -909,6 +919,26 @@
       "newsUrl": "https://www.newspim.com/news/view/20270102000022",
       "newsSource": "뉴스핌",
       "newsTitle": "구미 사곡동 자동차광택업체서 불...인명피해 없어 - 뉴스핌",
+      "timeVerified": true,
+      "relatedNews": []
+    },
+    {
+      "id": "fire_2027_0102_inje",
+      "sourceIdx": 30,
+      "title": "인제군 북면 농막 화재",
+      "sido": "강원특별자치도",
+      "sigungu": "인제군 북면 한계리",
+      "ignitionTime": "2027-01-02T11:05:00+09:00",
+      "ignitionDate": "2027-01-02",
+      "timeNote": "",
+      "deaths": 0,
+      "injuries": 0,
+      "propertyDamageManwon": 0,
+      "propertyDamageText": "재산피해 조사 중",
+      "summary": "강원 인제군 농막에서 불이 났으나 주변 눈으로 인해 산불로 번지지 않고 35분 만에 진화됨.",
+      "newsUrl": "https://www.kwnews.co.kr/article/20270102500089",
+      "newsSource": "강원일보",
+      "newsTitle": "인제 북면 한계리 농막서 화재 - 강원일보",
       "timeVerified": true,
       "relatedNews": []
     }
